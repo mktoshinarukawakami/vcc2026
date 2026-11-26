@@ -1,0 +1,644 @@
+{
+  "audit": "metadata-only; never read lfc/dcpm/counts truth arrays",
+  "contexts": {
+    "H1": {
+      "n_targets": 300,
+      "n_cells_ge20": 300,
+      "n_cells_ge50": 298,
+      "n_genes_detected": 17681,
+      "gene_axis_equals_authoritative": true,
+      "target_duplicate_count": 0,
+      "target_ensembl_duplicate_count": 0,
+      "panel_targets": 25,
+      "ctrl_n_cells": 114528,
+      "ctrl_total_umi": 6473579038,
+      "axis_umi_fraction": 1.0,
+      "all_missing_provenance_keys": [
+        "guide_ids",
+        "guide_id",
+        "cell_ids",
+        "cell_barcodes",
+        "partition",
+        "batch"
+      ],
+      "detected_mask_sha256": "71254992945a1be6c806cf0861f14e9ba99ff072e77b5b381846b648802b6582",
+      "targets_joined_sha256": "ef219a14ebbab93c956246c421b327b8b6834f614410cbad4a8ce190eb52c9ba"
+    },
+    "HCT116": {
+      "n_targets": 18293,
+      "n_cells_ge20": 17768,
+      "n_cells_ge50": 16305,
+      "n_genes_detected": 18102,
+      "gene_axis_equals_authoritative": true,
+      "target_duplicate_count": 0,
+      "target_ensembl_duplicate_count": 0,
+      "panel_targets": 300,
+      "ctrl_n_cells": 165777,
+      "ctrl_total_umi": 3213329858,
+      "axis_umi_fraction": 0.7105820970465709,
+      "all_missing_provenance_keys": [
+        "guide_ids",
+        "guide_id",
+        "cell_ids",
+        "cell_barcodes",
+        "partition",
+        "batch"
+      ],
+      "detected_mask_sha256": "6f0127e63d1c6f245a232b55029b6635efc9d9987fc5dec39b0a6dca4eebac74",
+      "targets_joined_sha256": "9624ca1ecb1e15982a4c9cbed9f55615d35ca7a47ad31cbad96dc1aff99118df"
+    },
+    "HEK293T": {
+      "n_targets": 18311,
+      "n_cells_ge20": 17978,
+      "n_cells_ge50": 17094,
+      "n_genes_detected": 18102,
+      "gene_axis_equals_authoritative": true,
+      "target_duplicate_count": 0,
+      "target_ensembl_duplicate_count": 0,
+      "panel_targets": 300,
+      "ctrl_n_cells": 218838,
+      "ctrl_total_umi": 5207706962,
+      "axis_umi_fraction": 0.7368673502562566,
+      "all_missing_provenance_keys": [
+        "guide_ids",
+        "guide_id",
+        "cell_ids",
+        "cell_barcodes",
+        "partition",
+        "batch"
+      ],
+      "detected_mask_sha256": "6f0127e63d1c6f245a232b55029b6635efc9d9987fc5dec39b0a6dca4eebac74",
+      "targets_joined_sha256": "265bdaf3ecd91ec4e9b5a4c50086426e142fba8ba234d166dd7f83571454d793"
+    },
+    "HepG2": {
+      "n_targets": 2393,
+      "n_cells_ge20": 2160,
+      "n_cells_ge50": 1061,
+      "n_genes_detected": 8866,
+      "gene_axis_equals_authoritative": true,
+      "target_duplicate_count": 0,
+      "target_ensembl_duplicate_count": 0,
+      "panel_targets": 0,
+      "ctrl_n_cells": 4976,
+      "ctrl_total_umi": 96587240,
+      "axis_umi_fraction": 0.723343590726891,
+      "all_missing_provenance_keys": [
+        "guide_ids",
+        "guide_id",
+        "cell_ids",
+        "cell_barcodes",
+        "partition",
+        "batch"
+      ],
+      "detected_mask_sha256": "b07137423ccbecb06fbf4e74ed9b60f47002df1a0293d79a9f347ba31772aa79",
+      "targets_joined_sha256": "695a8e355d6f7814121b6798f0dd00155d43e2725c812ea87e869839fe76295f"
+    },
+    "Jurkat": {
+      "n_targets": 2393,
+      "n_cells_ge20": 2270,
+      "n_cells_ge50": 1815,
+      "n_genes_detected": 8125,
+      "gene_axis_equals_authoritative": true,
+      "target_duplicate_count": 0,
+      "target_ensembl_duplicate_count": 0,
+      "panel_targets": 0,
+      "ctrl_n_cells": 12013,
+      "ctrl_total_umi": 152743877,
+      "axis_umi_fraction": 0.7048176798602539,
+      "all_missing_provenance_keys": [
+        "guide_ids",
+        "guide_id",
+        "cell_ids",
+        "cell_barcodes",
+        "partition",
+        "batch"
+      ],
+      "detected_mask_sha256": "3cad54a450839ce0be961b14eab6a553be44d5911fa483ed94b94aab0f4a0ebf",
+      "targets_joined_sha256": "efc95ec9a9e21143d8c1403768305f89e1ea7848931ec22666f7d1532c24ce7a"
+    },
+    "K562_essential": {
+      "n_targets": 2057,
+      "n_cells_ge20": 2021,
+      "n_cells_ge50": 1832,
+      "n_genes_detected": 7795,
+      "gene_axis_equals_authoritative": true,
+      "target_duplicate_count": 0,
+      "target_ensembl_duplicate_count": 0,
+      "panel_targets": 0,
+      "ctrl_n_cells": 10691,
+      "ctrl_total_umi": 155094653,
+      "axis_umi_fraction": 0.6769496495794732,
+      "all_missing_provenance_keys": [
+        "guide_ids",
+        "guide_id",
+        "cell_ids",
+        "cell_barcodes",
+        "partition",
+        "batch"
+      ],
+      "detected_mask_sha256": "c5687bc6b7b34c480a52423a675d338e65a73758afeb607b13d9731219e339e6",
+      "targets_joined_sha256": "694750054b6d731906cb61616dfb929a9bf02d8a87367459dec9733b279aad49"
+    },
+    "K562_gwps": {
+      "n_targets": 9853,
+      "n_cells_ge20": 9782,
+      "n_cells_ge50": 9352,
+      "n_genes_detected": 7541,
+      "gene_axis_equals_authoritative": true,
+      "target_duplicate_count": 0,
+      "target_ensembl_duplicate_count": 0,
+      "panel_targets": 271,
+      "ctrl_n_cells": 77484,
+      "ctrl_total_umi": 886522562,
+      "axis_umi_fraction": 0.6838256337677514,
+      "all_missing_provenance_keys": [
+        "guide_ids",
+        "guide_id",
+        "cell_ids",
+        "cell_barcodes",
+        "partition",
+        "batch"
+      ],
+      "detected_mask_sha256": "6e41eeb2b44e1503b4cb5fd4a54d15a61fec2365b4881a9552fd7e8e430b6f2d",
+      "targets_joined_sha256": "84f0214bce0fcf10dc9d05fe5a78a9d08aa66831c2bf000ba551258578a24cdd"
+    },
+    "RPE1": {
+      "n_targets": 2390,
+      "n_cells_ge20": 2201,
+      "n_cells_ge50": 1608,
+      "n_genes_detected": 8116,
+      "gene_axis_equals_authoritative": true,
+      "target_duplicate_count": 0,
+      "target_ensembl_duplicate_count": 0,
+      "panel_targets": 0,
+      "ctrl_n_cells": 11485,
+      "ctrl_total_umi": 150618004,
+      "axis_umi_fraction": 0.6972300668650475,
+      "all_missing_provenance_keys": [
+        "guide_ids",
+        "guide_id",
+        "cell_ids",
+        "cell_barcodes",
+        "partition",
+        "batch"
+      ],
+      "detected_mask_sha256": "c7cf85b5ab21338e15314830476dd8e58405c651e72b1ce6edfeafc24bd37710",
+      "targets_joined_sha256": "2e6de5d19ba5bdcaf6d383cd46876d2af70c85980bcf858dba79ec12dca8aff1"
+    }
+  },
+  "shared_coverage": {
+    "K562_essential+HCT116+HEK293T+RPE1": {
+      "shared_targets": 2002,
+      "shared_targets_ge20": 1689,
+      "shared_genes": 6721,
+      "shared_panel_targets": 0
+    },
+    "K562_gwps+HCT116+HEK293T+RPE1": {
+      "shared_targets": 2326,
+      "shared_targets_ge20": 1987,
+      "shared_genes": 6596,
+      "shared_panel_targets": 0
+    },
+    "HCT116+HEK293T": {
+      "shared_targets": 18285,
+      "shared_targets_ge20": 17699,
+      "shared_genes": 18102,
+      "shared_panel_targets": 300
+    }
+  },
+  "pairwise": {
+    "H1+HCT116": {
+      "shared_targets": 300,
+      "shared_genes": 17681
+    },
+    "H1+HEK293T": {
+      "shared_targets": 300,
+      "shared_genes": 17681
+    },
+    "H1+HepG2": {
+      "shared_targets": 99,
+      "shared_genes": 8761
+    },
+    "H1+Jurkat": {
+      "shared_targets": 99,
+      "shared_genes": 8030
+    },
+    "H1+K562_essential": {
+      "shared_targets": 81,
+      "shared_genes": 7702
+    },
+    "H1+K562_gwps": {
+      "shared_targets": 280,
+      "shared_genes": 7450
+    },
+    "H1+RPE1": {
+      "shared_targets": 99,
+      "shared_genes": 8030
+    },
+    "HCT116+HEK293T": {
+      "shared_targets": 18285,
+      "shared_genes": 18102
+    },
+    "HCT116+HepG2": {
+      "shared_targets": 2320,
+      "shared_genes": 8866
+    },
+    "HCT116+Jurkat": {
+      "shared_targets": 2323,
+      "shared_genes": 8125
+    },
+    "HCT116+K562_essential": {
+      "shared_targets": 2007,
+      "shared_genes": 7795
+    },
+    "HCT116+K562_gwps": {
+      "shared_targets": 9689,
+      "shared_genes": 7541
+    },
+    "HCT116+RPE1": {
+      "shared_targets": 2330,
+      "shared_genes": 8116
+    },
+    "HEK293T+HepG2": {
+      "shared_targets": 2318,
+      "shared_genes": 8866
+    },
+    "HEK293T+Jurkat": {
+      "shared_targets": 2320,
+      "shared_genes": 8125
+    },
+    "HEK293T+K562_essential": {
+      "shared_targets": 2004,
+      "shared_genes": 7795
+    },
+    "HEK293T+K562_gwps": {
+      "shared_targets": 9696,
+      "shared_genes": 7541
+    },
+    "HEK293T+RPE1": {
+      "shared_targets": 2327,
+      "shared_genes": 8116
+    },
+    "HepG2+Jurkat": {
+      "shared_targets": 2389,
+      "shared_genes": 7063
+    },
+    "HepG2+K562_essential": {
+      "shared_targets": 2035,
+      "shared_genes": 7030
+    },
+    "HepG2+K562_gwps": {
+      "shared_targets": 2365,
+      "shared_genes": 6881
+    },
+    "HepG2+RPE1": {
+      "shared_targets": 2367,
+      "shared_genes": 7213
+    },
+    "Jurkat+K562_essential": {
+      "shared_targets": 2036,
+      "shared_genes": 6967
+    },
+    "Jurkat+K562_gwps": {
+      "shared_targets": 2368,
+      "shared_genes": 6780
+    },
+    "Jurkat+RPE1": {
+      "shared_targets": 2370,
+      "shared_genes": 6845
+    },
+    "K562_essential+K562_gwps": {
+      "shared_targets": 2053,
+      "shared_genes": 7501
+    },
+    "K562_essential+RPE1": {
+      "shared_targets": 2055,
+      "shared_genes": 6721
+    },
+    "K562_gwps+RPE1": {
+      "shared_targets": 2387,
+      "shared_genes": 6596
+    }
+  },
+  "guide_table_metadata": {
+    "replogle": {
+      "path": "/home/user/vcc/data/processed/replogle/guide_level.parquet",
+      "bytes": 245022223,
+      "rows": 4930,
+      "schema": "dataset_id: string\ncell_line: string\ncontext: string\nguide_id: string\ntarget_gene: string\nn_cells: int64\ncounts: list<element: int64>\n  child 0, element: int64\nsum_sq_counts: list<element: double>\n  child 0, element: double\nkd_efficiency: double\n-- schema metadata --\npandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 1169",
+      "projected_rows_read": 4930,
+      "counts_read": false,
+      "total_umi_present": false,
+      "cell_id_present": false
+    },
+    "nadig": {
+      "path": "/home/user/vcc/data/processed/nadig/guide_level.parquet",
+      "bytes": 117685804,
+      "rows": 5358,
+      "schema": "dataset_id: string\ncell_line: string\ncontext: string\nguide_id: string\ntarget_gene: string\nn_cells: int64\ncounts: list<element: int64>\n  child 0, element: int64\nkd_efficiency: double\n-- schema metadata --\npandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 1037",
+      "projected_rows_read": 5358,
+      "counts_read": false,
+      "total_umi_present": false,
+      "cell_id_present": false
+    },
+    "orion": {
+      "path": "/home/user/vcc/data/processed/orion/guide_level.parquet",
+      "bytes": 3236946931,
+      "rows": 41712,
+      "schema": "dataset_id: string\ncell_line: string\ncontext: string\nguide_id: string\ntarget_gene: string\nn_cells: int64\ncounts: list<element: int64>\n  child 0, element: int64\nsum_sq_counts: list<element: double>\n  child 0, element: double\nkd_efficiency: double\n-- schema metadata --\npandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 1169",
+      "projected_rows_read": 41712,
+      "counts_read": false,
+      "total_umi_present": false,
+      "cell_id_present": false
+    },
+    "vcc2025": {
+      "path": "/home/user/vcc/data/processed/vcc2025/guide_level.parquet",
+      "bytes": 19821914,
+      "rows": 189,
+      "schema": "dataset_id: string\ncell_line: string\ncontext: string\nguide_id: string\ntarget_gene: string\nn_cells: int64\ncounts: list<element: int64>\n  child 0, element: int64\nsum_sq_counts: list<element: double>\n  child 0, element: double\nkd_efficiency: double\n-- schema metadata --\npandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 1169",
+      "projected_rows_read": 189,
+      "counts_read": false,
+      "total_umi_present": false,
+      "cell_id_present": false
+    }
+  },
+  "guide_stats": {
+    "K562_essential": {
+      "n_rows": 2273,
+      "noncontrol_guides": 2176,
+      "noncontrol_target_ensembl": 2057,
+      "guide_shape_not_dual": 0,
+      "guide_multi_target_count": 0,
+      "n_pb_targets": 2057,
+      "pb_target_without_any_guide": 0,
+      "pb_cells_sum_mismatch_common_targets": 0,
+      "ntc_guide_cells_sum": 10691,
+      "guide_perturbation_cells_sum": 299694,
+      "guide_example": [
+        "AAAS_-_53715438.23-P1P2|AAAS_+_53715355.23-P1P2",
+        "AAMP_+_219134851.23-P1P2|AAMP_+_219134841.23-P1P2",
+        "AARS2_+_44281027.23-P1P2|AARS2_+_44281044.23-P1P2"
+      ]
+    },
+    "RPE1": {
+      "n_rows": 2657,
+      "noncontrol_guides": 2544,
+      "noncontrol_target_ensembl": 2390,
+      "guide_shape_not_dual": 0,
+      "guide_multi_target_count": 0,
+      "n_pb_targets": 2390,
+      "pb_target_without_any_guide": 0,
+      "pb_cells_sum_mismatch_common_targets": 0,
+      "ntc_guide_cells_sum": 11485,
+      "guide_perturbation_cells_sum": 235971,
+      "guide_example": [
+        "AAAS_-_53715438.23-P1P2|AAAS_+_53715355.23-P1P2",
+        "AAMP_+_219134851.23-P1P2|AAMP_+_219134841.23-P1P2",
+        "AAR2_-_34824434.23-P1P2|AAR2_+_34824488.23-P1P2"
+      ]
+    },
+    "HepG2": {
+      "n_rows": 2679,
+      "noncontrol_guides": 2549,
+      "noncontrol_target_ensembl": 2393,
+      "guide_shape_not_dual": 0,
+      "guide_multi_target_count": 0,
+      "n_pb_targets": 2393,
+      "pb_target_without_any_guide": 0,
+      "pb_cells_sum_mismatch_common_targets": 0,
+      "ntc_guide_cells_sum": 4976,
+      "guide_perturbation_cells_sum": 140497,
+      "guide_example": [
+        "AAAS_-_53715438.23-P1P2|AAAS_+_53715355.23-P1P2",
+        "AAMP_+_219134851.23-P1P2|AAMP_+_219134841.23-P1P2",
+        "AAR2_-_34824434.23-P1P2|AAR2_+_34824488.23-P1P2"
+      ]
+    },
+    "Jurkat": {
+      "n_rows": 2679,
+      "noncontrol_guides": 2549,
+      "noncontrol_target_ensembl": 2393,
+      "guide_shape_not_dual": 0,
+      "guide_multi_target_count": 0,
+      "n_pb_targets": 2393,
+      "pb_target_without_any_guide": 0,
+      "pb_cells_sum_mismatch_common_targets": 0,
+      "ntc_guide_cells_sum": 12013,
+      "guide_perturbation_cells_sum": 250943,
+      "guide_example": [
+        "AAAS_-_53715438.23-P1P2|AAAS_+_53715355.23-P1P2",
+        "AAMP_+_219134851.23-P1P2|AAMP_+_219134841.23-P1P2",
+        "AAR2_-_34824434.23-P1P2|AAR2_+_34824488.23-P1P2"
+      ]
+    },
+    "HCT116": {
+      "n_rows": 20845,
+      "noncontrol_guides": 19821,
+      "noncontrol_target_ensembl": 18293,
+      "guide_shape_not_dual": 0,
+      "guide_multi_target_count": 0,
+      "n_pb_targets": 18293,
+      "pb_target_without_any_guide": 0,
+      "pb_cells_sum_mismatch_common_targets": 0,
+      "ntc_guide_cells_sum": 165777,
+      "guide_perturbation_cells_sum": 3243392,
+      "guide_example": [
+        "A1BG_P1-1|A1BG_P1-2",
+        "A1BG_P2-1|A1BG_P2-2",
+        "A1CF_P1P2-1|A1CF_P1P2-2"
+      ]
+    },
+    "HEK293T": {
+      "n_rows": 20867,
+      "noncontrol_guides": 19842,
+      "noncontrol_target_ensembl": 18311,
+      "guide_shape_not_dual": 0,
+      "guide_multi_target_count": 0,
+      "n_pb_targets": 18311,
+      "pb_target_without_any_guide": 0,
+      "pb_cells_sum_mismatch_common_targets": 0,
+      "ntc_guide_cells_sum": 218838,
+      "guide_perturbation_cells_sum": 4315461,
+      "guide_example": [
+        "A1BG_P1-1|A1BG_P1-2",
+        "A1BG_P2-1|A1BG_P2-2",
+        "A1CF_P1P2-1|A1CF_P1P2-2"
+      ]
+    },
+    "H1": {
+      "n_rows": 189,
+      "noncontrol_guides": 158,
+      "noncontrol_target_ensembl": 150,
+      "guide_shape_not_dual": 0,
+      "guide_multi_target_count": 0,
+      "n_pb_targets": 300,
+      "pb_target_without_any_guide": 150,
+      "pb_cells_sum_mismatch_common_targets": 0,
+      "ntc_guide_cells_sum": 38176,
+      "guide_perturbation_cells_sum": 183097,
+      "guide_example": [
+        "ACAT2_P1P2_A|ACAT2_P1P2_B",
+        "ACVR1B_P1P2_A|ACVR1B_P1P2_B",
+        "AKT2_P1P2_A|AKT2_P1P2_B"
+      ]
+    }
+  },
+  "guide_overlap": {
+    "K562_essential+RPE1": {
+      "shared_exact_dual_guide_ids": 2171,
+      "examples": [
+        "AAAS_-_53715438.23-P1P2|AAAS_+_53715355.23-P1P2",
+        "AAMP_+_219134851.23-P1P2|AAMP_+_219134841.23-P1P2",
+        "AARS2_+_44281027.23-P1P2|AARS2_+_44281044.23-P1P2"
+      ],
+      "shared_atomic_guide_ids": 4342,
+      "disagreeing_target_assignments_for_common_pair": 0
+    },
+    "K562_essential+HepG2": {
+      "shared_exact_dual_guide_ids": 2171,
+      "examples": [
+        "AAAS_-_53715438.23-P1P2|AAAS_+_53715355.23-P1P2",
+        "AAMP_+_219134851.23-P1P2|AAMP_+_219134841.23-P1P2",
+        "AARS2_+_44281027.23-P1P2|AARS2_+_44281044.23-P1P2"
+      ],
+      "shared_atomic_guide_ids": 4342,
+      "disagreeing_target_assignments_for_common_pair": 21
+    },
+    "K562_essential+Jurkat": {
+      "shared_exact_dual_guide_ids": 2171,
+      "examples": [
+        "AAAS_-_53715438.23-P1P2|AAAS_+_53715355.23-P1P2",
+        "AAMP_+_219134851.23-P1P2|AAMP_+_219134841.23-P1P2",
+        "AARS2_+_44281027.23-P1P2|AARS2_+_44281044.23-P1P2"
+      ],
+      "shared_atomic_guide_ids": 4342,
+      "disagreeing_target_assignments_for_common_pair": 20
+    },
+    "K562_essential+HCT116": {
+      "shared_exact_dual_guide_ids": 0,
+      "examples": [],
+      "shared_atomic_guide_ids": 0,
+      "disagreeing_target_assignments_for_common_pair": 0
+    },
+    "K562_essential+HEK293T": {
+      "shared_exact_dual_guide_ids": 0,
+      "examples": [],
+      "shared_atomic_guide_ids": 0,
+      "disagreeing_target_assignments_for_common_pair": 0
+    },
+    "K562_essential+H1": {
+      "shared_exact_dual_guide_ids": 0,
+      "examples": [],
+      "shared_atomic_guide_ids": 0,
+      "disagreeing_target_assignments_for_common_pair": 0
+    },
+    "RPE1+HepG2": {
+      "shared_exact_dual_guide_ids": 2543,
+      "examples": [
+        "AAAS_-_53715438.23-P1P2|AAAS_+_53715355.23-P1P2",
+        "AAMP_+_219134851.23-P1P2|AAMP_+_219134841.23-P1P2",
+        "AAR2_-_34824434.23-P1P2|AAR2_+_34824488.23-P1P2"
+      ],
+      "shared_atomic_guide_ids": 5086,
+      "disagreeing_target_assignments_for_common_pair": 23
+    },
+    "RPE1+Jurkat": {
+      "shared_exact_dual_guide_ids": 2543,
+      "examples": [
+        "AAAS_-_53715438.23-P1P2|AAAS_+_53715355.23-P1P2",
+        "AAMP_+_219134851.23-P1P2|AAMP_+_219134841.23-P1P2",
+        "AAR2_-_34824434.23-P1P2|AAR2_+_34824488.23-P1P2"
+      ],
+      "shared_atomic_guide_ids": 5086,
+      "disagreeing_target_assignments_for_common_pair": 20
+    },
+    "RPE1+HCT116": {
+      "shared_exact_dual_guide_ids": 0,
+      "examples": [],
+      "shared_atomic_guide_ids": 0,
+      "disagreeing_target_assignments_for_common_pair": 0
+    },
+    "RPE1+HEK293T": {
+      "shared_exact_dual_guide_ids": 0,
+      "examples": [],
+      "shared_atomic_guide_ids": 0,
+      "disagreeing_target_assignments_for_common_pair": 0
+    },
+    "RPE1+H1": {
+      "shared_exact_dual_guide_ids": 0,
+      "examples": [],
+      "shared_atomic_guide_ids": 0,
+      "disagreeing_target_assignments_for_common_pair": 0
+    },
+    "HepG2+Jurkat": {
+      "shared_exact_dual_guide_ids": 2548,
+      "examples": [
+        "AAAS_-_53715438.23-P1P2|AAAS_+_53715355.23-P1P2",
+        "AAMP_+_219134851.23-P1P2|AAMP_+_219134841.23-P1P2",
+        "AAR2_-_34824434.23-P1P2|AAR2_+_34824488.23-P1P2"
+      ],
+      "shared_atomic_guide_ids": 5096,
+      "disagreeing_target_assignments_for_common_pair": 3
+    },
+    "HepG2+HCT116": {
+      "shared_exact_dual_guide_ids": 0,
+      "examples": [],
+      "shared_atomic_guide_ids": 0,
+      "disagreeing_target_assignments_for_common_pair": 0
+    },
+    "HepG2+HEK293T": {
+      "shared_exact_dual_guide_ids": 0,
+      "examples": [],
+      "shared_atomic_guide_ids": 0,
+      "disagreeing_target_assignments_for_common_pair": 0
+    },
+    "HepG2+H1": {
+      "shared_exact_dual_guide_ids": 0,
+      "examples": [],
+      "shared_atomic_guide_ids": 0,
+      "disagreeing_target_assignments_for_common_pair": 0
+    },
+    "Jurkat+HCT116": {
+      "shared_exact_dual_guide_ids": 0,
+      "examples": [],
+      "shared_atomic_guide_ids": 0,
+      "disagreeing_target_assignments_for_common_pair": 0
+    },
+    "Jurkat+HEK293T": {
+      "shared_exact_dual_guide_ids": 0,
+      "examples": [],
+      "shared_atomic_guide_ids": 0,
+      "disagreeing_target_assignments_for_common_pair": 0
+    },
+    "Jurkat+H1": {
+      "shared_exact_dual_guide_ids": 0,
+      "examples": [],
+      "shared_atomic_guide_ids": 0,
+      "disagreeing_target_assignments_for_common_pair": 0
+    },
+    "HCT116+HEK293T": {
+      "shared_exact_dual_guide_ids": 19812,
+      "examples": [
+        "A1BG_P1-1|A1BG_P1-2",
+        "A1BG_P2-1|A1BG_P2-2",
+        "A1CF_P1P2-1|A1CF_P1P2-2"
+      ],
+      "shared_atomic_guide_ids": 39624,
+      "disagreeing_target_assignments_for_common_pair": 0
+    },
+    "HCT116+H1": {
+      "shared_exact_dual_guide_ids": 0,
+      "examples": [],
+      "shared_atomic_guide_ids": 0,
+      "disagreeing_target_assignments_for_common_pair": 0
+    },
+    "HEK293T+H1": {
+      "shared_exact_dual_guide_ids": 0,
+      "examples": [],
+      "shared_atomic_guide_ids": 0,
+      "disagreeing_target_assignments_for_common_pair": 0
+    }
+  },
+  "wall_seconds": 25.296796560287476,
+  "max_rss_MiB": 196.37109375
+}

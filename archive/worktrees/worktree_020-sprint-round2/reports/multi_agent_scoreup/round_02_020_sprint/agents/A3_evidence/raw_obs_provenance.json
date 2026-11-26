@@ -1,0 +1,271 @@
+{
+  "raw_obs": {
+    "K562_essential": {
+      "path": "/home/user/vcc/data/raw/replogle/k562_essential_control_de.h5ad",
+      "bytes": 4948575138,
+      "rows": 310385,
+      "obs_columns": [
+        "UMI_count",
+        "cell_barcode",
+        "condition",
+        "condition_name",
+        "core_adjusted_UMI_count",
+        "core_scale_factor",
+        "gem_group",
+        "gene_transcript",
+        "mitopercent",
+        "sgID_AB",
+        "transcript",
+        "z_gemgroup_UMI"
+      ],
+      "cell_index_column": "cell_barcode",
+      "cell_index_dtype": "object",
+      "raw_guides_in_kept": 2273,
+      "saved_guides": 2273,
+      "guide_ids_missing_in_saved": 0,
+      "saved_guide_ids_missing_in_raw": 0,
+      "guide_n_cells_mismatches": 0,
+      "dropped_missing_target": 0,
+      "within_file_cell_id_duplicates": 0,
+      "cell_id_order_sha256": "8f1304b68471a32dde69eed3e0e02e56d85cfdee94819acadbbcbed28d98a663",
+      "guide_id_per_cell_sha256": "6a752e1c3297a5de8c47a7f08397018254993c9b4c5b57b68897016c45684593",
+      "obs_only": true,
+      "X_or_layers_read": false,
+      "ntc_cells": 10691,
+      "ntc_total_umi": 155094653,
+      "raw_guide_bad_pair_shapes": 0
+    },
+    "RPE1": {
+      "path": "/home/user/vcc/data/raw/replogle/rpe1_essential_raw_singlecell_01.h5ad",
+      "bytes": 8700873216,
+      "rows": 247914,
+      "obs_columns": [
+        "UMI_count",
+        "__categories",
+        "cell_barcode",
+        "core_adjusted_UMI_count",
+        "core_scale_factor",
+        "gem_group",
+        "gene",
+        "gene_id",
+        "gene_transcript",
+        "mitopercent",
+        "sgID_AB",
+        "transcript",
+        "z_gemgroup_UMI"
+      ],
+      "cell_index_column": "cell_barcode",
+      "cell_index_dtype": "object",
+      "raw_guides_in_kept": 2657,
+      "saved_guides": 2657,
+      "guide_ids_missing_in_saved": 0,
+      "saved_guide_ids_missing_in_raw": 0,
+      "guide_n_cells_mismatches": 0,
+      "dropped_missing_target": 458,
+      "within_file_cell_id_duplicates": 0,
+      "cell_id_order_sha256": "d50357d354e8a53897a099884d9dc198ddcd1c4201f66cf85f464a19bffe9844",
+      "guide_id_per_cell_sha256": "14f5e09cb63273124ac695345697b0f3ac6cb613c8cf207c62dfbd8d83801a1c",
+      "obs_only": true,
+      "X_or_layers_read": false,
+      "ntc_cells": 11485,
+      "ntc_total_umi": 150618004,
+      "raw_guide_bad_pair_shapes": 0
+    },
+    "Jurkat": {
+      "path": "/home/user/vcc/data/raw/nadig/jurkat_raw_singlecell_01.h5ad",
+      "bytes": 9366490264,
+      "rows": 262956,
+      "obs_columns": [
+        "UMI_count",
+        "__categories",
+        "cell_barcode",
+        "gem_group",
+        "gene",
+        "gene_id",
+        "gene_transcript",
+        "mitopercent",
+        "sgID_AB",
+        "transcript",
+        "z_gemgroup_UMI"
+      ],
+      "cell_index_column": "cell_barcode",
+      "cell_index_dtype": "object",
+      "raw_guides_in_kept": 2679,
+      "saved_guides": 2679,
+      "guide_ids_missing_in_saved": 0,
+      "saved_guide_ids_missing_in_raw": 0,
+      "guide_n_cells_mismatches": 0,
+      "dropped_missing_target": 0,
+      "within_file_cell_id_duplicates": 0,
+      "cell_id_order_sha256": "b6e50c724f9c4deca94838a502814d1944e60bbb3fc3247d5192df5d8815d735",
+      "guide_id_per_cell_sha256": "e7a90000e07671e994fc95dd5c8cd66a02aee93dc11f251302cc29889c8681cc",
+      "obs_only": true,
+      "X_or_layers_read": false,
+      "ntc_cells": 12013,
+      "ntc_total_umi": 152743877,
+      "raw_guide_bad_pair_shapes": 0
+    },
+    "HepG2": {
+      "path": "/home/user/vcc/data/raw/nadig/hepg2_raw_singlecell_01.h5ad",
+      "bytes": 5614460941,
+      "rows": 145473,
+      "obs_columns": [
+        "UMI_count",
+        "__categories",
+        "cell_barcode",
+        "gem_group",
+        "gene",
+        "gene_id",
+        "gene_transcript",
+        "mitopercent",
+        "sgID_AB",
+        "transcript",
+        "z_gemgroup_UMI"
+      ],
+      "cell_index_column": "cell_barcode",
+      "cell_index_dtype": "object",
+      "raw_guides_in_kept": 2679,
+      "saved_guides": 2679,
+      "guide_ids_missing_in_saved": 0,
+      "saved_guide_ids_missing_in_raw": 0,
+      "guide_n_cells_mismatches": 0,
+      "dropped_missing_target": 0,
+      "within_file_cell_id_duplicates": 0,
+      "cell_id_order_sha256": "c144fb74efae8d5af9d6a1924d6b40d18e9813172b58ae30c876fed9f266eea7",
+      "guide_id_per_cell_sha256": "fd9a06a4f091ab08077b3a4e0dc3cce230b521e46559bea7c227b85568058208",
+      "obs_only": true,
+      "X_or_layers_read": false,
+      "ntc_cells": 4976,
+      "ntc_total_umi": 96587240,
+      "raw_guide_bad_pair_shapes": 0
+    }
+  },
+  "H1_partitions": {
+    "train": {
+      "path": "/home/user/vcc/data/raw/vcc2025_real/train/adata_Training.h5ad",
+      "bytes": 15482497461,
+      "rows": 221273,
+      "targets_noncontrol": 150,
+      "guides_noncontrol": 158,
+      "ntc_cells": 38176,
+      "unique_cell_ids": 221273,
+      "cell_id_order_sha256": "9b32e7bd9bc00fcdab429e4bc934c0840482648c265222a69f828239b7f0f613",
+      "ntc_cell_ids_sorted_sha256": "8a78bbd979caa07d49fe9b88532d35a1be8b58325d5a003d8c4e27c55488b996",
+      "obs_columns": [
+        "_index",
+        "batch",
+        "guide_id",
+        "target_gene"
+      ],
+      "X_or_layers_read": false
+    },
+    "validation": {
+      "path": "/home/user/vcc/data/raw/vcc2025_real/validation/adata_Validation.h5ad",
+      "bytes": 6928967541,
+      "rows": 98927,
+      "targets_noncontrol": 50,
+      "guides_noncontrol": 54,
+      "ntc_cells": 38176,
+      "unique_cell_ids": 98927,
+      "cell_id_order_sha256": "5edced90852e5261b0d3e2998efd81cdc5dedf5764e582706e8bb937642a7ed8",
+      "ntc_cell_ids_sorted_sha256": "8a78bbd979caa07d49fe9b88532d35a1be8b58325d5a003d8c4e27c55488b996",
+      "obs_columns": [
+        "_index",
+        "batch",
+        "guide_id",
+        "target_gene"
+      ],
+      "X_or_layers_read": false
+    },
+    "test": {
+      "path": "/home/user/vcc/data/raw/vcc2025_real/test/adata_Test.h5ad",
+      "bytes": 11950739168,
+      "rows": 170846,
+      "targets_noncontrol": 100,
+      "guides_noncontrol": 105,
+      "ntc_cells": 38176,
+      "unique_cell_ids": 170846,
+      "cell_id_order_sha256": "e4658feea04e8f3bbc1c26ae423356283bdd3fbf1a93f3db18385935a5076793",
+      "ntc_cell_ids_sorted_sha256": "8a78bbd979caa07d49fe9b88532d35a1be8b58325d5a003d8c4e27c55488b996",
+      "obs_columns": [
+        "_index",
+        "batch",
+        "guide_id",
+        "target_gene"
+      ],
+      "X_or_layers_read": false
+    }
+  },
+  "H1_partition_overlaps": {
+    "train+validation": {
+      "cell_ids_overlap": 38176,
+      "ntc_cell_ids_overlap": 38176,
+      "perturbation_guides_overlap": 0
+    },
+    "train+test": {
+      "cell_ids_overlap": 38176,
+      "ntc_cell_ids_overlap": 38176,
+      "perturbation_guides_overlap": 0
+    },
+    "validation+test": {
+      "cell_ids_overlap": 38176,
+      "ntc_cell_ids_overlap": 38176,
+      "perturbation_guides_overlap": 0
+    }
+  },
+  "Orion_retained_batch_metadata": {
+    "HCT116": {
+      "path": "/home/user/vcc/data/raw/orion/data/HCT116_Batch1.parquet",
+      "rows_available": 18549,
+      "columns": [
+        "gene_token_id",
+        "gene_expression",
+        "cell_barcode",
+        "sample",
+        "num_features",
+        "guide_target",
+        "gene_target",
+        "n_genes_by_counts",
+        "total_counts",
+        "total_counts_mt",
+        "pct_counts_mt",
+        "pass_guide_filter"
+      ],
+      "raw_full_batches_saved": false,
+      "X_or_expression_read": false
+    },
+    "HEK293T": {
+      "path": "/home/user/vcc/data/raw/orion/data/HEK293T_Batch1.parquet",
+      "rows_available": 22731,
+      "columns": [
+        "gene_token_id",
+        "gene_expression",
+        "cell_barcode",
+        "sample",
+        "num_features",
+        "guide_target",
+        "gene_target",
+        "n_genes_by_counts",
+        "total_counts",
+        "total_counts_mt",
+        "pct_counts_mt",
+        "pass_guide_filter"
+      ],
+      "raw_full_batches_saved": false,
+      "X_or_expression_read": false
+    }
+  },
+  "wall_seconds": 1.3850812911987305,
+  "max_rss_MiB": 306.53125,
+  "raw_obs_pairwise_literal_cell_id_overlap": {
+    "K562_essential+RPE1": 379,
+    "K562_essential+Jurkat": 447,
+    "K562_essential+HepG2": 204,
+    "RPE1+Jurkat": 321,
+    "RPE1+HepG2": 153,
+    "Jurkat+HepG2": 181
+  },
+  "decoder_note": "modern and legacy __categories categorical encodings decoded; cell barcode intersections remain sample-namespace dependent",
+  "final_raw_obs_wall_seconds": 1.0167429447174072,
+  "final_raw_obs_max_rss_MiB": 344.2890625
+}

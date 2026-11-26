@@ -1,0 +1,26 @@
+{
+ "targets": 436,
+ "excluded_distal_offtarget": [
+  "ENSG00000108179",
+  "ENSG00000136938",
+  "ENSG00000156603",
+  "ENSG00000164032",
+  "ENSG00000166889",
+  "ENSG00000170631",
+  "ENSG00000171150",
+  "ENSG00000178202",
+  "ENSG00000197905",
+  "ENSG00000230989"
+ ],
+ "ntc_rows": 3387,
+ "ntc_cells": 313409.0,
+ "axis_genes_detected": 17767,
+ "axis_len": 18102,
+ "n_cells_median": 444.0,
+ "total_t_median": 4050505.5,
+ "sha256": {
+  "marson_cd4t_pseudobulk_shrinkable.parquet": "0d73a639f151e9872430299305c2af4cc30325243a861ead99550e8bbc11bc76",
+  "marson_cd4t_pseudobulk_ntc_cpm_axis.npy": "4a8a6843b2fafa92966a3bf6091b8cc0c6278b317a1976e71a027e0d76b40cc7",
+  "marson_cd4t_pseudobulk_detected_axis.npy": "b4148e8bd9b100aa6495a1fefd6afd22148e5650ee9e00c301629f5c836ace6a"
+ }
+}

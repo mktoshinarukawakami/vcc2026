@@ -1,0 +1,3 @@
+This prediction has 2,397,716,529 stored entries (6,660 per cell); packaging it may need about 61 GiB of RAM, more than the ~25 GiB total on this machine.
+`vcc prep` may be killed by the OS with no error message. Run prep on a machine with more RAM, or reduce the prediction's density (fewer expressed genes per cell).
+This is an estimate — with swap, or if more RAM frees up, it may still complete.

@@ -1,0 +1,106 @@
+{
+  "schema": "vcc-today-submission-decision-v1",
+  "claim_label": "VERIFIED for policy/local evidence; live identity/quota UNKNOWN",
+  "date_utc": "2026-10-19",
+  "recorded_utc": "2026-10-19T08:46:07.096401+00:00",
+  "recorded_jst": "2026-10-19T17:46:07.096401+09:00",
+  "decision": "NO_GO",
+  "reason": "no preregistered, audited, unsubmitted candidate is ready",
+  "unused_slot_is_acceptable": true,
+  "READY_AND_UNSUBMITTED": [],
+  "ready_and_unsubmitted_count": 0,
+  "quota_check": {
+    "cli_version": "vcc 0.2.0",
+    "live_check_status": "NOT_RUN_NO_VALID_TOKEN",
+    "unknown_reason": "No user-supplied working token; saved login is recorded revoked by handover and was not read, tested, changed or used",
+    "current_account": "UNKNOWN",
+    "current_team": "UNKNOWN",
+    "current_team_id": "UNKNOWN",
+    "can_submit": "UNKNOWN",
+    "entry_in_flight": "UNKNOWN",
+    "utc_day_usage": "UNKNOWN",
+    "remaining_validation_quota": "UNKNOWN",
+    "validation_submissions_currently_allowed": "UNKNOWN"
+  },
+  "historical_expected_team": {
+    "team": "Toshi",
+    "team_id": "Fw2nY4ZmIxMozDnzFKPC",
+    "source": "Frozen 2026-10-16 production-valcheck-v1 result; not live identity"
+  },
+  "pb_route": {
+    "status": "closed_rejected_by_preregistered_gates",
+    "best_verdict": "FAIL",
+    "best_selected_alpha": null,
+    "primary_test": "NOT_APPLICABLE",
+    "STATE": "NOT_EVALUATED_HOLD_NOT_MEASURED_FAIL",
+    "guide_leakage": "NOT_CHECKED",
+    "reopen_now": false,
+    "verified_invalidating_bug": false,
+    "verified_new_independent_evidence_new_hypothesis": false,
+    "threshold_metric_alpha_seed_subset_blend_renaming_rescue_allowed": false
+  },
+  "seed_candidate": {
+    "status": "PROHIBITED_FOR_VALIDATION",
+    "full_render_allowed": false,
+    "prep_allowed": false,
+    "submit_allowed": false,
+    "leaderboard_seed_search_allowed": false,
+    "selected_seed_final_use_allowed": false,
+    "local_existing_artifact_audit": "Allowed only if needed; not performed"
+  },
+  "execution_counts": {
+    "scope": "this_codex_work_not_whole_account_UTC_day",
+    "submit_count": 0,
+    "upload_count": 0,
+    "full_D_build": 0,
+    "full_render": 0,
+    "prep": 0,
+    "large_download": 0,
+    "model_evaluation": 0,
+    "seed_sweep": 0,
+    "commits_tags_pushes": 0,
+    "production_code_changes": 0,
+    "Safe_changes": 0,
+    "login_account_changes": 0,
+    "auth_api_calls": 0,
+    "quota_api_calls": 0
+  },
+  "Safe": {
+    "name": "production-valcheck-v1",
+    "git_head": "2745444872fc8f68910bd55a35364b4f925f84bf",
+    "tracked_diff": [],
+    "validation_vcc_sha256": "fd75b979074719ecd2fe75a3483a5e1cb1026823696df2aa75ae812e2f59195c",
+    "validation_vcc_bytes": 3924049920,
+    "validation_vcc_hash_unchanged": true,
+    "frozen_metadata_hashes_unchanged": true,
+    "hash_audit_scope": "Fresh full streaming .vcc SHA256 + frozen split/selection/grid/evidence MANIFEST/plan + git tracked source/config; other large predictions/D/PB not freshly rehashed",
+    "production_code_changes": 0
+  },
+  "next_recommended_research_track": {
+    "category": "A",
+    "name": "new perturbation source evidence qualification only",
+    "status": "HOLD_NOT_PREREGISTERED",
+    "candidate_source": "UNKNOWN",
+    "required_gates": [
+      "provenance PASS",
+      "true control PASS",
+      "internal split-half PASS",
+      "cross-screen direction PASS"
+    ],
+    "implementation_or_data_use_authorized": false,
+    "draft": "/home/user/vcc/reports/validation_leaderboard/evidence_20261019T0815Z/next_candidate_preregistration_support_20261019T084518Z.yaml",
+    "B": "BLOCKED_UNTIL_A_RELIABILITY_PASS",
+    "C": "HOLD_NEW_INDEPENDENT_SIGN_RETRIEVAL_PDS_MSE_EVIDENCE",
+    "D": "POST_FINAL_ONLY"
+  },
+  "policy_source_sha256": "3193dfc999a2f91d8ad6b64eaf91565279394a3d8268a013b28c652e87fda7d8",
+  "records": {
+    "candidate_inventory_md": "/home/user/vcc/reports/validation_leaderboard/today_candidate_inventory.md",
+    "candidate_inventory_json": "/home/user/vcc/reports/validation_leaderboard/today_candidate_inventory.json",
+    "pb_final_closure": "/home/user/vcc/reports/validation_leaderboard/pb_route_final_closure.md",
+    "quota_receipt": "/home/user/vcc/reports/validation_leaderboard/evidence_20261019T0815Z/QUOTA_CHECK.json",
+    "safe_hash_receipt": "/home/user/vcc/reports/validation_leaderboard/evidence_20261019T0815Z/SAFE_HASH_AUDIT.json"
+  },
+  "after_report": "STOP_AND_WAIT_FOR_HUMAN_JUDGMENT",
+  "format_note": "JSON is a valid YAML1.2 representation; documentation only, not an executable/frozen candidate plan"
+}

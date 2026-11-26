@@ -1,0 +1,25 @@
+{
+  "candidate": "uniform-cap-only-v1",
+  "validation_experiment": true,
+  "contexts": [
+    "A",
+    "B",
+    "C"
+  ],
+  "targets_per_context": 300,
+  "cells_per_target": 400,
+  "genes": 18533,
+  "mock_only": false,
+  "submission_allowed": true,
+  "not_final_def_artifact": true,
+  "human_ephemeral_auth_required": true,
+  "account": "UNKNOWN",
+  "quota": "UNKNOWN",
+  "candidate_status": "READY_FOR_HUMAN_AUTH_AND_SUBMIT",
+  "operator_status": "STOP_PENDING_HUMAN_EPHEMERAL_AUTH",
+  "vcc_sha256": "a1cf70375c4bb5ffb03a3b7624233b2c7dff217578c33b16e8ecea6ee2e197fb",
+  "plan_sha256": "68a2aa03fdda876785e36e3e66ce6c9093ed232c795279f00284e272cfa0f162",
+  "submit_count": 0,
+  "upload_count": 0,
+  "meaning": "Content/admissibility checks passed; this receipt never bypasses human auth, team ID, quota or validation acceptance."
+}

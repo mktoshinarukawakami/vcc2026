@@ -1,0 +1,7 @@
+[2026-10-16T14:50:24+09:00] A3: j-full-prep-attempt3 pre-checks (attempt)
+[2026-10-16T14:55:22+09:00] A3: pre-checks PASS failed=[]
+[2026-10-16T14:55:22+09:00] A3: approval consumed; full prep under the unchanged watchdog
+[2026-10-16T14:59:48+09:00] A2 OBSERVED SWAP_GT_4GIB: prep scope swap peak 4.21 GiB (J rule: OBSERVED, not a STOP)
+[2026-10-16T15:03:38+09:00] A2 OBSERVED MEMAVAILABLE_LT_1GIB: MemAvailable 0.98 GiB (OBSERVED only)
+[2026-10-16T15:23:53+09:00] A2: wrapper exited rc 0; stops []
+[2026-10-16T15:24:04+09:00] A3: YELLOW_PASS_RESOURCE_INTENSIVE failed=[] (no L report / commit / tag; never submitted)

@@ -1,0 +1,34 @@
+
+=== Jurkat: LOO CV over ['orion_HCT116', 'orion_HEK293T', 'replogle_K562gwps', 'nadig_HepG2', 'replogle_RPE1'] ===
+  [Jurkat] fold held=orion_HCT116: 162 targets x 4 sources
+  [Jurkat] fold held=orion_HEK293T: 162 targets x 4 sources
+  [Jurkat] fold held=replogle_K562gwps: 164 targets x 4 sources
+  [Jurkat] fold held=nadig_HepG2: 166 targets x 4 sources
+  [Jurkat] fold held=replogle_RPE1: 165 targets x 4 sources
+    start 0: cv_pds=0.6907 w=[0.198 0.198 0.201 0.204 0.199]
+    start 1: cv_pds=0.6587 w=[0.245 0.245 0.018 0.    0.491]
+    start 2: cv_pds=0.7524 w=[0.003 0.012 0.144 0.492 0.35 ]
+    start 3: cv_pds=0.7338 w=[0.004 0.    0.604 0.019 0.372]
+    start 4: cv_pds=0.7395 w=[0.004 0.012 0.284 0.06  0.64 ]
+    start 5: cv_pds=0.7499 w=[0.006 0.008 0.27  0.223 0.492]
+    start 6: cv_pds=0.7517 w=[0.005 0.012 0.322 0.597 0.065]
+  [Jurkat] cv_pds equal=0.6884  learned=0.7524
+  written /home/azureuser/vcc/reports/pds_topline_weights_Jurkat.json
+  weights: {'orion_HCT116': 0.0029, 'orion_HEK293T': 0.0116, 'replogle_K562gwps': 0.144, 'nadig_HepG2': 0.4917, 'replogle_RPE1': 0.3498}
+
+=== RPE1: LOO CV over ['orion_HCT116', 'orion_HEK293T', 'replogle_K562gwps', 'nadig_HepG2', 'nadig_Jurkat'] ===
+  [RPE1] fold held=orion_HCT116: 156 targets x 4 sources
+  [RPE1] fold held=orion_HEK293T: 156 targets x 4 sources
+  [RPE1] fold held=replogle_K562gwps: 163 targets x 4 sources
+  [RPE1] fold held=nadig_HepG2: 165 targets x 4 sources
+  [RPE1] fold held=nadig_Jurkat: 165 targets x 4 sources
+    start 0: cv_pds=0.6501 w=[0.198 0.198 0.203 0.2   0.2  ]
+    start 1: cv_pds=0.7075 w=[0.002 0.002 0.025 0.002 0.969]
+    start 2: cv_pds=0.7107 w=[0.001 0.05  0.065 0.197 0.686]
+    start 3: cv_pds=0.7221 w=[0.002 0.    0.638 0.016 0.344]
+    start 4: cv_pds=0.7206 w=[0.002 0.016 0.169 0.107 0.706]
+    start 5: cv_pds=0.7304 w=[0.003 0.012 0.295 0.301 0.389]
+    start 6: cv_pds=0.7208 w=[0.005 0.034 0.493 0.454 0.014]
+  [RPE1] cv_pds equal=0.6473  learned=0.7304
+  written /home/azureuser/vcc/reports/pds_topline_weights_RPE1.json
+  weights: {'orion_HCT116': 0.0034, 'orion_HEK293T': 0.0119, 'replogle_K562gwps': 0.295, 'nadig_HepG2': 0.3008, 'nadig_Jurkat': 0.3889}

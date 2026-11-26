@@ -1,0 +1,17 @@
+{
+  "schema": "uniform_cap_diagnostic_work_log_addendum/1",
+  "utc": "2026-10-20T01:27:36.873646+00:00",
+  "supersedes_field": "WORK_LOG.json:new_files_only_under",
+  "correction": "New files were created in the diagnostic directory AND the two new operational wrapper record directories below. Existing file contents were not edited or overwritten.",
+  "new_file_roots": [
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/diagnostic_20261020T005145Z",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/audit_execution_v1/check_diagnostic_20261020_01",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/audit_execution_v1/attempt_diagnostic_20261020_01"
+  ],
+  "existing_evidence_overwrites": 0,
+  "production_code_changes": 0,
+  "safe_changes": 0,
+  "auth_calls": 0,
+  "submit_count": 0,
+  "upload_count": 0
+}

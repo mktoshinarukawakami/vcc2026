@@ -1,0 +1,58 @@
+{
+  "driver_sha256": "c6449f3287f5439b3ef1bf767aa8f77eafcd5cf620074b792d047d7eb5b6edc0",
+  "source_pins": {
+    "safety_v2/launch_v2.py": "f6b30a28720f8a648e9d681f39501f0fa7ff2608ec1020b8776ae79248a77226",
+    "safety_v2/lifecycle_safety.py": "3ef36d1de74cfa1080344f580a83130e0bd397b88b333c5b649cd3b76f2d0e8c",
+    "resume_20261020_01/ide_controlplane_v2.py": "31edaf0c3b54bd9a524dac0a4112d7d738bda75d8bac94ce749b10600fae706e"
+  },
+  "classification_evidence_sha256": "3a7bf400d33ee75057129ce6554111e9172fc83fff153428f60b1af3a8deb313",
+  "classification_events": [
+    {
+      "event": "RESIDENT_IDE_PROCESS_CLASSIFIED",
+      "utc": "2026-10-19T23:36:35Z",
+      "identity": {
+        "pid": 601,
+        "ppid": 483,
+        "uid": 1000,
+        "exe": "/home/user/.vscode-server/bin/6d62b1d5dace93a33b3a6d3eca1317bd5e15bcb1/node",
+        "start_ticks": 700
+      },
+      "cpu_core_fraction": 0.1599166340194235,
+      "read_bytes_delta": 0,
+      "write_bytes_delta": 0,
+      "evidence_sha256": "3a7bf400d33ee75057129ce6554111e9172fc83fff153428f60b1af3a8deb313",
+      "reason": "resident VSCode sibling with verified common own ancestor and low activity; not a scientific job"
+    },
+    {
+      "event": "RESIDENT_IDE_PROCESS_CLASSIFIED",
+      "utc": "2026-10-19T23:36:38Z",
+      "identity": {
+        "pid": 601,
+        "ppid": 483,
+        "uid": 1000,
+        "exe": "/home/user/.vscode-server/bin/6d62b1d5dace93a33b3a6d3eca1317bd5e15bcb1/node",
+        "start_ticks": 700
+      },
+      "cpu_core_fraction": 0.13992491978615607,
+      "read_bytes_delta": 0,
+      "write_bytes_delta": 0,
+      "evidence_sha256": "3a7bf400d33ee75057129ce6554111e9172fc83fff153428f60b1af3a8deb313",
+      "reason": "resident VSCode sibling with verified common own ancestor and low activity; not a scientific job"
+    }
+  ],
+  "underlying_returncode": 0,
+  "kind": "render",
+  "execute_requested": true,
+  "wall_s": 2094.0131483249997,
+  "credential_reads": 0,
+  "submit_count": 0,
+  "upload_count": 0,
+  "safe_mutations": 0,
+  "plan_changes": 0,
+  "scientific_threshold_changes": 0,
+  "watchdog_threshold_changes": 0,
+  "resource_limit_changes": 0,
+  "build_waste_risk": "OPERATOR_ACCEPTED_RISK",
+  "account": "UNKNOWN",
+  "quota": "UNKNOWN"
+}

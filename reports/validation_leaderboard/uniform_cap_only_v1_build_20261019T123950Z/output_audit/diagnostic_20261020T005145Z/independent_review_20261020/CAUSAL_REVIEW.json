@@ -1,0 +1,88 @@
+{
+  "schema": "uniform_cap_zero_support_causal_review/1",
+  "status": "SUPPORTED_BY_SAVED_RECEIPTS_AND_SOURCE_LOGIC",
+  "claim_label": "VERIFIED_SAVED_EVIDENCE_PLUS_EXPLICIT_SOURCE_INFERENCE",
+  "primary_conclusion": "All8missing context-target pairs have exactly1changed CPM input coordinate, and that coordinate has zero count support across the corresponding context controls. For the locked finite desired_profile call, changing only such a coordinate leaves its CPM normalized profile exactly unchanged. This supplies a sufficient source-backed explanation of the observed unchanged target blocks; it does not invalidate the literal frozen gate failure.",
+  "evidence_sha256": {
+    "result_01/DIAGNOSTIC_RESULT.json": "91ce58a9b78a550e6da21994d47c9f068cf53addadb7d62a0dd58b89d8be96ed",
+    "result_01/ORIGINAL_GATE_REPLAY.json": "feab01428fbb1a4b97af05c997b261bb1693233990da252c5cc199186f3f9903",
+    "control_support_03/CONTROL_SUPPORT_RESULT.json": "34e4a18d23e37ee7a67b5b01864ac88c712ec862851ab4c9804148369963dc19",
+    "control_support_03/CONTROL_B.json": "6da46e4e2856740de0bd756fd864b6440118928cdd894d0c0799c43d148ffaed",
+    "control_support_03/CONTROL_C.json": "19d600d9a37e0c86ddca9f4f675e67c1f1be213c72b0eef4338cea97c039ebca",
+    "MISSING_TARGET_INPUT_ROW_CHECK.json": "3604bf7c33f6b94cad7447979c7413bf97140ebc3f1017ecb421dfbc12cf8ab8"
+  },
+  "source": {
+    "path": "/home/user/vcc/worktrees/uniform-cap-only-v1/scripts/dual_moment_emitter.py",
+    "sha256": "eda3a22ab80e5edb21ca38c6b9d3a1fcf29f5d6773a2bfb7abfca9ee000c7281",
+    "lines": "294-304; especially299-304",
+    "formula": "desired=control_p*exp2(clip(delta)); return desired/desired.sum()",
+    "prior_static_review": "STATIC_RENDER_FLOW_REVIEW.json records locked caller clip=max(abs(d_cpm))+1e-6 and control moment definitions."
+  },
+  "verified_saved_facts": {
+    "complete_row_check": "PASS for8rows; changed_gene_count==1 and coordinates_match_saved_audit_exactly==true in every row. This review did not reread these D rows.",
+    "controls": "Saved B/C receipts record finite nonnegative integer counts, stable reads and frozen context control SHA values. Every targeted changedgene has totalUMI0 and positive_entries0.",
+    "missing_pairs": [
+      {"context": "B", "target": "BCL6", "changed_gene": "RTP2", "gene_idx": 16270},
+      {"context": "B", "target": "PRNP", "changed_gene": "PRND", "gene_idx": 12596},
+      {"context": "B", "target": "SAP30L", "changed_gene": "HAND1", "gene_idx": 4012},
+      {"context": "B", "target": "SPATA20", "changed_gene": "EPN3", "gene_idx": 643},
+      {"context": "B", "target": "TMED3", "changed_gene": "ANKRD34C", "gene_idx": 17555},
+      {"context": "B", "target": "ZNF444", "changed_gene": "GALP", "gene_idx": 16028},
+      {"context": "C", "target": "DHRS1", "changed_gene": "RIPK3", "gene_idx": 5924},
+      {"context": "C", "target": "TMED3", "changed_gene": "ANKRD34C", "gene_idx": 17555}
+    ],
+    "comparison": {
+      "A": {"expected_changed": 0, "actual_changed": 0, "unchanged_canonical_blocks": 300},
+      "B": {"expected_changed": 91, "actual_changed": 85, "missing": 6, "extra": 0},
+      "C": {"expected_changed": 94, "actual_changed": 92, "missing": 2, "extra": 0},
+      "expected_changed_total": 185,
+      "actual_changed_total": 177
+    }
+  },
+  "causal_reasoning": [
+    "With nonnegative integer controls, total0 and positive_entries0 establish that every observed control-cell value at the changedgene is exactly0.",
+    "For valid control moments used by the successful render, this implies context-wide control_p at that gene is0. This is stronger than absence in a sampled template.",
+    "The complete-row evidence establishes no other CPM D coordinate changed for each missing pair. The changed finite values range to-0.12 in the saved receipt; exp2 remains finite positive.",
+    "At the changed coordinate, 0*finite_exp2 is0 before and after. All other weighted-profile coordinates remain unchanged. The locked caller's maxabs+epsilon clip bound does not saturate any finite coordinate, so a different bound itself introduces no other coordinate effect.",
+    "Therefore the complete weighted desired vector and its summation order are identical; the normalizer and normalized CPM profile are identical. A valid identical vector also avoids dependence on speculative rounding/tolerance mechanisms.",
+    "Under the alreadylocked identical PB inputs/amplitudes, controls, templates, depths, selfsignal and seeds, an unchanged normalized CPM profile leaves no changed target-level moment input to the emitter. The observed same canonical block hashes are consistent with that sufficient mechanism.",
+    "No new emitter/model execution or counterfactual rerender was performed. This is an independent logical review of saved measurements and locked source, not a second independent measurement of the underlying data."
+  ],
+  "gate_decision": {
+    "original_gate_status": "FAIL",
+    "candidate_status": "STOP_ONE_VARIABLE_OUTPUT_AUDIT_FAIL",
+    "eligible_for_prep": false,
+    "reason": "The frozen rule requires exact equality between D-changed target set and output-changed target set.177actual changed blocks do not equal185expected; explaining8no-effect changes does not make that literal assertion true.",
+    "gate_change": 0,
+    "threshold_relaxation": 0,
+    "plan_or_expected_set_change": 0,
+    "old_FAIL_invalidated": false,
+    "automatic_resume_authorized": false,
+    "PB_route_closure_affected": false
+  },
+  "prior_support_attempts": {
+    "coordinator_report": "Attempts1and2 failed only metadata reading: dataset assumption, then legacy decoder excluding nullable-string encoding. Their failure records were preserved. Attempt3 used verified actual mask+values encoding.",
+    "independently_read_here": "Only successful attempt3 saved receipts were reviewed; prior failure files were not reread.",
+    "interpretation": "Those metadata-reading failures are not evidence of an emitter/model failure and are not used to invalidate the gate."
+  },
+  "limitations": [
+    "Causal attribution relies on the integrity and claimed completeness of saved row/support receipts and the alreadylocked shared render inputs; underlying D/control files were not independently reread by this reviewer.",
+    "This establishes a sufficient mechanism for the8unchanged missing blocks, not a new leaderboard metric, score projection, result, or permission to prep/submit.",
+    "All historical FAIL and frozen gates/plans remain intact."
+  ],
+  "review_actions": {
+    "small_saved_receipts_read": true,
+    "static_desired_profile_source_read": true,
+    "real_data_reads": 0,
+    "model_or_rng_execution": 0,
+    "code_changes": 0,
+    "power_changes": 0,
+    "heavy_jobs": 0,
+    "auth_or_token_operations": 0,
+    "render_count": 0,
+    "prep_count": 0,
+    "submit_count": 0,
+    "upload_count": 0,
+    "Safe_changes": 0
+  }
+}

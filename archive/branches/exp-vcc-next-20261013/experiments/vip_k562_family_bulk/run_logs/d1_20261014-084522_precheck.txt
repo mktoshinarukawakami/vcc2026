@@ -1,0 +1,25 @@
+stage: d1   started: 2026-10-14T08:45:22+09:00
+--- R
+/usr/bin/Rscript
+R.version.string: R version 4.5.2 (2025-10-31) 
+Matrix: 1.7.6 
+SeuratObject: 5.4.0 
+.libPaths():
+  /home/user/vcc_exp/.r-lib
+  /usr/local/lib/R/site-library
+  /usr/lib/R/site-library
+  /usr/lib/R/library
+
+--- input file
+size=3611371127 md5=ac52c41233fc7a5a5c3810e0a075007f sha256=8012b3ac300034bb0ce6b22dfd258b1cc9581699bf93bfe7b0c52a8c4dbd9fe1
+hash check: MATCH (size, MD5, SHA-256)
+--- heavy-process check
+none (no process with RSS > 2 GiB; no R / builder / render / prep / cell-eval process)
+--- systemd user manager
+systemctl --user is-system-running: running
+               total        used        free      shared  buff/cache   available
+Mem:            25Gi       1.9Gi        16Gi       3.5Mi       7.5Gi        23Gi
+Swap:           48Gi       464Mi        47Gi
+--- scope: unit=vip-d1-20261014-084522 MemoryMax=20G MemorySwapMax=0 OOMPolicy=continue
+launch: 2026-10-14T08:45:36+09:00
+scope exit: 137 at 2026-10-14T08:48:04+09:00

@@ -1,0 +1,97 @@
+{
+  "path": "/home/user/vcc/data/external/vcc_2026_controls/context_B.h5ad",
+  "sha256": "41557555b3febf6db19fd930b4dd7db88941840077bf985d14dfff959c782380",
+  "shape": [
+    18400,
+    18533
+  ],
+  "stable_during_read": true,
+  "all_counts_finite_nonnegative_integer": true,
+  "max_input_CSR_chunk_bytes": 18048284,
+  "targeted_coordinates": [
+    {
+      "context": "B",
+      "target": "BCL6",
+      "row_idx": 16,
+      "gene_idx": 16270,
+      "gene": "RTP2",
+      "before": 0.0,
+      "after": -0.12,
+      "cap": -0.12,
+      "context_control_total_umi": 0,
+      "context_control_positive_entries": 0,
+      "zero_control_support": true,
+      "mechanism": "VERIFIED_ZERO_CONTROL_SUPPORT"
+    },
+    {
+      "context": "B",
+      "target": "PRNP",
+      "row_idx": 165,
+      "gene_idx": 12596,
+      "gene": "PRND",
+      "before": -0.0667741567578581,
+      "after": -0.12,
+      "cap": -0.12,
+      "context_control_total_umi": 0,
+      "context_control_positive_entries": 0,
+      "zero_control_support": true,
+      "mechanism": "VERIFIED_ZERO_CONTROL_SUPPORT"
+    },
+    {
+      "context": "B",
+      "target": "SAP30L",
+      "row_idx": 187,
+      "gene_idx": 4012,
+      "gene": "HAND1",
+      "before": -0.04684648818206715,
+      "after": -0.12,
+      "cap": -0.12,
+      "context_control_total_umi": 0,
+      "context_control_positive_entries": 0,
+      "zero_control_support": true,
+      "mechanism": "VERIFIED_ZERO_CONTROL_SUPPORT"
+    },
+    {
+      "context": "B",
+      "target": "SPATA20",
+      "row_idx": 206,
+      "gene_idx": 643,
+      "gene": "EPN3",
+      "before": 0.0,
+      "after": -0.12,
+      "cap": -0.12,
+      "context_control_total_umi": 0,
+      "context_control_positive_entries": 0,
+      "zero_control_support": true,
+      "mechanism": "VERIFIED_ZERO_CONTROL_SUPPORT"
+    },
+    {
+      "context": "B",
+      "target": "TMED3",
+      "row_idx": 230,
+      "gene_idx": 17555,
+      "gene": "ANKRD34C",
+      "before": -0.040007428481297784,
+      "after": -0.12,
+      "cap": -0.12,
+      "context_control_total_umi": 0,
+      "context_control_positive_entries": 0,
+      "zero_control_support": true,
+      "mechanism": "VERIFIED_ZERO_CONTROL_SUPPORT"
+    },
+    {
+      "context": "B",
+      "target": "ZNF444",
+      "row_idx": 279,
+      "gene_idx": 16028,
+      "gene": "GALP",
+      "before": -0.06001067656302481,
+      "after": -0.12,
+      "cap": -0.12,
+      "context_control_total_umi": 0,
+      "context_control_positive_entries": 0,
+      "zero_control_support": true,
+      "mechanism": "VERIFIED_ZERO_CONTROL_SUPPORT"
+    }
+  ]
+}

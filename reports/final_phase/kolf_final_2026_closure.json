@@ -1,0 +1,21 @@
+{
+ "schema": "route_closure/1",
+ "closed_utc": "2026-10-22T08:01:58+00:00",
+ "route": "KOLF2.1J",
+ "KOLF_FINAL_2026": "CLOSED_NO_PLURIPOTENT_CONTEXT",
+ "reason": [
+  "D = MOLM-13 (AML)",
+  "E = U-87 MG (GBM)",
+  "F = fibroblast-like",
+  "previous pluripotency transfer gate not met by any final context"
+ ],
+ "evidence": "reports/final_phase/context_identity_freeze_20261022.json",
+ "prohibited": [
+  "189 GB download",
+  "viewer download",
+  "final integration",
+  "weight setting",
+  "challenger build"
+ ],
+ "post_final": "research records kept unchanged (vcc_mock_rehearsal/reports/multi_agent/round1/kolf_metadata_audit/, memory kolf2-1j-blocked-access)"
+}

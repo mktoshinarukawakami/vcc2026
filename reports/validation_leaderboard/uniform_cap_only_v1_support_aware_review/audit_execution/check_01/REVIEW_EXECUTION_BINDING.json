@@ -1,0 +1,15 @@
+{
+  "schema": "support_aware_audit_execution_binding/1",
+  "source_manifest_sha256": "123c77e0313e6b9bedb08fd394cfc1d8d80ba95a0e35233d28420cbfc371f129",
+  "original_runner_sha256": "509606612144e354339fbfaa247882003a6e8ad60bd8d478df65b9876def3d21",
+  "scope_adaptations": [],
+  "resource_limit_changes": 0,
+  "watchdog_changes": 0,
+  "credential_reads": 0,
+  "numerical_interpreter": "/home/user/vcc/.venv-ce/bin/python3",
+  "auth_calls": 0,
+  "submit_count": 0,
+  "upload_count": 0,
+  "original_FAIL_preserved": true,
+  "returncode": 0
+}

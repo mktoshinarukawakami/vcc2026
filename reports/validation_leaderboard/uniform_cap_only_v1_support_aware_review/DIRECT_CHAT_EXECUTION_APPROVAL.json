@@ -1,0 +1,18 @@
+{
+  "utc": "2026-10-20T01:52:21.633388+00:00",
+  "source": "current direct user chat message",
+  "verbatim_authorization": "support-aware監査のルール修正と新規1回の実行、PASS後のprepを承認する",
+  "support_audit_execution_count_before": 0,
+  "source_manifest_sha256": "123c77e0313e6b9bedb08fd394cfc1d8d80ba95a0e35233d28420cbfc371f129",
+  "operator_exception_sha256": "5776c8e85b62d74464d2d81424a86776b78da00e1c99e98dbe14a281b2ab5de9",
+  "scope": "one support-aware audit; prep only after PASS; originalFAIL/model/prediction preserved; human ephemeral auth later",
+  "state": {
+    "AUDIT_STARTED.json": false,
+    "SUPPORT_AWARE_AUDIT.json": false,
+    "audit_execution/attempt_01": false,
+    "path_A_expected": false
+  },
+  "submit_count": 0,
+  "upload_count": 0,
+  "auth_calls": 0
+}

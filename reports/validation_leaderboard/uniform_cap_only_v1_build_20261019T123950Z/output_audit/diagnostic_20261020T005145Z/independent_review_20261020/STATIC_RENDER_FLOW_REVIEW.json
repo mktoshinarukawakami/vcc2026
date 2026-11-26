@@ -1,0 +1,89 @@
+{
+  "schema": "uniform_cap_static_render_flow_review/1",
+  "status": "VERIFIED_SOURCE_MECHANISMS_ONLY_ACTUAL_CAUSE_UNVERIFIED",
+  "source_root": "/home/user/vcc/worktrees/uniform-cap-only-v1",
+  "source_sha256": {
+    "scripts/build_v11_dualmoment_render.py": "3163571b932eb449505a29f6822f7594a5e1b45aaa43ad88384f482458a36756",
+    "scripts/dual_moment_emitter.py": "eda3a22ab80e5edb21ca38c6b9d3a1fcf29f5d6773a2bfb7abfca9ee000c7281",
+    "scripts/collapse_test_contextA.py": "8c827fdc3119056a5250b76800f5b81f6930538a834e91593fa820639e35a29a",
+    "src/vcc2026/production/seeds.py": "62e7608e0f3a87766154070f3f681cf54e949501f58bf844f866864500f46afa"
+  },
+  "mechanisms": [
+    {
+      "name": "self_coordinate_override",
+      "source_lines": "build_v11_dualmoment_render.py145-155",
+      "source_fact": "Both CPM and PB rows are copied; if gi is notNone, each row's gi value is replaced by the same supplied self_lfc before profile formation.",
+      "conditional_implication": "If all input differences are confined to that coordinate and self_lfc/other inputs are identical, rendered inputs become identical.",
+      "actual_attribution": "UNVERIFIED. A correctly mapped2-50kb neighbor cap should exclude the selfcoordinate; no coordinate sets or gene mapping were read here."
+    },
+    {
+      "name": "zero_control_probability_support",
+      "source_lines": "dual_moment_emitter.py294-304;build_v11_dualmoment_render.py115-127,150-157",
+      "source_fact": "desired_profile forms control_p*exp2(effect) and normalizes by its sum.",
+      "conditional_implication": "Finite D changes confined to control_p==0 coordinates do not change the weighted profile or its normalizer. Identical CPM/PB profiles and other inputs can yield identical block.",
+      "actual_attribution": "UNVERIFIED. No real controls/probabilities were read. A gene absent in a sampled template is different from a gene with zero context-wide control probability: emitter187-199 fills sampled missing support and adds a p-dependent floor when p is positive."
+    },
+    {
+      "name": "normalized_profile_common_shift_invariance",
+      "source_lines": "dual_moment_emitter.py299-304",
+      "source_fact": "Weighted profiles are normalized to unit mass.",
+      "conditional_implication": "An equal additive log2shift across every positive-support coordinate produces a common multiplicative factor that cancels mathematically. Floating point byte identity is not automatically guaranteed.",
+      "actual_attribution": "UNVERIFIED; no evidence a sparse neighbor cap produces this pattern."
+    },
+    {
+      "name": "finite_effect_clipping_is_not_an_explanation_on_this_call_path",
+      "source_lines": "build_v11_dualmoment_render.py150-155;dual_moment_emitter.py299",
+      "source_fact": "Caller sets clip_cpm=max(abs(d_cpm))+1e-6 for any nonzero row, otherwise1.0.",
+      "conditional_implication": "For finite valid d_cpm every coordinate already lies inside the caller's bound, so desired_profile's np.clip does not discard a finite difference here.",
+      "actual_attribution": "Do not claim fixed +/-1 emitter clipping erased changes. Any upstream D clipping is outside this reviewed call and was not inspected."
+    },
+    {
+      "name": "finite_fitting_and_integer_emission_many_to_one",
+      "source_lines": "dual_moment_emitter.py200-250,61-117",
+      "source_fact": "IPF terminates using tolerance checks, then expected counts are floored, per-row residual mass is allocated by searchsorted and one random scalar when residual is nonzero, and integer bulk totals are repaired.",
+      "conditional_implication": "Distinct continuous moment/expectation values need not produce different finite integer arrays; the integer mapping is not injective. Small changes can stay on the same rounding/allocation decisions.",
+      "actual_attribution": "UNVERIFIED. Source alone does not establish the size of real CPM changes or their emitted integer effect. Bulk projection161-185 depends on p; unchanged PB D alone is not proof of unchanged realised bulk counts."
+    },
+    {
+      "name": "collapse_can_erase_within_group_untested_redistribution",
+      "source_lines": "collapse_test_contextA.py73-90",
+      "source_fact": "For untested genes collapse replaces each permuted group by its per-gene sum in one chosen destination cell; tested columns are copied unchanged.",
+      "conditional_implication": "With identical permutation/destinations, tested columns identical and every untested per-group per-gene sum identical, final blocks are identical even if within-group pre-collapse values differed.",
+      "actual_attribution": "UNVERIFIED. Same global PB column totals alone do not prove matching sums in each k-cell group. No pre-collapse or real mask arrays were read."
+    }
+  ],
+  "rng_findings": {
+    "collapse_draw_shapes": {
+      "status": "VERIFIED_SOURCE",
+      "source_lines": "collapse_test_contextA.py74-83",
+      "finding": "permutation uses n; integer destinations use gsum.shape=(n//k,len(U)). U comes from the supplied untested mask. Both random calls occur regardless of gsum values, including allzero groups. With fixed n,k,mask,call sequence and RNG state, changing counts alone does not change draw shape or stream advancement."
+    },
+    "legacy_context_stream": {
+      "status": "VERIFIED_SOURCE",
+      "source_lines": "seeds.py93-108,111-120",
+      "finding": "Render-cell seeds are precomputed in context/target order; IPF seed is keyed per context/target; collapse returns one persistent RNG per context and increments a recorded call position. The source records call position, not count-dependent RNG draws."
+    },
+    "ipf_rounding_branch": {
+      "status": "VERIFIED_SOURCE",
+      "source_lines": "dual_moment_emitter.py238-248;build_v11_dualmoment_render.py136-144,156-157",
+      "finding": "IPF rounding reinitializes default_rng(seed) for each target and draws one scalar only when a row's residual is nonzero. Residual values can affect within-target RNG consumption; this RNG is distinct from the supplied collapse context stream. Control-template selection/depths use a separate cell seed and control values, not CPM D."
+    }
+  },
+  "limits": [
+    "Only the four named locked candidate source files were read. No caller/config inspection beyond these files proves which collapse mask/k/call path was used in the actual run.",
+    "No real missing/extra target set, D coordinate, control probability, pre-collapse count, prediction or artifact data was read.",
+    "No mechanism is accepted as the cause of the actual mismatch until the approved real diagnostic evidence supports it.",
+    "This source review does not invalidate old FAIL, relax any gate, authorize render/prep, or permit submission."
+  ],
+  "actions": {
+    "code_changes": 0,
+    "real_data_reads": 0,
+    "model_or_rng_execution": 0,
+    "render_count": 0,
+    "prep_count": 0,
+    "power_changes": 0,
+    "credential_reads": 0,
+    "submit_count": 0,
+    "upload_count": 0
+  }
+}

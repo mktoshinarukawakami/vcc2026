@@ -1,0 +1,726 @@
+{
+ "steps": {
+  "G": {
+   "status": "PASS",
+   "at": "2026-10-22T17:28:16+09:00",
+   "state": "READY_FOR_DMAT",
+   "spec_sha256": "c78f9ee58f4c5b97c33de918dfde85196b968f41dfabd0c3b68ed9c22ccfc279"
+  },
+  "H1": {
+   "status": "PASS",
+   "at": "2026-10-23T18:31:05+09:00",
+   "state": "READY_FOR_CALIBRATION",
+   "swap_peak_gib": 0.0,
+   "swap_class": "GREEN"
+  },
+  "H2": {
+   "status": "PASS",
+   "at": "2026-10-23T18:52:41+09:00",
+   "state": "READY_FOR_RENDER",
+   "resolved_spec_sha256": "7d87ae9c70c110ba3cf010d12b374f67e44c23b1f5aa1465e0d34b3acafb7aa5"
+  },
+  "H3": {
+   "status": "PASS",
+   "at": "2026-10-23T23:12:43+09:00",
+   "state": "READY_FOR_RENDER"
+  },
+  "H4": {
+   "status": "PASS",
+   "at": "2026-10-23T23:15:42+09:00",
+   "state": "READY_FOR_PREP",
+   "semantic_sha256": "315e9493b2fb4a8ae13c13986dcc232dd5e0171f31d5f78f551302a539781f87"
+  },
+  "I": {
+   "status": "PASS",
+   "at": "2026-10-24T16:55:16+09:00",
+   "seconds": 62930.9
+  },
+  "J": {
+   "status": "PASS",
+   "at": "2026-10-27T09:24:04+09:00",
+   "state": "COMPLETE",
+   "attempt": "full_01",
+   "vcc_sha256": "6a477008fb302764c47697d59fd69311c23c70a0ea3b5d26b298e7e3426c71c1"
+  }
+ },
+ "resources": [
+  {
+   "label": "G_preflight",
+   "stages": [
+    "preflight"
+   ],
+   "rc": 0,
+   "seconds": 12.4,
+   "unit": "vcc-finalsafe-G-preflight-172802",
+   "log": "reports/final_official/safe_build/logs/pipeline_G_preflight.log",
+   "command": "/home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_final_official --spec /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json --config /home/user/vcc_final_official/configs/production.yaml --run-id official_final_safe_v1 --cache-root data/interim/production_cache/official_final_safe_v1 --scoped --stages preflight",
+   "memory_peak_gib": 0.25693359375,
+   "swap_peak_gib": 0.0,
+   "oom": false,
+   "journal": [
+    "Started vcc-finalsafe-G-preflight-172802.scope - [systemd-run] /home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_final_official --spec /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json --config /home/user/vcc_final_official/configs/production.yaml --run-id official_final_safe_v1 --cache-root data/interim/production_cache/official_final_safe_v1 --scoped --stages preflight.",
+    "vcc-finalsafe-G-preflight-172802.scope: Consumed 13.152s CPU time over 12.343s wall clock time, 263.1M memory peak."
+   ],
+   "steps": [
+    {
+     "stage": "preflight",
+     "started": "2026-10-22T17:28:04.554887",
+     "verdict": "PASS",
+     "heavy_build_ready": true,
+     "blockers": [],
+     "problems": [],
+     "state": "READY_FOR_DMAT",
+     "status": "ok",
+     "seconds": 10.2,
+     "maxrss_gib": 0.3179588317871094,
+     "subprocess_steps": []
+    }
+   ]
+  },
+  {
+   "label": "H1_pairs",
+   "stages": [
+    "pairs"
+   ],
+   "rc": 0,
+   "seconds": 38.2,
+   "unit": "vcc-finalsafe-H1-pairs-172816",
+   "log": "reports/final_official/safe_build/logs/pipeline_H1_pairs.log",
+   "command": "/home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_final_official --spec /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json --config /home/user/vcc_final_official/configs/production.yaml --run-id official_final_safe_v1 --cache-root data/interim/production_cache/official_final_safe_v1 --scoped --stages pairs",
+   "memory_peak_gib": 13.3,
+   "swap_peak_gib": 0.0,
+   "oom": false,
+   "journal": [
+    "Started vcc-finalsafe-H1-pairs-172816.scope - [systemd-run] /home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_final_official --spec /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json --config /home/user/vcc_final_official/configs/production.yaml --run-id official_final_safe_v1 --cache-root data/interim/production_cache/official_final_safe_v1 --scoped --stages pairs.",
+    "vcc-finalsafe-H1-pairs-172816.scope: Consumed 39.137s CPU time over 38.210s wall clock time, 13.3G memory peak."
+   ],
+   "steps": [
+    {
+     "stage": "pairs",
+     "started": "2026-10-22T17:28:17.799033",
+     "reused": 0,
+     "status": "ok",
+     "seconds": 36.6,
+     "maxrss_gib": 13.398292541503906,
+     "subprocess_steps": []
+    }
+   ]
+  },
+  {
+   "label": "H1_dmat_cpm",
+   "stages": [
+    "dmat_cpm"
+   ],
+   "rc": 0,
+   "seconds": 6084.1,
+   "unit": "vcc-finalsafe-H1-dmat-cpm-172854",
+   "log": "reports/final_official/safe_build/logs/pipeline_H1_dmat_cpm.log",
+   "command": "/home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_final_official --spec /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json --config /home/user/vcc_final_official/configs/production.yaml --run-id official_final_safe_v1 --cache-root data/interim/production_cache/official_final_safe_v1 --scoped --stages dmat_cpm",
+   "memory_peak_gib": 0.4421875,
+   "swap_peak_gib": 0.0,
+   "oom": false,
+   "journal": [
+    "Started vcc-finalsafe-H1-dmat-cpm-172854.scope - [systemd-run] /home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_final_official --spec /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json --config /home/user/vcc_final_official/configs/production.yaml --run-id official_final_safe_v1 --cache-root data/interim/production_cache/official_final_safe_v1 --scoped --stages dmat_cpm.",
+    "vcc-finalsafe-H1-dmat-cpm-172854.scope: Consumed 3.659s CPU time over 1h 41min 24.048s wall clock time, 452.8M memory peak."
+   ],
+   "steps": [
+    {
+     "stage": "dmat_cpm",
+     "started": "2026-10-22T17:28:56.262771",
+     "reused": 0,
+     "status": "ok",
+     "seconds": 6082.0,
+     "maxrss_gib": 0.3179588317871094,
+     "subprocess_steps": [
+      {
+       "step": "dmat_cpm",
+       "rc": 0,
+       "seconds": 6081.4,
+       "log": "/home/user/vcc_final_official/data/interim/production_runs/official_final_safe_v1/logs/dmat_cpm.log",
+       "unit": "vcc-official-final-safe-v1-dmat-cpm-172856",
+       "memory_peak_gib": 18.7,
+       "swap_peak_gib": 0.07626953125,
+       "oom": false,
+       "journal": [
+        "Started vcc-official-final-safe-v1-dmat-cpm-172856.scope - [systemd-run] /home/user/vcc/.venv/bin/python scripts/build_vcc_submission_v11_topline.py.",
+        "vcc-official-final-safe-v1-dmat-cpm-172856.scope: Consumed 1h 49min 5.220s CPU time over 1h 41min 21.346s wall clock time, 18.7G memory peak, 78.1M memory swap peak."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "H1_pairs",
+   "stages": [
+    "pairs"
+   ],
+   "rc": 0,
+   "seconds": 2.6,
+   "unit": "vcc-finalsafe-H1-pairs-164654",
+   "log": "reports/final_official/safe_build/logs/pipeline_H1_pairs.log",
+   "command": "/home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_final_official --spec /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json --config /home/user/vcc_final_official/configs/production.yaml --run-id official_final_safe_v1 --cache-root data/interim/production_cache/official_final_safe_v1 --scoped --stages pairs",
+   "memory_peak_gib": 2.2,
+   "swap_peak_gib": 0.0,
+   "oom": false,
+   "journal": [
+    "Started vcc-finalsafe-H1-pairs-164654.scope - [systemd-run] /home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_final_official --spec /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json --config /home/user/vcc_final_official/configs/production.yaml --run-id official_final_safe_v1 --cache-root data/interim/production_cache/official_final_safe_v1 --scoped --stages pairs.",
+    "vcc-finalsafe-H1-pairs-164654.scope: Consumed 3.539s CPU time over 2.545s wall clock time, 2.2G memory peak."
+   ],
+   "steps": [
+    {
+     "stage": "pairs",
+     "started": "2026-10-23T16:46:57.452860",
+     "reused": 3,
+     "status": "ok",
+     "seconds": 0.0,
+     "maxrss_gib": 0.11780929565429688,
+     "subprocess_steps": []
+    }
+   ]
+  },
+  {
+   "label": "H1_dmat_cpm",
+   "stages": [
+    "dmat_cpm"
+   ],
+   "rc": 0,
+   "seconds": 1.7,
+   "unit": "vcc-finalsafe-H1-dmat-cpm-164657",
+   "log": "reports/final_official/safe_build/logs/pipeline_H1_dmat_cpm.log",
+   "command": "/home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_final_official --spec /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json --config /home/user/vcc_final_official/configs/production.yaml --run-id official_final_safe_v1 --cache-root data/interim/production_cache/official_final_safe_v1 --scoped --stages dmat_cpm",
+   "memory_peak_gib": 0.18974609375,
+   "swap_peak_gib": 0.0,
+   "oom": false,
+   "journal": [
+    "Started vcc-finalsafe-H1-dmat-cpm-164657.scope - [systemd-run] /home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_final_official --spec /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json --config /home/user/vcc_final_official/configs/production.yaml --run-id official_final_safe_v1 --cache-root data/interim/production_cache/official_final_safe_v1 --scoped --stages dmat_cpm.",
+    "vcc-finalsafe-H1-dmat-cpm-164657.scope: Consumed 2.692s CPU time over 1.645s wall clock time, 194.3M memory peak."
+   ],
+   "steps": [
+    {
+     "stage": "dmat_cpm",
+     "started": "2026-10-23T16:46:58.981482",
+     "reused": 3,
+     "status": "ok",
+     "seconds": 0.1,
+     "maxrss_gib": 0.11689376831054688,
+     "subprocess_steps": []
+    }
+   ]
+  },
+  {
+   "label": "H1_dmat_pb",
+   "stages": [
+    "dmat_pb"
+   ],
+   "rc": 0,
+   "seconds": 6228.9,
+   "unit": "vcc-finalsafe-H1-dmat-pb-164659",
+   "log": "reports/final_official/safe_build/logs/pipeline_H1_dmat_pb.log",
+   "command": "/home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_final_official --spec /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json --config /home/user/vcc_final_official/configs/production.yaml --run-id official_final_safe_v1 --cache-root data/interim/production_cache/official_final_safe_v1 --scoped --stages dmat_pb",
+   "memory_peak_gib": 0.364453125,
+   "swap_peak_gib": 0.0,
+   "oom": false,
+   "journal": [
+    "Started vcc-finalsafe-H1-dmat-pb-164659.scope - [systemd-run] /home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_final_official --spec /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json --config /home/user/vcc_final_official/configs/production.yaml --run-id official_final_safe_v1 --cache-root data/interim/production_cache/official_final_safe_v1 --scoped --stages dmat_pb.",
+    "vcc-finalsafe-H1-dmat-pb-164659.scope: Consumed 3.439s CPU time over 1h 43min 48.902s wall clock time, 373.2M memory peak."
+   ],
+   "steps": [
+    {
+     "stage": "dmat_pb",
+     "started": "2026-10-23T16:47:00.472866",
+     "reused": 0,
+     "status": "ok",
+     "seconds": 6227.4,
+     "maxrss_gib": 0.11805343627929688,
+     "subprocess_steps": [
+      {
+       "step": "dmat_pb",
+       "rc": 0,
+       "seconds": 6226.5,
+       "log": "/home/user/vcc_final_official/data/interim/production_runs/official_final_safe_v1/logs/dmat_pb.log",
+       "unit": "vcc-official-final-safe-v1-dmat-pb-164700",
+       "memory_peak_gib": 18.6,
+       "swap_peak_gib": 0.0,
+       "oom": false,
+       "journal": [
+        "Started vcc-official-final-safe-v1-dmat-pb-164700.scope - [systemd-run] /home/user/vcc/.venv/bin/python scripts/build_vcc_submission_v11_topline.py.",
+        "vcc-official-final-safe-v1-dmat-pb-164700.scope: Consumed 1h 54min 34.148s CPU time over 1h 43min 46.484s wall clock time, 18.6G memory peak."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "H1_prom_nb50",
+   "stages": [
+    "prom",
+    "nb50"
+   ],
+   "rc": 0,
+   "seconds": 15.6,
+   "unit": "vcc-finalsafe-H1-prom-nb50-183048",
+   "log": "reports/final_official/safe_build/logs/pipeline_H1_prom_nb50.log",
+   "command": "/home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_final_official --spec /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json --config /home/user/vcc_final_official/configs/production.yaml --run-id official_final_safe_v1 --cache-root data/interim/production_cache/official_final_safe_v1 --scoped --stages prom,nb50",
+   "memory_peak_gib": 1.5,
+   "swap_peak_gib": 0.0,
+   "oom": false,
+   "journal": [
+    "Started vcc-finalsafe-H1-prom-nb50-183048.scope - [systemd-run] /home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_final_official --spec /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json --config /home/user/vcc_final_official/configs/production.yaml --run-id official_final_safe_v1 --cache-root data/interim/production_cache/official_final_safe_v1 --scoped --stages prom,nb50.",
+    "vcc-finalsafe-H1-prom-nb50-183048.scope: Consumed 17.187s CPU time over 15.545s wall clock time, 1.5G memory peak."
+   ],
+   "steps": [
+    {
+     "stage": "prom",
+     "started": "2026-10-23T18:30:59.450896",
+     "reused": 0,
+     "status": "ok",
+     "seconds": 0.9,
+     "maxrss_gib": 0.23527908325195312,
+     "subprocess_steps": []
+    },
+    {
+     "stage": "nb50",
+     "started": "2026-10-23T18:31:00.364003",
+     "reused": 0,
+     "status": "ok",
+     "seconds": 3.0,
+     "maxrss_gib": 0.6991615295410156,
+     "subprocess_steps": []
+    }
+   ]
+  },
+  {
+   "label": "H2_calibrate",
+   "stages": [
+    "calibrate"
+   ],
+   "rc": 0,
+   "seconds": 1280.9,
+   "unit": "vcc-finalsafe-H2-calibrate-183105",
+   "log": "reports/final_official/safe_build/logs/pipeline_H2_calibrate.log",
+   "command": "/home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_final_official --spec /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json --config /home/user/vcc_final_official/configs/production.yaml --run-id official_final_safe_v1 --cache-root data/interim/production_cache/official_final_safe_v1 --scoped --stages calibrate",
+   "memory_peak_gib": 0.27626953125,
+   "swap_peak_gib": 0.0,
+   "oom": false,
+   "journal": [
+    "Started vcc-finalsafe-H2-calibrate-183105.scope - [systemd-run] /home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_final_official --spec /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json --config /home/user/vcc_final_official/configs/production.yaml --run-id official_final_safe_v1 --cache-root data/interim/production_cache/official_final_safe_v1 --scoped --stages calibrate.",
+    "vcc-finalsafe-H2-calibrate-183105.scope: Consumed 4.608s CPU time over 21min 20.822s wall clock time, 282.9M memory peak."
+   ],
+   "steps": [
+    {
+     "stage": "calibrate",
+     "started": "2026-10-23T18:31:08.185863",
+     "status": "ok",
+     "seconds": 1277.9,
+     "maxrss_gib": 0.11669158935546875,
+     "subprocess_steps": [
+      {
+       "step": "calibrate",
+       "rc": 0,
+       "seconds": 1277.3,
+       "log": "/home/user/vcc_final_official/data/interim/production_runs/official_final_safe_v1/logs/calibrate.log",
+       "unit": "vcc-official-final-safe-v1-calibrate-183108",
+       "memory_peak_gib": 17.2,
+       "swap_peak_gib": 0.0,
+       "oom": false,
+       "journal": [
+        "Started vcc-official-final-safe-v1-calibrate-183108.scope - [systemd-run] /home/user/vcc/.venv-ce/bin/python3 scripts/production/render_contexts.py --root /home/user/vcc_final_official --spec /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json --config /home/user/vcc_final_official/configs/production.yaml --artifacts /home/user/vcc_final_official/data/interim/production_runs/official_final_safe_v1/render_artifacts.json --run-dir /home/user/vcc_final_official/data/interim/production_runs/official_final_safe_v1 --phase calibrate.",
+        "vcc-official-final-safe-v1-calibrate-183108.scope: Consumed 1h 50min 9.078s CPU time over 21min 17.294s wall clock time, 17.2G memory peak."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "H2_resolve",
+   "stages": [
+    "resolve"
+   ],
+   "rc": 0,
+   "seconds": 2.1,
+   "unit": "vcc-finalsafe-H2-resolve-185237",
+   "log": "reports/final_official/safe_build/logs/pipeline_H2_resolve.log",
+   "command": "/home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_final_official --spec /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json --config /home/user/vcc_final_official/configs/production.yaml --run-id official_final_safe_v1 --cache-root data/interim/production_cache/official_final_safe_v1 --scoped --stages resolve",
+   "memory_peak_gib": 0.07705078125,
+   "swap_peak_gib": 0.0,
+   "oom": false,
+   "journal": [
+    "Started vcc-finalsafe-H2-resolve-185237.scope - [systemd-run] /home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_final_official --spec /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json --config /home/user/vcc_final_official/configs/production.yaml --run-id official_final_safe_v1 --cache-root data/interim/production_cache/official_final_safe_v1 --scoped --stages resolve.",
+    "vcc-finalsafe-H2-resolve-185237.scope: Consumed 3.307s CPU time over 2.125s wall clock time, 78.9M memory peak."
+   ],
+   "steps": [
+    {
+     "stage": "resolve",
+     "started": "2026-10-23T18:52:39.535072",
+     "resolved_spec_sha256": "7d87ae9c70c110ba3cf010d12b374f67e44c23b1f5aa1465e0d34b3acafb7aa5",
+     "written": true,
+     "status": "ok",
+     "seconds": 0.3,
+     "maxrss_gib": 0.1171112060546875,
+     "subprocess_steps": []
+    }
+   ]
+  },
+  {
+   "label": "H3_render",
+   "stages": [
+    "render"
+   ],
+   "rc": 0,
+   "seconds": 15596.4,
+   "unit": "vcc-finalsafe-H3-render-185241",
+   "log": "reports/final_official/safe_build/logs/pipeline_H3_render.log",
+   "command": "/home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_final_official --spec /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json --config /home/user/vcc_final_official/configs/production.yaml --run-id official_final_safe_v1 --cache-root data/interim/production_cache/official_final_safe_v1 --scoped --stages render",
+   "memory_peak_gib": 0.59560546875,
+   "swap_peak_gib": 0.0,
+   "oom": false,
+   "journal": [
+    "Started vcc-finalsafe-H3-render-185241.scope - [systemd-run] /home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_final_official --spec /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json --config /home/user/vcc_final_official/configs/production.yaml --run-id official_final_safe_v1 --cache-root data/interim/production_cache/official_final_safe_v1 --scoped --stages render.",
+    "vcc-finalsafe-H3-render-185241.scope: Consumed 5.344s CPU time over 28min 8.911s wall clock time, 609.9M memory peak."
+   ],
+   "steps": [
+    {
+     "stage": "render",
+     "started": "2026-10-23T18:52:42.477330",
+     "status": "ok",
+     "seconds": 15593.1,
+     "maxrss_gib": 0.1190643310546875,
+     "subprocess_steps": [
+      {
+       "step": "render",
+       "rc": 0,
+       "seconds": 15591.9,
+       "log": "/home/user/vcc_final_official/data/interim/production_runs/official_final_safe_v1/logs/render.log",
+       "unit": "vcc-official-final-safe-v1-render-185242",
+       "memory_peak_gib": 20.2,
+       "swap_peak_gib": 0.84384765625,
+       "oom": false,
+       "journal": [
+        "Started vcc-official-final-safe-v1-render-185242.scope - [systemd-run] /home/user/vcc/.venv-ce/bin/python3 scripts/production/render_contexts.py --root /home/user/vcc_final_official --spec /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json --config /home/user/vcc_final_official/configs/production.yaml --artifacts /home/user/vcc_final_official/data/interim/production_runs/official_final_safe_v1/render_artifacts.json --run-dir /home/user/vcc_final_official/data/interim/production_runs/official_final_safe_v1 --phase render --resolved-spec /home/user/vcc_final_official/data/interim/production_runs/official_final_safe_v1/resolved_submission_spec.json.",
+        "vcc-official-final-safe-v1-render-185242.scope: Consumed 1h 58min 50.813s CPU time over 28min 4.393s wall clock time, 20.2G memory peak, 864.1M memory swap peak."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "H4_validate",
+   "stages": [
+    "validate"
+   ],
+   "rc": 0,
+   "seconds": 174.8,
+   "unit": "vcc-finalsafe-H4-validate-231243",
+   "log": "reports/final_official/safe_build/logs/pipeline_H4_validate.log",
+   "command": "/home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_final_official --spec /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json --config /home/user/vcc_final_official/configs/production.yaml --run-id official_final_safe_v1 --cache-root data/interim/production_cache/official_final_safe_v1 --scoped --stages validate",
+   "memory_peak_gib": 10.0,
+   "swap_peak_gib": 0.01982421875,
+   "oom": false,
+   "journal": [
+    "Started vcc-finalsafe-H4-validate-231243.scope - [systemd-run] /home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_final_official --spec /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json --config /home/user/vcc_final_official/configs/production.yaml --run-id official_final_safe_v1 --cache-root data/interim/production_cache/official_final_safe_v1 --scoped --stages validate.",
+    "vcc-finalsafe-H4-validate-231243.scope: Consumed 2min 51.203s CPU time over 2min 54.754s wall clock time, 10G memory peak, 20.3M memory swap peak."
+   ],
+   "steps": [
+    {
+     "stage": "validate",
+     "started": "2026-10-23T23:12:47.410370",
+     "verdict": "PASS",
+     "semantic_sha256": "315e9493b2fb4a8ae13c13986dcc232dd5e0171f31d5f78f551302a539781f87",
+     "status": "ok",
+     "seconds": 169.4,
+     "maxrss_gib": 1.7879867553710938,
+     "subprocess_steps": []
+    }
+   ]
+  },
+  {
+   "label": "I_resume",
+   "stages": [
+    "preflight",
+    "pairs",
+    "dmat_cpm",
+    "dmat_pb",
+    "prom",
+    "nb50",
+    "calibrate",
+    "resolve",
+    "render",
+    "validate"
+   ],
+   "rc": 0,
+   "seconds": 62930.9,
+   "unit": "vcc-finalsafe-I-resume-232152",
+   "log": "reports/final_official/safe_build/logs/pipeline_I_resume.log",
+   "command": "/home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_final_official --spec /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json --config /home/user/vcc_final_official/configs/production.yaml --run-id official_final_safe_v1 --cache-root data/interim/production_cache/official_final_safe_v1 --scoped --stages preflight,pairs,dmat_cpm,dmat_pb,prom,nb50,calibrate,resolve,render,validate",
+   "memory_peak_gib": 9.5,
+   "swap_peak_gib": 0.0,
+   "oom": false,
+   "journal": [
+    "Started vcc-finalsafe-I-resume-232152.scope - [systemd-run] /home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_final_official --spec /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json --config /home/user/vcc_final_official/configs/production.yaml --run-id official_final_safe_v1 --cache-root data/interim/production_cache/official_final_safe_v1 --scoped --stages preflight,pairs,dmat_cpm,dmat_pb,prom,nb50,calibrate,resolve,render,validate.",
+    "vcc-finalsafe-I-resume-232152.scope: Consumed 1min 35.910s CPU time over 3min 12.274s wall clock time, 9.5G memory peak."
+   ],
+   "steps": [
+    {
+     "stage": "preflight",
+     "started": "2026-10-23T23:22:15.272301",
+     "verdict": "PASS",
+     "heavy_build_ready": true,
+     "blockers": [],
+     "problems": [],
+     "state": "READY_FOR_PREP",
+     "status": "ok",
+     "seconds": 28.5,
+     "maxrss_gib": 0.2666358947753906,
+     "subprocess_steps": []
+    },
+    {
+     "stage": "pairs",
+     "started": "2026-10-23T23:22:43.817545",
+     "reused": 3,
+     "status": "ok",
+     "seconds": 0.2,
+     "maxrss_gib": 0.2666358947753906,
+     "subprocess_steps": []
+    },
+    {
+     "stage": "dmat_cpm",
+     "started": "2026-10-23T23:22:44.008348",
+     "reused": 3,
+     "status": "ok",
+     "seconds": 0.7,
+     "maxrss_gib": 0.2666358947753906,
+     "subprocess_steps": []
+    },
+    {
+     "stage": "dmat_pb",
+     "started": "2026-10-23T23:22:44.731057",
+     "reused": 3,
+     "status": "ok",
+     "seconds": 0.6,
+     "maxrss_gib": 0.2666358947753906,
+     "subprocess_steps": []
+    },
+    {
+     "stage": "prom",
+     "started": "2026-10-23T23:22:45.373858",
+     "reused": 6,
+     "status": "ok",
+     "seconds": 1.4,
+     "maxrss_gib": 0.2666358947753906,
+     "subprocess_steps": []
+    },
+    {
+     "stage": "nb50",
+     "started": "2026-10-23T23:22:46.765495",
+     "reused": 3,
+     "status": "ok",
+     "seconds": 0.5,
+     "maxrss_gib": 0.2666358947753906,
+     "subprocess_steps": []
+    },
+    {
+     "stage": "calibrate",
+     "started": "2026-10-23T23:22:47.294926",
+     "reused": 3,
+     "status": "ok",
+     "seconds": 0.2,
+     "maxrss_gib": 0.2666358947753906,
+     "subprocess_steps": []
+    },
+    {
+     "stage": "resolve",
+     "started": "2026-10-23T23:22:47.522207",
+     "resolved_spec_sha256": "7d87ae9c70c110ba3cf010d12b374f67e44c23b1f5aa1465e0d34b3acafb7aa5",
+     "written": false,
+     "status": "ok",
+     "seconds": 0.4,
+     "maxrss_gib": 0.2666358947753906,
+     "subprocess_steps": []
+    },
+    {
+     "stage": "render",
+     "started": "2026-10-23T23:22:47.964115",
+     "status": "ok",
+     "seconds": 95.2,
+     "maxrss_gib": 0.2666358947753906,
+     "subprocess_steps": [
+      {
+       "step": "render",
+       "rc": 0,
+       "seconds": 94.3,
+       "log": "/home/user/vcc_final_official/data/interim/production_runs/official_final_safe_v1/logs/render.log",
+       "unit": "vcc-official-final-safe-v1-render-232248",
+       "memory_peak_gib": 6.1,
+       "swap_peak_gib": 0.0,
+       "oom": false,
+       "journal": [
+        "Started vcc-official-final-safe-v1-render-232248.scope - [systemd-run] /home/user/vcc/.venv-ce/bin/python3 scripts/production/render_contexts.py --root /home/user/vcc_final_official --spec /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json --config /home/user/vcc_final_official/configs/production.yaml --artifacts /home/user/vcc_final_official/data/interim/production_runs/official_final_safe_v1/render_artifacts.json --run-dir /home/user/vcc_final_official/data/interim/production_runs/official_final_safe_v1 --phase render --resolved-spec /home/user/vcc_final_official/data/interim/production_runs/official_final_safe_v1/resolved_submission_spec.json.",
+        "vcc-official-final-safe-v1-render-232248.scope: Consumed 1min 32.991s CPU time over 1min 34.208s wall clock time, 6.1G memory peak."
+       ]
+      }
+     ]
+    },
+    {
+     "stage": "validate",
+     "started": "2026-10-23T23:24:23.183306",
+     "reused": true,
+     "status": "ok",
+     "seconds": 62778.6,
+     "maxrss_gib": 0.2666358947753906,
+     "subprocess_steps": []
+    }
+   ]
+  },
+  {
+   "label": "J_prep_dry_run",
+   "stages": [
+    "prep_dry_run"
+   ],
+   "rc": 0,
+   "seconds": 721.6,
+   "unit": "vcc-finalsafe-J-prep-dry-run-085056",
+   "log": "reports/final_official/safe_build/logs/pipeline_J_prep_dry_run.log",
+   "command": "/home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_final_official --spec /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json --config /home/user/vcc_final_official/configs/production.yaml --run-id official_final_safe_v1 --cache-root data/interim/production_cache/official_final_safe_v1 --scoped --stages prep_dry_run",
+   "memory_peak_gib": 16.0,
+   "swap_peak_gib": 0.02255859375,
+   "oom": false,
+   "journal": [
+    "Started vcc-finalsafe-J-prep-dry-run-085056.scope - [systemd-run] /home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_final_official --spec /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json --config /home/user/vcc_final_official/configs/production.yaml --run-id official_final_safe_v1 --cache-root data/interim/production_cache/official_final_safe_v1 --scoped --stages prep_dry_run.",
+    "vcc-finalsafe-J-prep-dry-run-085056.scope: Consumed 58.282s CPU time over 12min 1.571s wall clock time, 16G memory peak, 23.1M memory swap peak."
+   ],
+   "steps": [
+    {
+     "stage": "prep_dry_run",
+     "started": "2026-10-27T08:50:58.594259",
+     "status": "ok",
+     "seconds": 718.1,
+     "maxrss_gib": 0.11912918090820312,
+     "subprocess_steps": [
+      {
+       "step": "prep_dry_run",
+       "rc": 0,
+       "seconds": 663.4,
+       "log": "/home/user/vcc_final_official/data/interim/production_runs/official_final_safe_v1/logs/prep_dry_run.log",
+       "unit": "vcc-official-final-safe-v1-prep-dry-run-085152",
+       "memory_peak_gib": 22.2,
+       "swap_peak_gib": 24.1,
+       "oom": false,
+       "journal": [
+        "Started vcc-official-final-safe-v1-prep-dry-run-085152.scope - [systemd-run] /usr/bin/bash scripts/production/prep_and_submit.sh /home/user/vcc_final_official/data/interim/production_runs/official_final_safe_v1/prediction.h5ad /home/user/vcc_final_official/data/interim/production_runs/official_final_safe_v1/prep/prediction.vcc /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json --dry-run.",
+        "vcc-official-final-safe-v1-prep-dry-run-085152.scope: Consumed 5min 53.886s CPU time over 11min 3.351s wall clock time, 22.2G memory peak, 24.1G memory swap peak."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "J_prep",
+   "stages": [
+    "prep"
+   ],
+   "rc": 0,
+   "seconds": 1199.9,
+   "unit": "vcc-finalsafe-J-prep-090357",
+   "log": "reports/final_official/safe_build/logs/pipeline_J_prep.log",
+   "command": "/home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_final_official --spec /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json --config /home/user/vcc_final_official/configs/production.yaml --run-id official_final_safe_v1 --cache-root data/interim/production_cache/official_final_safe_v1 --scoped --stages prep",
+   "memory_peak_gib": 15.8,
+   "swap_peak_gib": 0.05546875,
+   "oom": false,
+   "journal": [
+    "Started vcc-finalsafe-J-prep-090357.scope - [systemd-run] /home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_final_official --spec /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json --config /home/user/vcc_final_official/configs/production.yaml --run-id official_final_safe_v1 --cache-root data/interim/production_cache/official_final_safe_v1 --scoped --stages prep.",
+    "vcc-finalsafe-J-prep-090357.scope: Consumed 20.091s CPU time over 19min 59.852s wall clock time, 15.8G memory peak, 56.8M memory swap peak."
+   ],
+   "steps": [
+    {
+     "stage": "prep",
+     "started": "2026-10-27T09:03:59.256428",
+     "status": "ok",
+     "seconds": 1196.6,
+     "maxrss_gib": 0.11907958984375,
+     "subprocess_steps": [
+      {
+       "step": "prep",
+       "rc": 0,
+       "seconds": 1179.5,
+       "log": "/home/user/vcc_final_official/data/interim/production_runs/official_final_safe_v1/logs/prep.log",
+       "unit": "vcc-official-final-safe-v1-prep-090416",
+       "memory_peak_gib": 22.8,
+       "swap_peak_gib": 31.8,
+       "oom": false,
+       "journal": [
+        "Started vcc-official-final-safe-v1-prep-090416.scope - [systemd-run] /usr/bin/bash scripts/production/prep_and_submit.sh /home/user/vcc_final_official/data/interim/production_runs/official_final_safe_v1/prediction.h5ad /home/user/vcc_final_official/data/interim/production_runs/official_final_safe_v1/prep/prediction.vcc /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json.",
+        "vcc-official-final-safe-v1-prep-090416.scope: Consumed 13min 27.461s CPU time over 19min 39.427s wall clock time, 22.8G memory peak, 31.8G memory swap peak."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "started": "2026-10-22T17:26:42+09:00",
+ "head": "94b1b61cf380237d57a5d6806793ae15c4047c41",
+ "m_calibrated": {
+  "D": {
+   "derived_m": 1.540571591550551,
+   "expected_b_over_claim": 0.9500000000000001,
+   "validation_panel_m_reference": 1.535430634510876
+  },
+  "E": {
+   "derived_m": 1.6336434960985358,
+   "expected_b_over_claim": 0.9499999999999997,
+   "validation_panel_m_reference": 1.591029519452897
+  },
+  "F": {
+   "derived_m": 1.6384038067573883,
+   "expected_b_over_claim": 0.9500000000000002,
+   "validation_panel_m_reference": 1.6596656603695497
+  }
+ },
+ "finished": "2026-10-24T16:55:16+09:00",
+ "prep_dry_run": {
+  "rc": 0,
+  "log": "/home/user/vcc_final_official/data/interim/production_runs/official_final_safe_v1/prep/prediction.vcc.dry_run.log",
+  "gate": {
+   "status": "PASS",
+   "estimated_ram_gib": 59.0,
+   "stored_entries": 2308938838,
+   "ram_review_above_gib": 64.0,
+   "entries_review_above": 2520000000,
+   "checks": {
+    "dry_run_complete": true,
+    "contexts": true,
+    "cells": true,
+    "genes": true,
+    "targets_verified": true
+   }
+  },
+  "attempt": "dryrun_02",
+  "text": "This prediction has 2,308,938,838 stored entries (6,414 per cell); packaging it may need about 59 GiB of RAM, more than the ~25 GiB total on this machine.\n`vcc prep` may be killed by the OS with no error message. Run prep on a machine with more RAM, or reduce the prediction's density (fewer expressed genes per cell).\nThis is an estimate \u2014 with swap, or if more RAM frees up, it may still complete.\n\u2713 dry run \u2014 no .vcc written\n  input:         /home/user/vcc_final_official/data/interim/production_runs/official_final_safe_v1/prediction.h5ad\n  output:        (dry run)\n  cells:         360000\n  genes:         18533  (encoding: float32)\n  perturbations: column 'target_gene' \u2192 'target_gene'\n  contexts:      column 'context' \u2192 D=120000, E=120000, F=120000\n  targets:       verified against the official list\n  normalization: counts-preserved\n__vcc_exit_code__=0\n"
+ },
+ "prep": {
+  "rc": 0,
+  "state": "COMPLETE",
+  "vcc": "/home/user/vcc_final_official/data/interim/production_runs/official_final_safe_v1/prep/prediction.vcc",
+  "log": "/home/user/vcc_final_official/data/interim/production_runs/official_final_safe_v1/prep/prediction.vcc.prep.log",
+  "attempt": "full_01",
+  "text_tail": [
+   "This prediction has 2,308,938,838 stored entries (6,414 per cell); packaging it may need about 59 GiB of RAM, more than the ~25 GiB total on this machine.",
+   "`vcc prep` may be killed by the OS with no error message. Run prep on a machine with more RAM, or reduce the prediction's density (fewer expressed genes per cell).",
+   "This is an estimate \u2014 with swap, or if more RAM frees up, it may still complete.",
+   "\u2713 prep complete",
+   "  input:         /home/user/vcc_final_official/data/interim/production_runs/official_final_safe_v1/prediction.h5ad",
+   "  output:        /home/user/vcc_final_official/data/interim/production_runs/official_final_safe_v1/prep/prediction.vcc",
+   "  cells:         360000",
+   "  genes:         18533  (encoding: float32)",
+   "  perturbations: column 'target_gene' \u2192 'target_gene'",
+   "  contexts:      column 'context' \u2192 D=120000, E=120000, F=120000",
+   "  targets:       verified against the official list",
+   "  normalization: counts-preserved"
+  ]
+ }
+}

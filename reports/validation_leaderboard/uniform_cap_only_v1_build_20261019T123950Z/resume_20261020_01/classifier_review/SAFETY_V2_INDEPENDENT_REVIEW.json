@@ -1,0 +1,36 @@
+{
+  "status": "PASS_OPERATIONAL_SAFETY_ONLY",
+  "utc": "2026-10-19T23:36:16.517367+00:00",
+  "reviewer": "resume_classifier_review",
+  "source_sha256": {
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/safety_v2/launch_v2.py": "f6b30a28720f8a648e9d681f39501f0fa7ff2608ec1020b8776ae79248a77226",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/safety_v2/lifecycle_safety.py": "3ef36d1de74cfa1080344f580a83130e0bd397b88b333c5b649cd3b76f2d0e8c",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/safety_v2/test_lifecycle_safety.py": "449f109bdfac32930eb15b2fee320fb5df2cd42f9cc024750c06b743abf990d7"
+  },
+  "tests": {
+    "command": "/usr/bin/python3 -B safety_v2/test_lifecycle_safety.py -v",
+    "run": 25,
+    "failures": 0,
+    "errors": 0,
+    "unittest_elapsed_seconds": 0.033,
+    "max_rss_kib": "UNKNOWN (not measured for this independent invocation)"
+  },
+  "findings": [
+    "Exact candidate scope identifiers only; no wildcard process or scope kill.",
+    "Before any render Popen, the restore gate is marked unsafe. Prep gate is marked unsafe before the executor, whose source writes the launch config before any scope launch.",
+    "Scope stop failure escalates TERM then KILL, and every success claim requires a fresh inactive/empty state. Driver exit alone is not accepted.",
+    "Cleanup failure or unknown scope state prevents AC180 restoration, leaves AC0, and records POWER_RESTORE_DEFERRED for manual review.",
+    "Normal success and handled SIGTERM stop the owned scope before AC180 restoration.",
+    "Wrapper source pins original render and prep modules and changes no model argv, resource ceiling, numerical gate or original prep watchdog source."
+  ],
+  "no_blocking_issue_found": true,
+  "limitations": [
+    "Real host scope/power behavior was not exercised by this independent review.",
+    "Synthetic fixtures intentionally raise or self-deliver SIGTERM to verify finally cleanup; all scope and power functions in those cases are mocked.",
+    "Leaving AC0 on unverified cleanup is an explicit fail-closed state and must be reported if it occurs in a real attempt."
+  ],
+  "real_host_power_changes": 0,
+  "scientific_jobs": 0,
+  "credential_cmdline_environment_reads": 0,
+  "submit_upload_count": 0
+}

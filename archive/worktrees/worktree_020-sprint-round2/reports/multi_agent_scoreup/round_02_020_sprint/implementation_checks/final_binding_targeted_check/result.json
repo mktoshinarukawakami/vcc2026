@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "reason": "final frozen metadata-proof binding and related recovery/outer canaries",
+  "command": [
+    "/home/user/vcc/worktrees/020-sprint-round2/.venv/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "--basetemp",
+    "/home/user/vcc/worktrees/020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/implementation_checks/final_binding_targeted_check/tmp",
+    "-k",
+    "metadata_proof_rechecked_after_freeze or planted_simple_recovery or outer_context_truth_mutation",
+    "implementation/tests"
+  ],
+  "returncode": 0,
+  "wall_s": 2.1657477420012583,
+  "child_peak_rss_kib": 122764,
+  "cap_bytes": 1073741824,
+  "runtime_binding": {
+    "files": {
+      "__init__.py": "d8a2131a2c6bc2ae0964b960ecc27a562cb8605e5f7020192e6ec9c88495ea07",
+      "common.py": "08b8bd34527b3699947f88b31e6910253b6cb6fee5afabad69274b5d7fba085e",
+      "evaluation.py": "0a7bbff64665931c071ac0b825f2a0fc39097e69c859245db8b2e3eaf2049e0d",
+      "guards.py": "084e73ecf7018212eba46a2c52af3280f717d2a9300a71dc4d0529b0a329e215",
+      "metrics.py": "0b33d66527d28f758c127c75ae2ab27b61cbec674de89448c1394cacf74f474b",
+      "preflight.py": "62ea47a87de8378ea25cf881799d46a62e1d90e6e6381dfd1b285136c4caad3d",
+      "run_checks.py": "59738a604c15a42e91756ef30659d87c6a6b52e09b4f7bc7c118cf57c04f1ead",
+      "synthetic.py": "5a24996b969ed6ea7249c8c0bb94b13c0d32c3882cba0e0161033a44db4cee2e",
+      "PROTOCOL.md": "af41f471ac6961fcce3836cfe1605c7254d5fa934a77bf88c31d258d01ee8262"
+    },
+    "grid": [
+      [
+        "scalar",
+        0.001
+      ],
+      [
+        "scalar",
+        0.01
+      ],
+      [
+        "scalar",
+        0.1
+      ],
+      [
+        "stack2",
+        0.001
+      ],
+      [
+        "stack2",
+        0.01
+      ],
+      [
+        "stack2",
+        0.1
+      ]
+    ],
+    "alphas": [
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "reference_weights": {
+      "K562": 3.0,
+      "HCT116": 1.0,
+      "HEK293T": 1.0
+    }
+  },
+  "original_output_sha256": "b0aa8e89176241e858e2070c2da53772e3e86ae07a01f986e51dd5572d1e3632",
+  "real_fit_count": 0,
+  "real_metric_count": 0
+}

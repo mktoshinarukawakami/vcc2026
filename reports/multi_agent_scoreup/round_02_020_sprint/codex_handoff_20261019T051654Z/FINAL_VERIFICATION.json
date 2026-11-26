@@ -1,0 +1,60 @@
+{
+  "at_utc": "2026-10-19T07:57:35.708974+00:00",
+  "status": "PASS",
+  "frozen_sha256_before": {
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A4_sealed/split_manifest.json": "22a4950e50a282fd0e018384212621f3293d69add5606bad3301571e3929ad60",
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/selection_frozen.json": "ed3536db9c8de8e082757c8e59edb1a511027826be467d86b1eb2b3f089b3de4",
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/grid_v1a.json": "63758c57d78823c67109f78119240b8ae09131d48dc9e48207edd0fc20ae4576",
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent/round1/evidence_pack/production-valcheck-v1/MANIFEST.json": "41537e38a53414a1ef6facc0617065a0f8bc78fc0cbf305af22ac7068cdcd476",
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent/round1/evidence_pack/production-valcheck-v1/result/production_valcheck_v1_plan.yaml": "633e07af51db2f3cef5347120929480553fecebf45c3c154fecb0f4cf2bf3428"
+  },
+  "frozen_sha256_after": {
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A4_sealed/split_manifest.json": "22a4950e50a282fd0e018384212621f3293d69add5606bad3301571e3929ad60",
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/selection_frozen.json": "ed3536db9c8de8e082757c8e59edb1a511027826be467d86b1eb2b3f089b3de4",
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/grid_v1a.json": "63758c57d78823c67109f78119240b8ae09131d48dc9e48207edd0fc20ae4576",
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent/round1/evidence_pack/production-valcheck-v1/MANIFEST.json": "41537e38a53414a1ef6facc0617065a0f8bc78fc0cbf305af22ac7068cdcd476",
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent/round1/evidence_pack/production-valcheck-v1/result/production_valcheck_v1_plan.yaml": "633e07af51db2f3cef5347120929480553fecebf45c3c154fecb0f4cf2bf3428"
+  },
+  "code_hash_matches": {
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A4_sealed/PROTOCOL.md": true,
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A4_sealed/a4sealed/__init__.py": true,
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A4_sealed/a4sealed/common.py": true,
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A4_sealed/a4sealed/data.py": true,
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A4_sealed/a4sealed/evaluate.py": true,
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A4_sealed/a4sealed/gates.py": true,
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A4_sealed/a4sealed/metrics.py": true,
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A4_sealed/a4sealed/predictors.py": true,
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A4_sealed/freeze_split.py": true,
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/a2_sealed.py": true,
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/linear_tensor_pb.py": true
+  },
+  "git_before": {
+    "head": "2745444872fc8f68910bd55a35364b4f925f84bf",
+    "tracked_diff": []
+  },
+  "git_after": {
+    "head": "2745444872fc8f68910bd55a35364b4f925f84bf",
+    "tracked_diff": []
+  },
+  "installed_reports": {
+    "SEALED_RESULTS.md": {
+      "destination": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/SEALED_RESULTS.md",
+      "bytes": 65489,
+      "sha256": "0076736be14677415009e729825a8b130790bd30cb633e9516460175821b0ce8"
+    },
+    "sealed_results.json": {
+      "destination": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/sealed_results.json",
+      "bytes": 578212,
+      "sha256": "213be112d0a79521c7aceea187d3e41778ae2df892a4509ccf424ffc9ac22346"
+    }
+  },
+  "cleanup_record": "/home/user/vcc/reports/multi_agent_scoreup/round_02_020_sprint/codex_handoff_20261019T051654Z/CACHE_CLEANUP_RECORD.json",
+  "new_evaluations": 0,
+  "safe_production_changes": 0,
+  "authorized_report_files_added": 2,
+  "authorized_temp_cache_removed": 1,
+  "new_submissions": 0,
+  "elapsed_s": 0.606627359000413,
+  "maxrss_kib": 487752,
+  "limits": "Large original data/artifact hashes not recalculated; no exhaustive audit of external actors."
+}

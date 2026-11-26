@@ -1,0 +1,88 @@
+{
+  "created_utc": "2026-10-19T09:00:43.135317+00:00",
+  "scope": "All files in reports/validation_leaderboard created for this request; root did not exist at initial presence check",
+  "existing_files_overwritten": 0,
+  "artifacts": {
+    "/home/user/vcc/reports/validation_leaderboard/evidence_20261019T0815Z/FINAL_CROSS_REVIEW_20261019T085957984401Z.json": {
+      "bytes": 3921,
+      "sha256": "76579695aab22cd505e28bf852a42b2f21d42134994f96b3fdada5a06a22aa4b"
+    },
+    "/home/user/vcc/reports/validation_leaderboard/evidence_20261019T0815Z/FINAL_DOCUMENT_VALIDATION.json": {
+      "bytes": 1586,
+      "sha256": "f6523d9e9019dae9c59d688a731b42c7aec5e3028db91cc6db73e9744fdf2ae3"
+    },
+    "/home/user/vcc/reports/validation_leaderboard/evidence_20261019T0815Z/FINAL_READINESS_AUDIT.json": {
+      "bytes": 7837,
+      "sha256": "d085f97f15aa98680cb500e714fedaed71635234adea1d7cd04aa3c809df056f"
+    },
+    "/home/user/vcc/reports/validation_leaderboard/evidence_20261019T0815Z/FINAL_READINESS_AUDIT.md": {
+      "bytes": 7591,
+      "sha256": "0c0d1899b355d4dba11cbd1edf4bfd88491610bc8633c75fbb45bad6dd0f8e00"
+    },
+    "/home/user/vcc/reports/validation_leaderboard/evidence_20261019T0815Z/QUOTA_CHECK.json": {
+      "bytes": 2652,
+      "sha256": "0abaaed5085e864ade35a8949f0be4cf7d937904e8fcfbe323ddfa0241829b87"
+    },
+    "/home/user/vcc/reports/validation_leaderboard/evidence_20261019T0815Z/SAFE_HASH_AUDIT.json": {
+      "bytes": 4468,
+      "sha256": "d4e070e7cefad935f555d3b11959b2425283fb626aa6e3145d89c2c2189eea34"
+    },
+    "/home/user/vcc/reports/validation_leaderboard/evidence_20261019T0815Z/TASK_COMPLETION_RECORD.json": {
+      "bytes": 2772,
+      "sha256": "d99401932645b9bff322b41a6c4a18d754f2fd81059202e4e0da6587ed1730fd"
+    },
+    "/home/user/vcc/reports/validation_leaderboard/evidence_20261019T0815Z/USER_POLICY_RECORD.json": {
+      "bytes": 2213,
+      "sha256": "faee55e7c31ef69813595927056bbf9d43bd0e1e00ef45d315fa9662d4c6554b"
+    },
+    "/home/user/vcc/reports/validation_leaderboard/evidence_20261019T0815Z/WORK_LOG.jsonl": {
+      "bytes": 5640,
+      "sha256": "625afa54f2202d25a34990375e29e0ee3e3ec768e900453babc3061dd8ce510f"
+    },
+    "/home/user/vcc/reports/validation_leaderboard/evidence_20261019T0815Z/candidate_inventory_evidence_agent.json": {
+      "bytes": 28333,
+      "sha256": "fe2a80f862ba9d823ca1107e803000d0b206945196dd3fe183aa1f203181c4ed"
+    },
+    "/home/user/vcc/reports/validation_leaderboard/evidence_20261019T0815Z/candidate_inventory_evidence_agent.md": {
+      "bytes": 7757,
+      "sha256": "26dfdd99c2bddcf342069a0589f290929a4a30070d967c5f9d477b09df767d6d"
+    },
+    "/home/user/vcc/reports/validation_leaderboard/evidence_20261019T0815Z/next_candidate_preregistration_support_20261019T084518Z.yaml": {
+      "bytes": 7088,
+      "sha256": "0a7d57776f10f9ad879cf8d9704b87b0fad53e1d295fa4b904cbdab7dcd9afc1"
+    },
+    "/home/user/vcc/reports/validation_leaderboard/evidence_20261019T0815Z/safe_hash_audit.py": {
+      "bytes": 3412,
+      "sha256": "c2e566f2e2d996aae2a46d3afaf73a9613ed08aad1da7de703b05339163d6d94"
+    },
+    "/home/user/vcc/reports/validation_leaderboard/evidence_20261019T0815Z/support_closure_worklog_20261019T084518Z.json": {
+      "bytes": 1473,
+      "sha256": "8aa6e5fabccd73b2d3edb37ccfa454f8f5a745b7728782b3fd519ee1bba6da12"
+    },
+    "/home/user/vcc/reports/validation_leaderboard/evidence_20261019T0815Z/support_pb_closure_facts_20261019T084518Z.json": {
+      "bytes": 3051,
+      "sha256": "aeedd956ec852038b43326cc02bb4f5f4ed5a1911bbf2898298f0b77ff902531"
+    },
+    "/home/user/vcc/reports/validation_leaderboard/evidence_20261019T0815Z/support_pb_route_final_closure_20261019T084518Z.md": {
+      "bytes": 3180,
+      "sha256": "8f10e44c75c7a5422b6523337eb54e72f9fb174315dbd586279be7870eb723b4"
+    },
+    "/home/user/vcc/reports/validation_leaderboard/pb_route_final_closure.md": {
+      "bytes": 5288,
+      "sha256": "aa247cedc8fea5d2ed4188d546bc08899836e90c48b7f0ecb2e34723030bddc6"
+    },
+    "/home/user/vcc/reports/validation_leaderboard/today_candidate_inventory.json": {
+      "bytes": 35864,
+      "sha256": "001a8cb0adeb4ddad8dbcaf11eeec77ed75ff6742e4fd4ef7fb016f8d71a1a95"
+    },
+    "/home/user/vcc/reports/validation_leaderboard/today_candidate_inventory.md": {
+      "bytes": 16385,
+      "sha256": "ed7a29da7df3fae82843a10899a0e8e86fc6f6e3a28f373a5694926819d24cf3"
+    },
+    "/home/user/vcc/reports/validation_leaderboard/today_submission_decision.yaml": {
+      "bytes": 4561,
+      "sha256": "25178663fb4229c608a95defb6a5b481d941361934edaa1d88c5b375e6cd4b49"
+    }
+  },
+  "excludes": "This manifest itself; no log writes after this manifest"
+}

@@ -1,0 +1,47 @@
+{
+ "verdict": "GREEN_PASS",
+ "required": {
+  "r_exit_code_zero": true,
+  "no_signal": true,
+  "oom_zero": true,
+  "oom_kill_zero": true,
+  "swap_peak_zero": true,
+  "bridge_complete": true,
+  "scope_settings_verified": true,
+  "atomic_rename_complete": true,
+  "csc_audit_pass": true,
+  "ncount_all_cells_match": true,
+  "nfeature_all_cells_match": true,
+  "metadata_cell_order_match": true
+ },
+ "yellow": {
+  "max_events_nonzero": false,
+  "max_rss_gt_green_limit": false,
+  "memory_peak_near_22g": false,
+  "high_events_many": false
+ },
+ "memory": {
+  "max_rss_gib": 19.862762451171875,
+  "memory_peak_gib": 21.002391815185547,
+  "swap_peak": 0,
+  "events": {
+   "low": 0,
+   "high": 8817,
+   "max": 0,
+   "oom": 0,
+   "oom_kill": 0,
+   "oom_group_kill": 0
+  },
+  "memory_high": "22548578304",
+  "memory_max": "23622320128",
+  "swap_max": "0",
+  "at_current_peak_gib": {
+   "anon": 19.69931411743164,
+   "file": 1.2221603393554688,
+   "file_dirty": 0.18360519409179688,
+   "file_writeback": 0.0,
+   "kernel": 0.07330703735351562
+  },
+  "sampled_proc_rss_gib": 19.863101959228516
+ }
+}

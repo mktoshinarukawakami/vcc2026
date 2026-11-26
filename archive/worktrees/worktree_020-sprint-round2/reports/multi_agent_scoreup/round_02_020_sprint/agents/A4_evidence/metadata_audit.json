@@ -1,0 +1,742 @@
+{
+  "schema": "A4_readonly_metadata_audit/1",
+  "scope": "NPZ headers and targets/genes/detected/n_cells only; no lfc, dcpm, kd_self_lfc, held-out metric truth loaded",
+  "evidence_pack_manifest_sha256": "41b51553a9573465ef4068da9a51317566f637f08abe0e3c69ea16b6e01d008b",
+  "small_file_sha256": {
+    "evidence_pack/MANIFEST.json": "41b51553a9573465ef4068da9a51317566f637f08abe0e3c69ea16b6e01d008b",
+    "inherited/A3_data/source_registry.yaml": "fa9dfcdf3d62f07e5d09b39fcfd4416efea93cec3d803fdec9015907da54d925",
+    "inherited/A3_data/SHA256SUMS.txt": "cf351f49316401fa6a6889422a010f8e46f8ecc0e88f2dfe679806fc37006e4e",
+    "inherited/A4_sealed/PROTOCOL.md": "271805c54532897c9e956369cc551349ba98875d6cfc080525ebc8ec2e923c51",
+    "inherited/A4_sealed/freeze_split.py": "92759ab8f429c714e042a5efd6e32a7f0ddb079441b993200a62b78c3719e15f",
+    "inherited/A2_linear/linear_tensor_pb.py": "030d7d1403e98e04b06c0d81236dd0bb4a291ab65567ec5622b7e6f8e6e47bd8",
+    "inherited/A4_sealed/a4sealed/__init__.py": "64b628be94df4c4533946e54daf5ced2da90e8983a106178bf755d3f1d4ce65d",
+    "inherited/A4_sealed/a4sealed/common.py": "29800ce6bfcb3646fdd497dabc893fbb64e4f0bb27a8dcf90f1ad8585158e0a3",
+    "inherited/A4_sealed/a4sealed/data.py": "f7f5820e776f4bfe18c9f8d4ba463cbc6c85356578f69ee8594eb8de71eb428f",
+    "inherited/A4_sealed/a4sealed/evaluate.py": "7a68651853fda4286be07149ba1726ee38ad49c2bdc3721b846c7f6eb73bb12d",
+    "inherited/A4_sealed/a4sealed/gates.py": "761d9b18d7aad1f4b1c34b7525a876cf6a13e572747e86622d8116c8f722c44b",
+    "inherited/A4_sealed/a4sealed/metrics.py": "0b33d66527d28f758c127c75ae2ab27b61cbec674de89448c1394cacf74f474b",
+    "inherited/A4_sealed/a4sealed/predictors.py": "69f3c68d6cf666fd69a56e884506c55ec57f34926aefe5e79b504ea02d58a74a"
+  },
+  "contexts": [
+    {
+      "context_id": "H1",
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/H1.npz",
+      "exists": true,
+      "registry_qc_status": "PASS",
+      "allowed_role": "training (source context); licence UNVERIFIED -> Coordinator to confirm",
+      "license_text": "UNVERIFIED (configs/datasets.yaml: GCS bucket carries no licence statement)",
+      "sha256_recorded": "1e1c1bf9a9abf398319a036518b55e053c560da2e9d2c637f60c3e76d7fa1dc3",
+      "sha256_current_verified": false,
+      "bytes": 36096538,
+      "recorded_size_equal": true,
+      "member_shapes": {
+        "targets": [
+          300
+        ],
+        "genes": [
+          18533
+        ],
+        "lfc": [
+          300,
+          18533
+        ],
+        "dcpm": [
+          300,
+          18533
+        ],
+        "ctrl_cpm": [
+          18533
+        ],
+        "detected": [
+          18533
+        ],
+        "n_cells": [
+          300
+        ],
+        "target_ensembl": [
+          300
+        ],
+        "target_symbol_source": [
+          300
+        ],
+        "kd_self_lfc": [
+          300
+        ],
+        "total_umi": [
+          300
+        ],
+        "ctrl_n_cells": [],
+        "ctrl_total_umi": [],
+        "axis_umi_fraction": [],
+        "context_id": [],
+        "cpm_basis": []
+      },
+      "member_dtypes": {
+        "targets": "<U9",
+        "genes": "<U11",
+        "lfc": "float32",
+        "dcpm": "float32",
+        "ctrl_cpm": "float32",
+        "detected": "bool",
+        "n_cells": "int64",
+        "target_ensembl": "<U15",
+        "target_symbol_source": "<U18",
+        "kd_self_lfc": "float32",
+        "total_umi": "int64",
+        "ctrl_n_cells": "int64",
+        "ctrl_total_umi": "int64",
+        "axis_umi_fraction": "float64",
+        "context_id": "<U2",
+        "cpm_basis": "<U55"
+      },
+      "all_members_compressed": true,
+      "guide_ids_present": false,
+      "cell_ids_present": false,
+      "ctrl_basis_present": false,
+      "loaded_array_members": [
+        "targets",
+        "genes",
+        "detected",
+        "n_cells"
+      ],
+      "n_targets": 300,
+      "duplicate_targets": 0,
+      "gene_axis_exact": true,
+      "n_detected": 17681,
+      "n_targets_n_cells_ge25": 300,
+      "n_cells_nonfinite": 0,
+      "n_cells_negative": 0
+    },
+    {
+      "context_id": "K562_essential",
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/K562_essential.npz",
+      "exists": true,
+      "registry_qc_status": "PASS",
+      "allowed_role": "training + evaluation",
+      "license_text": "CC BY 4.0 (figshare 20029387; VERIFIED per configs/datasets.yaml)",
+      "sha256_recorded": "005df2d7601e73146f23f6a0c567dee43305b957d030605918812085c5f8e834",
+      "sha256_current_verified": false,
+      "bytes": 138463564,
+      "recorded_size_equal": true,
+      "member_shapes": {
+        "targets": [
+          2057
+        ],
+        "genes": [
+          18533
+        ],
+        "lfc": [
+          2057,
+          18533
+        ],
+        "dcpm": [
+          2057,
+          18533
+        ],
+        "ctrl_cpm": [
+          18533
+        ],
+        "detected": [
+          18533
+        ],
+        "n_cells": [
+          2057
+        ],
+        "target_ensembl": [
+          2057
+        ],
+        "target_symbol_source": [
+          2057
+        ],
+        "kd_self_lfc": [
+          2057
+        ],
+        "total_umi": [
+          2057
+        ],
+        "ctrl_n_cells": [],
+        "ctrl_total_umi": [],
+        "axis_umi_fraction": [],
+        "context_id": [],
+        "cpm_basis": []
+      },
+      "member_dtypes": {
+        "targets": "<U15",
+        "genes": "<U11",
+        "lfc": "float32",
+        "dcpm": "float32",
+        "ctrl_cpm": "float32",
+        "detected": "bool",
+        "n_cells": "int64",
+        "target_ensembl": "<U15",
+        "target_symbol_source": "<U18",
+        "kd_self_lfc": "float32",
+        "total_umi": "int64",
+        "ctrl_n_cells": "int64",
+        "ctrl_total_umi": "int64",
+        "axis_umi_fraction": "float64",
+        "context_id": "<U14",
+        "cpm_basis": "<U79"
+      },
+      "all_members_compressed": true,
+      "guide_ids_present": false,
+      "cell_ids_present": false,
+      "ctrl_basis_present": false,
+      "loaded_array_members": [
+        "targets",
+        "genes",
+        "detected",
+        "n_cells"
+      ],
+      "n_targets": 2057,
+      "duplicate_targets": 0,
+      "gene_axis_exact": true,
+      "n_detected": 7795,
+      "n_targets_n_cells_ge25": 2003,
+      "n_cells_nonfinite": 0,
+      "n_cells_negative": 0
+    },
+    {
+      "context_id": "RPE1",
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/RPE1.npz",
+      "exists": true,
+      "registry_qc_status": "PASS",
+      "allowed_role": "training + evaluation",
+      "license_text": "CC BY 4.0 (figshare 20029387; VERIFIED per configs/datasets.yaml)",
+      "sha256_recorded": "d4fa7dfd76cd7b800cb644438dc0b4b85bdac9bbf9f26fc973aee2cd9c185f1b",
+      "sha256_current_verified": false,
+      "bytes": 168325170,
+      "recorded_size_equal": true,
+      "member_shapes": {
+        "targets": [
+          2390
+        ],
+        "genes": [
+          18533
+        ],
+        "lfc": [
+          2390,
+          18533
+        ],
+        "dcpm": [
+          2390,
+          18533
+        ],
+        "ctrl_cpm": [
+          18533
+        ],
+        "detected": [
+          18533
+        ],
+        "n_cells": [
+          2390
+        ],
+        "target_ensembl": [
+          2390
+        ],
+        "target_symbol_source": [
+          2390
+        ],
+        "kd_self_lfc": [
+          2390
+        ],
+        "total_umi": [
+          2390
+        ],
+        "ctrl_n_cells": [],
+        "ctrl_total_umi": [],
+        "axis_umi_fraction": [],
+        "context_id": [],
+        "cpm_basis": []
+      },
+      "member_dtypes": {
+        "targets": "<U15",
+        "genes": "<U11",
+        "lfc": "float32",
+        "dcpm": "float32",
+        "ctrl_cpm": "float32",
+        "detected": "bool",
+        "n_cells": "int64",
+        "target_ensembl": "<U15",
+        "target_symbol_source": "<U18",
+        "kd_self_lfc": "float32",
+        "total_umi": "int64",
+        "ctrl_n_cells": "int64",
+        "ctrl_total_umi": "int64",
+        "axis_umi_fraction": "float64",
+        "context_id": "<U4",
+        "cpm_basis": "<U79"
+      },
+      "all_members_compressed": true,
+      "guide_ids_present": false,
+      "cell_ids_present": false,
+      "ctrl_basis_present": false,
+      "loaded_array_members": [
+        "targets",
+        "genes",
+        "detected",
+        "n_cells"
+      ],
+      "n_targets": 2390,
+      "duplicate_targets": 0,
+      "gene_axis_exact": true,
+      "n_detected": 8116,
+      "n_targets_n_cells_ge25": 2119,
+      "n_cells_nonfinite": 0,
+      "n_cells_negative": 0
+    },
+    {
+      "context_id": "Jurkat",
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/Jurkat.npz",
+      "exists": true,
+      "registry_qc_status": "PASS",
+      "allowed_role": "training (source context)",
+      "license_text": "UNVERIFIED (configs/datasets.yaml: 'VERIFY'; GEO public deposit, bioRxiv version cc_by_nc_nd)",
+      "sha256_recorded": "3abc4cd1641102ccb2c0b02e07686b25f5867ad3000f513c47e6decadc0e96b9",
+      "sha256_current_verified": false,
+      "bytes": 167577195,
+      "recorded_size_equal": true,
+      "member_shapes": {
+        "targets": [
+          2393
+        ],
+        "genes": [
+          18533
+        ],
+        "lfc": [
+          2393,
+          18533
+        ],
+        "dcpm": [
+          2393,
+          18533
+        ],
+        "ctrl_cpm": [
+          18533
+        ],
+        "detected": [
+          18533
+        ],
+        "n_cells": [
+          2393
+        ],
+        "target_ensembl": [
+          2393
+        ],
+        "target_symbol_source": [
+          2393
+        ],
+        "kd_self_lfc": [
+          2393
+        ],
+        "total_umi": [
+          2393
+        ],
+        "ctrl_n_cells": [],
+        "ctrl_total_umi": [],
+        "axis_umi_fraction": [],
+        "context_id": [],
+        "cpm_basis": []
+      },
+      "member_dtypes": {
+        "targets": "<U15",
+        "genes": "<U11",
+        "lfc": "float32",
+        "dcpm": "float32",
+        "ctrl_cpm": "float32",
+        "detected": "bool",
+        "n_cells": "int64",
+        "target_ensembl": "<U15",
+        "target_symbol_source": "<U18",
+        "kd_self_lfc": "float32",
+        "total_umi": "int64",
+        "ctrl_n_cells": "int64",
+        "ctrl_total_umi": "int64",
+        "axis_umi_fraction": "float64",
+        "context_id": "<U6",
+        "cpm_basis": "<U79"
+      },
+      "all_members_compressed": true,
+      "guide_ids_present": false,
+      "cell_ids_present": false,
+      "ctrl_basis_present": false,
+      "loaded_array_members": [
+        "targets",
+        "genes",
+        "detected",
+        "n_cells"
+      ],
+      "n_targets": 2393,
+      "duplicate_targets": 0,
+      "gene_axis_exact": true,
+      "n_detected": 8125,
+      "n_targets_n_cells_ge25": 2201,
+      "n_cells_nonfinite": 0,
+      "n_cells_negative": 0
+    },
+    {
+      "context_id": "HepG2",
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/HepG2.npz",
+      "exists": true,
+      "registry_qc_status": "PASS",
+      "allowed_role": "training (source context)",
+      "license_text": "UNVERIFIED (configs/datasets.yaml: 'VERIFY'; GEO public deposit, bioRxiv version cc_by_nc_nd)",
+      "sha256_recorded": "bba38504c418e164c1c0465d3a5637002e3e8ce94239f2cb048be2507b93f6b9",
+      "sha256_current_verified": false,
+      "bytes": 180957338,
+      "recorded_size_equal": true,
+      "member_shapes": {
+        "targets": [
+          2393
+        ],
+        "genes": [
+          18533
+        ],
+        "lfc": [
+          2393,
+          18533
+        ],
+        "dcpm": [
+          2393,
+          18533
+        ],
+        "ctrl_cpm": [
+          18533
+        ],
+        "detected": [
+          18533
+        ],
+        "n_cells": [
+          2393
+        ],
+        "target_ensembl": [
+          2393
+        ],
+        "target_symbol_source": [
+          2393
+        ],
+        "kd_self_lfc": [
+          2393
+        ],
+        "total_umi": [
+          2393
+        ],
+        "ctrl_n_cells": [],
+        "ctrl_total_umi": [],
+        "axis_umi_fraction": [],
+        "context_id": [],
+        "cpm_basis": []
+      },
+      "member_dtypes": {
+        "targets": "<U15",
+        "genes": "<U11",
+        "lfc": "float32",
+        "dcpm": "float32",
+        "ctrl_cpm": "float32",
+        "detected": "bool",
+        "n_cells": "int64",
+        "target_ensembl": "<U15",
+        "target_symbol_source": "<U18",
+        "kd_self_lfc": "float32",
+        "total_umi": "int64",
+        "ctrl_n_cells": "int64",
+        "ctrl_total_umi": "int64",
+        "axis_umi_fraction": "float64",
+        "context_id": "<U5",
+        "cpm_basis": "<U79"
+      },
+      "all_members_compressed": true,
+      "guide_ids_present": false,
+      "cell_ids_present": false,
+      "ctrl_basis_present": false,
+      "loaded_array_members": [
+        "targets",
+        "genes",
+        "detected",
+        "n_cells"
+      ],
+      "n_targets": 2393,
+      "duplicate_targets": 0,
+      "gene_axis_exact": true,
+      "n_detected": 8866,
+      "n_targets_n_cells_ge25": 2010,
+      "n_cells_nonfinite": 0,
+      "n_cells_negative": 0
+    },
+    {
+      "context_id": "K562_gwps",
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/K562_gwps.npz",
+      "exists": true,
+      "registry_qc_status": "PASS",
+      "allowed_role": "training (source/input context); alternative F1 truth only if the Coordinator chooses it",
+      "license_text": "CC BY 4.0 (figshare 20029387)",
+      "sha256_recorded": "6038d3e2a8a1a8af1a86f47aa78efb1c3f2ef12248470faf783a3dbcdb3e111a",
+      "sha256_current_verified": false,
+      "bytes": 639078686,
+      "recorded_size_equal": true,
+      "member_shapes": {
+        "targets": [
+          9853
+        ],
+        "genes": [
+          18533
+        ],
+        "lfc": [
+          9853,
+          18533
+        ],
+        "dcpm": [
+          9853,
+          18533
+        ],
+        "ctrl_cpm": [
+          18533
+        ],
+        "detected": [
+          18533
+        ],
+        "n_cells": [
+          9853
+        ],
+        "target_ensembl": [
+          9853
+        ],
+        "target_symbol_source": [
+          9853
+        ],
+        "kd_self_lfc": [
+          9853
+        ],
+        "total_umi": [
+          9853
+        ],
+        "ctrl_n_cells": [],
+        "ctrl_total_umi": [],
+        "axis_umi_fraction": [],
+        "context_id": [],
+        "cpm_basis": []
+      },
+      "member_dtypes": {
+        "targets": "<U15",
+        "genes": "<U11",
+        "lfc": "float32",
+        "dcpm": "float32",
+        "ctrl_cpm": "float32",
+        "detected": "bool",
+        "n_cells": "int64",
+        "target_ensembl": "<U15",
+        "target_symbol_source": "<U18",
+        "kd_self_lfc": "float32",
+        "total_umi": "int64",
+        "ctrl_n_cells": "int64",
+        "ctrl_total_umi": "int64",
+        "axis_umi_fraction": "float64",
+        "context_id": "<U9",
+        "cpm_basis": "<U171"
+      },
+      "all_members_compressed": true,
+      "guide_ids_present": false,
+      "cell_ids_present": false,
+      "ctrl_basis_present": false,
+      "loaded_array_members": [
+        "targets",
+        "genes",
+        "detected",
+        "n_cells"
+      ],
+      "n_targets": 9853,
+      "duplicate_targets": 0,
+      "gene_axis_exact": true,
+      "n_detected": 7541,
+      "n_targets_n_cells_ge25": 9730,
+      "n_cells_nonfinite": 0,
+      "n_cells_negative": 0
+    },
+    {
+      "context_id": "HCT116",
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/HCT116.npz",
+      "exists": true,
+      "registry_qc_status": "PASS",
+      "allowed_role": "training + evaluation",
+      "license_text": "cc-by-nc-sa-4.0 (VERIFIED; human decision 2026-08-23: OK to use)",
+      "sha256_recorded": "b256865db1ea948e7d846426c7cdd4b2aec3c3c486b1ce8680d6c632393a2bde",
+      "sha256_current_verified": false,
+      "bytes": 2165885566,
+      "recorded_size_equal": true,
+      "member_shapes": {
+        "targets": [
+          18293
+        ],
+        "genes": [
+          18533
+        ],
+        "lfc": [
+          18293,
+          18533
+        ],
+        "dcpm": [
+          18293,
+          18533
+        ],
+        "ctrl_cpm": [
+          18533
+        ],
+        "detected": [
+          18533
+        ],
+        "n_cells": [
+          18293
+        ],
+        "target_ensembl": [
+          18293
+        ],
+        "target_symbol_source": [
+          18293
+        ],
+        "kd_self_lfc": [
+          18293
+        ],
+        "total_umi": [
+          18293
+        ],
+        "ctrl_n_cells": [],
+        "ctrl_total_umi": [],
+        "axis_umi_fraction": [],
+        "context_id": [],
+        "cpm_basis": []
+      },
+      "member_dtypes": {
+        "targets": "<U11",
+        "genes": "<U11",
+        "lfc": "float32",
+        "dcpm": "float32",
+        "ctrl_cpm": "float32",
+        "detected": "bool",
+        "n_cells": "int64",
+        "target_ensembl": "<U15",
+        "target_symbol_source": "<U18",
+        "kd_self_lfc": "float32",
+        "total_umi": "int64",
+        "ctrl_n_cells": "int64",
+        "ctrl_total_umi": "int64",
+        "axis_umi_fraction": "float64",
+        "context_id": "<U6",
+        "cpm_basis": "<U51"
+      },
+      "all_members_compressed": true,
+      "guide_ids_present": false,
+      "cell_ids_present": false,
+      "ctrl_basis_present": false,
+      "loaded_array_members": [
+        "targets",
+        "genes",
+        "detected",
+        "n_cells"
+      ],
+      "n_targets": 18293,
+      "duplicate_targets": 0,
+      "gene_axis_exact": true,
+      "n_detected": 18102,
+      "n_targets_n_cells_ge25": 17585,
+      "n_cells_nonfinite": 0,
+      "n_cells_negative": 0
+    },
+    {
+      "context_id": "HEK293T",
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/HEK293T.npz",
+      "exists": true,
+      "registry_qc_status": "PASS",
+      "allowed_role": "training + evaluation",
+      "license_text": "cc-by-nc-sa-4.0 (VERIFIED; human decision 2026-08-23: OK to use)",
+      "sha256_recorded": "6c19142c4a7632faf9f64ece63831142d3df4a374c9ccf55683e45c04a047da7",
+      "sha256_current_verified": false,
+      "bytes": 2250173946,
+      "recorded_size_equal": true,
+      "member_shapes": {
+        "targets": [
+          18311
+        ],
+        "genes": [
+          18533
+        ],
+        "lfc": [
+          18311,
+          18533
+        ],
+        "dcpm": [
+          18311,
+          18533
+        ],
+        "ctrl_cpm": [
+          18533
+        ],
+        "detected": [
+          18533
+        ],
+        "n_cells": [
+          18311
+        ],
+        "target_ensembl": [
+          18311
+        ],
+        "target_symbol_source": [
+          18311
+        ],
+        "kd_self_lfc": [
+          18311
+        ],
+        "total_umi": [
+          18311
+        ],
+        "ctrl_n_cells": [],
+        "ctrl_total_umi": [],
+        "axis_umi_fraction": [],
+        "context_id": [],
+        "cpm_basis": []
+      },
+      "member_dtypes": {
+        "targets": "<U11",
+        "genes": "<U11",
+        "lfc": "float32",
+        "dcpm": "float32",
+        "ctrl_cpm": "float32",
+        "detected": "bool",
+        "n_cells": "int64",
+        "target_ensembl": "<U15",
+        "target_symbol_source": "<U18",
+        "kd_self_lfc": "float32",
+        "total_umi": "int64",
+        "ctrl_n_cells": "int64",
+        "ctrl_total_umi": "int64",
+        "axis_umi_fraction": "float64",
+        "context_id": "<U7",
+        "cpm_basis": "<U51"
+      },
+      "all_members_compressed": true,
+      "guide_ids_present": false,
+      "cell_ids_present": false,
+      "ctrl_basis_present": false,
+      "loaded_array_members": [
+        "targets",
+        "genes",
+        "detected",
+        "n_cells"
+      ],
+      "n_targets": 18311,
+      "duplicate_targets": 0,
+      "gene_axis_exact": true,
+      "n_detected": 18102,
+      "n_targets_n_cells_ge25": 17856,
+      "n_cells_nonfinite": 0,
+      "n_cells_negative": 0
+    }
+  ],
+  "uncompressed_lfc_dcpm_bytes": 8301301360,
+  "leakage_status": "UNKNOWN: no complete guide/cell provenance evidence",
+  "wall_s": 0.098,
+  "process_peak_rss_kib": 43380,
+  "new_fits": 0,
+  "benchmarks": 0,
+  "split_freezes": 0,
+  "safe_writes": 0
+}

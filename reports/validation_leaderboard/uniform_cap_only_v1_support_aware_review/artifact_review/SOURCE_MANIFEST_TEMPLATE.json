@@ -1,0 +1,46 @@
+{
+  "status": "PENDING_FINAL_SUPPORT_AUDIT_AND_EXCEPTION_PINS_NOT_RUNNABLE",
+  "schema": "support_aware_operator_artifact_source_manifest/1",
+  "created_utc": "2026-10-20T01:46:11.849099+00:00",
+  "sources": {
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/artifact_audit/revision_v2/audit_vcc_v2.py": "9a31ade04ba4535405c4657e93010e30dfdc1d5932daf9f253f7c92647b84bf9",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/artifact_audit/revision_v2/test_audit_vcc_v2.py": "852d3d29068f5f1a9786f24786bbafee6720b1aecf2a475c2112c3774af348c1",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/audit_prediction.py": "bf8f9fecf24e39287cf831e75aa618f0ef32d8f9859516c9c5daf407ec7c2008",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/prep_readiness/prep_controller.py": "579e81d11f60350a23322fa1ee0c450f0b1b60a6663b30199018d4cab0ee5f2b",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/prep_readiness/candidate_prep.py": "1fee296ba5fc3824679779d7a3057dc2831b41762e4f35a0f0cfd320f8384df3",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/render_readiness/render_launcher.py": "e86b39584bb55f6c8e11b7aeb5e4f0d27b4df596bdca8130121ada2df1617003",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/safety_v2/launch_v2.py": "f6b30a28720f8a648e9d681f39501f0fa7ff2608ec1020b8776ae79248a77226",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/safety_v2/lifecycle_safety.py": "3ef36d1de74cfa1080344f580a83130e0bd397b88b333c5b649cd3b76f2d0e8c",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/resume_20261020_01/ide_controlplane_v2.py": "31edaf0c3b54bd9a524dac0a4112d7d738bda75d8bac94ce749b10600fae706e",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/resume_20261020_01/execute_candidate.py": "c6449f3287f5439b3ef1bf767aa8f77eafcd5cf620074b792d047d7eb5b6edc0",
+    "/home/user/.local/share/uv/tools/vcc-cli/lib/python3.11/site-packages/vcc/prep.py": "bd99d6972936aadec4d0da403af36917da1f30018ae227a80a6e34072a96cb55",
+    "/home/user/vcc_mock_rehearsal/reports/mock_def/attempt2_resume/orchestrate.py": "3fb2b3f738227b9bf08f50ec1061c94170a1b9d12f16f0e8ea84cfb3619522a5",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/resume_20261020_01/IDE_IDLE_OBSERVATION.json": "3a7bf400d33ee75057129ce6554111e9172fc83fff153428f60b1af3a8deb313",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/RESOURCE_AUTHORIZATION.json": "08aeeb87da6b417fde0d5af126de6081dbbf3761866b438be91ddea1ed721183",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/USER_RESOURCE_APPROVAL.json": "ca741d5c14359f4fcbfe7f5458a82ecb8bd884aa0978be7ecedde98b1304a430",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/CANDIDATE_METADATA.json": "e7236bbcb2474df69710520d2e3b79c912a7b85180b23aa0f49c47d1e34f33ff",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_plan.yaml": "68a2aa03fdda876785e36e3e66ce6c9093ed232c795279f00284e272cfa0f162",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/artifact_review/audit_support_artifact.py": "d773946eab859f00110222e29176231834c6d8bb19b9735dc410dc2c023e854a",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/artifact_review/test_audit_support_artifact.py": "ddc08872f1dfe02f3dcc5700206b37f682634924e2f76b00e0b540bc45a5fc4f",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/attempt_real_01/OUTPUT_AUDIT.json": "005bed007f1b57775e82bbbae92d85bb83156719bb329e662a84566ea91e025e",
+    "/home/user/.codex/attachments/a2259247-8676-4b2d-adf0-55dbf111820c/Pasted text.txt": "d2a51aee400a0b2306f8d1716fb7f5a28435afd52b55b5cbbd39a5e4986f21c0",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/support_aware_audit.py": "96b1bedb56f9053e692b91f4cd74fbf924f1030677623370e0ac0be570cad7a7",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/prep_integration/launch_support_prep.py": "97b8be5def3cfc8139f7eae83a21310194617ba1eb394bb116988a40955ecb6e",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/SUPPORT_AWARE_AUDIT.json": "UNKNOWN_PENDING_IMMUTABLE_FINAL_RECEIPT",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/OPERATOR_EXCEPTION_RECORD.yaml": "5776c8e85b62d74464d2d81424a86776b78da00e1c99e98dbe14a281b2ab5de9"
+  },
+  "runtime_bindings": {
+    "prep_controller": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/prep_readiness/prep_controller.py",
+    "prep_helper": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/prep_readiness/candidate_prep.py",
+    "power_helper": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/render_readiness/render_launcher.py",
+    "lifecycle_wrapper": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/safety_v2/launch_v2.py",
+    "lifecycle_safety": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/safety_v2/lifecycle_safety.py",
+    "process_classifier": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/resume_20261020_01/ide_controlplane_v2.py",
+    "root_driver": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/resume_20261020_01/execute_candidate.py"
+  },
+  "operator_bindings": {
+    "support_audit_source": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/support_aware_audit.py",
+    "prep_frontend": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/prep_integration/launch_support_prep.py"
+  },
+  "finalization": "Root must recheck final sources/result/YAML hashes, replace pending entries, set FROZEN_SOURCE_SNAPSHOT, write new SOURCE_MANIFEST.json, chmod0444, record SHA. Original sources/manifests remain untouched."
+}

@@ -1,0 +1,39 @@
+{
+ "schema": "calibrated_m_v1_submission_receipt/1",
+ "candidate": "calibrated-m-v1",
+ "entry_id": "3afbD9jMGgmjJYDIL53b",
+ "model_name": "calibrated-m-v1: uniform-cap-only-v1 + valcheck calibrated m only",
+ "flags": "-m only",
+ "vcc": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/calibrated_m_v1/calibrated_m_v1.vcc",
+ "vcc_sha256": "2d41b34b1b9722f33214e4494e6373179ee3811a89161db2eb4b71679ac0a71a",
+ "bytes_uploaded": 3923886080,
+ "md5_verified": true,
+ "prediction_sha256": "134142ab57d2ea18ae7c3b2a267607033fac76651495d7339cfb6a8913f81713",
+ "plan": "/home/user/vcc/reports/validation_leaderboard/calibrated_m_v1_plan.yaml",
+ "plan_sha256": "2bab190f8a2ce196c1c2831eef6c4f164d2ae4a07dc0bed66bb5186e0e81cbc4",
+ "checks": {
+  "render": "PASS rc0 (B/claim A .9468 B .9459 C .9489; diffcos min >= .9986; 0 low, 0 negative)",
+  "seed_map_identical_to_parent": true,
+  "obs_var_identical_to_parent": true,
+  "prep_dryrun": "PASS (2,397,480,707 entries, ~61 GiB est.)",
+  "prep_full": "PASS",
+  "note_psi": "prep PSI full avg60 peaked 51.56 (<300 s sustained; stop rule not triggered)",
+  "account": {
+   "team": "Toshi",
+   "team_id": "Fw2nY4ZmIxMozDnzFKPC",
+   "can_submit": true,
+   "blockers": [],
+   "cached": false
+  }
+ },
+ "power": "AC sleep 180 -> 0 during render/prep -> restored 180 verified",
+ "user_approval": "Claude Code chat 2026-10-21: 'please use today's submit chance', 'submit anyway', 'OK to submit.'",
+ "token_handling": "inline VCC_TOKEN env only; never written",
+ "console_log": {
+  "path": "/home/user/vcc/reports/validation_leaderboard/calibrated_m_v1_build/SUBMIT_20261021.console.log",
+  "sha256": "ed70cf959d3c66af2ea4574ca1ec6b483882634ec43af86bfc61a2c9e4439361",
+  "note": "contains account email in storage file_path"
+ },
+ "submit_count": 1,
+ "recorded_utc": "2026-10-21T07:04:43+00:00"
+}

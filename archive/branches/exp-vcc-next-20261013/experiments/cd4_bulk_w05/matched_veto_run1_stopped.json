@@ -1,0 +1,17 @@
+{
+ "parent": {
+  "Jurkat": 0.8471603420904389,
+  "RPE1": 0.9156929924741578
+ },
+ "candidate": {},
+ "diag": {
+  "Jurkat": {
+   "builder_equivalence_max_abs_diff": 1.482147737874584e-14
+  }
+ },
+ "parent_repro_abs_err": {
+  "Jurkat": 3.965790956106385e-05,
+  "RPE1": 7.007525842150919e-06
+ },
+ "verdict": "STOPPED: builder without CD4 differs from the parent path on Jurkat (1.482147737874584e-14)"
+}

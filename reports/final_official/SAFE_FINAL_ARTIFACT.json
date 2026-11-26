@@ -1,0 +1,56 @@
+{
+ "schema": "safe_final_artifact/1",
+ "status": "FROZEN",
+ "frozen_utc": "2026-10-27T00:30:47+00:00",
+ "model": "Safe (production-valcheck-v1 logic, final D/E/F)",
+ "artifact": "/home/user/vcc_final_official/data/interim/production_runs/official_final_safe_v1/prep/prediction.vcc",
+ "vcc_sha256": "6a477008fb302764c47697d59fd69311c23c70a0ea3b5d26b298e7e3426c71c1",
+ "vcc_bytes": 3774382080,
+ "prediction_sha256": "34a1b9915e25d7b77177f72b2b9bf4dad82fa9cb32ba1039df01ea15d089f089",
+ "semantic_sha256": "315e9493b2fb4a8ae13c13986dcc232dd5e0171f31d5f78f551302a539781f87",
+ "spec_sha256": "c78f9ee58f4c5b97c33de918dfde85196b968f41dfabd0c3b68ed9c22ccfc279",
+ "resolved_spec_sha256": "7d87ae9c70c110ba3cf010d12b374f67e44c23b1f5aa1465e0d34b3acafb7aa5",
+ "git_commit": "94b1b61cf380237d57a5d6806793ae15c4047c41",
+ "branch": "production/final-official",
+ "per_context": {
+  "D": {
+   "m": 1.540571591550551,
+   "cpm_d_sha256": "5e4d21b57c1412ae92d7e35a7e483a1bca6f017467238835b737353399f7f80c",
+   "pb_d_sha256": "73149c4620f4812c699be62bff226f546f30549b53f06e9d19fcdf193a83aa97",
+   "control_sha256": "97dfff32570748677fef6ee732955f71af5e7596a3747a11aac36903206a0d13",
+   "calibration_artifact_sha256": "fcc4f62ced8fdd75d89dbd599950a8bb8cf2dfaa766ed107df6e892092aa1d29"
+  },
+  "E": {
+   "m": 1.6336434960985358,
+   "cpm_d_sha256": "9606b91677876abd3da9587134cd3185bf11ceeb1d5876b65e5addbb0c6894f8",
+   "pb_d_sha256": "ff8ab97d904a004e151221853000aeb2682a68dcc4f6561e0eb11da054a684fd",
+   "control_sha256": "1942a0b6e00331da4503a9f67101a002564675bc775c2b8534a9628941436e93",
+   "calibration_artifact_sha256": "bb23e82ab6bb871de33697b6c4ae0a0a4e31f1ce7418c716a0667188d47d1fd3"
+  },
+  "F": {
+   "m": 1.6384038067573883,
+   "cpm_d_sha256": "3e3d00413c0e05f5e009b1eee88c2fab10f4714e56ed7839ec8975fbd304cb44",
+   "pb_d_sha256": "42b997f542744b0daac819cf802a289f0a5148a57efc4fe99179ad47443e068d",
+   "control_sha256": "5d835a036045fdf3849b5c3f8633282498aba75038ef77c999e596815a2ee38c",
+   "calibration_artifact_sha256": "0beb91cdc667167e296e5082ac78587c585175321bc44d8240d21bca4e6b1f2d"
+  }
+ },
+ "final_b_over_claim": {
+  "D": 0.9477042087020062,
+  "E": 0.9477065311274268,
+  "F": 0.9472709607883989
+ },
+ "stored_entries": 2308938838,
+ "cli_version": "vcc 0.3.0",
+ "watchdog_sha256": "3fb2b3f738227b9bf08f50ec1061c94170a1b9d12f16f0e8ea84cfb3619522a5",
+ "records": {
+  "build_state": "/home/user/vcc_final_official/reports/final_official/safe_build/build_state.json",
+  "resume": "/home/user/vcc_final_official/reports/final_official/safe_build/RESUME_20261023.json",
+  "prep_dryrun": "/home/user/vcc_final_official/reports/final_official/prep/dryrun_02/RESULT.json",
+  "prep_full": "/home/user/vcc_final_official/reports/final_official/prep/full_01/RESULT.json",
+  "audit": "/home/user/vcc_final_official/reports/final_official/artifact_audit/audit_01/AUDIT.json",
+  "audit_sha256": "ce0b095c679111491377c184ec3b0197d651db138ac6e9d068f34c93f4030424"
+ },
+ "submit_count": 0,
+ "next": "explicit human approval required before vcc submit; backup_operator_status unresolved blocks the formal submit path"
+}

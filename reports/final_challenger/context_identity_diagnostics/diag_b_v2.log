@@ -1,0 +1,5 @@
+  gene axis: 18102/18533 official genes resolve to the canonical axis
+K562 {"w_challenger": {"HCT116": 0.894714, "HEK293T": 0.105286}, "d_centred_cosine": -0.00040717963345237836, "d_strong_quartile": -0.0009749132558266593, "mse_reduction": -0.16876334784835767, "pds_degradation": -0.0024965658566175053}
+HCT116 {"w_challenger": {"K562": 0.858814, "HEK293T": 0.141186}, "d_centred_cosine": -0.007982580369362148, "d_strong_quartile": -0.004886847287057475, "mse_reduction": -0.08809675246586535, "pds_degradation": 0.008299105136357565}
+HEK293T {"w_challenger": {"K562": 0.417183, "HCT116": 0.582817}, "d_centred_cosine": 0.0035238349569502794, "d_strong_quartile": 0.001733735137854589, "mse_reduction": 0.08932168720915334, "pds_degradation": -0.017039751418692628}
+{"verdict": "FAIL", "criteria": {"centred_cosine_improved_3of3": false, "median_centred_cosine_improvement_ge_0_05": false, "strong_quartile_improvement_ge_0_10": false, "mse_proxy_reduction_ge_10pct": false, "no_fold_centred_cosine_worse_than_0_02": true, "pds_like_degradation_le_0_01": true, "nan_inf_zero": true}, "n_targets": 9208}

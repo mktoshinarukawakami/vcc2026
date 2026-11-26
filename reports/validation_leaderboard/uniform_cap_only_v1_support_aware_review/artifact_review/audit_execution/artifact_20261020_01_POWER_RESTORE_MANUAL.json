@@ -1,0 +1,39 @@
+{
+ "schema": "uniform_cap_manual_power_restore/1",
+ "utc": "2026-10-20T08:28:28+00:00",
+ "attempt": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/artifact_review/audit_execution/artifact_20261020_01",
+ "reason": "lifecycle restore failed at 05:50:06Z (WSL interop Errno 5 on powercfg.exe during session teardown SIGTERM); owned audit scope already verified inactive/empty (LoadState not-found)",
+ "before": {
+  "scheme_guid": "381b4222-f694-41f0-9685-ff5bb260df2e",
+  "active_guid": "381b4222-f694-41f0-9685-ff5bb260df2e",
+  "sleep_ac_seconds": 0,
+  "sleep_dc_seconds": 180,
+  "hibernate_ac_seconds": 0,
+  "hibernate_dc_seconds": 2147483647,
+  "lid_ac": 0,
+  "lid_dc": 0
+ },
+ "captured_original": {
+  "scheme_guid": "381b4222-f694-41f0-9685-ff5bb260df2e",
+  "active_guid": "381b4222-f694-41f0-9685-ff5bb260df2e",
+  "sleep_ac_seconds": 180,
+  "sleep_dc_seconds": 180,
+  "hibernate_ac_seconds": 0,
+  "hibernate_dc_seconds": 2147483647,
+  "lid_ac": 0,
+  "lid_dc": 0
+ },
+ "restored": {
+  "scheme_guid": "381b4222-f694-41f0-9685-ff5bb260df2e",
+  "active_guid": "381b4222-f694-41f0-9685-ff5bb260df2e",
+  "sleep_ac_seconds": 180,
+  "sleep_dc_seconds": 180,
+  "hibernate_ac_seconds": 0,
+  "hibernate_dc_seconds": 2147483647,
+  "lid_ac": 0,
+  "lid_dc": 0
+ },
+ "status": "POWER_RESTORED_VERIFIED_MANUAL",
+ "submit_count": 0,
+ "upload_count": 0
+}

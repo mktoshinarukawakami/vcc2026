@@ -1,0 +1,11 @@
+0/300 targets had no orion pseudobulk row (used cohort-mean self_log2fc, zero downstream delta)
+[A] render at m=1.5400 (fixed_explicit_validation_only; 300 targets)
+[A] {"m": 1.54, "n_targets": 300, "collapse_pb_max_diff": 0.0, "negative_counts": 0, "reuse": "{'n_ctrl': 18400, 'total_draws': 480000, 'cells_used_gt1x': 18400, 'max_reuse': 47}", "render_seconds": 510.5, "B": 0.2226317370103454, "claim": 0.23376170981941075, "c_ctrl": 14.440240021244403, "b_over_claim": 0.9523875282326448, "diffcos_median": 0.999990543267451, "diffcos_p10": 0.9999765268897871, "diffcos_min": 0.9994974871237287, "diffcos_n_low": 0, "seconds": 577.4, "phase": "final"}
+[A] wrote part_A.h5ad
+[B] render at m=1.5950 (fixed_explicit_validation_only; 300 targets)
+[B] {"m": 1.595, "n_targets": 300, "collapse_pb_max_diff": 0.0, "negative_counts": 0, "reuse": "{'n_ctrl': 18400, 'total_draws': 480000, 'cells_used_gt1x': 18400, 'max_reuse': 48}", "render_seconds": 515.9, "B": 0.2258046060530988, "claim": 0.23755127165566842, "c_ctrl": 14.674333887742824, "b_over_claim": 0.9505510304335627, "diffcos_median": 0.9999890458066143, "diffcos_p10": 0.9999289058618671, "diffcos_min": 0.9985801847590133, "diffcos_n_low": 0, "seconds": 589.3, "phase": "final"}
+[B] wrote part_B.h5ad
+[C] render at m=1.6607 (fixed_explicit_validation_only; 300 targets)
+[C] {"m": 1.6607, "n_targets": 300, "collapse_pb_max_diff": 0.0, "negative_counts": 0, "reuse": "{'n_ctrl': 18400, 'total_draws': 480000, 'cells_used_gt1x': 18400, 'max_reuse': 46}", "render_seconds": 473.9, "B": 0.250742894308441, "claim": 0.263919965069599, "c_ctrl": 16.303215975566033, "b_over_claim": 0.9500717167885231, "diffcos_median": 0.9999924291712481, "diffcos_p10": 0.9999865528277713, "diffcos_min": 0.9994875401998607, "diffcos_n_low": 0, "seconds": 570.1, "phase": "final"}
+[C] wrote part_C.h5ad
+wrote /home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/prediction.h5ad

@@ -1,0 +1,477 @@
+{
+  "claim_labels": "VERIFIED unless marked otherwise; runtime state is the timestamped root host inspection, not a new poll",
+  "state": {
+    "status": "RUNNING",
+    "candidate": "best",
+    "host_snapshot_utc": "2026-10-19T05:17:48Z",
+    "host_snapshot_source": "root agent read-only host process/systemd inspection",
+    "shell_pid": 47108,
+    "python_pid": 47114,
+    "scope": "run-p47114-i47780.scope",
+    "memory_current_bytes": 4000067584,
+    "memory_peak_bytes": 6442414080,
+    "oom_or_kill": false,
+    "max_events": 91,
+    "next_poll_not_before_utc": "2026-10-19T05:32:48Z",
+    "last_local_artifact_snapshot_utc": "2026-10-19T05:17:45.941717+00:00",
+    "decide_log_bytes": 29,
+    "decide_best_log_bytes": 0,
+    "decide_jsons_available": 0,
+    "stop_cause": "NOT_APPLICABLE_RUNNING",
+    "sealed_metrics_status": "NOT_EVALUATED_OR_NOT_PERSISTED_YET",
+    "alpha": "UNKNOWN",
+    "gates": "UNKNOWN"
+  },
+  "hashes_and_metadata": {
+    "A4_sealed/split_manifest.json": {
+      "sha256": "22a4950e50a282fd0e018384212621f3293d69add5606bad3301571e3929ad60",
+      "mtime_utc": "2026-10-18T22:46:07.178577+00:00",
+      "mode": "0o444",
+      "size_bytes": 739364
+    },
+    "A2_linear/selection_frozen.json": {
+      "sha256": "ed3536db9c8de8e082757c8e59edb1a511027826be467d86b1eb2b3f089b3de4",
+      "mtime_utc": "2026-10-19T05:09:58.961774+00:00",
+      "mode": "0o644",
+      "size_bytes": 16332
+    },
+    "A2_linear/grid_v1.json": {
+      "sha256": "72a6e00e6ebc0a15a66ec7e84ac42f53192e95841fa727db60e5fdc8d05dd3cb",
+      "mtime_utc": "2026-10-17T06:05:46.592861+00:00",
+      "mode": "0o644",
+      "size_bytes": 1326
+    },
+    "A2_linear/grid_v1a.json": {
+      "sha256": "63758c57d78823c67109f78119240b8ae09131d48dc9e48207edd0fc20ae4576",
+      "mtime_utc": "2026-10-18T22:57:40.206684+00:00",
+      "mode": "0o644",
+      "size_bytes": 2093
+    },
+    "A2_linear/DESIGN.md": {
+      "sha256": "504596eda45c3d873c3a7d7fbb8f6c9bd12b80af06596afab390d4255cfe8a47",
+      "mtime_utc": "2026-10-18T23:25:22.610223+00:00",
+      "mode": "0o644",
+      "size_bytes": 21752
+    },
+    "A2_linear/a2_sealed.py": {
+      "sha256": "a5999c54266fc19cfa6e98c309043adb3bd8a2ed3dd077adce206cb69ad342aa",
+      "mtime_utc": "2026-10-18T23:47:39.599129+00:00",
+      "mode": "0o644",
+      "size_bytes": 21835
+    },
+    "A2_linear/linear_tensor_pb.py": {
+      "sha256": "4b78926acec9c523f419dc2acc589b9b2df32d9823f728da0184861abd2f8966",
+      "mtime_utc": "2026-10-18T22:55:38.994420+00:00",
+      "mode": "0o644",
+      "size_bytes": 76517
+    },
+    "A4_sealed/a4sealed/gates.py": {
+      "sha256": "761d9b18d7aad1f4b1c34b7525a876cf6a13e572747e86622d8116c8f722c44b",
+      "mtime_utc": "2026-10-17T05:39:03.971786+00:00",
+      "mode": "0o644",
+      "size_bytes": 10383
+    },
+    "A4_sealed/a4sealed/evaluate.py": {
+      "sha256": "7a68651853fda4286be07149ba1726ee38ad49c2bdc3721b846c7f6eb73bb12d",
+      "mtime_utc": "2026-10-17T05:39:03.971878+00:00",
+      "mode": "0o644",
+      "size_bytes": 3506
+    },
+    "A4_sealed/a4sealed/metrics.py": {
+      "sha256": "0b33d66527d28f758c127c75ae2ab27b61cbec674de89448c1394cacf74f474b",
+      "mtime_utc": "2026-10-17T05:40:48.357175+00:00",
+      "mode": "0o644",
+      "size_bytes": 8795
+    },
+    "A4_sealed/PROTOCOL.md": {
+      "sha256": "271805c54532897c9e956369cc551349ba98875d6cfc080525ebc8ec2e923c51",
+      "mtime_utc": "2026-10-17T05:46:59.586931+00:00",
+      "mode": "0o644",
+      "size_bytes": 15974
+    }
+  },
+  "selection_created_utc": "2026-10-19T05:09:58Z",
+  "inner_selection_rows": {
+    "F1__HCT116": {
+      "row_count": 333,
+      "sha_matches_frozen": true
+    },
+    "F1__HEK293T": {
+      "row_count": 333,
+      "sha_matches_frozen": true
+    },
+    "F1__RPE1": {
+      "row_count": 333,
+      "sha_matches_frozen": true
+    },
+    "F2__HEK293T": {
+      "row_count": 333,
+      "sha_matches_frozen": true
+    },
+    "F2__K562_essential": {
+      "row_count": 333,
+      "sha_matches_frozen": true
+    },
+    "F2__RPE1": {
+      "row_count": 333,
+      "sha_matches_frozen": true
+    },
+    "F3__HCT116": {
+      "row_count": 333,
+      "sha_matches_frozen": true
+    },
+    "F3__K562_essential": {
+      "row_count": 333,
+      "sha_matches_frozen": true
+    },
+    "F3__RPE1": {
+      "row_count": 333,
+      "sha_matches_frozen": true
+    },
+    "F4__HCT116": {
+      "row_count": 333,
+      "sha_matches_frozen": true
+    },
+    "F4__HEK293T": {
+      "row_count": 333,
+      "sha_matches_frozen": true
+    },
+    "F4__K562_essential": {
+      "row_count": 333,
+      "sha_matches_frozen": true
+    }
+  },
+  "inner_winners": {
+    "F1": {
+      "family": "tensor",
+      "config_id": "tensor-5f519ce9fe",
+      "median_inner_centered_cosine": 0.05812225140847607,
+      "median_inner_mse_proxy": 0.993607779383463,
+      "params": {
+        "context_map": "kernel",
+        "k": 32,
+        "kappa": 1.0,
+        "kd_gate": null,
+        "lam_A": 0.01,
+        "lam_u": 0.01,
+        "mean_mode": "avg_fit",
+        "n_iter": 100,
+        "r": 64,
+        "tau": 20.0
+      }
+    },
+    "F2": {
+      "family": "ridge_stack",
+      "config_id": "ridge_stack-809c6f7f82",
+      "median_inner_centered_cosine": 0.1605278310156038,
+      "median_inner_mse_proxy": 0.9518157901807358,
+      "params": {
+        "gene_features": [
+          "bias",
+          "expr_tgt",
+          "expr_src",
+          "expr_absdiff",
+          "ctx_sim"
+        ],
+        "kappa": 1.0,
+        "kd_gate": -0.5,
+        "lam_dev": 1.0,
+        "lam_gene": 1000.0,
+        "lam_shared": 0.01,
+        "mean_mode": "avg_fit",
+        "rho": 0.5,
+        "target_features": [
+          "one",
+          "energy",
+          "ncells"
+        ]
+      }
+    },
+    "F3": {
+      "family": "ridge_stack",
+      "config_id": "ridge_stack-5b405298b3",
+      "median_inner_centered_cosine": 0.16043597010753918,
+      "median_inner_mse_proxy": 0.9527929836087956,
+      "params": {
+        "gene_features": [
+          "bias",
+          "expr_tgt",
+          "expr_src",
+          "expr_absdiff",
+          "ctx_sim"
+        ],
+        "kappa": 0.25,
+        "kd_gate": -0.5,
+        "lam_dev": null,
+        "lam_gene": 10.0,
+        "lam_shared": 0.01,
+        "mean_mode": "avg_fit",
+        "rho": 0.5,
+        "target_features": [
+          "one",
+          "energy",
+          "ncells"
+        ]
+      }
+    },
+    "F4": {
+      "family": "tensor",
+      "config_id": "tensor-6dccb4ce17",
+      "median_inner_centered_cosine": 0.04919715422708697,
+      "median_inner_mse_proxy": 0.9977599636550274,
+      "params": {
+        "context_map": "kernel",
+        "k": 32,
+        "kappa": 1.0,
+        "kd_gate": -0.5,
+        "lam_A": 0.01,
+        "lam_u": 0.01,
+        "mean_mode": "avg_fit",
+        "n_iter": 100,
+        "r": 64,
+        "tau": 20.0
+      }
+    }
+  },
+  "gate_semantics": {
+    "statistical_required_folds": 3,
+    "integrity_required_folds": 4,
+    "joint_fold_count_is_diagnostic": true,
+    "thresholds": {
+      "centered_cosine_delta": 0.15,
+      "strong_quartile_cosine_delta": 0.2,
+      "top100_sign_delta": 0.05,
+      "mse_proxy_relative_reduction": 0.2,
+      "same_target_retrieval_delta": -1e-12,
+      "pds_like_delta": -0.01
+    },
+    "guide_leakage": "NOT_CHECKED; absent guide_ids gives an empty set and zero guide count, not evidence of disjointness"
+  },
+  "grid_provenance": {
+    "reason_documented": "A3 advised training-label-only KD filter for weak HEK293T R3; grid_v1 x kd_gate {null,-0.5}; nested inner selection, 332 configs",
+    "split_frozen_jst": "2026-10-19 07:46:07",
+    "grid_mtime_jst": "2026-10-19 07:57:40",
+    "first_metric_documented_jst": "about 2026-10-19 08:21; smoke_ridge.log closed 08:21:53",
+    "certainty": "VERIFIED files contain this account and mtimes fit chronology; historical absence of any earlier metric is UNVERIFIED (no immutable run ledger located)"
+  },
+  "static_reporting_constraints": [
+    "cmd_decide writes its JSON only after the entire VAL and TEST evaluation completes; silence is compatible with RUNNING",
+    "sealed_decision persists selected-alpha gates and alpha1 gates, not full raw run_split results or own-amplitude diagnostics",
+    "six metrics and safe comparison can be recovered from per_fold gate rows if outputs complete",
+    "For zero and mean_of_other_contexts pure reference metrics use alpha1_info; a baseline at a selected alpha<1 is a Safe blend",
+    "NaN/Inf and axis/mask are reduced to PASS booleans in persisted gates; raw counts/details are not persisted by sealed_decision",
+    "same_target_retrieval is mean centered retrieval rank score, distinct from top1 rate",
+    "existing a2_report.py emits SEALED_RESULTS.generated.md, imports project modules, and does not provide pure-baseline deltas or explicit guide NOT_CHECKED; not executed"
+  ],
+  "historical_heavy_resources": [
+    {
+      "log": "F1__HCT116.log",
+      "recorded_elapsed": [
+        "58:29.83"
+      ],
+      "recorded_max_rss_kib": [
+        4760340
+      ],
+      "recorded_exit_status": [
+        0
+      ]
+    },
+    {
+      "log": "F1__HEK293T.log",
+      "recorded_elapsed": [
+        "59:56.23"
+      ],
+      "recorded_max_rss_kib": [
+        5110512
+      ],
+      "recorded_exit_status": [
+        0
+      ]
+    },
+    {
+      "log": "F1__RPE1.log",
+      "recorded_elapsed": [
+        "31:18.15"
+      ],
+      "recorded_max_rss_kib": [
+        4600268
+      ],
+      "recorded_exit_status": [
+        0
+      ]
+    },
+    {
+      "log": "F2__HEK293T.log",
+      "recorded_elapsed": [
+        "0:00.24",
+        "2:23:27"
+      ],
+      "recorded_max_rss_kib": [
+        37968,
+        4572932
+      ],
+      "recorded_exit_status": [
+        0,
+        0
+      ]
+    },
+    {
+      "log": "F2__K562_essential.log",
+      "recorded_elapsed": [
+        "21:24.90"
+      ],
+      "recorded_max_rss_kib": [
+        3102956
+      ],
+      "recorded_exit_status": [
+        0
+      ]
+    },
+    {
+      "log": "F2__RPE1.log",
+      "recorded_elapsed": [
+        "31:19.86"
+      ],
+      "recorded_max_rss_kib": [
+        4190044
+      ],
+      "recorded_exit_status": [
+        0
+      ]
+    },
+    {
+      "log": "F3__HCT116.log",
+      "recorded_elapsed": [
+        "1:03:14",
+        "0:00.22"
+      ],
+      "recorded_max_rss_kib": [
+        4311076,
+        38252
+      ],
+      "recorded_exit_status": [
+        0,
+        0
+      ]
+    },
+    {
+      "log": "F3__K562_essential.log",
+      "recorded_elapsed": [
+        "21:10.48",
+        "0:00.34"
+      ],
+      "recorded_max_rss_kib": [
+        3226796,
+        38468
+      ],
+      "recorded_exit_status": [
+        0,
+        0
+      ]
+    },
+    {
+      "log": "F3__RPE1.log",
+      "recorded_elapsed": [
+        "30:51.22",
+        "0:00.19"
+      ],
+      "recorded_max_rss_kib": [
+        4307204,
+        38576
+      ],
+      "recorded_exit_status": [
+        0,
+        0
+      ]
+    },
+    {
+      "log": "F4__HCT116.log",
+      "recorded_elapsed": [
+        "1:17:57"
+      ],
+      "recorded_max_rss_kib": [
+        5899776
+      ],
+      "recorded_exit_status": [
+        0
+      ]
+    },
+    {
+      "log": "F4__HEK293T.log",
+      "recorded_elapsed": [
+        "1:18:09"
+      ],
+      "recorded_max_rss_kib": [
+        6556664
+      ],
+      "recorded_exit_status": [
+        0
+      ]
+    },
+    {
+      "log": "F4__K562_essential.log",
+      "recorded_elapsed": [
+        "29:36.65"
+      ],
+      "recorded_max_rss_kib": [
+        4550696
+      ],
+      "recorded_exit_status": [
+        0
+      ]
+    },
+    {
+      "log": "smoke_ridge.log",
+      "recorded_elapsed": [
+        "1:17.50"
+      ],
+      "recorded_max_rss_kib": [
+        6663436
+      ],
+      "recorded_exit_status": [
+        0
+      ]
+    },
+    {
+      "log": "smoke_rrr.log",
+      "recorded_elapsed": [
+        "0:46.57"
+      ],
+      "recorded_max_rss_kib": [
+        6449152
+      ],
+      "recorded_exit_status": [
+        0
+      ]
+    },
+    {
+      "log": "smoke_tensor.log",
+      "recorded_elapsed": [
+        "0:53.72"
+      ],
+      "recorded_max_rss_kib": [
+        6354232
+      ],
+      "recorded_exit_status": [
+        0
+      ]
+    }
+  ],
+  "historical_seriality": "W1-W4 logs start 08:24:06 JST concurrently; W5 08:47:39. Historical work violated current serial-only instruction; audit initiated zero heavy jobs.",
+  "actions": {
+    "project_modules_imported": false,
+    "safe_mutations": 0,
+    "heavy_jobs_started": 0,
+    "restarts": 0,
+    "cache_deleted": false,
+    "submit_count": 0,
+    "tokens_accessed": false
+  },
+  "audit_resources": {
+    "first_recorded_clock_utc": "2026-10-19T05:17:45.941717+00:00",
+    "audit_start_clock_utc": "UNKNOWN (not captured before first read)",
+    "final_script_started_utc": "2026-10-19T05:18:43.206848+00:00",
+    "final_script_elapsed_before_write_s": 0.02766449599948828,
+    "current_audit_script_max_rss_kib": 20900
+  }
+}

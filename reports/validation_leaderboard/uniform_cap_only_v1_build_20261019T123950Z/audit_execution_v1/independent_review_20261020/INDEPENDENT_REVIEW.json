@@ -1,0 +1,35 @@
+{
+  "status": "PASS_OPERATIONAL_AUDIT_WRAPPER_ONLY",
+  "utc": "2026-10-20T00:17:35.197701+00:00",
+  "reviewer": "resume_classifier_review",
+  "source_sha256": "509606612144e354339fbfaa247882003a6e8ad60bd8d478df65b9876def3d21",
+  "tests_sha256": "b34e81565d85b1b29fe536010c2ecc2ffe39ab0aa310bd4923a0c5a605486262",
+  "tests": {
+    "run": 9,
+    "failures": 0,
+    "errors": 0,
+    "unittest_wall_s": 0.019,
+    "max_rss_kib": "UNKNOWN (not measured on independent invocation)"
+  },
+  "findings": [
+    "Child command allows only SHA-pinned output/artifact auditors and required options; foreign output paths and arbitrary command substitution fail.",
+    "Artifact full prep RESULT is constrained to the exact candidate private run full-prep receipt. Other audit receipt paths remain under candidate build.",
+    "Child validates immutable plan/auth and all source SHA pins, verifies actual cgroup identity and effective6GiB/2GiB limits including ancestors beforeexec.",
+    "Lifecycle module is imported under a unique identity then allows only the exact generated audit scope. Original frozen lifecycle and original render/prep ownership guards are not mutated.",
+    "Fresh AC/reboot/other-heavy gates precede launch; AC loss greater than60seconds stops the owned audit.",
+    "Cleanup uses exact owned scope and verifies inactive/empty before restoring AC180; unverified cleanup leaves AC0 and records deferred restoration.",
+    "Environment lookup is limited to named noncredential platform/thread keys; no credential file, token, commandline or broad environment enumeration.",
+    "No original science plan, numerical gates, model argv, prep watchdog or source files were modified."
+  ],
+  "no_blocking_issue_found": true,
+  "limitations": [
+    "This review and nine tests were synthetic and did not execute actual auditors, host power or host systemd scopes.",
+    "Whole-machine available memory/disk/AC can change; actual launch must retain live guards.",
+    "Resource peaks remainUNKNOWN if unsampled; successful process exit alone still requires independent auditor result review."
+  ],
+  "real_auditor_executions": 0,
+  "real_host_power_changes": 0,
+  "scientific_jobs": 0,
+  "credential_reads": 0,
+  "submit_upload_count": 0
+}

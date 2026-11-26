@@ -1,0 +1,29 @@
+{
+  "at_utc": "2026-10-19T09:40:33.861352+00:00",
+  "status": "PASS",
+  "checks": {
+    "fresh_vcc_hash_matches": true,
+    "unchanged_stat_during_read": true,
+    "frozen_metadata_matches": true,
+    "safe_head": true,
+    "safe_tracked_diff_empty": true
+  },
+  "artifact": "/home/user/vcc_mock_rehearsal/data/interim/production_runs/validation_leaderboard/production_valcheck_v1/production_valcheck_v1.vcc",
+  "bytes": 3924049920,
+  "actual_sha256": "fd75b979074719ecd2fe75a3483a5e1cb1026823696df2aa75ae812e2f59195c",
+  "expected_sha256": "fd75b979074719ecd2fe75a3483a5e1cb1026823696df2aa75ae812e2f59195c",
+  "frozen_metadata_sha256": {
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A4_sealed/split_manifest.json": "22a4950e50a282fd0e018384212621f3293d69add5606bad3301571e3929ad60",
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/selection_frozen.json": "ed3536db9c8de8e082757c8e59edb1a511027826be467d86b1eb2b3f089b3de4",
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/grid_v1a.json": "63758c57d78823c67109f78119240b8ae09131d48dc9e48207edd0fc20ae4576",
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent/round1/evidence_pack/production-valcheck-v1/MANIFEST.json": "41537e38a53414a1ef6facc0617065a0f8bc78fc0cbf305af22ac7068cdcd476",
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent/round1/evidence_pack/production-valcheck-v1/result/production_valcheck_v1_plan.yaml": "633e07af51db2f3cef5347120929480553fecebf45c3c154fecb0f4cf2bf3428"
+  },
+  "safe_head": "2745444872fc8f68910bd55a35364b4f925f84bf",
+  "safe_diff": [],
+  "elapsed_s": 4.168063017998065,
+  "maxrss_kib": 34444,
+  "safe_writes": 0,
+  "production_code_config_changes": 0,
+  "limitation": "Fresh full validation .vcc and listed frozen metadata only; other large D/PB/prediction artifacts not rehashed"
+}

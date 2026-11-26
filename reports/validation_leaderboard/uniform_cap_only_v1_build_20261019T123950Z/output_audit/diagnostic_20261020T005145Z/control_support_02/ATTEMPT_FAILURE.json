@@ -1,0 +1,17 @@
+{
+  "status": "FAIL_DIAGNOSTIC_HELPER_METADATA_ENCODING",
+  "utc": "2026-10-20T01:24:35.427636+00:00",
+  "exit_code": 1,
+  "error_type": "AuditStop",
+  "error": "unsupported metadata encoding",
+  "verified_actual_encoding": "nullable-string-array with mask+values; not categorical",
+  "correction_to_attempt_01_record": "The categorical encoding statement in first failure receipt was an unverified inference and is incorrect. Only Group encoding was established by that traceback.",
+  "matrix_scan_started": false,
+  "original_candidate_status": "STOP_ONE_VARIABLE_OUTPUT_AUDIT_FAIL",
+  "artifacts_modified": 0,
+  "auth_calls": 0,
+  "submit_count": 0,
+  "upload_count": 0,
+  "wall_s_tool": 0.283870934,
+  "maxrss": "UNKNOWN_NOT_SAVED_ON_EXCEPTION"
+}

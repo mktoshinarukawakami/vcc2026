@@ -1,0 +1,12 @@
+test_A_changed_block_rejected (test_audit_support_artifact.AdmissionTests.test_A_changed_block_rejected) ... ok
+test_counts_come_from_all900_hashes_without_old185_expectation (test_audit_support_artifact.AdmissionTests.test_counts_come_from_all900_hashes_without_old185_expectation) ... ok
+test_default_cli_performs_no_real_audit (test_audit_support_artifact.AdmissionTests.test_default_cli_performs_no_real_audit) ... ok
+test_explicit_flags_accepted (test_audit_support_artifact.AdmissionTests.test_explicit_flags_accepted) ... ok
+test_missing_row_and_wrong_persisted_counts_rejected (test_audit_support_artifact.AdmissionTests.test_missing_row_and_wrong_persisted_counts_rejected) ... ok
+test_old_fail_score_and_immutable_model_flags_required (test_audit_support_artifact.AdmissionTests.test_old_fail_score_and_immutable_model_flags_required) ... ok
+test_only_two_admission_assertions_replaced_and_payload_functions_unchanged (test_audit_support_artifact.AdmissionTests.test_only_two_admission_assertions_replaced_and_payload_functions_unchanged) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.054s
+
+OK

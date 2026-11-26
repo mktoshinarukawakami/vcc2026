@@ -1,0 +1,238 @@
+Resolved 152 packages in 95ms
+Downloading numpy (16.1MiB)
+Downloading pydantic-core (2.1MiB)
+Downloading pyarrow (51.4MiB)
+Downloading transformers (12.2MiB)
+Downloading pygments (1.2MiB)
+Downloading scipy (33.7MiB)
+Downloading sympy (6.0MiB)
+Downloading hf-xet (4.0MiB)
+Downloading matplotlib (9.4MiB)
+Downloading jedi (4.7MiB)
+Downloading fonttools (5.2MiB)
+Downloading aiohttp (1.8MiB)
+Downloading tokenizers (3.2MiB)
+Downloading networkx (2.0MiB)
+Downloading numcodecs (8.7MiB)
+Downloading llvmlite (56.9MiB)
+Downloading pandas (12.2MiB)
+Downloading numba (3.7MiB)
+Downloading polars-runtime-32 (52.0MiB)
+Downloading igraph (5.4MiB)
+Downloading pillow (6.8MiB)
+Downloading scanpy (2.0MiB)
+Downloading h5py (4.8MiB)
+Downloading debugpy (2.9MiB)
+Downloading statsmodels (11.5MiB)
+Downloading wandb (19.4MiB)
+Downloading scikit-learn (8.9MiB)
+Downloading kiwisolver (1.4MiB)
+Downloading torch (187.1MiB)
+   Building antlr4-python3-runtime==4.9.3
+      Built antlr4-python3-runtime==4.9.3
+ Downloaded pygments
+ Downloaded kiwisolver
+ Downloaded aiohttp
+ Downloaded scanpy
+ Downloaded torch
+ Downloaded networkx
+ Downloaded pydantic-core
+ Downloaded debugpy
+ Downloaded tokenizers
+ Downloaded numba
+ Downloaded hf-xet
+ Downloaded jedi
+ Downloaded h5py
+ Downloaded fonttools
+ Downloaded igraph
+ Downloaded sympy
+ Downloaded pillow
+ Downloaded numcodecs
+ Downloaded scikit-learn
+ Downloaded matplotlib
+ Downloaded statsmodels
+ Downloaded transformers
+ Downloaded pandas
+ Downloaded numpy
+ Downloaded wandb
+ Downloaded scipy
+ Downloaded pyarrow
+ Downloaded polars-runtime-32
+ Downloaded llvmlite
+Prepared 151 packages in 20.90s
+Installed 152 packages in 225ms
+ + accelerate==1.15.0
+ + aiohappyeyeballs==2.7.1
+ + aiohttp==3.14.5
+ + aiosignal==1.4.0
+ + anndata==0.12.19
+ + annotated-doc==0.0.5
+ + annotated-types==0.8.0
+ + antlr4-python3-runtime==4.9.3
+ + anyio==4.15.1
+ + arc-state==0.11.1
+ + array-api-compat==1.15.0
+ + asttokens==3.0.2
+ + attrs==26.1.0
+ + cell-eval==0.8.2
+ + cell-load==0.10.4
+ + certifi==2026.7.22
+ + charset-normalizer==3.5.2
+ + click==8.5.0
+ + cloudpickle==3.1.2
+ + comm==0.2.3
+ + contourpy==1.3.3
+ + cwevals==0.0.1b1
+ + cycler==0.12.1
+ + debugpy==1.8.22
+ + distro==1.9.0
+ + donfig==0.8.1.post1
+ + executing==2.3.0
+ + filelock==4.2.0
+ + fonttools==4.67.0
+ + formulaic==1.2.2
+ + frozenlist==1.8.0
+ + fsspec==2026.9.0
+ + geomloss==0.3.1
+ + google-crc32c==1.9.0
+ + googleapis-common-protos==1.75.5
+ + h11==0.16.0
+ + h5py==3.16.0
+ + hf-xet==1.7.0
+ + httpcore==1.0.9
+ + httpcore2==2.13.1
+ + httpx==0.28.1
+ + httpx2==2.13.1
+ + huggingface-hub==2.2.0
+ + hydra-core==1.3.7
+ + idna==3.20
+ + igraph==1.0.0
+ + interface-meta==2.0.1
+ + ipykernel==7.4.0
+ + ipython==9.17.1
+ + ipython-pygments-lexers==1.1.1
+ + jedi==0.20.1
+ + jinja2==3.1.6
+ + joblib==1.6.0
+ + jupyter-client==8.10.0
+ + jupyter-core==5.9.1
+ + kiwisolver==1.5.1
+ + legacy-api-wrap==1.5
+ + lightning==2.6.6
+ + lightning-utilities==0.15.3
+ + llvmlite==0.50.0
+ + markdown-it-py==4.2.0
+ + markupsafe==3.0.4
+ + matplotlib==3.11.2
+ + matplotlib-inline==0.2.2
+ + mdurl==0.1.2
+ + mpmath==1.3.0
+ + multidict==7.1.0
+ + narwhals==2.27.1
+ + natsort==8.4.0
+ + nest-asyncio2==1.7.4
+ + networkx==3.6.1
+ + numba==0.68.0
+ + numba-mwu==0.2.0
+ + numcodecs==0.16.5
+ + numpy==2.4.6
+ + omegaconf==2.3.1
+ + opentelemetry-api==1.45.1
+ + opentelemetry-exporter-http-transport==0.66b1
+ + opentelemetry-exporter-otlp-common==0.66b1
+ + opentelemetry-exporter-otlp-proto-common==1.45.1
+ + opentelemetry-exporter-otlp-proto-http==1.45.1
+ + opentelemetry-proto==1.45.1
+ + opentelemetry-sdk==1.45.1
+ + opentelemetry-semantic-conventions==0.66b1
+ + packaging==26.3
+ + pandas==2.3.3
+ + parso==0.8.7
+ + patsy==1.0.3
+ + pdex==0.3.0
+ + peft==0.21.2
+ + pexpect==4.9.0
+ + pillow==13.0.0
+ + platformdirs==4.13.3
+ + polars==2.0.0
+ + polars-runtime-32==2.0.0
+ + prompt-toolkit==3.0.53
+ + propcache==0.5.4
+ + protobuf==7.36.2
+ + psutil==7.2.2
+ + ptyprocess==0.7.0
+ + pure-eval==0.2.4
+ + pyarrow==26.0.0
+ + pydantic==2.14.1
+ + pydantic-core==2.50.1
+ + pygments==2.21.0
+ + pynndescent==0.6.0
+ + pyparsing==3.3.3
+ + python-dateutil==2.9.0.post0
+ + pytorch-lightning==2.6.6
+ + pytz==2026.5
+ + pyyaml==6.0.3
+ + pyzmq==27.2.0
+ + regex==2026.9.29
+ + requests==2.34.2
+ + rich==15.0.0
+ + safetensors==0.8.0
+ + scanpy==1.11.5
+ + scikit-learn==1.9.1
+ + scipy==1.17.1
+ + scverse-misc==0.0.3
+ + seaborn==0.13.2
+ + session-info2==0.4.1
+ + setuptools==84.0.0
+ + shellingham==1.5.4
+ + six==1.17.0
+ + sniffio==1.3.1
+ + stack-data==0.6.3
+ + statsmodels==0.15.0
+ + sympy==1.14.0
+ + texttable==1.7.1
+ + threadpoolctl==3.7.0
+ + tokenizers==0.23.3
+ + toml==0.10.2
+ + torch==2.14.1+cpu
+ + torchmetrics==1.9.0
+ + tornado==6.5.10
+ + tqdm==4.70.1
+ + traitlets==5.16.1
+ + transformers==5.20.1
+ + truststore==0.10.5
+ + typer==0.27.3
+ + typing-extensions==4.16.0
+ + typing-inspection==0.4.4
+ + tzdata==2026.5
+ + umap-learn==0.5.12
+ + urllib3==2.8.0
+ + wandb==0.31.0
+ + wcwidth==0.9.2
+ + wrapt==2.5.1
+ + xxhash==4.0.1
+ + yarl==1.25.1
+ + zarr==3.1.6
+	Command being timed: "uv pip install --python .venv/bin/python -r requirements.lock.txt --torch-backend cpu"
+	User time (seconds): 8.02
+	System time (seconds): 6.32
+	Percent of CPU this job got: 67%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:21.33
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 181384
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 69147
+	Voluntary context switches: 43184
+	Involuntary context switches: 184
+	Swaps: 0
+	File system inputs: 1784
+	File system outputs: 4115984
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

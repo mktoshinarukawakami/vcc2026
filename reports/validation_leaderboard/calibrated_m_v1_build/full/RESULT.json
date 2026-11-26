@@ -1,0 +1,53 @@
+{
+ "unit": "calm-v1-full-20261021t045453",
+ "command": [
+  "/home/user/.local/bin/vcc",
+  "prep",
+  "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/calibrated_m_v1/prediction.h5ad",
+  "-g",
+  "/home/user/vcc/data/external/vcc_2026_controls/gene_names.csv",
+  "--perts",
+  "/home/user/vcc/data/external/vcc_2026_controls/pert_counts.csv",
+  "-o",
+  "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/calibrated_m_v1/calibrated_m_v1.vcc"
+ ],
+ "scope_command": [
+  "systemd-run",
+  "--user",
+  "--scope",
+  "--quiet",
+  "--unit",
+  "calm-v1-full-20261021t045453",
+  "-p",
+  "OOMPolicy=continue",
+  "--",
+  "/home/user/.local/bin/vcc",
+  "prep",
+  "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/calibrated_m_v1/prediction.h5ad",
+  "-g",
+  "/home/user/vcc/data/external/vcc_2026_controls/gene_names.csv",
+  "--perts",
+  "/home/user/vcc/data/external/vcc_2026_controls/pert_counts.csv",
+  "-o",
+  "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/calibrated_m_v1/calibrated_m_v1.vcc"
+ ],
+ "started_utc": "2026-10-21T04:54:53+00:00",
+ "stops": [],
+ "peaks": {
+  "scope_memory_peak": 25827807232,
+  "scope_swap_peak": 35986305024,
+  "min_swap_free": 14162583552,
+  "max_psi_full_avg60": 51.56
+ },
+ "returncode": 0,
+ "wall_s": 1328.2216917179994,
+ "finished_utc": "2026-10-21T05:17:01+00:00",
+ "scope_state_after": [
+  "LoadState=not-found",
+  "ActiveState=inactive"
+ ],
+ "journal_consumed": [
+  "calm-v1-full-20261021t045453.scope: Consumed 8min 47.840s CPU time over 21min 58.554s wall clock time, 24G memory peak, 33.5G memory swap peak."
+ ],
+ "status": "PASS"
+}

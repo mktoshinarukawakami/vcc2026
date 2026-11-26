@@ -1,0 +1,76 @@
+{
+ "prediction": "/home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/prediction.h5ad",
+ "prediction_sha256": "e5dbf21fc0c4f2df587f14d7d3d8b27821205d2e67bceb6d621599d2a3cdfe72",
+ "spec_sha256": "5eb3d5b4ce8237317adeb42e000eb686932ca11849e00c51b1bcad3d2db151ab",
+ "semantic_sha256": "13d1a6ae88c2383952d3de452eea6e5ec519bf5ca347baa96cbf201ac25a793b",
+ "shape": [
+  360000,
+  18533
+ ],
+ "n_blocks": 900,
+ "cells_per_context": {
+  "D": 120000,
+  "E": 120000,
+  "F": 120000
+ },
+ "targets_per_context": {
+  "D": 300,
+  "E": 300,
+  "F": 300
+ },
+ "x_dtype": "int32",
+ "stored_entries": 2397716529,
+ "max_counts_per_cell": 52169,
+ "negative_values": 0,
+ "non_integer_values": 0,
+ "nan_values": 0,
+ "inf_values": 0,
+ "total_counts_per_context": {
+  "D": 2535852662,
+  "E": 2400545624,
+  "F": 2538317399
+ },
+ "total_counts": 7474715685,
+ "limits": {
+  "max_counts_per_cell": 1000000,
+  "max_stored_entries": 4750000000
+ },
+ "final_b_over_claim": {
+  "D": 0.9478641658273895,
+  "E": 0.9450651045828847,
+  "F": 0.9476243533886219
+ },
+ "block_hashes_sha256": "cc1c323521ef154af65eb384f3fcbed88a32d5d5c5807bf59881806899abf13f",
+ "checks": {
+  "shape": true,
+  "contexts_exact": true,
+  "cells_per_context": {
+   "D": true,
+   "E": true,
+   "F": true
+  },
+  "targets_per_context": {
+   "D": true,
+   "E": true,
+   "F": true
+  },
+  "block_order_and_cells_equal_spec": true,
+  "no_duplicate_blocks": true,
+  "no_missing_or_extra_targets": true,
+  "obs_index_deterministic": true,
+  "var_names_equal_gene_axis": true,
+  "integer_dtype": true,
+  "integer_values": true,
+  "nonnegative": true,
+  "no_nan": true,
+  "no_inf": true,
+  "max_counts_per_cell_within_limit": true,
+  "stored_entries_within_limit": true,
+  "final_b_over_claim_in_window": {
+   "D": true,
+   "E": true,
+   "F": true
+  }
+ },
+ "verdict": "PASS"
+}

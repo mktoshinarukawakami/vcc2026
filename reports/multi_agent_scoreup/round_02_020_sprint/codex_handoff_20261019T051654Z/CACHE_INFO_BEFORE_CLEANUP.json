@@ -1,0 +1,42 @@
+{
+ "H1": {
+  "members": 16,
+  "orig_sha256_ok": true,
+  "reused": false
+ },
+ "HCT116": {
+  "members": 16,
+  "orig_sha256_ok": true,
+  "reused": false
+ },
+ "HEK293T": {
+  "members": 16,
+  "orig_sha256_ok": true,
+  "reused": false
+ },
+ "HepG2": {
+  "members": 16,
+  "orig_sha256_ok": true,
+  "reused": false
+ },
+ "Jurkat": {
+  "members": 16,
+  "orig_sha256_ok": true,
+  "reused": false
+ },
+ "K562_essential": {
+  "members": 16,
+  "orig_sha256_ok": true,
+  "reused": false
+ },
+ "K562_gwps": {
+  "members": 16,
+  "orig_sha256_ok": true,
+  "reused": false
+ },
+ "RPE1": {
+  "members": 16,
+  "orig_sha256_ok": true,
+  "reused": false
+ }
+}

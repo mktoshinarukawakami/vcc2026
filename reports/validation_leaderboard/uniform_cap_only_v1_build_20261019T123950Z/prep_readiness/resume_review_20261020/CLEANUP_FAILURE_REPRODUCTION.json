@@ -1,0 +1,71 @@
+{
+  "status": "VERIFIED_SYNTHETIC_BUG_REPRODUCED",
+  "bug": "AC sleep restores180 even when own prep scope cleanup raises and scope remains active",
+  "production_source_changed": false,
+  "real_power_changes": 0,
+  "real_scope_launches": 0,
+  "real_prep_runs": 0,
+  "credential_reads": 0,
+  "network_calls": 0,
+  "final_synthetic_state": {
+    "scope_active": true,
+    "sleep_ac_seconds": 180
+  },
+  "failure": "PREP_SCOPE_STOP_FAILED_MANUAL_REVIEW",
+  "events": [
+    {
+      "event": "POWER_ORIGINAL_BEFORE_MUTATION",
+      "utc": "2026-10-19T23:31:03.389618+00:00",
+      "snapshot": {
+        "scheme_guid": "SYNTHETIC",
+        "active_guid": "SYNTHETIC",
+        "sleep_ac_seconds": 180,
+        "sleep_dc_seconds": 60,
+        "hibernate_ac_seconds": 0,
+        "hibernate_dc_seconds": 60,
+        "lid_ac": 0,
+        "lid_dc": 1
+      }
+    },
+    {
+      "event": "FAKE_SET_AC_SLEEP",
+      "seconds": 0
+    },
+    {
+      "event": "POWER_TEMPORARY_SLEEP_0_VERIFIED",
+      "utc": "2026-10-19T23:31:03.389652+00:00",
+      "snapshot": {
+        "scheme_guid": "SYNTHETIC",
+        "active_guid": "SYNTHETIC",
+        "sleep_ac_seconds": 0,
+        "sleep_dc_seconds": 60,
+        "hibernate_ac_seconds": 0,
+        "hibernate_dc_seconds": 60,
+        "lid_ac": 0,
+        "lid_dc": 1
+      }
+    },
+    {
+      "event": "FAKE_CLEANUP_FAILURE"
+    },
+    {
+      "event": "FAKE_RESTORE_WHILE_SCOPE_ACTIVE",
+      "scope_active": true
+    },
+    {
+      "event": "POWER_RESTORED_VERIFIED",
+      "utc": "2026-10-19T23:31:03.389790+00:00",
+      "snapshot": {
+        "scheme_guid": "SYNTHETIC",
+        "active_guid": "SYNTHETIC",
+        "sleep_ac_seconds": 180,
+        "sleep_dc_seconds": 60,
+        "hibernate_ac_seconds": 0,
+        "hibernate_dc_seconds": 60,
+        "lid_ac": 0,
+        "lid_dc": 1
+      },
+      "deferred_signals": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# Track A inner-selection source timeline audit
+
+VERIFIED: the current `a2_sealed.py` mtime is 2026-10-19 **08:47:39.599129 JST** (SHA `a5999c54266fc19cfa6e98c309043adb3bd8a2ed3dd077adce206cb69ad342aa`). `linear_tensor_pb.py` mtime is **07:55:38.994420 JST** (SHA `4b78926acec9c523f419dc2acc589b9b2df32d9823f728da0184861abd2f8966`). Selection was frozen at **14:09:58 JST**, SHA `ed3536db9c8de8e082757c8e59edb1a511027826be467d86b1eb2b3f089b3de4`.
+
+VERIFIED: fixed W1–W4 logs record initial task launches at **08:24:06 JST**, and W5 starts F3/HCT116 at **08:47:39 JST**. W1–W4's initial long tasks continue past the current wrapper mtime. Later calls start fresh Python processes via run_worker.sh. Some tasks skip existing work: F2/HEK293T has a recorded lock skip; F3/HCT116 later has a completed-task skip. The F1/HCT116 file also receives earlier smoke runs and later resumed selection, according to the fixed smoke/task logs and append/resume implementation.
+
+**UNKNOWN: exact source bytes loaded by each initial worker or row.** All 12 JSONL files contain 333 rows, but their union of top-level row keys is only `config_id`, `family`, `label_leak_pairs`, `metrics`, `model_fingerprint`, `n_queries`, `n_query_without_source`, `params`, `runtime_s`, `sources`, `task`. They record **no source-code hash, PID, launch timestamp, or per-row timestamp**. The worker logs record command, start/end time and exit status, but no source hash at launch. The model fingerprint hashes family plus fitted state-array hashes (`linear_tensor_pb.py:842`); it does not hash code. `config_id` hashes parameters, not source.
+
+VERIFIED: `selection_frozen.json` records current A2 code hashes at freeze, grid identity and SHA of each completed inner output. Those hashes prove the present frozen identities; they do not retrospectively bind each row or worker launch to those code bytes. The phase-1 CLI supports richer metadata elsewhere, but the phase-2 `cmd_select_task` JSONL path omits that metadata.
+
+UNVERIFIED inference: the 08:47:39 wrapper write may correspond to adding the lock/resume guards. The current lock code comment says “no compute change,” and later fixed logs demonstrate those guards. However, among the inspected fixed A2 artifacts there is **no preserved pre-08:47 wrapper and exact before/after patch**, and DESIGN §10 does not document this later change. A post-launch mtime can also result from a nonsemantic write or touch. Thus neither a semantic computation change nor a harmless-only patch can be established from these artifacts.
+
+Conclusion: treat uniform source provenance across all inner tasks as **UNKNOWN**. Do not assert that workers used identical source, that a known numerical change occurred, or that selection is proven invalid solely from the mtime. No evaluation or refit was run to resolve this gap.
+
+Clarification of the earlier static audit: overlapping historical heavy-job start times are VERIFIED. **Prior approval/authorization is UNKNOWN.** The earlier phrase calling that history a serial-rule “violation” exceeded this audit's evidence; only the overlap and its difference from the current serial-only instruction are established.
+
+This follow-up read only fixed source, frozen selection, old inner JSONL and fixed selection logs. It did not read live decide outputs/logs, poll a process, import project modules, mutate Safe, start heavy work, or submit anything. Resource/time evidence is in the new source-timeline worklog.

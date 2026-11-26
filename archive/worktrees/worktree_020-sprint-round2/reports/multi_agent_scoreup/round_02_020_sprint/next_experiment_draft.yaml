@@ -1,0 +1,100 @@
+schema: round2-next-experiment-draft-v1
+status: DRAFT_NOT_EXECUTABLE
+execute_now: false
+reason: lightweight report closes current phase; real admissibility STOP remains
+candidate: linear_tensor_pb_v1
+hypothesis: context-conditioned minimal ridge may improve held-out response direction
+quality_evidence_now: NOT_EVALUATED
+Safe_model: production-valcheck-v1
+Safe_code_SHA: 2745444872fc8f68910bd55a35364b4f925f84bf
+phase_0_metadata:
+  outputs:
+    - source-specific raw data license receipts
+    - complete namespaced cell and guide ledgers and stable identity hashes
+    - control representation ledger with deduplication and partition lineage
+    - global target alias and guide assignment component audit
+    - explicit strict guide policy eligibility decision before any response metrics
+  constraints:
+    - reuse local evidence first; no large data or checkpoint acquisition
+    - missing provenance remains UNKNOWN
+    - shared guide library is not automatic cell leakage and not a strict-guide waiver
+    - no changes to old PB or historical reports
+    - no pulmonary_vascular_remodeling project access
+phase_1_protocol:
+  entry: all retained sources license and provenance PASS; strict leakage audit PASS
+  fold_candidates:
+    - K562_essential with all K562 excluded from input contexts
+    - HCT116
+    - HEK293T
+    - RPE1 only if suitable proofs PASS
+  accepted_fold_count: null
+  target_membership: stable symbol hash draft; alias/guide components must be certified before freeze
+  accepted_split_hash: null
+  output_units: exact signed PB delta and measured-gene mask contract required
+  reference: production-compatible Safe PB reference required; toy proxy cannot certify Safe gains
+  selection:
+    outer_truth_for_selection: false
+    pooled_outer_results_for_selection: false
+    alpha_grid: [0.25, 0.50, 0.75, 1.00]
+    proposed_minimal_grid:
+      families: [scalar_ridge, two_coefficient_stack]
+      lambda: [0.001, 0.01, 0.1]
+      configs: 6
+    deployed_recipe_and_alpha: null
+    release: nested training-only selection and metric criterion must be preregistered
+  primary_metrics:
+    - centered cosine
+    - energy-weighted cosine
+    - strong-response quartile cosine
+    - top-100 sign agreement
+    - same-target retrieval
+    - PDS-like retrieval
+    - inherited pseudobulk MSE proxy
+    - target norm correlation
+    - target cell-count confounding
+    - NaN/Inf
+    - measured-gene coverage
+  thresholds:
+    centered_cosine_delta_min: 0.15
+    strong_quartile_delta_min: 0.20
+    top100_sign_delta_min: 0.05
+    MSE_reduction_min: 0.20
+    same_target_delta_min: 0.0
+    PDS_like_delta_min: -0.01
+    NaN_Inf: 0
+    leakage: 0
+    passing_folds: 3_of_4_or_3_of_3
+    result_based_relaxation: false
+phase_2_bounded_linear:
+  entry: phase_0 and phase_1 approved/released, enforceable resource budget
+  real_resource_estimate: UNKNOWN_UNMEASURED
+  inherited_host_caps_reference: MemoryMax6G MemorySwapMax2G; must verify enforceability
+  scheduling: one materializing model job at a time
+  loader: chunk/select rows or research-only memmaps; never full-load all8 compressed NPZs
+  reservation: include decompression, working copies, predictions and temp storage explicitly
+  real_fit_api: NOT_IMPLEMENTED_IN_CURRENT_SYNTHETIC_PROTOTYPE
+  actions: freeze exact inputs/code/mask/config, nested fit, one untouched outer evaluation, independent review
+phase_3_STATE:
+  entry: data/input/license/checkpoint admissibility and bounded budget verified
+  current_mechanics: prior synthetic smoke reused; no real quality evidence
+  full_training: NOT_AUTHORIZED
+  local_CPU_projection: source-derived 117_to_312_hours_per_40000_step_run; rough and not validated on real data
+  cloud_HPC: plan_only_allocation_VRAM_time_cost_UNKNOWN
+  choose_STATE_only_if:
+    all_user_hard_gates: PASS
+    median_MSE_vs_linear_reduction_min: 0.10
+    centered_cosine_vs_linear_delta_min: 0.05
+    deadline_resources: PASS
+    Red_Team_critical: 0
+downstream:
+  conditional_CPM_direction: no implementation before PB and Stage1 thresholds PASS
+  full_D_render_prep_submission: separate future approval required
+  automatic_promotion: false
+  Safe_modification: false
+  KOLF: existing metadata-only post-official-final-release track; no download or integration
+stop_on:
+  - any UNKNOWN license/provenance, leakage, Safe mismatch, hidden truth exposure
+  - outer response or leaderboard tuning, gate change, seed search or m tuning
+  - resource cap risk, sudo/system package requirement, heavy work becoming necessary
+  - unexpected download over5GiB or output over10GiB or smoke over60minutes
+next_human_decision: whether to pursue provenance completion and preregister an eligible follow-up

@@ -1,0 +1,23 @@
+{
+ "key": {
+  "calibration_artifact_sha256": null,
+  "context_id": "C",
+  "control_sha256": "e090e7c7cfdd0006f689214ba38ba0cd2669578e89c9bc325b65f0bd940c02e0",
+  "cpm_d_sha256": "3328385886ad526b2a267e55218502b20d00b9723f0d7caf4f017b9c45a3ae9a",
+  "first_n": null,
+  "gene_axis_sha256": "e7f9a3f37c34fac61d98d2478eceec0806e2dffd19df49c7b9eb2f258fa42529",
+  "git_sha": "5b780a8ce50bda5f1c1053a88082d9d73ce1b00c",
+  "global_seed": 111101,
+  "m": 1.6607,
+  "m_mode": "fixed_explicit_validation_only",
+  "neighbor_policy": "uniform_cis_cap_v1",
+  "pb_d_sha256": "49fa6d78f29b3240f19904d38a7783f1b9269302af0b83505dd844f409ce7e8d",
+  "render_config_sha256": "54a33d2f27957812af647f37cd0860cf69d3b35034be74b4155414b64d25017c",
+  "seed_policy": "legacy_toki315_v0",
+  "spec_sha256": "d88001d219fa7541e0e4c186dbc916e4d2be652e7cb98104ffd30d0f0f1b9a5a",
+  "stage": "render",
+  "stage_code_sha256": "5ca5ea23c2efa9ca700524fd978bc147c901ba748cf33dfa69dc52e6e5e75cd0",
+  "target_list_sha256": "c9c4c9a69f76afd4507e9a7619fe9925c19ff34e5878c7854493683b23bea5ca"
+ },
+ "render_key_sha256": "cfeeb85284ca4ab5d547dd8a18d1508180a58b4c889046451838e76a9cdbd688"
+}

@@ -1,0 +1,122 @@
+{
+  "status": "METADATA_AND_INPUTS_PREPARED_NO_RENDER",
+  "utc": "2026-10-19T12:48:11.328946+00:00",
+  "candidate": "uniform-cap-only-v1",
+  "worktree": "/home/user/vcc/worktrees/uniform-cap-only-v1",
+  "head": "5b780a8ce50bda5f1c1053a88082d9d73ce1b00c",
+  "branch": "validation/uniform-cap-only-v1",
+  "run_dir": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1",
+  "private_cache": "/home/user/vcc/worktrees/uniform-cap-only-v1/private_cache/uniform_cap_only_v1",
+  "private_prep_tmp": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/prep_tmp",
+  "spec_path": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/validation_spec.json",
+  "spec_file_sha256": "561d8babede4e7ca4393c8b89a1ab5835b50be75eb74f7da6420bdbca5072486",
+  "spec_sha256": "d88001d219fa7541e0e4c186dbc916e4d2be652e7cb98104ffd30d0f0f1b9a5a",
+  "rows_path": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/rows.json",
+  "rows_file_sha256": "b20ab3deb08a4cf3d6d7da1489a8611d3dc210486eb3a97a627eec2fb8c5a982",
+  "target_list_sha256": "c9c4c9a69f76afd4507e9a7619fe9925c19ff34e5878c7854493683b23bea5ca",
+  "gene_axis_sha256": "e7f9a3f37c34fac61d98d2478eceec0806e2dffd19df49c7b9eb2f258fa42529",
+  "artifacts_path": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/art.json",
+  "artifacts_file_sha256": "b0722707d8a5d08b45bcbc143a49320061392c71aed2a2adcbe97503344fe23a",
+  "render_inputs": {
+    "A": {
+      "d_cpm": "/home/user/vcc/data/interim/v11_D_final_A_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom_nb50.npy",
+      "d_cpm_rows": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/rows.json",
+      "d_cpm_sha256": "8a15e73e2b433430b5f8e993c34364c2cfe2d326759c5819a7d7f491161a539e",
+      "d_pb": "/home/user/vcc/data/interim/v11_D_pb_A_nb50.npy",
+      "d_pb_rows": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/rows.json",
+      "d_pb_sha256": "ef35834d2963f32753e3b514fc0e39a33679c0c179a46aced75816a0b739c70c"
+    },
+    "B": {
+      "d_cpm": "/home/user/vcc/data/interim/v11_D_final_B_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom_nb50.npy",
+      "d_cpm_rows": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/rows.json",
+      "d_cpm_sha256": "73d57992041609a07692ac46e37b51054b08cf4f00159445506a2e95edea6d7a",
+      "d_pb": "/home/user/vcc/data/interim/v11_D_pb_B_nb50.npy",
+      "d_pb_rows": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/rows.json",
+      "d_pb_sha256": "35d1dfe58625fb5ee599083cc527599e72972cc04a62341326a652c7be41128c"
+    },
+    "C": {
+      "d_cpm": "/home/user/vcc/data/interim/v11_D_final_C_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom_nb50.npy",
+      "d_cpm_rows": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/rows.json",
+      "d_cpm_sha256": "3328385886ad526b2a267e55218502b20d00b9723f0d7caf4f017b9c45a3ae9a",
+      "d_pb": "/home/user/vcc/data/interim/v11_D_pb_C_nb50.npy",
+      "d_pb_rows": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/rows.json",
+      "d_pb_sha256": "49fa6d78f29b3240f19904d38a7783f1b9269302af0b83505dd844f409ce7e8d"
+    }
+  },
+  "input_leaf_references": [
+    {
+      "path": "/home/user/vcc/worktrees/uniform-cap-only-v1/data/processed/orion/pseudobulk.parquet",
+      "source": "/home/user/vcc/data/processed/orion/pseudobulk.parquet",
+      "kind": "leaf_symlink_read_only_input",
+      "source_sha256": "8e90f385d9614f859d395594fb3303a6de145a2329bf03ca3f7beee70d80d8e1"
+    },
+    {
+      "path": "/home/user/vcc/worktrees/uniform-cap-only-v1/data/raw/orion/metadata/gene_metadata.parquet",
+      "source": "/home/user/vcc/data/raw/orion/metadata/gene_metadata.parquet",
+      "kind": "leaf_symlink_read_only_input",
+      "source_sha256": "33900a0dbaeafb84601c7c8ba7c6642c440774fc3f49613dab11cf1f2bf0fdbf"
+    }
+  ],
+  "metadata_reference_note": "gene_metadata.parquet is additionally SHA-pinned here; it is not covered by the 31-object legacy lock. Historical parent hash for this extra reference is UNKNOWN; exact output equality gates remain mandatory.",
+  "code_sha256": {
+    "configs/production.yaml": "bccb456c1f1a99eea2f3937cb9396e63cd2f0c556c66c587057693db81892aa9",
+    "configs/production_resources.yaml": "3dbfc1dc5f5b2ae815a404df5ed541fa365a2829815b93dccf9b996dddc073b2",
+    "configs/canonical_genes.yaml": "99d45d3d5dd68875080b2b104dc9c1fee1b04c9feecf116fa284adaf8b127b13",
+    "data/external/gene_names.csv": "25bfa66715e186bebabce7ac788bbcea47e2bf59ca70be1f8f3a06f2f0e47201",
+    "scripts/production/render_contexts.py": "d1912b81adbef3fc1e007a7768f69fb488291ecd2ca12143ce9937523c2a30d7",
+    "scripts/production/full_render_compat.py": "8d1f0158c81b7635fcaab7582e5b4a5c7759308eb6acafa4fe1063183ff6fe44",
+    "src/vcc2026/production/adapters/validation_abc.py": "33d1109f23d200cf4275055fef8fbd99578f2c01a3aac18ccfb92fd8021215f9",
+    "src/vcc2026/production/spec.py": "5b2fc4f8a6e7bd7ca4a7f740ecd85fb6405b0a7904c8f61e56e0f2a0b2c4fae7",
+    "src/vcc2026/production/m_policy.py": "7afd45bdb5219ec493bcce0fbb7e1e18921e8be5b3222787566d13f9f618424c",
+    "src/vcc2026/production/seeds.py": "62e7608e0f3a87766154070f3f681cf54e949501f58bf844f866864500f46afa",
+    "src/vcc2026/production/neighbors.py": "abfae27f088cb2bf45bac6820a72779063c47130623e3254b5de6229b25209e3",
+    "src/vcc2026/harmonize/genes.py": "4d7ac0d0db0063c239320a80b7d8970a2779bd3337e93843b1ba68d19bb80377",
+    "scripts/build_vcc_submission_v4.py": "d1be35b1ea665cf769f8c17e1b07c6841b72c865144ed515809e4ccf4279fbeb",
+    "scripts/build_v11_dualmoment_render.py": "3163571b932eb449505a29f6822f7594a5e1b45aaa43ad88384f482458a36756",
+    "scripts/dual_moment_emitter.py": "eda3a22ab80e5edb21ca38c6b9d3a1fcf29f5d6773a2bfb7abfca9ee000c7281",
+    "scripts/collapse_test_contextA.py": "8c827fdc3119056a5250b76800f5b81f6930538a834e91593fa820639e35a29a",
+    "scripts/build_voteagree_punchnorm_and_norm13.py": "3278a8ee9708bf8be50362a6e40cfbca1011aa16704e2e4048f4cca80ec372f3",
+    "scripts/renderer_pds_topline.py": "d7885cae7d679de9437030c5ec7461ddd569f8c094c8cb819389fc1460b1000b"
+  },
+  "input_hash_audit_path": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/INPUT_HASH_AUDIT.json",
+  "input_hash_audit_sha256": "ebe755d5592946b98dec07eef07efeef58be2e11133e830365b08b218254b596",
+  "coordinate_audit_path": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/coordinate_audit/attempt_01/COORDINATE_AUDIT.json",
+  "coordinate_audit_sha256": "6a046fd2c00f79bbfd5b633b92b5295e126e8329ad7274521784ec40576b1c20",
+  "frozen_legacy_m": {
+    "A": 1.54,
+    "B": 1.595,
+    "C": 1.6607
+  },
+  "m_mode": "fixed_explicit_validation_only",
+  "seed_policy": "legacy_toki315_v0",
+  "global_seed": 111101,
+  "legacy_seed_map_path": "/home/user/vcc/data/interim/production_runs/item1_full_compat/seed_map.tsv",
+  "legacy_seed_map_file_sha256": "42e029b827f82782ed00b60d04575d9a4b4c9b86ffb951eb726aa9d722ad9ced",
+  "legacy_seed_rows_canonical_json_sha256": "f6aefbe871452be5a9ea516c2c9107317f20202f997f9f69bcb30578889bf7d9",
+  "source_coverage_path": "/home/user/vcc_item2/reports/final_source_coverage.tsv",
+  "source_coverage_sha256": "dc4872e99d9ad488b40d6ec1b0f4c31058b074f7e694bf4d4da3588cb0510b3d",
+  "path_only_metadata_change": "Absolute controls_dir changes spec paths and hashes; control bytes/axis/targets/m/seeds remain fixed.",
+  "render_argv": [
+    "/home/user/vcc/.venv-ce/bin/python3",
+    "/home/user/vcc/worktrees/uniform-cap-only-v1/scripts/production/render_contexts.py",
+    "--root",
+    "/home/user/vcc/worktrees/uniform-cap-only-v1",
+    "--spec",
+    "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/validation_spec.json",
+    "--config",
+    "/home/user/vcc/worktrees/uniform-cap-only-v1/configs/production.yaml",
+    "--artifacts",
+    "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/art.json",
+    "--run-dir",
+    "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1",
+    "--fixed-m"
+  ],
+  "resource_preflight": "PENDING; do not launch this argv directly",
+  "render_count": 0,
+  "prep_count": 0,
+  "submit_count": 0,
+  "upload_count": 0,
+  "raw_pb_input": false,
+  "old_prediction_reused_as_candidate": false,
+  "safe_mutations": 0
+}

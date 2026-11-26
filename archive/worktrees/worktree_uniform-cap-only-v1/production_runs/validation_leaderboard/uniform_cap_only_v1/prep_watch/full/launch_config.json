@@ -1,0 +1,21 @@
+{
+  "mode": "full",
+  "unit": "vcc-mock-def-full-prep-uco-full-20261020032138",
+  "prediction_path": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/prediction.h5ad",
+  "prediction_sha256": "bfa81530c616ed3b1f33d9d07ffc3d1c4c8c8c3d0687e13942b9558d854522a8",
+  "prep_argv": [
+    "/home/user/.local/bin/vcc",
+    "prep",
+    "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/prediction.h5ad",
+    "-g",
+    "/home/user/vcc/data/external/vcc_2026_controls/gene_names.csv",
+    "--perts",
+    "/home/user/vcc/data/external/vcc_2026_controls/pert_counts.csv",
+    "-o",
+    "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/uniform_cap_only_v1.vcc"
+  ],
+  "plan_sha256": "68a2aa03fdda876785e36e3e66ce6c9093ed232c795279f00284e272cfa0f162",
+  "prep_log": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/uniform_cap_only_v1.vcc.prep.log",
+  "request_path": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/prep_readiness/support_aware_full_20261020_01/PREP_REQUEST.json",
+  "request_sha256": "1af7d034440d30bce09995fd7165bbe19ab52215496da196bf12206393e38d04"
+}

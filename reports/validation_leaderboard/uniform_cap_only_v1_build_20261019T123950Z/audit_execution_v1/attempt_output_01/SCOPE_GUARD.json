@@ -1,0 +1,53 @@
+{
+  "status": "PASS_BEFORE_EXEC",
+  "unit": "uniform-cap-only-v1-audit-output-20261020t001739-9c91c45c.scope",
+  "self_cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/uniform-cap-only-v1-audit-output-20261020t001739-9c91c45c.scope",
+  "effective": {
+    "memory.max": 6442450944,
+    "memory.swap.max": 2147483648,
+    "memory.high": "max"
+  },
+  "ancestors": [
+    {
+      "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/uniform-cap-only-v1-audit-output-20261020t001739-9c91c45c.scope",
+      "memory.max": "6442450944",
+      "memory.swap.max": "2147483648",
+      "memory.high": "max"
+    },
+    {
+      "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice",
+      "memory.max": "max",
+      "memory.swap.max": "max",
+      "memory.high": "max"
+    },
+    {
+      "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service",
+      "memory.max": "max",
+      "memory.swap.max": "max",
+      "memory.high": "max"
+    },
+    {
+      "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice",
+      "memory.max": "max",
+      "memory.swap.max": "max",
+      "memory.high": "max"
+    },
+    {
+      "cgroup": "/sys/fs/cgroup/user.slice",
+      "memory.max": "max",
+      "memory.swap.max": "max",
+      "memory.high": "max"
+    }
+  ],
+  "audit_exec_attempted": true,
+  "utc": "2026-10-20T00:17:43.759746+00:00",
+  "command": [
+    "/home/user/vcc/.venv/bin/python",
+    "-B",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/audit_prediction.py",
+    "--render-receipt",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/render_readiness/attempt_real_03/RENDER_COMPLETION.json",
+    "--output-dir",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/attempt_real_01"
+  ]
+}

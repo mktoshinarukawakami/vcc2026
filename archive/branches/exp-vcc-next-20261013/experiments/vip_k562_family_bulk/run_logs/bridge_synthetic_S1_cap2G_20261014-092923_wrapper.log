@@ -1,0 +1,38 @@
+STEP READ_START 2026-10-14T09:29:26 VmRSS_GiB=0.245 VmHWM_GiB=0.245
+STEP READ_COMPLETE 2026-10-14T09:29:26 VmRSS_GiB=0.245 VmHWM_GiB=0.245
+STEP DIRECT_SLOT_DISCOVERY_COMPLETE 2026-10-14T09:29:26 VmRSS_GiB=0.245 VmHWM_GiB=0.245
+STEP METADATA_EXPORT_COMPLETE 2026-10-14T09:29:26 VmRSS_GiB=0.245 VmHWM_GiB=0.245
+STEP RNA_COUNTS_EXPORT_START 2026-10-14T09:29:26 VmRSS_GiB=0.245 VmHWM_GiB=0.245
+STEP RNA_COUNTS_EXPORT_COMPLETE 2026-10-14T09:29:26 VmRSS_GiB=0.245 VmHWM_GiB=0.245
+STEP GUIDE_EXPORT_COMPLETE 2026-10-14T09:29:26 VmRSS_GiB=0.245 VmHWM_GiB=0.245
+STEP MANIFEST_COMPLETE 2026-10-14T09:29:26 VmRSS_GiB=0.245 VmHWM_GiB=0.245
+STEP BRIDGE_COMPLETE 2026-10-14T09:29:26 VmRSS_GiB=0.245 VmHWM_GiB=0.245
+	Command being timed: "Rscript --vanilla /home/user/vcc_exp/scripts/vip_rds_bridge_export.R /home/user/vcc_exp/data/interim/vip_bridge_synthetic/S1/object.rds /home/user/vcc_exp/data/interim/vip_bridge_synthetic/S1/bridge.tmp.146575"
+	User time (seconds): 2.44
+	System time (seconds): 0.45
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.92
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 257936
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 65438
+	Voluntary context switches: 31
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 32
+	File system outputs: 328
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+CGROUP=/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/vip-bridge-synthetic-S1-20261014-092923.scope
+memory.max=2147483648 memory.swap.max=0
+memory.peak=253673472 memory.swap.peak=0 memory.current=8572928
+sampled_1s_peak current=233644032 anon=227512320 file=1773568 max_proc_rss_kb=237280
+memory.events: low 0 high 0 max 0 oom 0 oom_kill 0 oom_group_kill 0 
+EXIT=0

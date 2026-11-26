@@ -1,0 +1,42 @@
+# Round 1 candidate scorecard (Coordinator, 2026-10-17). ESTIMATE unless marked VERIFIED. Awaiting human approval.
+baseline:
+  name: production-valcheck-v1
+  overall: 0.149434
+  status: FROZEN_BASELINE_EVIDENCE (not a Round 1 result)
+  safe_baseline_changed: false
+  remaining_validation_submission_used: false
+candidates:
+  A_kolf2_1j:
+    initial_verdict: GO_METADATA_ONLY_PREFLIGHT
+    analyst_verdicts: {A1: equal_narrowed, A2: equal, A3: equal, A4: equal_time_boxed, A5: equal_after_safety_net_with_kill_date, A6: equal}
+    round1_verdict: GO_METADATA_ONLY_PREFLIGHT
+    narrowing: zero-download checks only until a human approves a data route
+    heavy_download_allowed: false
+    implementation_allowed: false
+    verified_facts: [CC BY 4.0, "282/300 validation coverage (manifest)", "273/300 (viewer)", "22/29 of K562-missing targets (manifest), 2/29 (strong)", "strong subset 55/300", "viewer = NTC z-scores, sign/rank only", "~5k UMI/cell", "preprint only"]
+    unverified: [current access path, per-target knockdown (R3), obs/var layout (R1), response filtering of released files, final-panel coverage, correlated errors with Orion, hiPSC p53 status]
+    external_data_required: {full_h5ad: "189.39 GB (preferred if any)", strong_h5ad: "46.72 GB (not preferred: 55/300)", viewer_rows: "~21 MB by HTTP range (sign-only)", probe: "headers-only recorded access probe"}
+    transfer_value_DEF: {direction: unknown, band_overall: [-0.007, 0.007], skew: "toward <=0 as a co-equal vote", upside_if: [a final context is pluripotent, coverage filler for K562 gaps], confidence: low}
+    deadline_risk: HIGH
+    kill_date_proposal: "2026-10-24 (file on disk + MD5-verified), otherwise POST_FINAL"
+    hard_vetoes: see COORDINATOR_SYNTHESIS.md §4 (A)
+  B_reliability_weighted_integration:
+    initial_verdict: HOLD_UNTIL_NEW_SOURCE_PASSES_RELIABILITY
+    analyst_verdicts: {A1: equal, A2: equal, A3: equal, A4: equal_then_post_final, A5: equal_with_kill_switch, A6: equal}
+    round1_verdict: HOLD_UNTIL_NEW_SOURCE_PASSES_RELIABILITY
+    auto_transition: "POST_FINAL if A fails R1/R3/reliability gates or misses its kill date"
+    implementation_allowed: false
+    transfer_value_DEF: {direction: unknown, band_overall: [-0.002, 0.003], note: "inseparable from A; a harness-estimated rule may pull weights toward a setting the LB scored lower", confidence: low}
+    deadline_risk: MEDIUM-HIGH
+  C_context_conditioned_transfer_gain:
+    initial_verdict: POST_FINAL_OR_LIGHTWEIGHT_RESEARCH_ONLY
+    analyst_verdicts: {A1: post_final, A2: post_final_stricter, A3: post_final_stricter, A4: ceiling_accepts_post_final, A5: post_final_stricter, A6: post_final_stricter}
+    round1_verdict: POST_FINAL
+    stricter_than_ceiling: true
+    reason: "pb-side per-context scalar is cancelled by calibrated m (code-verified); CPM-side form = closed CPM-amplitude line (cpm1.2 -0.0117); m_cap STOP risk (F(C) 2.4 % below 1.7); no CPM-amplitude field in the calibration artifact"
+    implementation_allowed: false
+    transfer_value_DEF: {direction: "~0 (pb scalar), negative risk (CPM form)", confidence: "medium for the pb no-op (code), low otherwise"}
+    deadline_risk: LOW (compute) — irrelevant while POST_FINAL
+decision_rules_proposed:
+  min_preregistered_effect_overall: {value: 0.002, status: "heuristic for spending a slot, NOT a measured noise floor"}
+  history_hit_rates_as_priors: forbidden (n = 1-6 per class)

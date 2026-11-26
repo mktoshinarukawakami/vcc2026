@@ -1,0 +1,61 @@
+# Fixed baseline: toki315_20261013 (= submitted model "とき315号", entry PkiARQlHT5NWSSLT6x4k)
+# Hashes of the prediction (semantic + file), inputs and code: semantic_hash.json, inputs_sha256.csv (same dir).
+# config_sha256 below = sha256 of this file's `config:` block as written (see baseline_config_sha256.txt).
+name: toki315_20261013
+model_name: とき315号
+entry_id: PkiARQlHT5NWSSLT6x4k
+git_sha_at_fixing: 9a6defb657d60e559bb51cff22b539dbdca50754
+leaderboard:            # raw values from reports/tokis315_status_raw.json
+  overall: 0.14863153463695933
+  pds: 0.8179710144927537
+  mse: 0.9190988201389386
+  nmae: 0.9534418122458175
+  fid: 0.504589481132314
+  reach: 0.13389980106725097
+  jac: 0.03086153290894789
+files:
+  prediction_h5ad: data/interim/vcc_submission_v11_topline_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom_dualmoment_pbamp0.2_pbanti0.75_pbvoteagree-punchnorm1.15_mctx-b095-k200/prediction_v11_topline.h5ad
+  vcc: same dir/pred_mctx_b095_k200.vcc
+  vcc_sha256: b28420c4761b05b34e7912fc6b13292a0ba8e5eb6cfebdd2fdc0fc22235e786c
+config:
+  d_builder:            # scripts/build_vcc_submission_v11_topline.py, V11_ABLATE_ONLY=1
+    vote_weights: {K562_gwps_bulk: 3, Orion_HCT116: 1, Orion_HEK293T: 1}   # V11_WEIGHTS=ratio 3:1:1
+    structure_deflation: off            # V11_NO_STRUCT=1
+    donor_svd_k: 4                      # per source
+    ctrl_cov_k: 20                      # per context, RENDERER_CTRLCOV_SOLVER=svds
+    shrinkage: 0.6                      # V11_SHRINK
+    zramp: {enabled: true, select_mode: cheapest, lfc_exponent: 0.30, call_frac: 0.557}
+    lfc_clip: {mult: 1.0, bound: ntc_interguide}   # V11_LFC_CLIP_MULT
+    cpm_side:  {pseudo_count: 1.0e5, vote_agreement_shrink: 0.0, tag: ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000}
+    pb_side:   {pseudo_count: 3.0e5, vote_agreement_shrink: 0.5, tag: ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc300000_voteagree0.5}
+  promoter_override: {pairs: reports/promoter_neighbour_pairs.csv, gate: orion_gate_pass (47/66), le_1kb: -1.4, 1_to_2kb: -0.7}
+  neighbour_cap_2_50kb: {pairs: reports/neighbour_pairs_2_50kb_gated.csv (227 gated), cap_2_10kb: -0.22, cap_10_50kb: -0.12}
+  cpm_D_used_by_render:   # NOTE the 2026-10-09 finding: B and C used the file WITHOUT the 2-50kb cap
+    A: v11_D_final_A_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom_nb50.npy
+    B: v11_D_final_B_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom.npy
+    C: v11_D_final_C_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom.npy
+  pb_D_used_by_render: {A: v11_D_pb_A_nb50.npy, B: v11_D_pb_B_nb50.npy, C: v11_D_pb_C_nb50.npy}
+  pb_D_construction: anti_share(0.75) of the pb-side _prom D, per-target norm = 1.15 x initial_d_norm(CPM pc1e5 D), then 2-50kb cap
+  render:               # build_v11_dualmoment_render.render_context (dual-moment IPF emitter)
+    cpm_amplitude: 1.0
+    pb_amplitude: PB_RATIO x m, PB_RATIO = 0.2/0.6
+    m: {A: 1.54, B: 1.595, C: 1.6607}
+    untested_collapse: {k: 200, untested: control CPM < 5, target's own gene excluded}
+  cells_per_target: 400
+seeds:
+  render_master: 111101          # rng_master = default_rng(111101), one draw per target, contexts in order A->B->C
+  render_provenance: "A from Slot A's run (start state); B from mctx_b095_k200_fixB.py after replaying A's 300 draws; C from mctx_b095_k200_build.py after replaying A and B"
+  ipf_per_target: seed_for(f"{ctx}:{pert}", 111101)
+  collapse: 111101 + 1000 + ord(ctx)
+  zramp: 424242                  # n_pred estimate; +7 for n_pred after; +199 for the NTC inter-guide clip bound
+  d_builder_bootstrap: 111101
+b_claim:                         # post-render, from the build logs
+  A: {B: 0.222632, claim: 0.233762, b_over_claim: 0.9524}
+  B: {B: 0.225805, claim: 0.237551, b_over_claim: 0.9506}
+  C: {B: 0.250743, claim: 0.263920, b_over_claim: 0.9501}
+  c_ctrl_proxy: {A: 14.4402, B: 14.6743, C: 16.3032}
+regeneration_note: >
+  とき315号 was assembled from three runs (see render_provenance). A single script that reproduces the same
+  inputs and RNG positions is scripts/slotB_w2_tokis_build.py with the pb weight set to 1 (not yet run as a
+  reproduction check). The production pipeline (scripts/production/) uses per-context independent RNG and
+  _nb50 CPM in all contexts, so it does NOT reproduce this semantic hash by design.

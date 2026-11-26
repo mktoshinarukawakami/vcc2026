@@ -1,0 +1,749 @@
+{
+  "categories": {
+    "INCOMPLETE": [
+      {
+        "category": "INCOMPLETE",
+        "entry_id": null,
+        "evaluation_verdict": "NOT_EVALUATED",
+        "evidence": [
+          {
+            "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/STATE_AUDIT.md"
+          }
+        ],
+        "id": "state-pb-v1",
+        "kind": "unrun_real_candidate",
+        "label": "VERIFIED from named local record",
+        "name": "state_pb_v1",
+        "reason": "Synthetic mechanics smoke only; no real sealed STATE benchmark or audited completed submission artifact.",
+        "status": "HOLD"
+      },
+      {
+        "category": "INCOMPLETE",
+        "entry_id": null,
+        "evidence": [
+          {
+            "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent/round1/next_experiment_draft.yaml"
+          },
+          {
+            "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent/round1/candidate_scorecard.yaml"
+          }
+        ],
+        "id": "kolf-metadata",
+        "kind": "research_route_without_ready_submission",
+        "label": "VERIFIED from named local record",
+        "name": "KOLF2.1J metadata-only",
+        "reason": "No candidate integration/artifact; zero-download preflight after 10/22 only; heavy download not approved.",
+        "status": "HOLD"
+      },
+      {
+        "category": "INCOMPLETE",
+        "entry_id": null,
+        "evidence": [
+          {
+            "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent/round1/next_experiment_draft.yaml"
+          },
+          {
+            "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent/round1/candidate_scorecard.yaml"
+          }
+        ],
+        "id": "reliability-integration",
+        "kind": "research_route_without_ready_submission",
+        "label": "VERIFIED from named local record",
+        "name": "reliability-weighted integration",
+        "reason": "HOLD until a new source passes source-internal and cross-screen reliability; no completed artifact.",
+        "status": "HOLD"
+      },
+      {
+        "category": "INCOMPLETE",
+        "entry_id": null,
+        "evidence": [
+          {
+            "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent/round1/next_experiment_draft.yaml"
+          },
+          {
+            "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent/round1/candidate_scorecard.yaml"
+          }
+        ],
+        "id": "context-gain",
+        "kind": "research_route_without_ready_submission",
+        "label": "VERIFIED from named local record",
+        "name": "context-conditioned gain",
+        "reason": "POST_FINAL_ONLY; no current ready candidate.",
+        "status": "POST_FINAL_ONLY"
+      },
+      {
+        "category": "INCOMPLETE",
+        "entry_id": null,
+        "evidence": [
+          {
+            "lines": "2948-2950,2993-3010",
+            "path": "/home/user/vcc/reports/self_best_checksums.md"
+          }
+        ],
+        "id": "old-slot-b-script",
+        "kind": "superseded_historical_plan",
+        "label": "VERIFIED from named local record",
+        "name": "old Slot B norm reweight on k100",
+        "reason": "Original held script is not a complete artifact; later different-base w2 experiment is SUBMITTED as キムライプ.",
+        "status": "NOT_BUILT_IN_OLD_FORM"
+      },
+      {
+        "category": "INCOMPLETE",
+        "entry_id": null,
+        "evidence": [
+          {
+            "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent/round1/evidence_pack/production-valcheck-v1/result/production_valcheck_v1_plan.yaml"
+          }
+        ],
+        "id": "uniform-cap-diagnostic",
+        "kind": "untriggered_historical_plan",
+        "label": "VERIFIED from named local record",
+        "name": "uniform-cap-only diagnostic conditional proposal",
+        "reason": "Proposed only on Safe hard_fail. Actual result self_best, hard_fail false; no completed audited preregistered unsubmitted candidate.",
+        "status": "NOT_TRIGGERED_NOT_READY"
+      }
+    ],
+    "READY_AND_UNSUBMITTED": [],
+    "REJECTED": [
+      {
+        "alpha1_information_only": true,
+        "alpha_selection_reason": "no eligible alpha",
+        "category": "REJECTED",
+        "closure_status": "closed_rejected_by_preregistered_gates",
+        "entry_id": null,
+        "evaluation_verdict": "FAIL",
+        "evidence": [
+          {
+            "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/decide/best.json",
+            "sha256": "2ea13b11ec6aeb02611cbfe320913cc15faa8353ba7ada166164dbc20bd716c2"
+          }
+        ],
+        "guide_leakage": "NOT_CHECKED",
+        "id": "track-a-best",
+        "kind": "preregistered_primary_inner_selected_candidate",
+        "label": "VERIFIED from named local record",
+        "name": "best",
+        "not_an_official_score": true,
+        "selected_alpha": null
+      },
+      {
+        "alpha1_information_only": true,
+        "alpha_selection_reason": "no eligible alpha",
+        "category": "REJECTED",
+        "closure_status": "closed_rejected_by_preregistered_gates",
+        "entry_id": null,
+        "evaluation_verdict": "FAIL",
+        "evidence": [
+          {
+            "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/decide/ridge_stack.json",
+            "sha256": "d40454f41a90a1dfea75f081d40199127b324b6095e2746627ec99248a5a717f"
+          }
+        ],
+        "guide_leakage": "NOT_CHECKED",
+        "id": "track-a-ridge_stack",
+        "kind": "linear_family_diagnostic",
+        "label": "VERIFIED from named local record",
+        "name": "ridge_stack",
+        "not_an_official_score": true,
+        "selected_alpha": null
+      },
+      {
+        "alpha1_information_only": true,
+        "alpha_selection_reason": "no eligible alpha",
+        "category": "REJECTED",
+        "closure_status": "closed_rejected_by_preregistered_gates",
+        "entry_id": null,
+        "evaluation_verdict": "FAIL",
+        "evidence": [
+          {
+            "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/decide/tensor.json",
+            "sha256": "218a0fd16c113f6061f3bdc8773c39dcda7dd5596ec4f202230a80f6c5644839"
+          }
+        ],
+        "guide_leakage": "NOT_CHECKED",
+        "id": "track-a-tensor",
+        "kind": "linear_family_diagnostic",
+        "label": "VERIFIED from named local record",
+        "name": "tensor",
+        "not_an_official_score": true,
+        "selected_alpha": null
+      },
+      {
+        "alpha1_information_only": true,
+        "alpha_selection_reason": "no eligible alpha",
+        "category": "REJECTED",
+        "closure_status": "closed_rejected_by_preregistered_gates",
+        "entry_id": null,
+        "evaluation_verdict": "FAIL",
+        "evidence": [
+          {
+            "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/decide/rrr.json",
+            "sha256": "48ca42d073c1f3602f0f2009b71952f21537033fde22b6619de294c69076878f"
+          }
+        ],
+        "guide_leakage": "NOT_CHECKED",
+        "id": "track-a-rrr",
+        "kind": "linear_family_diagnostic",
+        "label": "VERIFIED from named local record",
+        "name": "rrr",
+        "not_an_official_score": true,
+        "selected_alpha": null
+      },
+      {
+        "alpha1_information_only": false,
+        "alpha_selection_reason": "selected",
+        "category": "REJECTED",
+        "closure_status": "closed_rejected_by_preregistered_gates",
+        "entry_id": null,
+        "evaluation_verdict": "FAIL",
+        "evidence": [
+          {
+            "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/decide/mean.json",
+            "sha256": "446691fda385a7d1d301f80901a3a115680adc0b735dab2911d75d9970cb6fb2"
+          }
+        ],
+        "guide_leakage": "NOT_CHECKED",
+        "id": "track-a-mean",
+        "kind": "linear_family_diagnostic",
+        "label": "VERIFIED from named local record",
+        "name": "mean",
+        "not_an_official_score": true,
+        "selected_alpha": 1.0
+      },
+      {
+        "alpha1_information_only": true,
+        "alpha_selection_reason": "no eligible alpha",
+        "category": "REJECTED",
+        "closure_status": "closed_rejected_by_preregistered_gates",
+        "entry_id": null,
+        "evaluation_verdict": "FAIL",
+        "evidence": [
+          {
+            "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/decide/zero.json",
+            "sha256": "cb17eb909d052e5e5fbb3e6fe42ad8ba52eeebeb375fcfd3345502d28341499f"
+          }
+        ],
+        "guide_leakage": "NOT_CHECKED",
+        "id": "track-a-zero",
+        "kind": "reference_baseline_not_new_model",
+        "label": "VERIFIED from named local record",
+        "name": "zero",
+        "not_an_official_score": true,
+        "selected_alpha": null
+      },
+      {
+        "alpha1_information_only": false,
+        "alpha_selection_reason": "selected",
+        "category": "REJECTED",
+        "closure_status": "closed_rejected_by_preregistered_gates",
+        "entry_id": null,
+        "evaluation_verdict": "FAIL",
+        "evidence": [
+          {
+            "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/decide/mean_of_other_contexts.json",
+            "sha256": "f0f7a20e60a7ebc28c53f98bc84a67220293a2bddbaafe900ad3b5c158b6c0b9"
+          }
+        ],
+        "guide_leakage": "NOT_CHECKED",
+        "id": "track-a-mean_of_other_contexts",
+        "kind": "reference_baseline_not_new_model",
+        "label": "VERIFIED from named local record",
+        "name": "mean_of_other_contexts",
+        "not_an_official_score": true,
+        "selected_alpha": 1.0
+      }
+    ],
+    "STALE": [
+      {
+        "category": "STALE",
+        "current_ready": false,
+        "entry_id": null,
+        "evidence": [
+          {
+            "lines": "2941-2947,2975-2991",
+            "path": "/home/user/vcc/reports/self_best_checksums.md"
+          }
+        ],
+        "id": "old-slot-a-k200",
+        "kind": "historical_unsubmitted_artifact_or_plan",
+        "label": "VERIFIED from named local record",
+        "name": "old Slot A k=200 / m-per-context",
+        "reason": "Pre-fix historical artifact. Later ledger records B seed-stream defect and corrected C amplitude; no current Safe-code/seed/provenance audit. Never promote old ready label."
+      },
+      {
+        "category": "STALE",
+        "current_ready": false,
+        "entry_id": null,
+        "evidence": [
+          {
+            "lines": "2132-2147,3011-3014",
+            "path": "/home/user/vcc/reports/self_best_checksums.md"
+          }
+        ],
+        "id": "old-norm13",
+        "kind": "historical_unsubmitted_artifact_or_plan",
+        "label": "VERIFIED from named local record",
+        "name": "norm13",
+        "reason": "Historical unsubmitted build, later deleted in user-approved 2026-10-09 cleanup. Current artifact completeness UNKNOWN, no readiness claim."
+      },
+      {
+        "category": "STALE",
+        "current_ready": false,
+        "entry_id": null,
+        "evidence": [
+          {
+            "lines": "2066-2085,2100-2131,3011-3014",
+            "path": "/home/user/vcc/reports/self_best_checksums.md"
+          }
+        ],
+        "id": "old-voteagree-mamadooru",
+        "kind": "historical_unsubmitted_artifact_or_plan",
+        "label": "VERIFIED from named local record",
+        "name": "voteagree_on_mamadooru",
+        "reason": "Historical unsubmitted original build. Its directory appears in 10/09 deletion list; different matched-norm version was submitted as fire oneday black."
+      },
+      {
+        "category": "STALE",
+        "current_ready": false,
+        "entry_id": null,
+        "evidence": [
+          {
+            "lines": "882-910",
+            "path": "/home/user/vcc/reports/self_best_checksums.md"
+          }
+        ],
+        "id": "old-cpm09",
+        "kind": "historical_unsubmitted_artifact_or_plan",
+        "label": "VERIFIED from named local record",
+        "name": "CPM=.9 / pb=.2",
+        "reason": "Old READY label explicitly made moot by 9/25 closed amplitude search; no current-code prereg/audit."
+      },
+      {
+        "category": "STALE",
+        "current_ready": false,
+        "entry_id": null,
+        "evidence": [
+          {
+            "lines": "269-278",
+            "path": "/home/user/vcc/reports/self_best_checksums.md"
+          }
+        ],
+        "id": "old-bound-anchor085",
+        "kind": "historical_unsubmitted_artifact_or_plan",
+        "label": "VERIFIED from named local record",
+        "name": "bound_anchor mult=.85",
+        "reason": "Held sibling, then 2026-09-05 user rejected bound_anchor outright. Classed STALE old family plan, not a claimed prereg gate FAIL."
+      }
+    ],
+    "SUBMITTED": [
+      {
+        "category": "SUBMITTED",
+        "eligible_for_duplicate_submission": false,
+        "entry_id": "lfD3rspQggRNtv7xLPk3",
+        "evidence": [
+          {
+            "path": "/home/user/vcc/reports/kaiun_status_raw.json",
+            "sha256": "45442ed46a078a45c99c6c313943b16a52008874a3e5081bfc540bda6171d6d1"
+          }
+        ],
+        "id": "kaiun",
+        "kind": "historical_submitted_candidate",
+        "label": "VERIFIED from named local record",
+        "name": "開運",
+        "overall": 0.1472507019449523,
+        "status": "published",
+        "submitted_utc": "2026-10-06T15:33:25.534308Z"
+      },
+      {
+        "category": "SUBMITTED",
+        "eligible_for_duplicate_submission": false,
+        "entry_id": "ype734zrhtdZ8LGTBp6o",
+        "evidence": [
+          {
+            "path": "/home/user/vcc/reports/igano_tennensui_status_raw.json",
+            "sha256": "ceb42ad0099e09c05200fa64fbe5581044894fe3d28ffdffdeae74e20582cb2b"
+          }
+        ],
+        "id": "igano_tennensui",
+        "kind": "historical_submitted_candidate",
+        "label": "VERIFIED from named local record",
+        "name": "伊賀の天然水",
+        "overall": 0.14832746314824918,
+        "status": "published",
+        "submitted_utc": "2026-10-07T09:52:42.434885Z"
+      },
+      {
+        "category": "SUBMITTED",
+        "eligible_for_duplicate_submission": false,
+        "entry_id": "PkiARQlHT5NWSSLT6x4k",
+        "evidence": [
+          {
+            "path": "/home/user/vcc/reports/tokis315_status_raw.json",
+            "sha256": "e6a153c085408d2e58262c802ba161387222a82311fbd96745b7fd47711834a5"
+          }
+        ],
+        "id": "tokis315",
+        "kind": "historical_submitted_candidate",
+        "label": "VERIFIED from named local record",
+        "name": "とき315号",
+        "overall": 0.14863153463695933,
+        "status": "published",
+        "submitted_utc": "2026-10-07T23:23:51.908527Z"
+      },
+      {
+        "category": "SUBMITTED",
+        "eligible_for_duplicate_submission": false,
+        "entry_id": "CNsPgYm1wFlOfDL3MVHU",
+        "evidence": [
+          {
+            "path": "/home/user/vcc/reports/kimuraipu_status_raw.json",
+            "sha256": "8175943d7aa26e5335c3ec52765b817ffeacb6dc95467103921e01d6dcac851b"
+          }
+        ],
+        "id": "kimuraipu",
+        "kind": "historical_submitted_candidate",
+        "label": "VERIFIED from named local record",
+        "name": "キムライプ",
+        "overall": 0.1487040829809214,
+        "status": "published",
+        "submitted_utc": "2026-10-09T11:19:02.540828Z"
+      },
+      {
+        "category": "SUBMITTED",
+        "eligible_for_duplicate_submission": false,
+        "entry_id": "GM7DsmsreiFZ3EE9VqAi",
+        "evidence": [
+          {
+            "path": "/home/user/vcc/reports/arajiru_status_raw.json",
+            "sha256": "fc55d6297d47c36f640fc1fab89315e54c4eb91a263dcda168230c8f7b16153f"
+          }
+        ],
+        "id": "arajiru",
+        "kind": "historical_submitted_candidate",
+        "label": "VERIFIED from named local record",
+        "name": "ara-jiru",
+        "overall": 0.1482358544691318,
+        "status": "published",
+        "submitted_utc": "2026-10-10T12:15:20.102971Z"
+      },
+      {
+        "category": "SUBMITTED",
+        "eligible_for_duplicate_submission": false,
+        "entry_id": "hJ6rKdMfhVja1qIBo3zH",
+        "evidence": [
+          {
+            "path": "/home/user/vcc_mock_rehearsal/reports/validation_leaderboard/production_valcheck_v1_result.json",
+            "sha256": "ae356a6a37c12dca19f4c5737cfb862e2aaff3789854aeda3cb160c0c60f7a31"
+          }
+        ],
+        "id": "safe-production-valcheck-v1",
+        "kind": "frozen_safe_baseline",
+        "label": "VERIFIED from named local record",
+        "name": "production-valcheck-v1",
+        "overall": 0.14943430570404284,
+        "status": "published",
+        "submitted_utc": "2026-10-16T07:49:45+00:00"
+      },
+      {
+        "category": "SUBMITTED",
+        "eligible_for_duplicate_submission": false,
+        "entry_id": "iXHORXBQDdPqD2c2D5N4",
+        "evidence": [
+          {
+            "lines": "177-191",
+            "path": "/home/user/vcc/reports/self_best_checksums.md"
+          }
+        ],
+        "id": "clip085",
+        "kind": "historical_pending_label_resolved_to_submitted",
+        "label": "VERIFIED from named local record",
+        "name": "clip_mult=0.85",
+        "overall": 0.07917,
+        "status": "published",
+        "submission_date_as_ledger": "2026-09-04"
+      },
+      {
+        "category": "SUBMITTED",
+        "eligible_for_duplicate_submission": false,
+        "entry_id": "QYrbAS8VRAaDwgEyEIev",
+        "evidence": [
+          {
+            "lines": "193-278",
+            "path": "/home/user/vcc/reports/self_best_checksums.md"
+          }
+        ],
+        "id": "bound-anchor-sushi",
+        "kind": "historical_pending_label_resolved_to_submitted",
+        "label": "VERIFIED from named local record",
+        "name": "bound_anchor mult=1.0 / sushi",
+        "overall": 0.02216,
+        "status": "published",
+        "submission_date_as_ledger": "2026-09-05"
+      },
+      {
+        "category": "SUBMITTED",
+        "eligible_for_duplicate_submission": false,
+        "entry_id": "5EoOre7APIsC4kdP8Aes",
+        "evidence": [
+          {
+            "lines": "13-35,471-523",
+            "path": "/home/user/vcc/reports/self_best_checksums.md"
+          }
+        ],
+        "id": "soba",
+        "kind": "historical_pending_label_resolved_to_submitted",
+        "label": "VERIFIED from named local record",
+        "name": "pc=1e5 / soba",
+        "overall": 0.11196,
+        "status": "published",
+        "submission_date_as_ledger": "2026-09-09"
+      },
+      {
+        "category": "SUBMITTED",
+        "eligible_for_duplicate_submission": false,
+        "entry_id": "Lkvjvy1PLaFYM12ZsjNM",
+        "evidence": [
+          {
+            "lines": "790-834,871-873",
+            "path": "/home/user/vcc/reports/self_best_checksums.md"
+          }
+        ],
+        "id": "katsudon",
+        "kind": "historical_pending_label_resolved_to_submitted",
+        "label": "VERIFIED from named local record",
+        "name": "pb=0.3 / katsudon",
+        "overall": 0.1315,
+        "status": "published",
+        "submission_date_as_ledger": "2026-09-24"
+      },
+      {
+        "category": "SUBMITTED",
+        "eligible_for_duplicate_submission": false,
+        "entry_id": "W0o0y369SFZyuxpAd94L",
+        "evidence": [
+          {
+            "lines": "874-910",
+            "path": "/home/user/vcc/reports/self_best_checksums.md"
+          }
+        ],
+        "id": "cpm12",
+        "kind": "historical_pending_label_resolved_to_submitted",
+        "label": "VERIFIED from named local record",
+        "name": "CPM=1.2 pb=.2",
+        "overall": 0.1245,
+        "status": "published",
+        "submission_date_as_ledger": "2026-09-25"
+      },
+      {
+        "category": "SUBMITTED",
+        "eligible_for_duplicate_submission": false,
+        "entry_id": "OyOjAqGwmZPOMmHKU2kL",
+        "evidence": [
+          {
+            "lines": "2100-2131",
+            "path": "/home/user/vcc/reports/self_best_checksums.md"
+          }
+        ],
+        "id": "fire-oneday-black",
+        "kind": "historical_pending_label_resolved_to_submitted",
+        "label": "VERIFIED from named local record",
+        "name": "voteagree_punchnorm / fire oneday black",
+        "overall": 0.1421,
+        "status": "published",
+        "submission_date_as_ledger": "2026-10-01"
+      },
+      {
+        "category": "SUBMITTED",
+        "eligible_for_duplicate_submission": false,
+        "entry_id": "puN0JCpTPBXqqNo6gEBx",
+        "evidence": [
+          {
+            "lines": "2359-2383",
+            "path": "/home/user/vcc/reports/self_best_checksums.md"
+          }
+        ],
+        "id": "pairswap-k2000",
+        "kind": "historical_pending_label_resolved_to_submitted",
+        "label": "VERIFIED from named local record",
+        "name": "pairswap K=2000",
+        "overall": null,
+        "status": "SUBMITTED; final score UNKNOWN in inspected excerpt",
+        "submission_date_as_ledger": "2026-10-02"
+      },
+      {
+        "category": "SUBMITTED",
+        "eligible_for_duplicate_submission": false,
+        "entry_id": "rfyS6jAViOuw81seD202",
+        "evidence": [
+          {
+            "lines": "2414-2467",
+            "path": "/home/user/vcc/reports/self_best_checksums.md"
+          }
+        ],
+        "id": "pairswap-f02",
+        "kind": "historical_pending_label_resolved_to_submitted",
+        "label": "VERIFIED from named local record",
+        "name": "pairswap K500 f=.2 / lunch pack",
+        "overall": null,
+        "status": "SUBMITTED; final score UNKNOWN in inspected excerpt",
+        "submission_date_as_ledger": "2026-10-03"
+      }
+    ]
+  },
+  "checks": {
+    "all_submitted_have_entry_ids": true,
+    "old_slot_a_not_ready": true,
+    "override_targets_exist": true,
+    "ready_count_zero": true,
+    "reference_baselines_not_new_model_candidates": [
+      "zero",
+      "mean_of_other_contexts"
+    ],
+    "seven_track_a_jsons_all_FAIL": true,
+    "state_NOT_EVALUATED_not_FAIL": true,
+    "unique_ids": true
+  },
+  "counts": {
+    "INCOMPLETE": 6,
+    "READY_AND_UNSUBMITTED": 0,
+    "REJECTED": 7,
+    "STALE": 5,
+    "SUBMITTED": 14
+  },
+  "created_jst": "2026-10-19T17:46:32.800979+09:00",
+  "created_utc": "2026-10-19T08:46:32.800979+00:00",
+  "policy": {
+    "account_team": "UNKNOWN live; historical Safe team Toshi",
+    "can_submit": "UNKNOWN",
+    "decision": "NO_GO",
+    "entry_in_flight": "UNKNOWN",
+    "latest_policy_overrides_prior_seed_or_gate_relaxation_options": true,
+    "pb_closure_status": "closed_rejected_by_preregistered_gates",
+    "pb_reopening_conditions_A_B_verified": false,
+    "reason": "no preregistered, audited, unsubmitted candidate is ready",
+    "remaining_validation_quota": "UNKNOWN",
+    "seed_only_validation": "PROHIBITED; no seed candidate created",
+    "source": "/home/user/.codex/attachments/5e52aab9-59db-4a78-9c61-256c59fab560/Pasted text.txt",
+    "source_sha256": "3193dfc999a2f91d8ad6b64eaf91565279394a3d8268a013b28c652e87fda7d8",
+    "unused_slot_is_acceptable": true,
+    "utc_day_usage": "UNKNOWN",
+    "validation_currently_allowed": "UNKNOWN"
+  },
+  "resources_before_write": {
+    "api_auth_token_reads": 0,
+    "heavy_jobs": 0,
+    "large_artifact_hashes": 0,
+    "peak_rss_kib": 18276,
+    "production_code_changes": 0,
+    "safe_writes": 0,
+    "submit_count": 0,
+    "upload_count": 0,
+    "wall_s": 0.002725782000197796
+  },
+  "schema": "candidate-inventory-supporting-evidence-v1",
+  "scope": "Scoped evidence for current Track A, STATE, latest six saved status records, and legacy pending labels inspected in self_best_checksums. Not an exhaustive filesystem or server/account inventory.",
+  "stale_pending_overrides": [
+    {
+      "evidence_path": "/home/user/vcc/reports/self_best_checksums.md",
+      "old_label": "clip .85 held/NOT submitted",
+      "resolution": "SUBMITTED; later explicit entry ID and result",
+      "resolved_inventory_id": "clip085"
+    },
+    {
+      "evidence_path": "/home/user/vcc/reports/self_best_checksums.md",
+      "old_label": "bound_anchor mult1 awaiting slot",
+      "resolution": "SUBMITTED / large regression; family rejected",
+      "resolved_inventory_id": "bound-anchor-sushi"
+    },
+    {
+      "evidence_path": "/home/user/vcc/reports/self_best_checksums.md",
+      "old_label": "bound_anchor mult.85 held",
+      "resolution": "STALE; family explicitly rejected by user 09/05",
+      "resolved_inventory_id": "old-bound-anchor085"
+    },
+    {
+      "evidence_path": "/home/user/vcc/reports/self_best_checksums.md",
+      "old_label": "soba score PENDING",
+      "resolution": "SUBMITTED; earlier ledger summary gives published Overall .11196",
+      "resolved_inventory_id": "soba"
+    },
+    {
+      "evidence_path": "/home/user/vcc/reports/self_best_checksums.md",
+      "old_label": "katsudon also queued/not yet submitted",
+      "resolution": "SUBMITTED; prior 09/24 section has entry ID/result",
+      "resolved_inventory_id": "katsudon"
+    },
+    {
+      "evidence_path": "/home/user/vcc/reports/self_best_checksums.md",
+      "old_label": "CPM1.2 READY/PENDING",
+      "resolution": "SUBMITTED; search closed 09/25",
+      "resolved_inventory_id": "cpm12"
+    },
+    {
+      "evidence_path": "/home/user/vcc/reports/self_best_checksums.md",
+      "old_label": "CPM.9 READY",
+      "resolution": "STALE; explicitly moot on search closure",
+      "resolved_inventory_id": "old-cpm09"
+    },
+    {
+      "evidence_path": "/home/user/vcc/reports/self_best_checksums.md",
+      "old_label": "voteagree_on_mamadooru built/awaiting decision",
+      "resolution": "STALE/deleted; do not confuse with submitted matched-norm version",
+      "resolved_inventory_id": "old-voteagree-mamadooru"
+    },
+    {
+      "evidence_path": "/home/user/vcc/reports/self_best_checksums.md",
+      "old_label": "fire oneday black score PENDING",
+      "resolution": "SUBMITTED; later result in same section",
+      "resolved_inventory_id": "fire-oneday-black"
+    },
+    {
+      "evidence_path": "/home/user/vcc/reports/self_best_checksums.md",
+      "old_label": "norm13 not yet prepped/submitted",
+      "resolution": "STALE/deleted 10/09",
+      "resolved_inventory_id": "old-norm13"
+    },
+    {
+      "evidence_path": "/home/user/vcc/reports/self_best_checksums.md",
+      "old_label": "pairswapK2000 score PENDING",
+      "resolution": "SUBMITTED entry exists; final score UNKNOWN in inspected section",
+      "resolved_inventory_id": "pairswap-k2000"
+    },
+    {
+      "evidence_path": "/home/user/vcc/reports/self_best_checksums.md",
+      "old_label": "pairswapf.2 not yet / score PENDING",
+      "resolution": "SUBMITTED 10/03; final score UNKNOWN in inspected section; route closed",
+      "resolved_inventory_id": "pairswap-f02"
+    },
+    {
+      "evidence_path": "/home/user/vcc/reports/self_best_checksums.md",
+      "old_label": "SlotA k200 built/prepped NOT SUBMITTED",
+      "resolution": "STALE pre-fix artifact",
+      "resolved_inventory_id": "old-slot-a-k200"
+    },
+    {
+      "evidence_path": "/home/user/vcc/reports/self_best_checksums.md",
+      "old_label": "SlotB norm script NOT BUILT",
+      "resolution": "INCOMPLETE original plan, superseded by different-base submitted w2",
+      "resolved_inventory_id": "old-slot-b-script"
+    },
+    {
+      "evidence_path": "/home/user/vcc/reports/self_best_checksums.md",
+      "old_label": "開運 score PENDING",
+      "resolution": "SUBMITTED published result follows",
+      "resolved_inventory_id": "kaiun"
+    },
+    {
+      "evidence_path": "/home/user/vcc/reports/self_best_checksums.md",
+      "old_label": "キムライプ prep+submit in progress / PENDING",
+      "resolution": "SUBMITTED published result follows",
+      "resolved_inventory_id": "kimuraipu"
+    },
+    {
+      "evidence_path": "/home/user/vcc/reports/self_best_checksums.md",
+      "old_label": "expression-gain BUILT/PREPPED NOT SUBMITTED / PENDING",
+      "resolution": "SUBMITTED ara-jiru result follows",
+      "resolved_inventory_id": "arajiru"
+    }
+  ]
+}

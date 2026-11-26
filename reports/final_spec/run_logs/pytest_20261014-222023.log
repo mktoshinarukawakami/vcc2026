@@ -1,0 +1,15 @@
+.................                                                        [100%]
+=============================== warnings summary ===============================
+tests/production/test_final_spec.py::test_T2_def_shared_list
+  /home/user/vcc/.venv/lib/python3.11/site-packages/anndata/_settings.py:16: DeprecationWarning: anndata will no longer support zarr v2 in the near future. Please prepare to upgrade to zarr>=3.
+    from .compat import old_positionals
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+============================= slowest 5 durations ==============================
+48.96s call     tests/production/test_final_spec.py::test_T3_render_outputs_follow_each_context_list
+45.23s setup    tests/production/test_final_spec.py::test_T4_context_order_permutation
+37.12s call     tests/production/test_final_spec.py::test_target_count_change_keeps_existing_targets
+35.56s call     tests/production/test_final_spec.py::test_T4_context_order_permutation
+32.62s call     tests/production/test_final_spec.py::test_T5_target_order_permutation
+17 passed, 1 warning in 289.84s (0:04:49)
+ALL_DONE

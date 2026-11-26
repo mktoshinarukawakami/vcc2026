@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "path": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/prediction.h5ad",
+  "bytes": 19202912128,
+  "sha256": "bfa81530c616ed3b1f33d9d07ffc3d1c4c8c8c3d0687e13942b9558d854522a8",
+  "expected_sha256": "bfa81530c616ed3b1f33d9d07ffc3d1c4c8c8c3d0687e13942b9558d854522a8",
+  "sidecar_sha256": "bfa81530c616ed3b1f33d9d07ffc3d1c4c8c8c3d0687e13942b9558d854522a8",
+  "stable_during_hash": true,
+  "mode": "0o444"
+}

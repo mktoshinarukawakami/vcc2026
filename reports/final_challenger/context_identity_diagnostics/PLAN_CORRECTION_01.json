@@ -1,0 +1,27 @@
+{
+ "schema": "plan_pre_run_correction/1",
+ "utc": "2026-10-28T05:59:16+00:00",
+ "plan": {
+  "path": "/home/user/vcc/reports/final_challenger/context_identity_diagnostics/PLAN.json",
+  "sha256": "a2b17e6261a5678e1eee9b00108cc3390a0a7618a3ca3e50125d26158367d596"
+ },
+ "metrics_computed_before_this_record": 0,
+ "corrections": [
+  {
+   "item": "baseline weights w",
+   "plan_text": "the Safe vote weights (reports/pds_topline_weights_official.json)",
+   "fact": "the final Safe build used weight mode=ratio 3:1:1 for both CPM and PB D (dmat_cpm.log / dmat_pb.log: K562 0.6, HCT116 0.2, HEK293T 0.2); the JSON holds the unused 'learned' weights",
+   "resolution": "w = {K562: 0.6, HCT116: 0.2, HEK293T: 0.2} (the weights Safe actually used); the definition 'the Safe vote weights' is unchanged"
+  },
+  {
+   "item": "source loading parameters",
+   "resolution": "build_3source_deltas(..., pseudo_count=300000) as the PB D build (V11_PSEUDO_COUNT=300000); raw source deltas before donor SVD / vote, as the plan's linear baseline specifies"
+  },
+  {
+   "item": "target universe",
+   "plan_text": "targets present in all three sources",
+   "resolution": "perts = the 18,533 official gene symbols; T = those with a delta in all three sources; G = genes resolving to the canonical axis (18,102)"
+  }
+ ],
+ "thresholds_or_formulas_changed": false
+}

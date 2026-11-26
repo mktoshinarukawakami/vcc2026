@@ -1,0 +1,11 @@
+# Launch resources for production stages, set from production measurements only. Production code sets no
+# memory limit itself; the operator launches a heavy stage as
+#   systemd-run --user --scope -p MemoryMax=<memory_max> -p MemorySwapMax=<memory_swap_max> -p OOMPolicy=<oom_policy> -- <cmd>
+# Production never throttles memory (memory_high: none below).
+launcher: systemd-run --user --scope
+memory_high: none
+oom_policy: continue
+stages:
+  dmat:   {memory_max: 23G, memory_swap_max: 8G}   # peak 20 GiB (rehearsal1)
+  render: {memory_max: 23G, memory_swap_max: 8G}   # peak 20.9 GiB + 1 GiB swap under a 22 GiB cap (item 1 full render, 2026-10-15)
+  prep:   {memory_max: none, memory_swap_max: none} # vcc prep peak 61 GiB (rehearsal1) > RAM: runs uncapped, on swap

@@ -1,0 +1,106 @@
+{
+  "status": "IMPLEMENTED_STANDALONE_SYNTHETIC_TESTS_PASS",
+  "created_utc": "2026-10-19T09:49:19.251928+00:00",
+  "scope": "New readiness report prototype only; no production connection",
+  "module": "/home/user/vcc/reports/final_readiness_20261019T093702Z/m_guard/m_guard.py",
+  "tests": "/home/user/vcc/reports/final_readiness_20261019T093702Z/m_guard/test_m_guard.py",
+  "test_result": {
+    "kind": "SYNTHETIC_UNIT_TESTS_ONLY_NOT_PRODUCTION_PASS",
+    "status": "PASS",
+    "tests_run": 28,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "elapsed_s": 0.02162804900217452,
+    "max_rss_kib": 23592,
+    "source_sha256": {
+      "m_guard.py": "567ddb187aee9a8049d520fc687e0f55d80a3028647442df9652e8902e5eefae",
+      "test_m_guard.py": "7e98131f8475680ade817aa2fc4a8d7d670c00014b15bc48f087a3b36f86822f"
+    }
+  },
+  "test_log": "/home/user/vcc/reports/final_readiness_20261019T093702Z/m_guard/synthetic_test_run_1792403317344888359.json",
+  "source_reads_sha256": {
+    "/home/user/vcc_mock_rehearsal/src/vcc2026/production/m_policy.py": "7afd45bdb5219ec493bcce0fbb7e1e18921e8be5b3222787566d13f9f618424c",
+    "/home/user/vcc_mock_rehearsal/src/vcc2026/production/resolved_spec.py": "8f903e576fed49ec450daf34f780dced2f8b85c707d9b8054c8a3b6285faf964",
+    "/home/user/vcc_mock_rehearsal/src/vcc2026/production/spec.py": "5b2fc4f8a6e7bd7ca4a7f740ecd85fb6405b0a7904c8f61e56e0f2a0b2c4fae7",
+    "/home/user/vcc_mock_rehearsal/scripts/production/render_contexts.py": "91e48e6cd8a23f9f0841515e2b51fb95547778b138993bea5acfa4aa4b9b2794",
+    "/home/user/vcc_mock_rehearsal/scripts/production/run_pipeline.py": "2ec6b435ce8fa2e8f03c299f24a4eddda220f4902364cd0a51560f8e8a4109c1",
+    "/home/user/vcc_mock_rehearsal/configs/production.yaml": "e62885857a62d2c25a907920b13af3f2875ce188ac0d0a3f04fa2714b039a1e6"
+  },
+  "input_contract": {
+    "artifact": "Existing m_calibration/1 canonical body wrapper; independently expected context and spec/control/CPM/PB SHA values required",
+    "expected_metadata_keys": [
+      "context_id",
+      "spec_sha256",
+      "control_sha256",
+      "cpm_d_sha256",
+      "pb_d_sha256",
+      "resolved_spec_sha256 (optional UNKNOWN)",
+      "d_energy (optional recorded diagnostics)",
+      "evidence_kind"
+    ],
+    "prederive_observations": "Existing body identity/params/provenance/B/claim before old derive_m; no persisted artifact and never grants continuation"
+  },
+  "decisions": {
+    "CONTINUE": "Only finite positive m<=1.7 plus fully validated persisted artifact; guard-level only, never production acceptance/authorization",
+    "STOP_FOR_M_REVIEW": "Valid artifact or validated pre-derive observations require m>1.7; no clamp/fallback/allowed_m",
+    "STOP_INVALID_M": "NaN/Inf/nonpositive/non-numeric m",
+    "STOP_INVALID_CALIBRATION": "Missing/unreadable/tampered artifact, missing/mismatched hashes/identity/policy or inconsistent arithmetic",
+    "STOP_AWAITING_CALIBRATION_ARTIFACT": "Within-cap pre-derive observation cannot bypass missing persisted artifact"
+  },
+  "required_stop_report_keys": [
+    "context",
+    "required_m",
+    "b_over_claim_at_m_1",
+    "b_over_claim_at_m_1_7",
+    "expected_b_over_claim_at_required_m",
+    "claim",
+    "d_energy",
+    "calibration_input_hashes",
+    "cpm_d_sha256",
+    "pb_d_sha256",
+    "resolved_spec_sha256"
+  ],
+  "projection_policy": "m-squared extrapolations are ESTIMATE, never actual measured render; calibration_m itself is recorded artifact ratio, not remeasured",
+  "unknown_policy": "Uncreated/unsupplied resolved-spec SHA and D energy remain UNKNOWN; current calibration schema contains no D-energy scalar",
+  "activation_blockers": [
+    "No production/Safe hook is installed. Existing render_contexts calls m_policy.derive_m before write_artifact, so over-cap real observations must first be captured before that call in a separately approved future worktree.",
+    "Before any real pipeline activation, review hook placement and evidence provenance, supply independent expected hashes, supply actually measured D-energy diagnostics, construct/verify resolved spec at its proper later stage, and run user-authorized integration checks.",
+    "CONTINUE does not authorize render/prep/submit and does not bypass existing final rendered B/claim gates or resolved-spec checks.",
+    "Prototype operational Python files/tests remain uncommitted and excluded from report-only closure commit."
+  ],
+  "commands": [
+    "cat latest attachment in full",
+    "cat static m_policy/resolved source; rg calibration paths; sed fixed calibration-body writer and canonical JSON source; bounded read historical calibration_D metadata",
+    "apply_patch new m_guard.py and test_m_guard.py only in reserved directory",
+    "PYTHONDONTWRITEBYTECODE=1 python3 stdlib unittest discovery with local test artifacts, no subprocess launches",
+    "exclusive-create new audit Markdown/JSON and retained per-run test logs"
+  ],
+  "failures_and_corrections": [
+    {
+      "type": "read_only_search",
+      "details": "rg requested nonexistent scripts/production/calibrate_m.py returned2; actual calibration is in render_contexts.py; no mutation occurred"
+    },
+    {
+      "type": "static_review_correction",
+      "details": "Malformed evidence_kind array/object could raise unhashable TypeError in first implementation; isinstance(str) guard added before membership. Regression subcases list/dict/bool/null all pass. No failing test run was hidden; issue was found/fixed statically."
+    }
+  ],
+  "resource_recording": "Per-test-run wall/RSS recorded; task receipt start time was not captured (UNKNOWN). All measured runs were lightweight stdlib-only.",
+  "actions": {
+    "production_code_changes": 0,
+    "production_config_changes": 0,
+    "Safe_changes": 0,
+    "frozen_record_changes": 0,
+    "real_data_evaluations": 0,
+    "heavy_jobs": 0,
+    "downloads": 0,
+    "render": 0,
+    "prep": 0,
+    "submit": 0,
+    "upload": 0,
+    "API_auth_token_operations": 0
+  },
+  "audit_writer_elapsed_s": 0.0005097260000184178,
+  "audit_writer_max_rss_kib": 17372
+}

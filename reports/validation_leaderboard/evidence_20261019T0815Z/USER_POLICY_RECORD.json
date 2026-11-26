@@ -1,0 +1,55 @@
+{
+  "at_utc": "2026-10-19T08:43:12.565365+00:00",
+  "source_attachment": "/home/user/.codex/attachments/5e52aab9-59db-4a78-9c61-256c59fab560/Pasted text.txt",
+  "source_sha256": "3193dfc999a2f91d8ad6b64eaf91565279394a3d8268a013b28c652e87fda7d8",
+  "decision": "NO_GO",
+  "reason": "no preregistered, audited, unsubmitted candidate is ready",
+  "unused_slot_is_acceptable": true,
+  "pb_route_status": "closed_rejected_by_preregistered_gates",
+  "reopening_conditions": {
+    "A": "verified implementation/evaluation bug proving original FAIL invalid",
+    "B": "new independent data/evidence, distinct scientific hypothesis, new preregistered plan.yaml"
+  },
+  "condition_A_verified": false,
+  "condition_B_verified": false,
+  "forbidden_pb_rescue": [
+    "threshold relaxation",
+    "metric-definition change",
+    "alpha change",
+    "different seed",
+    "target subset",
+    "strong-target-only",
+    "top-gene-only",
+    "low-weight blend",
+    "leaderboard-guided adjustment",
+    "same candidate under another name"
+  ],
+  "seed_candidate_status": "PROHIBITED_FOR_VALIDATION",
+  "seed_full_render_allowed": false,
+  "seed_prep_allowed": false,
+  "seed_submit_allowed": false,
+  "seed_selection_for_final_allowed": false,
+  "optional_local_seed_audit": "existing-artifact comparison/report only, if needed; not performed this turn",
+  "allowed_research_categories": {
+    "A": "new perturbation source: provenance/truecontrol/internal splithalf/crossscreen direction all required",
+    "B": "reliability-weighted integration only after A reliability gates, no leaderboard fitting",
+    "C": "new independent cell-level/CPM direction evidence, sign/retrieval PASS, preserve PDS/MSE, distinct from hard DEG cap",
+    "D": "POST_FINAL_ONLY"
+  },
+  "today_forbidden": [
+    "full D build",
+    "full render",
+    "prep",
+    "submit",
+    "upload",
+    "large download",
+    "rejected-candidate rescue",
+    "seed sweep",
+    "Safe changes"
+  ],
+  "supersedes_prior_proposals": [
+    "submission_readiness_20261019T0804Z/SUBMISSION_READINESS.md options B/C",
+    "submission_route_audit_20261019T080755Z/INDEPENDENT_ROUTE_AUDIT.md seed/neighbor diagnostic proposals"
+  ],
+  "original_reports_preserved": true
+}

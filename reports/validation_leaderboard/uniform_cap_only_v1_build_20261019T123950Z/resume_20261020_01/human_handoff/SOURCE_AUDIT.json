@@ -1,0 +1,51 @@
+{
+  "schema": "human_ephemeral_auth_source_only_handoff/1",
+  "recorded_utc": "2026-10-19T23:40:50Z",
+  "recorded_jst": "2026-10-20T08:40:50+09:00",
+  "status": "DOCUMENTED_NOT_IMPLEMENTED_OR_EXECUTED",
+  "installed_source_root": "/home/user/.local/share/uv/tools/vcc-cli/lib/python3.11/site-packages/vcc",
+  "sources_read": {
+    "api.py": {"sha256": "4144d36aa05fa604e10c083b72ee336dc51849672cb831588796d282863a07c8", "sections": "get_me149+,get_limits325+,get_submission414+,error-map48+,moduleimports1+"},
+    "cli.py": {"sha256": "83545fcb5a908d544d89cd83b6f0d8a91963d3a467d9448a12174c5707f968b8", "sections": "_auth_context352+,whoami635+,status940+,cancel source1075+ read only as code"},
+    "submit.py": {"sha256": "ab648c3c78fd5f8e09bccf259283810f169edb51b24944aeb8b6f0b5539af3b5", "sections": "state definitions1+,courtesy in-flight check219+,limit usage434+"},
+    "_version.py": {"sha256": "30b9aaf270382dc8e41e83e30c8a1f52ad9c3c28331292cb1eca70c7f7e5c271", "sections": "full source"},
+    "__init__.py": {"sha256": "a516e9051e39d96a2635265373602d0730ce05f1ac2bec5641880657e71a101d", "sections": "full source/version constant0.2.0"}
+  },
+  "supported_readonly_routes": {
+    "GET /api/cli/me": ["team_name", "team_id", "can_submit", "blockers"],
+    "GET /api/cli/submissions/limits": ["limit_reached"],
+    "GET /api/cli/submissions/{entry_id}": ["status;caller-owned individual entry only"]
+  },
+  "not_established_from_source": [
+    "numeric remaining validation quota or its response field names",
+    "current UTC-day usage response field names",
+    "team-wide in-flight listing/empty-state read-only route",
+    "validation ABC acceptance/phase read-only route or field"
+  ],
+  "critical_source_findings": [
+    "whoami _auth_context reads profile state before token resolution.",
+    "whoami env-token path avoids identity cache writes but cached fallback is still possible on some network errors.",
+    "get_limits source establishes only limit_reached bool, not numeric quota or panel acceptance.",
+    "known-entry get_submission cannot prove absence of other team entries.",
+    "create-time409 guard and trial submission are not acceptable substitutes for pre-submit checks."
+  ],
+  "search_failure_preserved": "rg also targeted an assumed doctor.py program-source path; it did not exist and rg returned2 for that search. No doctor behavior is claimed.",
+  "actions": {
+    "program_source_reads_only": true,
+    "credential_or_saved_config_files_read": 0,
+    "environment_reads_or_dumps": 0,
+    "installed_modules_imported": 0,
+    "CLI_commands_executed": 0,
+    "HTTP_or_auth_requests": 0,
+    "auth_helper_implemented": false,
+    "submit_wrapper_implemented": false,
+    "submit_count": 0,
+    "upload_count": 0,
+    "data_reads": 0,
+    "Safe_changes": 0,
+    "heavy_jobs": 0
+  },
+  "method": "Shell rg/sed/cat reads and sha256sum of named installed .py program-source files; new documentation written only under human_handoff.",
+  "resource_measurement": {"peak_RSS": "UNKNOWN_NOT_MEASURED_FOR_READ_COMMANDS", "full_task_wall_time": "UNKNOWN_NOT_MEASURED"},
+  "claim_limits": "Source contracts only; no live account, quota, server schema, in-flight, or validation phase verified. Missing required evidence remainsUNKNOWN and stops submit."
+}

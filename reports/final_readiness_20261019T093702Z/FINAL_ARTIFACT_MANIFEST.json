@@ -1,0 +1,276 @@
+{
+  "created_utc": "2026-10-19T10:14:05.571256+00:00",
+  "scope": "New final_readiness task artifacts and explicitly requested login runbook; excludes pycache and this manifest",
+  "artifacts": {
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/BACKUP_OPERATOR_CHECKLIST.md": {
+      "bytes": 3053,
+      "sha256": "3cad36889895b89a4e1277e61b9ea17af1397493e14b7d52ff96afad5c209c7c"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/FINAL_DOCUMENT_VALIDATION.json": {
+      "bytes": 912,
+      "sha256": "e05efc9aa74a40497f7cef35b30be685702c5d25c62c53ea33ab1964226b4f09"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/FINAL_EXECUTION_RUNBOOK.md": {
+      "bytes": 6654,
+      "sha256": "3d2c83f6e22fcdba65c7bd2652a066f7e0e1f866f04b6702948b33cd8a6320e0"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/FINAL_READINESS_REPORT.md": {
+      "bytes": 14503,
+      "sha256": "faaa477fa4d31739ab8cbab5821c1e901f2e6599ab8139d485b1adccd4655471"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/FINAL_REPOSITORY_VERIFICATION.json": {
+      "bytes": 5730,
+      "sha256": "08c3355b757cffb8eb3b847a6cf3edfce71044f2aebbee4a95c71baa1c94ff3a"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/INDEPENDENT_TESTS/BASE_SUITES_RESULT.json": {
+      "bytes": 5453,
+      "sha256": "15ecaa3858e43be45c08443f30f2e6175f1f804848ebb8b6795d749b90c7acd2"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/INDEPENDENT_TESTS/COMBINED_RESULT.json": {
+      "bytes": 6491,
+      "sha256": "c393329db6c693d78615941fd1614dfc17caa56851f4a303f87d35b44daf8922"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/INDEPENDENT_TESTS/M_GUARD_RESULT.json": {
+      "bytes": 862,
+      "sha256": "8809ac9fd7d59501619d6ef6d9527127b7468abec4647bc93f795da122e4edf4"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/INDEPENDENT_TESTS/adapter.log": {
+      "bytes": 4395,
+      "sha256": "6c7c78d8c1f0d1180e3eacd5342fdf89c0d22ce22a4928aa602d16c6535bbce4"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/INDEPENDENT_TESTS/adapter.resources": {
+      "bytes": 13,
+      "sha256": "d2c6ce69d1fe223b13f8fc645c400476c610a44b03aa767c366bb83d84469ed3"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/INDEPENDENT_TESTS/m_guard.log": {
+      "bytes": 3695,
+      "sha256": "ec3a89aad8a30b889aa2b8215ca9e2319390ac4c2404122f03bd27ef907d8e53"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/INDEPENDENT_TESTS/m_guard.resources": {
+      "bytes": 13,
+      "sha256": "dd1a166d1e422bf8634517c25fd759daf98c964219369c70b260422a80ba337e"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/INDEPENDENT_TESTS/operator.log": {
+      "bytes": 922,
+      "sha256": "0742e975277e20dbdb22fecf1d7d30fabc87bf5517db83df3c465a66a8bd14d8"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/INDEPENDENT_TESTS/operator.resources": {
+      "bytes": 13,
+      "sha256": "9e30673ec6ae45471bbb98847678a406e2d110f34b2c7c01033eafdef935a031"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/INDEPENDENT_TESTS/watchdog.log": {
+      "bytes": 3776,
+      "sha256": "7a0fa016fe964fefb8b6bd436a4f1c127cb29d3f9a76259404bcca0f9455856e"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/INDEPENDENT_TESTS/watchdog.resources": {
+      "bytes": 13,
+      "sha256": "76a4703fd697099e8d6e18b59c7cd23515e9c6cd1421b99563b3d220c110430e"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/REPORT_COMMIT_SCOPE.json": {
+      "bytes": 5174,
+      "sha256": "0704720462cc4021ad8759bac9373bc74847f2f50d6a7455f56a014d3780eced"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/REPORT_ONLY_COMMIT_RESULT.json": {
+      "bytes": 2387,
+      "sha256": "f3d703b09dda715f9ca67bface3ad0e8e73a3e9cc05604a51edd5e5af3c9e757"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/REPORT_PRECOMMIT_VERIFICATION.json": {
+      "bytes": 2598,
+      "sha256": "8cccd9bce7b52fcfcc755adc6112e6f2ead60692c9f8d34d06e33bfb42ec6666"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/SAFE_RECHECK.json": {
+      "bytes": 1911,
+      "sha256": "a0e5d05d22e80d67a1123f4f59566403c8db473315653cbd37aae3ef06786705"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/TASK_COMPLETION_RECORD.json": {
+      "bytes": 2132,
+      "sha256": "a7afd80e563d8dbb9918e1d6ce1db8505addd5a4e9da519b1db3e91de78ddd6b"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/WORK_LOG.jsonl": {
+      "bytes": 5363,
+      "sha256": "9e69f8f23468f6b7381d82445255ccc4775e27a9c8daf7ac4d14750ddbbf4dd3"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/adapter_readiness/NEW_SOURCE_METADATA_STATUS.md": {
+      "bytes": 2395,
+      "sha256": "7720d368da3e9314e3221e4e7082960fdf7a8845016b76e4eb0c8fd7cd50d3e8"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/adapter_readiness/README.md": {
+      "bytes": 5103,
+      "sha256": "d9d9bf2e60ffab6431441ec870086c42a936673d6ea4c0a9b0a46e24c2e709c5"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/adapter_readiness/SOURCE_AUDIT.json": {
+      "bytes": 2379,
+      "sha256": "246fb61ba0e9e6917abba8c2766c656f204c2af41fb5d5b4fdaaaabf1cb2412c"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/adapter_readiness/WATCHDOG_CROSS_REVIEW.md": {
+      "bytes": 2770,
+      "sha256": "74e480b00598b385f9edec424e482948afbd19231aae2bb7e2c3f56837830557"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/adapter_readiness/WATCHDOG_CROSS_REVIEW_RECEIPT.json": {
+      "bytes": 1398,
+      "sha256": "81c1edb6931bbeda232e431f05d88a404b0e491f2b5e94c525c8e34a8e0f6cf3"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/adapter_readiness/WORKLOG.md": {
+      "bytes": 3518,
+      "sha256": "a440034126fe2c6776cd61a6e26d04628b7f0e403ebdaab4cb6487c910ab7b38"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/adapter_readiness/synthetic_contract.py": {
+      "bytes": 13415,
+      "sha256": "55da89fad58aeada56ee938ea937f08361de1643b3ed7a7178ec424c88961a3e"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/adapter_readiness/test_attempt_01.log": {
+      "bytes": 4147,
+      "sha256": "345c39bd19e14136990c9519367c873b46eb4636f8d545ff32f417b16046127e"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/adapter_readiness/test_attempt_01.resources.log": {
+      "bytes": 790,
+      "sha256": "a8ed95e6a77ec20f2785d8c4e8286af927b48f195da83775deaa38cefd8391b0"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/adapter_readiness/test_attempt_02.log": {
+      "bytes": 11387,
+      "sha256": "91fb468d0ab94c5c85d88d8d5738a996859b3f065b792aa0d01d6b15701d8e00"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/adapter_readiness/test_attempt_02.resources.log": {
+      "bytes": 822,
+      "sha256": "386f0e59672e8623c381632ff00b5972543ab967c115d96979496440f4045c83"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/adapter_readiness/test_attempt_03.log": {
+      "bytes": 4395,
+      "sha256": "1010bb33fac52deac0b54305922f3df05be69dd0cb7ee501248bff766301bc70"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/adapter_readiness/test_attempt_03.resources.log": {
+      "bytes": 784,
+      "sha256": "3a366726b621a1b537a70ddc3740c2e825d8f5c2d22f6b9d9984d362860c5f9d"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/adapter_readiness/test_synthetic_contract.py": {
+      "bytes": 15123,
+      "sha256": "4075e59d378680d2b4ecf50cbfc952cb6a4bda7c5a3007bc102686a21c98dec2"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/m_guard/M_GUARD_AUDIT.json": {
+      "bytes": 6065,
+      "sha256": "fb0203c2a046528d7e3fdc9a36d93d72e902677c0b62e0f38a9a06a5ffb60494"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/m_guard/M_GUARD_AUDIT.md": {
+      "bytes": 3767,
+      "sha256": "5c6a5a7f948bbf219037252ce60a1f66d8c47a9c335777b391c09d1c88fed58f"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/m_guard/M_GUARD_CAP_REVIEW_ADDENDUM_20261019T095134Z.json": {
+      "bytes": 2738,
+      "sha256": "611589db1142cedbfdbf94127f48cbacf697941694d187c9518105d662cda8cc"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/m_guard/M_GUARD_CAP_REVIEW_ADDENDUM_20261019T095134Z.md": {
+      "bytes": 1851,
+      "sha256": "a0009bdb3e178c7ba0aef8230ac10408a6336e96345b55a1d6a1329d53e7e2fa"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/m_guard/m_guard.py": {
+      "bytes": 20497,
+      "sha256": "ca2dab7509c46ad82be253f5b054f7f1da85b283f72251891acc65f74017a8ad"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/m_guard/synthetic_test_run_1792403182770416032.json": {
+      "bytes": 3527,
+      "sha256": "0761125279333515f5d18387ea43a79ff17f60af2f35c31d470844feb5a8dab2"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/m_guard/synthetic_test_run_1792403253137561303.json": {
+      "bytes": 3988,
+      "sha256": "ccfeab4f2295c40e597515e2a49166efa499ae06a5cd36439fece482bd8d7e8d"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/m_guard/synthetic_test_run_1792403285030119968.json": {
+      "bytes": 4138,
+      "sha256": "4b6a8f0b0bd18bf63fb6eca42880dc7c17c7f017a9facc39fffdef8c8daa24ea"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/m_guard/synthetic_test_run_1792403317344888359.json": {
+      "bytes": 4137,
+      "sha256": "d55ced8bb98f0fa4ad84e7dcd8b19a73fed8ae71920672676dfb692c5a0ebb44"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/m_guard/synthetic_test_run_1792403448833628192.json": {
+      "bytes": 4437,
+      "sha256": "24026d8a5392c87f8112f5b3d080c204fbeb28dc73eb0aa0157c5ef3391e6830"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/m_guard/test_m_guard.py": {
+      "bytes": 13712,
+      "sha256": "fb23cb15e6f5826c1b3bbab438909dd6d08c54c3cc4da35903d08c5ea60a50d0"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/operator_readiness/account_readiness_check.py": {
+      "bytes": 1839,
+      "sha256": "31e38006d6827966fd608d3137670e92db4577293fc3967c0166fc0435b14f2a"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/operator_readiness/test_account_readiness.py": {
+      "bytes": 2104,
+      "sha256": "112d21f50269536f22cc6e0c13d91d765007eb1d9ac4d52abbf56f68dd0e514d"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog/AUDIT.json": {
+      "bytes": 7895,
+      "sha256": "7901cd2b97f67a3f774911182b66a36d1984f05502b883f7f5dafef3ddfc3adf"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog/AUDIT.md": {
+      "bytes": 8647,
+      "sha256": "07245bdc88a83fe12a81766b0305aac3a850fcc15803005644eb3ab92c6a4b6a"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog/AUDIT_ADDENDUM_V2.json": {
+      "bytes": 3183,
+      "sha256": "fc8300c8e908d2bf30f7d233010b6147988d887cd380faec2bebd6ca05bb9899"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog/AUDIT_ADDENDUM_V2.md": {
+      "bytes": 1816,
+      "sha256": "29db6fa7475a2925853737ba98f6e3a7b7e5eb0530928dcbfe6987b5006f9579"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog/M_GUARD_CROSS_REVIEW_20261019T095139285754Z.json": {
+      "bytes": 2267,
+      "sha256": "756d9b12ffcbe2e61fce81e66f707fffdb71381c77ec504e6184f0734448abbe"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog/RESOURCE_CONSISTENCY_AUDIT.json": {
+      "bytes": 6956,
+      "sha256": "581be32eb842facfcb02a1a3a113bc9094e8fc1006e57378bf23143f1accfcac"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog/RESOURCE_MALFORMED_LIMIT_REPRO_V1.json": {
+      "bytes": 1201,
+      "sha256": "aacd845fba733c52d4985512146e1e4bd2ce0d4df3f91d5cb3ee60047d494c3b"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog/RESOURCE_POLICY_PENDING_REVIEW.json": {
+      "bytes": 2044,
+      "sha256": "bc715d56c63895997a384779aec0350d673f85a1b73b2bc38e2caacd42b66813"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog/RULESET.json": {
+      "bytes": 2084,
+      "sha256": "3ee9eca1226d8d9b79046d9e19a6c7152d5ab0fd5e0f53bef90e9e5e92ac6374"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog/RULESET.sha256": {
+      "bytes": 95,
+      "sha256": "09feb49f3045a368cf1e2a39d8f9b70cf95049aa5d779d4492d96bbec68a1fb4"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog/TEST_OUTPUT.txt": {
+      "bytes": 3597,
+      "sha256": "f3185853b91af19c871bac72d0972fa92bd7062aa2e8738598055743af2c8def"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog/TEST_OUTPUT_V2.txt": {
+      "bytes": 3776,
+      "sha256": "a357eb3b8533c02e523b496ede9c14d710292de461ed0e90e41ff138d6b0f86f"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog/TEST_RESULT.json": {
+      "bytes": 389,
+      "sha256": "27d4ca9d25806da20f7b343ca5437ac22f9500c11a9bbd6eaea0c2f8aec57147"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog/TEST_RESULT_V2.json": {
+      "bytes": 1079,
+      "sha256": "7a4c247e75a8be4de26c6cc69da92d5ffbd41590889775f09a10102515e518fe"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog/resource_policy.py": {
+      "bytes": 3650,
+      "sha256": "1ea674c6b6b3e4327f7ace92868b55a2af0e54a4317d11e8606521c20115425f"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog/test_watchdog.py": {
+      "bytes": 15156,
+      "sha256": "2129a95d24cc5d981b470e8a0e4a6336ec2eefddc53ac7b57e54fb5bc6b68b23"
+    },
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog/watchdog_rules.py": {
+      "bytes": 13003,
+      "sha256": "1ec64931384f34530baa7fac97df009e6411b638cf49f478773451dac88087fa"
+    },
+    "/home/user/vcc/docs/final_login_runbook.md": {
+      "bytes": 5027,
+      "sha256": "429faa2c1d75a176f77d0011df3997dc92033d58ee350e0cd6cd5b66962c58cc"
+    }
+  },
+  "new_operational_code_not_in_report_commit": true,
+  "accepted_closure_reports_unchanged": true
+}

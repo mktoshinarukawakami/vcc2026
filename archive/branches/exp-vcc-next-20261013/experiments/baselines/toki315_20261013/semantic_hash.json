@@ -1,0 +1,23 @@
+{
+ "semantic_sha256": "00cdb4f6bfd497c5ecc1e87c243a71ca9384dfe0fd196aba4d8a91fb4e5d054d",
+ "n_cells": 360000,
+ "n_genes": 18533,
+ "contexts": {
+  "A": 120000,
+  "B": 120000,
+  "C": 120000
+ },
+ "n_targets_per_context": {
+  "C": 300,
+  "A": 300,
+  "B": 300
+ },
+ "cells_per_target_context_histogram": {
+  "400": 900
+ },
+ "stored_entries": 2397494479,
+ "max_counts_per_cell": 52219,
+ "negative_values": 0,
+ "non_integer_values": 0,
+ "file": "/home/user/vcc/data/interim/vcc_submission_v11_topline_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom_dualmoment_pbamp0.2_pbanti0.75_pbvoteagree-punchnorm1.15_mctx-b095-k200/prediction_v11_topline.h5ad"
+}

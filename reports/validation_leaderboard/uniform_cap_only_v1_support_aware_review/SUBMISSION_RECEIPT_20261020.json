@@ -1,0 +1,35 @@
+{
+ "schema": "uniform_cap_submission_receipt/1",
+ "candidate": "uniform-cap-only-v1",
+ "entry_id": "TvAqqxoBvyIklKNiOp3U",
+ "submission_date_utc": "2026-10-20T11:26:39.881178Z",
+ "model_name": "uniform-cap-only-v1: toki315 + B/C 2-50kb CPM cap only",
+ "description": null,
+ "flags": "-m only",
+ "vcc_path": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/uniform_cap_only_v1.vcc",
+ "vcc_sha256": "a1cf70375c4bb5ffb03a3b7624233b2c7dff217578c33b16e8ecea6ee2e197fb",
+ "bytes_uploaded": 3923886080,
+ "md5_verified": true,
+ "server_status_after_submit": "launching",
+ "is_final": false,
+ "pre_submit_checks": {
+  "team_id": "Fw2nY4ZmIxMozDnzFKPC",
+  "team_name": "Toshi",
+  "can_submit": true,
+  "blockers": [],
+  "approved": true,
+  "identity_verified": true,
+  "daily_allowance_precheck": "not skipped"
+ },
+ "artifact_audit": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/artifact_review/real_audit_20261020_03/COMPLETE.json",
+ "user_approval": "Claude Code chat 2026-10-20: 'ok to submit' then, with a fresh token, 'you are OK to submit.'",
+ "token_handling": "fresh user token passed inline as VCC_TOKEN env only; not written to any file; previous 10/10 token was revoked",
+ "console_log": {
+  "path": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/SUBMIT_20261020.console.log",
+  "sha256": "63e09b6bc491f42e7bd0abf47604e727a71a824b926819734be79239d6884e3e",
+  "note": "contains account email inside storage file_path"
+ },
+ "submit_count": 1,
+ "upload_count": 1,
+ "recorded_utc": "2026-10-20T11:39:18+00:00"
+}

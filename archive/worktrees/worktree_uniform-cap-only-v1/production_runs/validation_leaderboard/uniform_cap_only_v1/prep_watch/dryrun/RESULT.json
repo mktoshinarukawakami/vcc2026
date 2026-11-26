@@ -1,0 +1,155 @@
+{
+  "candidate": "uniform-cap-only-v1",
+  "mode": "dryrun",
+  "started_utc": "2026-10-20T03:13:31.595603+00:00",
+  "watchdog_sha256": "3fb2b3f738227b9bf08f50ec1061c94170a1b9d12f16f0e8ea84cfb3619522a5",
+  "plan_sha256": "68a2aa03fdda876785e36e3e66ce6c9093ed232c795279f00284e272cfa0f162",
+  "prediction_sha256": "bfa81530c616ed3b1f33d9d07ffc3d1c4c8c8c3d0687e13942b9558d854522a8",
+  "request_sha256": "46ea70fec298bc749d8069b04d82ad8e4dc5fb01b34468eceb5e6c7fe930bdde",
+  "status": "PASS",
+  "account": "UNKNOWN",
+  "quota": "UNKNOWN",
+  "auth_required": false,
+  "submit_count": 0,
+  "upload_count": 0,
+  "thresholds": {
+    "E_PSI_FULL": 50.0,
+    "E_PSI_SECONDS": 300,
+    "GAP_S": 30.0,
+    "F_WINDOW_S": 1800,
+    "F_CPU_S": 60.0,
+    "F_IO_BYTES": 67108864,
+    "F_SWAP_GROW": 268435456.0,
+    "SWAP_STOP": 4.0
+  },
+  "original_a2_watch_bytecode_sha256": "c9d72a7304f7cf817a31b05891745c464dfd83df0c517b299ded443cb95f0d1a",
+  "watch": {
+    "started": "2026-10-20T12:13:31+09:00",
+    "stops": [],
+    "observed": [
+      {
+        "at": "2026-10-20T12:14:46+09:00",
+        "code": "SWAP_GT_4GIB",
+        "message": "prep scope swap peak 5.69 GiB (J rule: OBSERVED, not a STOP)"
+      },
+      {
+        "at": "2026-10-20T12:15:46+09:00",
+        "code": "MEMAVAILABLE_LT_1GIB",
+        "message": "MemAvailable 0.98 GiB (OBSERVED only)"
+      }
+    ],
+    "peak_rss_gib": 20.436702728271484,
+    "peak_mem_gib": 20.588512420654297,
+    "peak_swap_scope_gib": 24.833209991455078,
+    "peak_sys_swap_used_gib": 25.230457305908203,
+    "min_swap_free_gib": 22.769542694091797,
+    "min_mem_available_gib": 0.8418464660644531,
+    "psi_peak": {
+      "some_avg10": 46.47,
+      "some_avg60": 13.37,
+      "some_avg300": 3.87,
+      "full_avg10": 46.47,
+      "full_avg60": 13.37,
+      "full_avg300": 3.87
+    },
+    "psi_full60_ge50_longest_s": 0.0,
+    "mem_available_lt1_seconds": 15.000435824998931,
+    "scopes_seen": [
+      "vcc-mock-def-full-prep-uco-dryrun-20261020031331.scope"
+    ],
+    "wrapper_rc": 0,
+    "finished": "2026-10-20T12:19:16+09:00",
+    "elapsed_wall_s": 345.0,
+    "elapsed_monotonic_s": 345.0,
+    "journal_oom_lines": [],
+    "journal_clock_jump_lines": [],
+    "cumulative_tree": {
+      "rchar": 38431733909,
+      "wchar": 1398,
+      "read_bytes": 41062895616,
+      "write_bytes": 8192,
+      "cpu_s": 143.28
+    },
+    "cgroup_cpu_usage_s": 143.273554
+  },
+  "scope_result": {
+    "mode": "dryrun",
+    "rc": 0,
+    "seconds": 344.7319256539995,
+    "command": [
+      "systemd-run",
+      "--user",
+      "--scope",
+      "--quiet",
+      "--unit=vcc-mock-def-full-prep-uco-dryrun-20261020031331",
+      "-p",
+      "OOMPolicy=continue",
+      "--",
+      "/home/user/vcc/.venv/bin/python",
+      "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/prep_readiness/candidate_prep.py",
+      "--scope-child",
+      "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/prep_watch/dryrun/launch_config.json"
+    ],
+    "prep_argv": [
+      "/home/user/.local/bin/vcc",
+      "prep",
+      "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/prediction.h5ad",
+      "-g",
+      "/home/user/vcc/data/external/vcc_2026_controls/gene_names.csv",
+      "--perts",
+      "/home/user/vcc/data/external/vcc_2026_controls/pert_counts.csv",
+      "--dry-run"
+    ],
+    "log": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/uniform_cap_only_v1.vcc.dry_run.log",
+    "log_sha256": "ed08970f169ed2061550d773f1b4f499b77829b91e4f2ab1e614de99b61d5494"
+  },
+  "effective_scope": {
+    "membership": "/user.slice/user-1000.slice/user@1000.service/app.slice/vcc-mock-def-full-prep-uco-dryrun-20261020031331.scope",
+    "ancestors": [
+      {
+        "path": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/vcc-mock-def-full-prep-uco-dryrun-20261020031331.scope",
+        "memory.max": "max",
+        "memory.swap.max": "max"
+      },
+      {
+        "path": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice",
+        "memory.max": "max",
+        "memory.swap.max": "max"
+      },
+      {
+        "path": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service",
+        "memory.max": "max",
+        "memory.swap.max": "max"
+      },
+      {
+        "path": "/sys/fs/cgroup/user.slice/user-1000.slice",
+        "memory.max": "max",
+        "memory.swap.max": "max"
+      },
+      {
+        "path": "/sys/fs/cgroup/user.slice",
+        "memory.max": "max",
+        "memory.swap.max": "max"
+      }
+    ],
+    "effective_memory_max": "max",
+    "effective_memory_swap_max": "max"
+  },
+  "resource_gate": {
+    "status": "PASS",
+    "estimated_ram_gib": 61.0,
+    "stored_entries": 2397493157,
+    "ram_review_above_gib": 64.0,
+    "entries_review_above": 2520000000,
+    "checks": {
+      "dry_run_complete": true,
+      "contexts_ABC": true,
+      "cells_360000": true,
+      "genes_18533": true,
+      "target_verification": true
+    },
+    "cells_per_target": 400,
+    "note": "400 cells/target is enforced by unchanged CLI defaults and verified official perts; independent output audit remains required"
+  },
+  "finished_utc": "2026-10-20T03:19:16.651592+00:00"
+}

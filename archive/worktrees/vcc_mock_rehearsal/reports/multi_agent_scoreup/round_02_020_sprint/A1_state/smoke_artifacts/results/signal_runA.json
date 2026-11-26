@@ -1,0 +1,16 @@
+{
+ "ctB": {
+  "median_cosine": 0.004092759918421507,
+  "median_centered_cosine": 0.014415843412280083,
+  "pred_kd_median": -0.004029393196105957,
+  "real_kd_median": -1.0149341821670532,
+  "n_kd_negative": 8
+ },
+ "ctC": {
+  "median_cosine": 0.006296293810009956,
+  "median_centered_cosine": -0.006508830934762955,
+  "pred_kd_median": 0.00029098987579345703,
+  "real_kd_median": -0.9915896058082581,
+  "n_kd_negative": 4
+ }
+}

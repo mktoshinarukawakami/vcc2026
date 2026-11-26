@@ -1,0 +1,1 @@
+{"probe": "GNU_LONGNAME_EXTENSION", "observed": "ACCEPTED", "expected_if_strict_two_physical_members": "REJECT", "decoded_bytes": 4, "fixture_only": true}

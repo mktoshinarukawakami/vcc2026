@@ -1,0 +1,77 @@
+{
+  "status": "VERIFIED_DIAGNOSIS_COMPLETE_STRICT_GATE_FAIL_PRESERVED",
+  "utc": "2026-10-20T01:23:08.356496+00:00",
+  "reviewer": "resume_classifier_review",
+  "claim_basis": "Only small saved receipts/tables inspected; production data not reopened",
+  "checks": [
+    "900 candidate scan/table/comparison rows agree, keys and hash equality flags reconciled",
+    "Expected sets match earlier independent D-coordinate receipt; observed changed sets and missing/extra sets recomputed from saved block hashes",
+    "Complete diagnosis and unchanged strict FAIL distinguished; candidate remains ineligible for prep",
+    "Saved byte SHA and semantic SHA reconcile; scanner reports shape/finite integer/nonnegative contracts",
+    "Wrapper nonzero matches intentional strict FAIL; saved lifecycle proves own scope inactive/empty and power restored to original AC180"
+  ],
+  "summary": {
+    "A": {
+      "expected": 0,
+      "actual": 0,
+      "missing": [],
+      "extra": [],
+      "unchanged": 300
+    },
+    "B": {
+      "expected": 91,
+      "actual": 85,
+      "missing": [
+        "BCL6",
+        "PRNP",
+        "SAP30L",
+        "SPATA20",
+        "TMED3",
+        "ZNF444"
+      ],
+      "extra": [],
+      "unchanged": 215
+    },
+    "C": {
+      "expected": 94,
+      "actual": 92,
+      "missing": [
+        "DHRS1",
+        "TMED3"
+      ],
+      "extra": [],
+      "unchanged": 208
+    }
+  },
+  "all_A_blocks_equal": true,
+  "changed_blocks": 177,
+  "unchanged_blocks": 723,
+  "outside_expected_changed_target_set_changes": 0,
+  "missing_context_target_pairs": 8,
+  "missing_unique_targets": 7,
+  "diagnostic_complete": true,
+  "strict_gate_replay": "FAIL",
+  "eligible_for_prep": false,
+  "wrapper_exit_interpretation": "Exit1 and STOP_AUDIT_EXECUTION_REVIEW reflect preserved strict gate FAIL; saved diagnostic is COMPLETE, not a new incomplete diagnostic execution.",
+  "cause_of_missing_changes": "UNKNOWN; actual cause requires separate evidence, not inferred from identical output alone",
+  "artifacts_sha256": {
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/diagnostic_20261020T005145Z/result_01/DIAGNOSTIC_RESULT.json": "91ce58a9b78a550e6da21994d47c9f068cf53addadb7d62a0dd58b89d8be96ed",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/diagnostic_20261020T005145Z/result_01/BLOCK_COMPARISON.json": "76c09e26fb437ff6472f367bd15134f803fc42eee0ff052aae0a71ff20a8ccb0",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/diagnostic_20261020T005145Z/result_01/SCAN_RESULT.json": "2373bea237e4748ab0fca51004e5f698d54b29c88df6977013e3e64d03825811",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/diagnostic_20261020T005145Z/result_01/BLOCK_AUDIT.tsv": "93953d7e6c7736e44c682197a754a4f75e1be39627f0cd03f0ace1f84a33452c",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/diagnostic_20261020T005145Z/result_01/CANDIDATE_BLOCK_HASHES.tsv": "ee097749c7c8361f1d9e79027e652998a6f2736544bfd589d3f6c0c5e26f61c0",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/diagnostic_20261020T005145Z/result_01/ORIGINAL_GATE_REPLAY.json": "feab01428fbb1a4b97af05c997b261bb1693233990da252c5cc199186f3f9903",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/diagnostic_20261020T005145Z/result_01/PREDICTION_FILE_AUDIT.json": "f91d5857dfc7628c7ce790b295589d87d8fc76677eccfd22c17d7c3afe334075",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/audit_execution_v1/attempt_diagnostic_20261020_01/AUDIT_EXECUTION_RESULT.json": "b873e0a6f5a863a585b2df83dd92d80ec67423bdd16fe62264c7ad12ec972c0b",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/audit_execution_v1/attempt_diagnostic_20261020_01/events.jsonl": "42685332ce9f891737f9bb39f239ae2b03493dd560b08df334c7bf1f17c36922",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/coordinate_audit/attempt_01/COORDINATE_AUDIT.json": "6a046fd2c00f79bbfd5b633b92b5295e126e8329ad7274521784ec40576b1c20",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/attempt_real_01/OUTPUT_AUDIT.json": "005bed007f1b57775e82bbbae92d85bb83156719bb329e662a84566ea91e025e"
+  },
+  "review_elapsed_s": 0.00943050800015044,
+  "review_maxrss_kib": 20392,
+  "real_data_scans": 0,
+  "job_launches": 0,
+  "power_changes": 0,
+  "credential_reads": 0,
+  "submit_upload_count": 0
+}

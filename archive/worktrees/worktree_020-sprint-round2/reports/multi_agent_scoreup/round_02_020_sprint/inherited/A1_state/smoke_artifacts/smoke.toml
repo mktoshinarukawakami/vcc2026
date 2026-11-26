@@ -1,0 +1,13 @@
+# SYNTHETIC smoke-test split: ctC = whole-context hold-out (zeroshot test); ctA SG0013/SG0014 = fewshot val
+[datasets]
+synth = "/home/user/vcc_state_sandbox/smoke/data/processed"
+
+[training]
+synth = "train"
+
+[zeroshot]
+"synth.ctC" = "test"
+
+[fewshot]
+[fewshot."synth.ctA"]
+val = ["SG0013", "SG0014"]

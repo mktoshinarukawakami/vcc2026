@@ -1,0 +1,52 @@
+{
+ "body": {
+  "B_at_calibration_m": 0.08915064506664855,
+  "c_ctrl": 14.674333887742824,
+  "calibration_render": {
+   "collapse_pb_max_diff": 0.0,
+   "diffcos_median": 0.9999511444926956,
+   "diffcos_n_low": 0,
+   "negative_counts": 0,
+   "seconds": 387.6
+  },
+  "calibration_seed": {
+   "global_seed": 111101,
+   "n_seed_rows": 900,
+   "seed_policy": "keyed_v1",
+   "seed_rows_sha256": "9679f4271375f4f357edc6928977782818563948da7b4198e67a3273492878c6"
+  },
+  "claim_at_calibration_m": 0.23755127165566842,
+  "context_id": "E",
+  "control_file": "data/external/vcc_2026_controls/context_B.h5ad",
+  "control_sha256": "41557555b3febf6db19fd930b4dd7db88941840077bf985d14dfff959c782380",
+  "cpm_d_sha256": "5260ee95e67b370adfd7dd3314008d09ba67768ab07fe674480a00f091f28b04",
+  "d_rows_sha256": {
+   "cpm": "b20ab3deb08a4cf3d6d7da1489a8611d3dc210486eb3a97a627eec2fb8c5a982",
+   "pb": "b20ab3deb08a4cf3d6d7da1489a8611d3dc210486eb3a97a627eec2fb8c5a982"
+  },
+  "derived_m": 1.591029519452897,
+  "expected_b_over_claim": 0.9500000000000001,
+  "m_source": "calibrate_b_claim",
+  "n_targets": 300,
+  "params": {
+   "accepted_max": 0.96,
+   "accepted_min": 0.94,
+   "budget_ts": 50000.0,
+   "calibration_m": 1.0,
+   "canonical_output_cells": 400,
+   "k_collapse": 200,
+   "m_cap": 1.7,
+   "pb_amplitude_abs": 0.2,
+   "pb_reference_shrink": 0.6,
+   "pool_k": 4,
+   "target_ratio": 0.95,
+   "untested_cpm_below": 5.0
+  },
+  "pb_d_sha256": "a045fd9f79fe709c0a813af5d330e748867f484bd74e7fcaff7b88877e6e7869",
+  "ratio_at_calibration_m": 0.3752901192458056,
+  "schema": "m_calibration/1",
+  "spec_sha256": "5eb3d5b4ce8237317adeb42e000eb686932ca11849e00c51b1bcad3d2db151ab",
+  "target_list_sha256": "c9c4c9a69f76afd4507e9a7619fe9925c19ff34e5878c7854493683b23bea5ca"
+ },
+ "calibration_artifact_sha256": "b65c4aea5e2a6185662b814d2cc1e12450749d327cae458c8aa7bfd9ab937972"
+}

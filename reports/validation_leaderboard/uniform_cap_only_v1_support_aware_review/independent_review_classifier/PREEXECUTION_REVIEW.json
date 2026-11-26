@@ -1,0 +1,34 @@
+{
+  "status": "PASS_PREEXECUTION_REVIEW",
+  "utc": "2026-10-20T01:45:53.663547+00:00",
+  "reviewer": "resume_classifier_review",
+  "source_sha256": {
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/support_aware_audit.py": "96b1bedb56f9053e692b91f4cd74fbf924f1030677623370e0ac0be570cad7a7",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/audit_launcher.py": "7205abbfb7aecc4ec9e5db74401c678c6b75632218a417ec1ff81432c39eae75",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/independent_review_classifier/test_support_review.py": "8a23e9e7d89a7a7f9c365cd7a5ccb730bda99749b9a882f1e034abc5d6f19c92",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/support_math.py": "206d6449f5c9bb14fe22414f050ff83b565940a856fe8fff8dac43717a67cc96"
+  },
+  "tests_run": 6,
+  "failures": 0,
+  "errors": 0,
+  "maxrss_kib": "UNKNOWN_NOT_MEASURED",
+  "findings": [
+    "Main retains fresh full prediction SHA before/after and original evidence/source preservation checks; score_seenfalse/model unchanged are explicit operator exception history.",
+    "PathA derives expected sets independently from D/control_p; PathB uses SHA-bound saved900block hashes plus fresh original production scan equality. No effective/missing count hardcoded.",
+    "Original pinned scanner and strict comparator replay unchanged; only exactly same originalFAIL is accepted as replay.",
+    "Expected-setpartition, contextpanel subset,900orderedunique blocks, A unchanged, noncap unchanged, zeroonly unchanged and missing/unexpected effective sets enforced.",
+    "Comparison result/checks are populated before support gate failure so negative diagnostic evidence is retained.",
+    "Six synthetic tests cover valid900blocks, missingeffective, unexpected/noncap, zeroonly, Achange, keyorder, outsidepanel, exact childfrontend forwarding and foreignconfig/program refusal.",
+    "Frontend uses isolated original6G2G runner with new source pins and exact command; forwards immutable source manifest into actual child, preserving effectiveancestor limit guards and existing power/cleanup lifecycle."
+  ],
+  "limitations": [
+    "I authored support_math.py; its mathematical source/helper correctness still requires independent root review (root has reported source review good).",
+    "No real compute_expected, original production scan, support audit, job, power or auth operation was executed by this reviewer.",
+    "Actualone-audit source/inputs manifest must bind final hashes and be immutable before rootlaunch."
+  ],
+  "actual_support_aware_audit_runs": 0,
+  "production_data_scans": 0,
+  "power_changes": 0,
+  "credential_reads": 0,
+  "submit_upload_count": 0
+}

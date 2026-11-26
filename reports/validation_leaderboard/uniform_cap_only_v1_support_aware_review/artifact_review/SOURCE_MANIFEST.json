@@ -1,0 +1,56 @@
+{
+  "status": "FROZEN_SOURCE_SNAPSHOT",
+  "schema": "support_aware_operator_artifact_source_manifest/1",
+  "created_utc": "2026-10-20T05:45:56.101162+00:00",
+  "sources": {
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/artifact_audit/revision_v2/audit_vcc_v2.py": "9a31ade04ba4535405c4657e93010e30dfdc1d5932daf9f253f7c92647b84bf9",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/artifact_audit/revision_v2/test_audit_vcc_v2.py": "852d3d29068f5f1a9786f24786bbafee6720b1aecf2a475c2112c3774af348c1",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/audit_prediction.py": "bf8f9fecf24e39287cf831e75aa618f0ef32d8f9859516c9c5daf407ec7c2008",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/prep_readiness/prep_controller.py": "aa4715fea9fa9fe7d1db1966908869914d06f00ebda472c33dabb6908eb579a4",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/prep_readiness/candidate_prep.py": "1fee296ba5fc3824679779d7a3057dc2831b41762e4f35a0f0cfd320f8384df3",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/render_readiness/render_launcher.py": "e86b39584bb55f6c8e11b7aeb5e4f0d27b4df596bdca8130121ada2df1617003",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/safety_v2/launch_v2.py": "08f231929cfbd78922be42e355833c391b275b40b9f3eddf6f3a830365765e11",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/safety_v2/lifecycle_safety.py": "3ef36d1de74cfa1080344f580a83130e0bd397b88b333c5b649cd3b76f2d0e8c",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/resume_20261020_01/ide_controlplane_v2.py": "31edaf0c3b54bd9a524dac0a4112d7d738bda75d8bac94ce749b10600fae706e",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/resume_20261020_01/execute_candidate.py": "9b5beec1ea162bd1a795d262e8b26007def253b6066cd187e53215c46fc80810",
+    "/home/user/.local/share/uv/tools/vcc-cli/lib/python3.11/site-packages/vcc/prep.py": "bd99d6972936aadec4d0da403af36917da1f30018ae227a80a6e34072a96cb55",
+    "/home/user/vcc_mock_rehearsal/reports/mock_def/attempt2_resume/orchestrate.py": "3fb2b3f738227b9bf08f50ec1061c94170a1b9d12f16f0e8ea84cfb3619522a5",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/resume_20261020_01/IDE_IDLE_OBSERVATION.json": "3a7bf400d33ee75057129ce6554111e9172fc83fff153428f60b1af3a8deb313",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/RESOURCE_AUTHORIZATION.json": "08aeeb87da6b417fde0d5af126de6081dbbf3761866b438be91ddea1ed721183",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/USER_RESOURCE_APPROVAL.json": "ca741d5c14359f4fcbfe7f5458a82ecb8bd884aa0978be7ecedde98b1304a430",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/CANDIDATE_METADATA.json": "e7236bbcb2474df69710520d2e3b79c912a7b85180b23aa0f49c47d1e34f33ff",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_plan.yaml": "68a2aa03fdda876785e36e3e66ce6c9093ed232c795279f00284e272cfa0f162",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/artifact_review/audit_support_artifact.py": "963184373426743a1e8ff8ec540cd9256b399d6bf8b95b047c47c2b4a7834ac5",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/artifact_review/test_audit_support_artifact.py": "9f4e8fe4d1335854a7f6b7683b46b6eda0ae864470eef0c38dd2ebc496930e3b",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/attempt_real_01/OUTPUT_AUDIT.json": "005bed007f1b57775e82bbbae92d85bb83156719bb329e662a84566ea91e025e",
+    "/home/user/.codex/attachments/a2259247-8676-4b2d-adf0-55dbf111820c/Pasted text.txt": "d2a51aee400a0b2306f8d1716fb7f5a28435afd52b55b5cbbd39a5e4986f21c0",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/support_aware_audit.py": "c7d56713bbae8864769c5d53dc358b183bf89b4829bed197816dea849621fa73",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/prep_integration/launch_support_prep.py": "ac1b6949b3fd77357ec9138f504f24e465bd49b7a88b7466c0912fc7f59a6b60",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/SUPPORT_AWARE_AUDIT.json": "9f3ffb9e56d8845fe7d97be7356b9acf3244a68315c48a2fd86858513cd6fe14",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/OPERATOR_EXCEPTION_RECORD.yaml": "5776c8e85b62d74464d2d81424a86776b78da00e1c99e98dbe14a281b2ab5de9",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/prep_integration/HOTFIX_20261020_prep_controller_sha_path.json": "c6461c35000fe02a1b7065b4f5d1d9e990e4ab33221cd9f155a0fbc363b1a742",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/artifact_review/HOTFIX_20261020_adapter_binding.json": "523ac1b84c3773338d10fce14f064dbfa9c5a55daa2c5ac1e4e13097b1a757c8"
+  },
+  "runtime_bindings": {
+    "prep_controller": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/prep_readiness/prep_controller.py",
+    "prep_helper": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/prep_readiness/candidate_prep.py",
+    "power_helper": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/render_readiness/render_launcher.py",
+    "lifecycle_wrapper": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/safety_v2/launch_v2.py",
+    "lifecycle_safety": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/safety_v2/lifecycle_safety.py",
+    "process_classifier": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/resume_20261020_01/ide_controlplane_v2.py",
+    "root_driver": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/resume_20261020_01/execute_candidate.py"
+  },
+  "operator_bindings": {
+    "support_audit_source": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/support_aware_audit.py",
+    "prep_frontend": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/prep_integration/launch_support_prep.py"
+  },
+  "derived_from_template": {
+    "path": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/artifact_review/SOURCE_MANIFEST_TEMPLATE.json",
+    "sha256": "060a8fed55ac73dc7450d2303066d37902c6cf6c6ec638f046f0e4f39d8fddb0"
+  },
+  "hotfix_records": [
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/prep_integration/HOTFIX_20261020_prep_controller_sha_path.json",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/artifact_review/HOTFIX_20261020_adapter_binding.json"
+  ],
+  "finalization": "All pending entries replaced with measured on-disk digests; 3 runtime sources + frontend carry the user-approved 2026-10-20 hotfix (bound by the adapter to immutable backups). Original manifests/templates untouched."
+}

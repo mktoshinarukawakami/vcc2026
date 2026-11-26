@@ -1,0 +1,32 @@
+{
+ "schema": "challenger_winner_selection/1",
+ "utc": "2026-10-28T06:09:28+00:00",
+ "rule": "directive sec. 8 / PLAN.json winner_rule: both FAIL -> no challenger, Safe only; no threshold or formula change after results",
+ "diagnostic_A": {
+  "id": "depmap_context_strength_pb_v1",
+  "verdict": "FAIL",
+  "reason": "NOT_EVALUABLE (HEK293T has no DepMap CRISPR gene effect); decided by the user 2026-10-23 before any metric"
+ },
+ "diagnostic_B": {
+  "id": "ccle_context_gain_pb_v1",
+  "verdict": "FAIL",
+  "result": {
+   "path": "/home/user/vcc/reports/final_challenger/context_identity_diagnostics/RESULT_B.json",
+   "sha256": "fdfe36031cd73fca2ed6d83ffe26109c92cd64b170d8de5dd4a2e39eb21c24f2"
+  },
+  "run": {
+   "script": "/home/user/vcc/reports/final_challenger/context_identity_diagnostics/run_diag_b_v2.py",
+   "sha256": "ff22ade5f96f3ea475e3c18d679bb0ffdf0f9a2640ec990de74e6750a676f435",
+   "note": "v1 OOM-killed at load before any metric (kept as record); v2 = same definitions, T located first, loader called for T only"
+  }
+ },
+ "winner": null,
+ "challenger_plan_created": false,
+ "heavy_challenger_jobs": 0,
+ "final_entry": {
+  "entry_id": "OrFk0xzx2RpE45QLoLHg",
+  "model_name": "Cell Ninja",
+  "model": "Safe",
+  "stays_last_and_intended_for_prize": true
+ }
+}

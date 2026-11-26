@@ -1,0 +1,14 @@
+{
+ "at": "2026-10-15T16:56:25+09:00",
+ "purpose": "stabilise observation conditions for the resume (host sleep NOT asserted as the swap cause)",
+ "scheme": "SCHEME_CURRENT = 381b4222-f694-41f0-9685-ff5bb260df2e (Balanced)",
+ "before": {"STANDBYIDLE": {"AC_s": 300, "DC_s": 7200}, "HIBERNATEIDLE": {"AC": "0 (never)", "DC": "0x7fffffff"}, "LIDACTION": {"AC": "1 (sleep)", "DC": "0 (do nothing)"}},
+ "after":  {"STANDBYIDLE": {"AC_s": "0 (never)", "DC_s": 7200}, "HIBERNATEIDLE": {"AC": "0 (never)", "DC": "0x7fffffff"}, "LIDACTION": {"AC": "0 (do nothing)", "DC": "0 (do nothing)"}},
+ "commands": ["powercfg /setacvalueindex SCHEME_CURRENT SUB_SLEEP STANDBYIDLE 0", "powercfg /setacvalueindex SCHEME_CURRENT SUB_BUTTONS LIDACTION 0", "powercfg /setactive SCHEME_CURRENT"],
+ "restore_commands": ["powercfg /setacvalueindex SCHEME_CURRENT SUB_SLEEP STANDBYIDLE 300", "powercfg /setacvalueindex SCHEME_CURRENT SUB_BUTTONS LIDACTION 1", "powercfg /setactive SCHEME_CURRENT"],
+ "display_off": "allowed (unchanged)",
+ "ac_power_at_record": "0 (1 = online)",
+ "battery": "Discharging 87%",
+ "windows_update": {"RebootRequired_key": "absent", "CBS_RebootPending_key": "absent", "active_hours": "07:00-01:00", "admin": false, "note": "no pending reboot; updates cannot be paused from this non-elevated session"},
+ "wsl": {"wslconfig": "memory=26GB swap=48GB", "restart": "none planned"}
+}

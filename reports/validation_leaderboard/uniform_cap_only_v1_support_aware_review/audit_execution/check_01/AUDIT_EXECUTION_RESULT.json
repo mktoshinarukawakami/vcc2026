@@ -1,0 +1,38 @@
+{
+  "status": "CHECK_ONLY_NO_SCOPE_OR_POWER_CHANGE",
+  "kind": "output",
+  "command": [
+    "/home/user/vcc/.venv-ce/bin/python3",
+    "-B",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/support_aware_audit.py",
+    "--source-manifest-sha256",
+    "123c77e0313e6b9bedb08fd394cfc1d8d80ba95a0e35233d28420cbfc371f129"
+  ],
+  "started_utc": "2026-10-20T01:48:21.379389+00:00",
+  "execute_requested": false,
+  "source_pins": {
+    "safety_v2/lifecycle_safety.py": "3ef36d1de74cfa1080344f580a83130e0bd397b88b333c5b649cd3b76f2d0e8c",
+    "render_readiness/render_launcher.py": "e86b39584bb55f6c8e11b7aeb5e4f0d27b4df596bdca8130121ada2df1617003",
+    "render_readiness/scope_guard.py": "02bd66d2aa6a1790aadb3c61fd00a4acff4b6d0b980add4a91ce2923ecac58b9",
+    "resume_20261020_01/ide_controlplane_v2.py": "31edaf0c3b54bd9a524dac0a4112d7d738bda75d8bac94ce749b10600fae706e",
+    "output_audit/audit_prediction.py": "bf8f9fecf24e39287cf831e75aa618f0ef32d8f9859516c9c5daf407ec7c2008",
+    "artifact_audit/revision_v2/audit_vcc_v2.py": "9a31ade04ba4535405c4657e93010e30dfdc1d5932daf9f253f7c92647b84bf9",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/support_aware_audit.py": "c7d56713bbae8864769c5d53dc358b183bf89b4829bed197816dea849621fa73",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/support_math.py": "206d6449f5c9bb14fe22414f050ff83b565940a856fe8fff8dac43717a67cc96"
+  },
+  "launcher_sha256": "509606612144e354339fbfaa247882003a6e8ad60bd8d478df65b9876def3d21",
+  "plan_sha256": "68a2aa03fdda876785e36e3e66ce6c9093ed232c795279f00284e272cfa0f162",
+  "submit_count": 0,
+  "upload_count": 0,
+  "credential_reads": 0,
+  "peak_RSS": "UNKNOWN_NOT_SAMPLED",
+  "peak_swap_bytes": "UNKNOWN",
+  "peak_cgroup_memory_bytes": "UNKNOWN",
+  "resource_label": "cgroup charged memory is not RSS",
+  "finished_utc": "2026-10-20T01:48:21.382184+00:00",
+  "wall_s": 1.1217999599466566e-05,
+  "cleanup_status": "NO_SCOPE_LAUNCHED",
+  "power_restore_deferred": false,
+  "events_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "cgroup_peak_precision": "sampled cgroup lifetime peaks through last observation; final journal display is rounded"
+}

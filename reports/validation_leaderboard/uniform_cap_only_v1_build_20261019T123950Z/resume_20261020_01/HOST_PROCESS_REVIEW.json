@@ -1,0 +1,80 @@
+{
+  "utc": "2026-10-19T23:32:26Z",
+  "pid_namespace": "pid:[4026532221]",
+  "process_count": 21,
+  "self_pid": 4892,
+  "heavy": [
+    {
+      "pid": 601,
+      "ppid": 483,
+      "name": "MainThread",
+      "rss_bytes": 1296527360,
+      "exe": "/home/user/.vscode-server/bin/6d62b1d5dace93a33b3a6d3eca1317bd5e15bcb1/node"
+    }
+  ],
+  "ancestry": [
+    {
+      "pid": 472,
+      "ppid": 471,
+      "name": "sh",
+      "rss_bytes": 2039808,
+      "exe": "/usr/bin/dash"
+    },
+    {
+      "pid": 473,
+      "ppid": 472,
+      "name": "sh",
+      "rss_bytes": 2056192,
+      "exe": "/usr/bin/dash"
+    },
+    {
+      "pid": 479,
+      "ppid": 473,
+      "name": "sh",
+      "rss_bytes": 2039808,
+      "exe": "/usr/bin/dash"
+    },
+    {
+      "pid": 483,
+      "ppid": 479,
+      "name": "MainThread",
+      "rss_bytes": 160190464,
+      "exe": "/home/user/.vscode-server/bin/6d62b1d5dace93a33b3a6d3eca1317bd5e15bcb1/node"
+    },
+    {
+      "pid": 601,
+      "ppid": 483,
+      "name": "MainThread",
+      "rss_bytes": 1296527360,
+      "exe": "/home/user/.vscode-server/bin/6d62b1d5dace93a33b3a6d3eca1317bd5e15bcb1/node"
+    },
+    {
+      "pid": 1229,
+      "ppid": 483,
+      "name": "MainThread",
+      "rss_bytes": 555159552,
+      "exe": "/home/user/.vscode-server/bin/6d62b1d5dace93a33b3a6d3eca1317bd5e15bcb1/node"
+    },
+    {
+      "pid": 1256,
+      "ppid": 1229,
+      "name": "codex",
+      "rss_bytes": 325279744,
+      "exe": "/home/user/.vscode-server/extensions/openai.chatgpt-26.1007.21434-linux-x64/bin/linux-x86_64/codex"
+    },
+    {
+      "pid": 4891,
+      "ppid": 1256,
+      "name": "bash",
+      "rss_bytes": 3788800,
+      "exe": "/usr/bin/bash"
+    },
+    {
+      "pid": 4892,
+      "ppid": 4891,
+      "name": "python3",
+      "rss_bytes": 12554240,
+      "exe": "/usr/bin/python3.14"
+    }
+  ]
+}

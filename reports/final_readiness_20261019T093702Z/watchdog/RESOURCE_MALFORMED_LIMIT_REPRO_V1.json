@@ -1,0 +1,39 @@
+{
+  "recorded_utc": "2026-10-19T09:46:52.664581+00:00",
+  "reported_by": "adapter-agent cross-review; independently reproduced before fixing",
+  "resource_policy_source_sha256_before_fix": "729188f4dbdba9be24c3b8923550f70c69bf8fc7ac970089470da6b80db963de",
+  "cases": [
+    {
+      "case": "list",
+      "status": "UNSTRUCTURED_EXCEPTION",
+      "exception": "TypeError",
+      "message": "cannot use 'tuple' as a set element (unhashable type: 'list')"
+    },
+    {
+      "case": "dict",
+      "status": "UNSTRUCTURED_EXCEPTION",
+      "exception": "TypeError",
+      "message": "cannot use 'tuple' as a set element (unhashable type: 'dict')"
+    },
+    {
+      "case": "bool",
+      "status": "STOP_RESOURCE_POLICY_REVIEW",
+      "exception": null,
+      "conflicts": [
+        "prep:YAML_LAUNCHER_DOC_SCOPE_CONFLICT",
+        "prep:launcher:memory_max_bytes:INVALID"
+      ]
+    },
+    {
+      "case": "NaN",
+      "status": "STOP_RESOURCE_POLICY_REVIEW",
+      "exception": null,
+      "conflicts": [
+        "prep:YAML_LAUNCHER_DOC_SCOPE_CONFLICT",
+        "prep:launcher:memory_max_bytes:INVALID"
+      ]
+    }
+  ],
+  "production_operations": 0,
+  "scope": "in-memory synthetic snapshots only"
+}

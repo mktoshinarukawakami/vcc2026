@@ -1,0 +1,143 @@
+{
+  "candidate": "uniform-cap-only-v1",
+  "mode": "full",
+  "started_utc": "2026-10-20T03:21:38.295896+00:00",
+  "watchdog_sha256": "3fb2b3f738227b9bf08f50ec1061c94170a1b9d12f16f0e8ea84cfb3619522a5",
+  "plan_sha256": "68a2aa03fdda876785e36e3e66ce6c9093ed232c795279f00284e272cfa0f162",
+  "prediction_sha256": "bfa81530c616ed3b1f33d9d07ffc3d1c4c8c8c3d0687e13942b9558d854522a8",
+  "request_sha256": "1af7d034440d30bce09995fd7165bbe19ab52215496da196bf12206393e38d04",
+  "status": "PASS",
+  "account": "UNKNOWN",
+  "quota": "UNKNOWN",
+  "auth_required": false,
+  "submit_count": 0,
+  "upload_count": 0,
+  "thresholds": {
+    "E_PSI_FULL": 50.0,
+    "E_PSI_SECONDS": 300,
+    "GAP_S": 30.0,
+    "F_WINDOW_S": 1800,
+    "F_CPU_S": 60.0,
+    "F_IO_BYTES": 67108864,
+    "F_SWAP_GROW": 268435456.0,
+    "SWAP_STOP": 4.0
+  },
+  "original_a2_watch_bytecode_sha256": "c9d72a7304f7cf817a31b05891745c464dfd83df0c517b299ded443cb95f0d1a",
+  "watch": {
+    "started": "2026-10-20T12:21:38+09:00",
+    "stops": [],
+    "observed": [
+      {
+        "at": "2026-10-20T12:22:28+09:00",
+        "code": "SWAP_GT_4GIB",
+        "message": "prep scope swap peak 4.44 GiB (J rule: OBSERVED, not a STOP)"
+      },
+      {
+        "at": "2026-10-20T12:27:28+09:00",
+        "code": "MEMAVAILABLE_LT_1GIB",
+        "message": "MemAvailable 0.92 GiB (OBSERVED only)"
+      }
+    ],
+    "peak_rss_gib": 21.8133544921875,
+    "peak_mem_gib": 22.444625854492188,
+    "peak_swap_scope_gib": 34.17667007446289,
+    "peak_sys_swap_used_gib": 36.032379150390625,
+    "min_swap_free_gib": 11.967620849609375,
+    "min_mem_available_gib": 0.9227943420410156,
+    "psi_peak": {
+      "some_avg10": 35.65,
+      "some_avg60": 11.93,
+      "some_avg300": 4.26,
+      "full_avg10": 35.65,
+      "full_avg60": 11.93,
+      "full_avg300": 4.26
+    },
+    "psi_full60_ge50_longest_s": 0.0,
+    "mem_available_lt1_seconds": 0.0,
+    "scopes_seen": [
+      "vcc-mock-def-full-prep-uco-full-20261020032138.scope"
+    ],
+    "wrapper_rc": 0,
+    "finished": "2026-10-20T12:36:28+09:00",
+    "elapsed_wall_s": 890.5,
+    "elapsed_monotonic_s": 890.5,
+    "journal_oom_lines": [],
+    "journal_clock_jump_lines": [],
+    "cumulative_tree": {
+      "rchar": 71154591263,
+      "wchar": 36646723271,
+      "read_bytes": 123972374528,
+      "write_bytes": 36651814912,
+      "cpu_s": 467.82
+    },
+    "cgroup_cpu_usage_s": 467.817727
+  },
+  "scope_result": {
+    "mode": "full",
+    "rc": 0,
+    "seconds": 889.9287572339999,
+    "command": [
+      "systemd-run",
+      "--user",
+      "--scope",
+      "--quiet",
+      "--unit=vcc-mock-def-full-prep-uco-full-20261020032138",
+      "-p",
+      "OOMPolicy=continue",
+      "--",
+      "/home/user/vcc/.venv/bin/python",
+      "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/prep_readiness/candidate_prep.py",
+      "--scope-child",
+      "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/prep_watch/full/launch_config.json"
+    ],
+    "prep_argv": [
+      "/home/user/.local/bin/vcc",
+      "prep",
+      "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/prediction.h5ad",
+      "-g",
+      "/home/user/vcc/data/external/vcc_2026_controls/gene_names.csv",
+      "--perts",
+      "/home/user/vcc/data/external/vcc_2026_controls/pert_counts.csv",
+      "-o",
+      "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/uniform_cap_only_v1.vcc"
+    ],
+    "log": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/uniform_cap_only_v1.vcc.prep.log",
+    "log_sha256": "03dc26252d687887451ef748619d245d34f348b3aa3e1e4e7a2e0a4a688431fd"
+  },
+  "effective_scope": {
+    "membership": "/user.slice/user-1000.slice/user@1000.service/app.slice/vcc-mock-def-full-prep-uco-full-20261020032138.scope",
+    "ancestors": [
+      {
+        "path": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/vcc-mock-def-full-prep-uco-full-20261020032138.scope",
+        "memory.max": "max",
+        "memory.swap.max": "max"
+      },
+      {
+        "path": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice",
+        "memory.max": "max",
+        "memory.swap.max": "max"
+      },
+      {
+        "path": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service",
+        "memory.max": "max",
+        "memory.swap.max": "max"
+      },
+      {
+        "path": "/sys/fs/cgroup/user.slice/user-1000.slice",
+        "memory.max": "max",
+        "memory.swap.max": "max"
+      },
+      {
+        "path": "/sys/fs/cgroup/user.slice",
+        "memory.max": "max",
+        "memory.swap.max": "max"
+      }
+    ],
+    "effective_memory_max": "max",
+    "effective_memory_swap_max": "max"
+  },
+  "vcc_sha256": "a1cf70375c4bb5ffb03a3b7624233b2c7dff217578c33b16e8ecea6ee2e197fb",
+  "vcc_bytes": 3923886080,
+  "independent_artifact_audit": "PENDING",
+  "finished_utc": "2026-10-20T03:36:37.704744+00:00"
+}

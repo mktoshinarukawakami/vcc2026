@@ -1,0 +1,10 @@
+{
+ "note": "observation-condition deviations during the attempt-2 resume (not stop conditions for H1; recorded for the report)",
+ "events": [
+  {"at": "2026-10-15T17:39:49+09:00", "event": "AC online (launcher precondition met 60 s continuous at 17:40:42; driver launched 17:40:45)"},
+  {"at": "2026-10-15T17:42:24+09:00", "event": "AC offline (battery 80 %, discharging)"},
+  {"at": "2026-10-15T19:39:55+09:00..22:33:46+09:00", "event": "host sleep: wall/monotonic divergence 10266.2 s in memory_monitor.tsv; systemd-resolved 'Clock change detected' 22:33:46 (and 19:45:20); consistent with the DC idle sleep timeout 7200 s (AC sleep was disabled, DC was not)", "stage_running": "dmat_pb (H1)", "swap_peak_dmat_pb_scope_gib_so_far": 0.0},
+  {"at": "2026-10-15T22:44:36+09:00", "event": "AC online again (user plugged the adapter; battery 58 %, charging)"}
+ ],
+ "host_power_settings_changed_since_resume": "none (DC idle sleep 7200 s unchanged; no approval to change)"
+}

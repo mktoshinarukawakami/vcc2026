@@ -1,0 +1,17 @@
+{
+  "canonical_ruleset_sha256": "3518cf50636b2d436dc8e9f10bc08bf670d19cc11f5a18c03b0cf1e3e39e2e4f",
+  "core_corrected_source_threshold_parity": "VERIFIED for named core rules in review MD",
+  "finding": "malformed memory_max_bytes=[] causes TypeError at set(limits), rather than structured resource STOP",
+  "mode": "read-only source review plus one pure malformed-input canary; no other suite run",
+  "other_owner_files_modified": 0,
+  "production_activation": "NOT_DONE",
+  "real_processes_started": 0,
+  "recorded_utc": "2026-10-19T09:46:39.895345+00:00",
+  "source_file_sha256": {
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog/RESOURCE_POLICY_PENDING_REVIEW.json": "bc715d56c63895997a384779aec0350d673f85a1b73b2bc38e2caacd42b66813",
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog/RULESET.json": "3ee9eca1226d8d9b79046d9e19a6c7152d5ab0fd5e0f53bef90e9e5e92ac6374",
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog/resource_policy.py": "729188f4dbdba9be24c3b8923550f70c69bf8fc7ac970089470da6b80db963de",
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog/test_watchdog.py": "13f14c458341d2eb0756222a71f10db168646696b06015710d0675d6484ede80",
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog/watchdog_rules.py": "1ec64931384f34530baa7fac97df009e6411b638cf49f478773451dac88087fa"
+  }
+}

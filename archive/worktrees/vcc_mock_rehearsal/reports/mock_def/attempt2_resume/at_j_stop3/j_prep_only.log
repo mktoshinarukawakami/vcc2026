@@ -1,0 +1,2 @@
+[2026-10-16T11:49:10+09:00] j-full-prep-attempt2: full prep only (dry-run accepted from the previous J attempt)
+STOP at J: j-full-prep-attempt2: prep rc 2, state READY_FOR_PREP (see /home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/mock_only/prediction.vcc.prep.log)

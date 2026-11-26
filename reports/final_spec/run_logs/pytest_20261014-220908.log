@@ -1,0 +1,76 @@
+........F....FF.                                                         [100%]
+=================================== FAILURES ===================================
+________________ test_T6_noncanonical_cells_stop_before_render _________________
+
+mock_root = PosixPath('/home/user/vcc_final/data/interim/_mock_final_test')
+tmp_path = PosixPath('/tmp/pytest-of-user/pytest-0/test_T6_noncanonical_cells_sto0')
+
+    def test_T6_noncanonical_cells_stop_before_render(mock_root, tmp_path):
+        lists = {"D": PANEL[:4], "E": PANEL[:4], "F": PANEL[:4]}
+        cells = {"D": 384, "E": 400, "F": 512}
+        s = mock_spec(list(lists.items()), cells=cells)
+        assert s.context("D").output_cells[PANEL[0]] == 384 and s.context("F").output_cells[PANEL[0]] == 512
+        r = preflight(s, tmp_path / "pf")
+>       assert r["verdict"] == "STOP_NONCANONICAL_OUTPUT_CELL_COUNT" and r["requires_model_review"]
+E       AssertionError: assert ('FAIL' == 'STOP_NONCANO...UT_CELL_COUNT'
+E         
+E         - STOP_NONCANONICAL_OUTPUT_CELL_COUNT
+E         + FAIL)
+
+tests/production/test_final_spec.py:232: AssertionError
+________________________ test_keyed_seed_is_stable_key _________________________
+
+    def test_keyed_seed_is_stable_key():
+        from vcc2026.production.seeds import KeyedV1
+        a, b = KeyedV1(111101), KeyedV1(111101)
+        assert a.render_cell_seed("E", "ACLY") == b.render_cell_seed("E", "ACLY")
+        assert a.render_cell_seed("E", "ACLY") != a.render_cell_seed("D", "ACLY")
+        assert a.render_cell_seed("E", "ACLY") != a.ipf_seed("E", "ACLY")
+>       assert len(a.rec.table()) == 3
+E       AssertionError: assert 5 == 3
+E        +  where 5 = len([{'context': 'E', 'target': 'ACLY', 'stage': 'render_cells', 'kind': 'int', ...}, {'context': 'E', 'target': 'ACLY', '..., 'stage': 'render_cells', 'kind': 'int', ...}, {'context': 'E', 'target': 'ACLY', 'stage': 'ipf', 'kind': 'int', ...}])
+E        +    where [{'context': 'E', 'target': 'ACLY', 'stage': 'render_cells', 'kind': 'int', ...}, {'context': 'E', 'target': 'ACLY', '..., 'stage': 'render_cells', 'kind': 'int', ...}, {'context': 'E', 'target': 'ACLY', 'stage': 'ipf', 'kind': 'int', ...}] = table()
+E        +      where table = <vcc2026.production.seeds.SeedRecorder object at 0x70fbf66e12d0>.table
+E        +        where <vcc2026.production.seeds.SeedRecorder object at 0x70fbf66e12d0> = <vcc2026.production.seeds.KeyedV1 object at 0x70fbf66e2f50>.rec
+
+tests/production/test_final_spec.py:290: AssertionError
+_____________________ test_no_hardcode_in_production_path ______________________
+
+    def test_no_hardcode_in_production_path():
+        import re
+        import os
+        os.environ.setdefault("V11_TAG_IN", "unused")
+        hits = []
+        for name, src in production_sources().items():
+            code = strip_docstrings(inspect.cleandoc(src) if src.startswith(" ") else src)
+            code = "\n".join(l for l in code.splitlines() if not l.strip().startswith("#"))
+            for label, pat in FORBIDDEN:
+                for m in re.finditer(pat, code):
+                    hits.append((name, label, code[max(0, m.start() - 40):m.end() + 20].replace("\n", " ")))
+        allowed = {("vcc2026.production.seeds", "loop-index seed")}   # legacy_toki315_v0 documents/implements the old order
+        bad = [h for h in hits if (h[0], h[1]) not in allowed]
+>       assert not bad, bad
+E       AssertionError: [('vcc2026.production.preflight', 'panel size bound', 'ms REHEARSAL = dict(contexts=3, targets=300, seconds=dict(pairs...'vcc2026.production.preflight', 'panel size bound', "is='rehearsal1 2026-10-12 (3 contexts x 300 targets), linear in")]
+E       assert not [('vcc2026.production.preflight', 'panel size bound', 'ms REHEARSAL = dict(contexts=3, targets=300, seconds=dict(pairs...'vcc2026.production.preflight', 'panel size bound', "is='rehearsal1 2026-10-12 (3 contexts x 300 targets), linear in")]
+
+tests/production/test_final_spec.py:343: AssertionError
+=============================== warnings summary ===============================
+tests/production/test_final_spec.py::test_T2_def_shared_list
+  /home/user/vcc/.venv/lib/python3.11/site-packages/anndata/_settings.py:16: DeprecationWarning: anndata will no longer support zarr v2 in the near future. Please prepare to upgrade to zarr>=3.
+    from .compat import old_positionals
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+============================= slowest 8 durations ==============================
+87.17s setup    tests/production/test_final_spec.py::test_T4_context_order_permutation
+76.19s call     tests/production/test_final_spec.py::test_T3_render_outputs_follow_each_context_list
+71.66s call     tests/production/test_final_spec.py::test_T4_context_order_permutation
+61.83s call     tests/production/test_final_spec.py::test_T5_target_order_permutation
+39.16s call     tests/production/test_final_spec.py::test_target_count_change_keeps_existing_targets
+34.57s call     tests/production/test_final_spec.py::test_resume_one_context_alone
+14.40s call     tests/production/test_final_spec.py::test_T2_def_shared_list
+9.74s call     tests/production/test_final_spec.py::test_T6_noncanonical_cells_stop_before_render
+=========================== short test summary info ============================
+FAILED tests/production/test_final_spec.py::test_T6_noncanonical_cells_stop_before_render
+FAILED tests/production/test_final_spec.py::test_keyed_seed_is_stable_key - A...
+FAILED tests/production/test_final_spec.py::test_no_hardcode_in_production_path
+3 failed, 13 passed, 1 warning in 436.81s (0:07:16)

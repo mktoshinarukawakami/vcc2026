@@ -1,0 +1,46 @@
+{
+ "at": "2026-10-16T10:41:53+09:00",
+ "state_J": {
+  "status": "FAIL",
+  "at": "2026-10-16T10:41:51+09:00",
+  "reason": "prep dry-run rc -15 (see /home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/mock_only/prediction.vcc.dry_run.log); full prep not attempted"
+ },
+ "driver_rc": 1,
+ "watchdog_triggers": [
+  {
+   "at": "2026-10-16T10:41:43+09:00",
+   "code": "H_REBOOT_PENDING",
+   "message": "reboot pending: ['HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows\\\\CurrentVersion\\\\WindowsUpdate\\\\Auto Update\\\\RebootRequired']"
+  }
+ ],
+ "warnings": [],
+ "scope_records": [],
+ "oom_evidence": {
+  "journal_lines": [],
+  "scope_oom": []
+ },
+ "checks": {
+  "driver_rc_0": false,
+  "state_J_PASS": false,
+  "gate_COMPLETE": false,
+  "no_watchdog_trigger": false,
+  "no_oom_evidence": true,
+  "scope_rcs_0": false,
+  "vcc_present": false,
+  "sha_file_present": false,
+  "record_present": false
+ },
+ "verdict": "FAIL",
+ "memory": {
+  "peak_rss_gib_sampled": 0.0,
+  "peak_cgroup_memory_gib_sampled": 0.0,
+  "peak_cgroup_swap_gib_sampled": 0.0,
+  "peak_system_swap_used_gib": 3.814697265625e-06,
+  "min_mem_available_gib": 23.338581085205078,
+  "scope_journal_peaks": []
+ },
+ "elapsed": {
+  "wall_s": 70.1,
+  "monotonic_s": 70.1
+ }
+}

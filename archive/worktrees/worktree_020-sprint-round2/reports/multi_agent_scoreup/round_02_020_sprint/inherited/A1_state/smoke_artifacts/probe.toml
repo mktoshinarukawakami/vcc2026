@@ -1,0 +1,6 @@
+# SYNTHETIC throughput probe only (no split needed)
+[datasets]
+probe = "/home/user/vcc_state_sandbox/probe/data/processed"
+
+[training]
+probe = "train"

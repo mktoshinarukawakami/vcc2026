@@ -1,0 +1,28 @@
+{
+ "n_tensors": 42,
+ "n_tensors_bitwise_equal": 1,
+ "max_abs_param_diff": 0.47661662101745605,
+ "loss_curve_equal": false,
+ "loss_a_last": "7.434879302978516",
+ "loss_b_last": "7.365291118621826",
+ "global_step": [
+  300,
+  300
+ ],
+ "ckpt_top_keys": [
+  "callbacks",
+  "epoch",
+  "global_step",
+  "hparams_name",
+  "hyper_parameters",
+  "loops",
+  "lr_schedulers",
+  "optimizer_states",
+  "pytorch-lightning_version",
+  "state_dict"
+ ],
+ "hparam_keys_differing": [
+  "train_seed"
+ ],
+ "n_params": 2248402
+}

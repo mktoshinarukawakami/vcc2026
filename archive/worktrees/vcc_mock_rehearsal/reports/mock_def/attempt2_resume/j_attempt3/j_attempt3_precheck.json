@@ -1,0 +1,222 @@
+{
+ "at": "2026-10-16T14:55:22+09:00",
+ "attempt_id": "j-full-prep-attempt3",
+ "audit_verdict": "PASS",
+ "audit_failed": [],
+ "audit_checks": {
+  "head": true,
+  "tracked_unchanged": true,
+  "prediction_sha": true,
+  "semantic_sha": true,
+  "output_validation_pass": true,
+  "resolved_spec_sha": true,
+  "gate_ready_for_prep": true,
+  "mapping": true,
+  "mock_only": true,
+  "submission_allowed_false": true,
+  "vcc_version": true,
+  "vcc_tool_unchanged": true,
+  "prep_command_unchanged": true,
+  "dry_run_log_unchanged": true,
+  "dry_run_rc_0": true,
+  "dry_run_targets_verified": true,
+  "no_reboot_pending": true,
+  "ac_online": true,
+  "sleep_on_ac_never": true,
+  "swap_free_ge_45_gib": true,
+  "no_other_heavy_process": true,
+  "cgroup_psi_available": true,
+  "output_path_empty": true,
+  "preptmp_empty": true
+ },
+ "supplementary_checks": {
+  "approval_present_unconsumed": true,
+  "approval_fields": true,
+  "mock_normalized_spec_sha": true,
+  "def_context_labels_only": true,
+  "cache_nodes_all_reusable": true,
+  "dmat_cpm_hashes": true,
+  "dmat_pb_hashes": true,
+  "nb50_hashes": true,
+  "calibration_hashes": true,
+  "render_parts_hashes": true,
+  "render_block_hashes": true,
+  "watchdog_sha": true,
+  "ac_online_60s_continuous": true,
+  "lid_close_on_ac_do_nothing": true,
+  "sufficient_disk": true
+ },
+ "supplementary": {
+  "spec_sha256": "5eb3d5b4ce8237317adeb42e000eb686932ca11849e00c51b1bcad3d2db151ab",
+  "spec_file_sha256": "940dda46c27ce664e44a2522f9eabd6f165e908e8fed8544e5e2228990b93709",
+  "context_ids": [
+   "D",
+   "E",
+   "F"
+  ],
+  "gate_state": "READY_FOR_PREP",
+  "nodes": {
+   "D/pairs": "reusable",
+   "D/dmat_cpm": "reusable",
+   "D/dmat_pb": "reusable",
+   "D/prom_cpm": "reusable",
+   "D/prom_pb": "reusable",
+   "D/nb50": "reusable",
+   "E/pairs": "reusable",
+   "E/dmat_cpm": "reusable",
+   "E/dmat_pb": "reusable",
+   "E/prom_cpm": "reusable",
+   "E/prom_pb": "reusable",
+   "E/nb50": "reusable",
+   "F/pairs": "reusable",
+   "F/dmat_cpm": "reusable",
+   "F/dmat_pb": "reusable",
+   "F/prom_cpm": "reusable",
+   "F/prom_pb": "reusable",
+   "F/nb50": "reusable"
+  },
+  "dmat": {
+   "D/dmat_cpm": "08054b5b949152f2e046957073398d5e3ecad0b1f31c7b0274f6f2a074f4107b",
+   "D/dmat_pb": "ad10d805f0441d3339c24436fa3dc35f3ef31855335b11621373a4a68ff310d8",
+   "E/dmat_cpm": "51b041c12fe264217523bac2fcd86d0d98a51138d6ad7d6334cd3f773998a5cf",
+   "E/dmat_pb": "9ae4e8f562fda3f460c00500e8a4b6800bed18504fdf4db768bab6084cfbfadd",
+   "F/dmat_cpm": "459b718a2853cf823db4badbae116c0a565416a4e95399fdb5cbcfdf7b8c441b",
+   "F/dmat_pb": "ff6efd14c8fef3363fd62829774e0b88ef50493d6a55d2223b37186b38c89061"
+  },
+  "nb50": {
+   "D": {
+    "cpm": "30da5ffd10eec2b94f6e837c80ae69b6cb40f0c3d0ae6f5e0e225d8da561c69c",
+    "pb": "d4c89071bc7776f0d293e53aca247a34b96c12fc690e56353d7f13e880ba9560"
+   },
+   "E": {
+    "cpm": "5260ee95e67b370adfd7dd3314008d09ba67768ab07fe674480a00f091f28b04",
+    "pb": "a045fd9f79fe709c0a813af5d330e748867f484bd74e7fcaff7b88877e6e7869"
+   },
+   "F": {
+    "cpm": "5472b66bb208b7ac87f3ae0fadbd8573f4da69552ac1a69b90662a69ef087120",
+    "pb": "54a4ecd324ca377933afdabbc79de4fb6361a1114d8c3a4afb9d61e81bce0c8e"
+   }
+  },
+  "calibration": {
+   "D": "a5d56b2fc9fcabf54b5c53cb067d9e5a074f6c7546e9b058fe76454cdc76ebfe",
+   "E": "b65c4aea5e2a6185662b814d2cc1e12450749d327cae458c8aa7bfd9ab937972",
+   "F": "40f511d6414482101c2323eb8c83ae2f729faadbedd31d4400d512c12b10b8b3"
+  },
+  "parts": {
+   "D": {
+    "file": "c6098db9af1308ee9756f6fcd84940aa26d8c1d410827af636fcf859e6f2f4d2",
+    "concat": "c6098db9af1308ee9756f6fcd84940aa26d8c1d410827af636fcf859e6f2f4d2",
+    "recorded": "c6098db9af1308ee9756f6fcd84940aa26d8c1d410827af636fcf859e6f2f4d2"
+   },
+   "E": {
+    "file": "5d44a2b1fc066b4c02bea4ecfbad5bbfbd8f524f47029755352b9c9ff7270101",
+    "concat": "5d44a2b1fc066b4c02bea4ecfbad5bbfbd8f524f47029755352b9c9ff7270101",
+    "recorded": "5d44a2b1fc066b4c02bea4ecfbad5bbfbd8f524f47029755352b9c9ff7270101"
+   },
+   "F": {
+    "file": "b3015a90b5cbedc0d24f3da9f98b616143c4317033feb4f852001f207eb73769",
+    "concat": "b3015a90b5cbedc0d24f3da9f98b616143c4317033feb4f852001f207eb73769",
+    "recorded": "b3015a90b5cbedc0d24f3da9f98b616143c4317033feb4f852001f207eb73769"
+   }
+  },
+  "block_hashes_sha256": "cc1c323521ef154af65eb384f3fcbed88a32d5d5c5807bf59881806899abf13f",
+  "validation_block_hashes_sha256": "cc1c323521ef154af65eb384f3fcbed88a32d5d5c5807bf59881806899abf13f",
+  "validation_contexts": [
+   "D",
+   "E",
+   "F"
+  ]
+ },
+ "free_disk_gib": 501.0375442504883,
+ "partial": {
+  "inventory": {
+   "data/interim/production_runs/mock_def_full/mock_only/mock_metadata.json": {
+    "bytes": 387,
+    "sha256": "7b30575bbb5383a933d5d4adf95f1791a4c83fc89f6d573b49dd624b71d6f2a2",
+    "mtime": "2026-10-16T10:59:24.997823"
+   },
+   "data/interim/production_runs/mock_def_full/mock_only/prediction.vcc.dry_run.log": {
+    "bytes": 865,
+    "sha256": "658e5c8c7c6fd5e77125ce638399b17798dd556667b72070f0a4a989e719b0aa",
+    "mtime": "2026-10-16T11:06:15.807177"
+   },
+   "data/interim/production_runs/mock_def_full/mock_only/prediction.vcc.prep.log": {
+    "bytes": 402,
+    "sha256": "b6563f355efbc61f151e5a41e5c9c6e26a29329ab2f032dc2ac6147bc94c03bd",
+    "mtime": "2026-10-16T11:53:20.750694"
+   },
+   "data/interim/production_runs/mock_def_full/mock_only/prediction.vcc.prep.log.j_attempt1_stopped": {
+    "bytes": 402,
+    "sha256": "b6563f355efbc61f151e5a41e5c9c6e26a29329ab2f032dc2ac6147bc94c03bd",
+    "mtime": "2026-10-16T11:08:20.035144"
+   },
+   "data/interim/production_runs/mock_def_full/mock_only/prediction.vcc.prep_inputs/prep_genes.csv": {
+    "bytes": 119295,
+    "sha256": "25bfa66715e186bebabce7ac788bbcea47e2bf59ca70be1f8f3a06f2f0e47201",
+    "mtime": "2026-10-16T11:50:49.618884"
+   },
+   "data/interim/production_runs/mock_def_full/mock_only/prediction.vcc.prep_inputs/prep_targets.csv": {
+    "bytes": 1906,
+    "sha256": "f57edd7b912ebd718efc7ee9d0f334772513e7cc418d133ce525470e373b3276",
+    "mtime": "2026-10-16T11:50:49.619329"
+   },
+   "data/interim/production_runs/mock_def_full/logs/calibrate.log": {
+    "bytes": 2743,
+    "sha256": "d68856f3a46a7b46281d442554077d020de40fbdd1fc395292b8eadeab28788d",
+    "mtime": "2026-10-15T23:19:09.578168"
+   },
+   "data/interim/production_runs/mock_def_full/logs/dmat_cpm.log": {
+    "bytes": 2189,
+    "sha256": "8118dff0386f17dc95f60e07037c30b21488b9cd39c94ad71e2b019d3d859f38",
+    "mtime": "2026-10-15T16:03:29.647447"
+   },
+   "data/interim/production_runs/mock_def_full/logs/dmat_pb.log": {
+    "bytes": 2260,
+    "sha256": "e5606d8180a599bc1dd00af4bd1d48ca11ac633230179934ad5ecf4b4a4bea3f",
+    "mtime": "2026-10-15T22:57:45.136716"
+   },
+   "data/interim/production_runs/mock_def_full/logs/prep.log": {
+    "bytes": 1894,
+    "sha256": "305fe1d4cfbcad9f517184d04748aa41bb5ac669484b7c42653cd3242a431a98",
+    "mtime": "2026-10-16T12:02:50.074600"
+   },
+   "data/interim/production_runs/mock_def_full/logs/prep.log.j_attempt1_stopped": {
+    "bytes": 1784,
+    "sha256": "62c127d3dcdc7d2e49c2b5d120fc39991b35bc016ec6de78723aa2c30da7ab30",
+    "mtime": "2026-10-16T11:17:58.583041"
+   },
+   "data/interim/production_runs/mock_def_full/logs/prep_dry_run.log": {
+    "bytes": 1700,
+    "sha256": "a038e00efc1ba2e985a1a8e86e5c69767042520d0fe27842c7888b76a9e40d9c",
+    "mtime": "2026-10-16T11:06:25.383171"
+   },
+   "data/interim/production_runs/mock_def_full/logs/render.log": {
+    "bytes": 1244,
+    "sha256": "23ac461a9ef5780bce75bbe7310801f92692c742776733909787cfc43a470bfc",
+    "mtime": "2026-10-15T23:46:13.477985"
+   }
+  },
+  "stale_outputs": [],
+  "preptmp_files": [],
+  "attempt2_inplace_logs": {
+   "data/interim/production_runs/mock_def_full/mock_only/prediction.vcc.prep.log": "b6563f355efbc61f151e5a41e5c9c6e26a29329ab2f032dc2ac6147bc94c03bd",
+   "data/interim/production_runs/mock_def_full/logs/prep.log": "305fe1d4cfbcad9f517184d04748aa41bb5ac669484b7c42653cd3242a431a98"
+  }
+ },
+ "partial_checks": {
+  "no_formal_vcc": true,
+  "no_stale_preptmp": true,
+  "attempt2_logs_preserved": true
+ },
+ "io_stat_available": false,
+ "swap_free_gib": 47.54357147216797,
+ "mem_available_gib": 23.418960571289062,
+ "host_power_ac": {
+  "STANDBYIDLE": "0x00000000",
+  "HIBERNATEIDLE": "0x00000000",
+  "LIDACTION": "0x00000000"
+ },
+ "reboot_pending": [],
+ "verdict": "PASS",
+ "failed": []
+}

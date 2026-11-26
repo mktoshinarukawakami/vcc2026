@@ -1,0 +1,21 @@
+# single-use approval for the last local full-prep attempt on this PC (user decision 2026-10-16)
+attempt_id: j-full-prep-attempt3
+operator_exception: true
+overrides_previous_third_attempt_forbidden: true
+exception_reason: attempt2_stopped_by_ac_loss_not_resource_failure
+permitted_runs: 1
+fourth_local_attempt_forbidden: true
+watchdog_rules_unchanged: true
+model_or_data_change: false
+prediction_regeneration_allowed: false
+dmat_or_render_rerun_allowed: false
+submit_allowed: false
+upload_allowed: false
+expected_watchdog_sha256: 3fb2b3f738227b9bf08f50ec1061c94170a1b9d12f16f0e8ea84cfb3619522a5
+expected_git_sha: 2745444872fc8f68910bd55a35364b4f925f84bf
+expected_prediction_sha256: e5dbf21fc0c4f2df587f14d7d3d8b27821205d2e67bceb6d621599d2a3cdfe72
+expected_prediction_semantic_sha256: 13d1a6ae88c2383952d3de452eea6e5ec519bf5ca347baa96cbf201ac25a793b
+expected_resolved_spec_sha256: b99746de6238a81ffaf0a19784ebd7c55f46bd13136309c384ef76dcef757141
+recorded_at: "2026-10-16T14:43:05+09:00"
+consumed_at: "2026-10-16T14:55:22+09:00"
+consumed_by_pid: 58782

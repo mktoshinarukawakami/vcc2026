@@ -1,0 +1,2 @@
+Started vcc-mock-def-full-prep-uco-dryrun-20261020031331.scope - [systemd-run] /home/user/vcc/.venv/bin/python /home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/prep_readiness/candidate_prep.py --scope-child /home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/prep_watch/dryrun/launch_config.json.
+vcc-mock-def-full-prep-uco-dryrun-20261020031331.scope: Consumed 2min 26.537s CPU time over 5min 44.651s wall clock time, 20.5G memory peak, 24.8G memory swap peak.

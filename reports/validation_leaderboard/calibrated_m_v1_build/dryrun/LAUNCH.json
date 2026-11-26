@@ -1,0 +1,40 @@
+{
+ "unit": "calm-v1-dryrun-20261021t044824",
+ "command": [
+  "/home/user/.local/bin/vcc",
+  "prep",
+  "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/calibrated_m_v1/prediction.h5ad",
+  "-g",
+  "/home/user/vcc/data/external/vcc_2026_controls/gene_names.csv",
+  "--perts",
+  "/home/user/vcc/data/external/vcc_2026_controls/pert_counts.csv",
+  "--dry-run"
+ ],
+ "scope_command": [
+  "systemd-run",
+  "--user",
+  "--scope",
+  "--quiet",
+  "--unit",
+  "calm-v1-dryrun-20261021t044824",
+  "-p",
+  "OOMPolicy=continue",
+  "--",
+  "/home/user/.local/bin/vcc",
+  "prep",
+  "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/calibrated_m_v1/prediction.h5ad",
+  "-g",
+  "/home/user/vcc/data/external/vcc_2026_controls/gene_names.csv",
+  "--perts",
+  "/home/user/vcc/data/external/vcc_2026_controls/pert_counts.csv",
+  "--dry-run"
+ ],
+ "started_utc": "2026-10-21T04:48:24+00:00",
+ "stops": [],
+ "peaks": {
+  "scope_memory_peak": null,
+  "scope_swap_peak": null,
+  "min_swap_free": null,
+  "max_psi_full_avg60": null
+ }
+}

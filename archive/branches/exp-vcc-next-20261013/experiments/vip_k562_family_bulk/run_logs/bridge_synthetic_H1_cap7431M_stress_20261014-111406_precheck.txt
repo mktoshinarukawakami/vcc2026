@@ -1,0 +1,4 @@
+synthetic case H1 cap 7431M started 2026-10-14T11:14:06+09:00
+scope: unit=vip-bridge-synthetic-H1-20261014-111406 MemoryMax=7431M MemorySwapMax=0 OOMPolicy=continue tmp=/home/user/vcc_exp/data/interim/vip_bridge_synthetic/H1/bridge.tmp.165773 final=/home/user/vcc_exp/data/interim/vip_bridge_synthetic/H1/bridge_cap7431M_stress
+launch: 2026-10-14T11:14:06+09:00
+scope exit: 0 at 2026-10-14T11:14:44+09:00

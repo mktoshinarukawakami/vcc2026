@@ -1,0 +1,47 @@
+{
+  "candidate": "uniform-cap-only-v1",
+  "recorded_utc": "2026-10-19T12:40:07.283335+00:00",
+  "latest_user_decision": "Human authentication is required only immediately before submit; unauthenticated candidate build/render/prep/audit is explicitly authorized.",
+  "previous_auth_before_build_gate": "SUPERSEDED_BY_EXPLICIT_USER_INSTRUCTION",
+  "historical_records": "Preserve without changes; prior PB and seed-only closures remain binding.",
+  "account": "UNKNOWN",
+  "quota": "UNKNOWN",
+  "in_flight": "UNKNOWN",
+  "validation_acceptance_live": "UNKNOWN",
+  "build_resource_waste_risk": "OPERATOR_ACCEPTED_RISK: artifact may be built but submission unavailable due to unknown quota/phase/auth.",
+  "auth_required_for": [
+    "submit"
+  ],
+  "auth_not_required_for": [
+    "preregistration",
+    "input_hash_audit",
+    "render",
+    "one_variable_output_audit",
+    "prep_dry_run",
+    "full_prep",
+    "vcc_independent_validation",
+    "vcc_sha256",
+    "submission_ready_artifact_freeze"
+  ],
+  "artifact_success_status": "READY_FOR_HUMAN_AUTH_AND_SUBMIT",
+  "stop_after_artifact_audit": "STOP_PENDING_HUMAN_EPHEMERAL_AUTH",
+  "on_auth_or_quota_unavailable": "BUILT_NOT_SUBMITTED_AUTH_OR_QUOTA_UNAVAILABLE; preserve artifact and successful render/prep status; no submit/upload",
+  "credential_policy": "No token sharing/readout/persistence; no credential-file search; no saved/revoked credential; no login代行 or test submit.",
+  "human_presubmit_checks": [
+    "Toshi",
+    "Fw2nY4ZmIxMozDnzFKPC",
+    "can_submit true",
+    "blockers none",
+    "no team entry in flight",
+    "remaining validation quota >=1",
+    "validation A/B/C accepted"
+  ],
+  "submission_limit": 1,
+  "message": "uniform-cap-only-v1: toki315 + B/C 2-50kb CPM cap only",
+  "pb_route": "closed_rejected_by_preregistered_gates",
+  "seed_only_candidate": "prohibited",
+  "safe_changes_allowed": false,
+  "resource_boundary": "No new cap choice or threshold relaxation: verify accepted launcher and effective scope or STOP_RESOURCE_POLICY_REVIEW.",
+  "initial_status": "PREREGISTRATION_AND_UNAUTHENTICATED_PREFLIGHT_IN_PROGRESS",
+  "initial_head": "57bc39db7588e47de2be7d1e2d65e8be8e424da6"
+}

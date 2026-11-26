@@ -1,0 +1,8 @@
+{
+ "parts_sha256": {
+  "D": "c6098db9af1308ee9756f6fcd84940aa26d8c1d410827af636fcf859e6f2f4d2",
+  "E": "5d44a2b1fc066b4c02bea4ecfbad5bbfbd8f524f47029755352b9c9ff7270101",
+  "F": "b3015a90b5cbedc0d24f3da9f98b616143c4317033feb4f852001f207eb73769"
+ },
+ "prediction_sha256": "e5dbf21fc0c4f2df587f14d7d3d8b27821205d2e67bceb6d621599d2a3cdfe72"
+}

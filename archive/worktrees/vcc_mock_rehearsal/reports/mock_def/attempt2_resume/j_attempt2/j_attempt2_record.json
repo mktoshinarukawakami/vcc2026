@@ -1,0 +1,133 @@
+{
+ "attempt_id": "j-full-prep-attempt2",
+ "started": "2026-10-16T11:45:44+09:00",
+ "third_local_attempt_forbidden": true,
+ "previous_attempt": {
+  "dry_run_rc": 0,
+  "full_prep_rc": -15,
+  "stop_rule": "e_memavailable_under_1g_for_60s",
+  "oom": 0,
+  "clock_jump": false,
+  "ac_online": true,
+  "swap_free_at_stop_gib": 20.8,
+  "records": "reports/mock_def/attempt2_resume/at_j_stop2/"
+ },
+ "previous_stop": "STOP_WATCHDOG_MEMAVAILABLE",
+ "correction": "operator-approved watchdog correction",
+ "reason": "MemAvailable <1 GiB is structurally expected for this swap-backed prep and did not indicate actual thrashing in the observed run",
+ "rule_change_was_made_after_observing_stop": true,
+ "model_or_data_change": false,
+ "dry_run_status": "accepted_from_previous_j_attempt",
+ "rules": {
+  "e": "prep cgroup memory.pressure full avg60 >= 50.0 for 300 s in a row",
+  "f": "1800 s with no fs/temp change, temp file count unchanged, cgroup CPU < 60.0 s, process-tree CPU < 60.0 s, process-tree I/O < 67108864 B (cgroup io.stat unavailable), and swap grew > 0.25 GiB over the window and over the last 5 min",
+  "unchanged": "a exit/signal, b OOM, c swap >= 90 %, d SwapFree < 8 GiB, g AC off > 60 s, h clock jump",
+  "monitor_gap": "> 30.0 s between samples -> STOP_MONITOR_GAP",
+  "reboot_pending": "pre-start STOP; OBSERVED during the run",
+  "mem_available": "< 1 GiB OBSERVED only"
+ },
+ "identity_audit": {
+  "verdict": "PASS",
+  "failed": [],
+  "io_stat_available": false
+ },
+ "approval_consumed": {
+  "at": "2026-10-16T11:49:10+09:00",
+  "record": "reports/mock_def/attempt2_resume/j_attempt2/j_full_prep_attempt2.approval.consumed.json",
+  "sha256": "419f04f207906d7c6ef3ddd4ac8063d4577905a5e4723a51450956988360162a"
+ },
+ "previous_logs_moved_aside": {
+  "data/interim/production_runs/mock_def_full/mock_only/prediction.vcc.prep.log": {
+   "to": "data/interim/production_runs/mock_def_full/mock_only/prediction.vcc.prep.log.j_attempt1_stopped",
+   "sha256": "b6563f355efbc61f151e5a41e5c9c6e26a29329ab2f032dc2ac6147bc94c03bd",
+   "equals_at_j_stop2_copy": true
+  },
+  "data/interim/production_runs/mock_def_full/logs/prep.log": {
+   "to": "data/interim/production_runs/mock_def_full/logs/prep.log.j_attempt1_stopped",
+   "sha256": "62c127d3dcdc7d2e49c2b5d120fc39991b35bc016ec6de78723aa2c30da7ab30",
+   "equals_at_j_stop2_copy": true
+  }
+ },
+ "state_transition": {
+  "before": "0183b974c7a892d5054c5ebd7177e401283044493f076836a9186b51e62d038a",
+  "after": "8696d13db00c37b6dbec1a7052a59ec13850d20b00739095b4826a9fe6bd1f51"
+ },
+ "watch": {
+  "started": "2026-10-16T11:49:10+09:00",
+  "stops": [
+   {
+    "at": "2026-10-16T12:03:10+09:00",
+    "code": "G_AC_LOST",
+    "message": "AC offline for 60 s"
+   }
+  ],
+  "observed": [
+   {
+    "at": "2026-10-16T11:53:40+09:00",
+    "code": "SWAP_GT_4GIB",
+    "message": "prep scope swap peak 4.94 GiB (J rule: OBSERVED, not a STOP)"
+   },
+   {
+    "at": "2026-10-16T11:55:10+09:00",
+    "code": "MEMAVAILABLE_LT_1GIB",
+    "message": "MemAvailable 0.98 GiB (OBSERVED only)"
+   }
+  ],
+  "peak_rss_gib": 23.381515502929688,
+  "peak_mem_gib": 23.47966766357422,
+  "peak_swap_scope_gib": 24.781387329101562,
+  "peak_sys_swap_used_gib": 25.419147491455078,
+  "min_swap_free_gib": 22.580852508544922,
+  "min_mem_available_gib": 0.17694854736328125,
+  "psi_peak": {
+   "some_avg10": 30.24,
+   "some_avg60": 14.39,
+   "some_avg300": 5.3,
+   "full_avg10": 30.24,
+   "full_avg60": 14.39,
+   "full_avg300": 5.3
+  },
+  "psi_full60_ge50_longest_s": 0.0,
+  "mem_available_lt1_seconds": 375.01547088100006,
+  "scopes_seen": [
+   "vcc-mock-def-full-prep-115049.scope"
+  ],
+  "stopped_units": [
+   "vcc-mock-def-full-prep-115049.scope"
+  ],
+  "wrapper_rc": 1,
+  "finished": "2026-10-16T12:03:35+09:00",
+  "elapsed_wall_s": 865.1,
+  "elapsed_monotonic_s": 865.1,
+  "journal_oom_lines": [],
+  "journal_clock_jump_lines": [],
+  "cumulative_tree": {
+   "rchar": 19231657802,
+   "wchar": 123899,
+   "read_bytes": 45381787648,
+   "write_bytes": 196608,
+   "cpu_s": 422.19
+  },
+  "cgroup_cpu_usage_s": 422.708798
+ },
+ "j_result": {
+  "path": "reports/mock_def/attempt2_resume/j_attempt2/j_result_attempt2.json",
+  "sha256": "76ed72be42de7c10647fde76cc56d130bc69054534a9724434950020b310d079",
+  "j_status": "FAIL_LOCAL_RESOURCE_LIMIT",
+  "failed": [
+   "wrapper_rc_0",
+   "prep_rc_0",
+   "no_signal",
+   "no_watchdog_stop",
+   "state_J_PASS",
+   "gate_COMPLETE",
+   "vcc_exists",
+   "vcc_nonzero",
+   "sha_file_present",
+   "record_present"
+  ]
+ },
+ "status": "STOPPED",
+ "message": "FAIL_LOCAL_RESOURCE_LIMIT (no L report / commit / tag; never submitted)",
+ "finished": "2026-10-16T12:03:35+09:00"
+}

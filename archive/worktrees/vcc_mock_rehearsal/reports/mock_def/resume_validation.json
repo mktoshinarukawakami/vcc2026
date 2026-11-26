@@ -1,0 +1,88 @@
+{
+ "at": "2026-10-15T23:48:04+09:00",
+ "command": "/home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_mock_rehearsal --spec /home/user/vcc_mock_rehearsal/reports/mock_def/normalized_spec.json --config /home/user/vcc_mock_rehearsal/configs/production.yaml --run-id mock_def_full --cache-root data/interim/production_cache/mock_def_full --scoped --stages preflight,pairs,dmat_cpm,dmat_pb,prom,nb50,calibrate,resolve,render,validate",
+ "rc": 0,
+ "seconds": 51.5,
+ "stages": [
+  "preflight",
+  "pairs",
+  "dmat_cpm",
+  "dmat_pb",
+  "prom",
+  "nb50",
+  "calibrate",
+  "resolve",
+  "render",
+  "validate"
+ ],
+ "files_before": 109,
+ "files_after": 109,
+ "changed": [
+  "run/logs/render.log",
+  "run/manifest.json",
+  "run/preflight/final_cache_compatibility.tsv",
+  "run/preflight/final_context_targets.tsv",
+  "run/preflight/final_gene_mapping.tsv",
+  "run/preflight/final_input_preflight.json",
+  "run/preflight/final_input_preflight.md",
+  "run/preflight/final_neighbor_pairs.tsv",
+  "run/preflight/final_normalized_spec.json",
+  "run/preflight/final_source_coverage.tsv"
+ ],
+ "artifact_changed": [],
+ "record_only_changed": [
+  "run/logs/render.log",
+  "run/manifest.json",
+  "run/preflight/final_cache_compatibility.tsv",
+  "run/preflight/final_context_targets.tsv",
+  "run/preflight/final_gene_mapping.tsv",
+  "run/preflight/final_input_preflight.json",
+  "run/preflight/final_input_preflight.md",
+  "run/preflight/final_neighbor_pairs.tsv",
+  "run/preflight/final_normalized_spec.json",
+  "run/preflight/final_source_coverage.tsv"
+ ],
+ "subprocess_steps_run": [
+  "render"
+ ],
+ "reused": {
+  "preflight": null,
+  "pairs": 3,
+  "dmat_cpm": 3,
+  "dmat_pb": 3,
+  "prom": 6,
+  "nb50": 3,
+  "calibrate": 3,
+  "resolve": null,
+  "render": null,
+  "validate": true
+ },
+ "render_log_tail": [
+  "# env_extra: None",
+  "resolved spec b99746de6238a81ffaf0a19784ebd7c55f46bd13136309c384ef76dcef757141: m {'D': 1.535430634510876, 'E': 1.591029519452897, 'F': 1.6596656603695497}",
+  "[D] part complete and matches its render key; not re-rendered",
+  "[E] part complete and matches its render key; not re-rendered",
+  "[F] part complete and matches its render key; not re-rendered",
+  "prediction.h5ad already concatenated from the current parts; not rewritten"
+ ],
+ "semantic_before": "13d1a6ae88c2383952d3de452eea6e5ec519bf5ca347baa96cbf201ac25a793b",
+ "semantic_after": "13d1a6ae88c2383952d3de452eea6e5ec519bf5ca347baa96cbf201ac25a793b",
+ "blocks_unchanged": true,
+ "resolved_spec_sha_before": "b99746de6238a81ffaf0a19784ebd7c55f46bd13136309c384ef76dcef757141",
+ "resolved_spec_sha_after": "b99746de6238a81ffaf0a19784ebd7c55f46bd13136309c384ef76dcef757141",
+ "final_state": "READY_FOR_PREP",
+ "checks": {
+  "rc_0": true,
+  "no_artifact_changed": true,
+  "d_stages_not_recomputed": true,
+  "calibration_not_recreated": true,
+  "resolved_spec_not_rewritten": true,
+  "render_not_recreated": true,
+  "validation_reused": true,
+  "semantic_hash_unchanged": true,
+  "block_hashes_unchanged": true,
+  "no_stale_cache_error": true,
+  "no_cache_metadata_rewrite": true
+ },
+ "verdict": "PASS"
+}

@@ -1,0 +1,46 @@
+{
+  "status": "PASS_CLASSIFIER_ONLY",
+  "utc": "2026-10-19T23:35:36.056655+00:00",
+  "reviewer": "resume_classifier_review",
+  "read_first": [
+    "AGENTS.md",
+    "CODEX_HANDOVER_2026-10-19.md (full)",
+    "CLAUDE.md (full)"
+  ],
+  "source_sha256": {
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/resume_20261020_01/ide_controlplane.py": "2ebfd98ddaf27848e073bce448bffd3813824e9c0bb2f26adcea1f97dd7044c6",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/resume_20261020_01/ide_controlplane_v2.py": "31edaf0c3b54bd9a524dac0a4112d7d738bda75d8bac94ce749b10600fae706e",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/resume_20261020_01/HOST_PROCESS_REVIEW.json": "3a52770f3881039363628852360795e83512e1940683bb25ec608da27fae717d",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/resume_20261020_01/IDE_IDLE_OBSERVATION.json": "3a7bf400d33ee75057129ce6554111e9172fc83fff153428f60b1af3a8deb313",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/resume_20261020_01/CLASSIFIED_LIVE_PREFLIGHT.json": "ab3a66dcf42a121db8eab0bb8e9bde20daebe97e8b2c2170c9061a19264db78f",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/resume_20261020_01/classifier_review/test_ide_controlplane_v2.py": "6fc3d215bd205ddd883a517304a33673f0b340a7f012d5e779f677d5c31e4a7c"
+  },
+  "tests": {
+    "run": 29,
+    "failures": 0,
+    "errors": 0,
+    "output": "test_actual_evidence_valid (classifier_tests_receipt.ClassifierTests.test_actual_evidence_valid) ... ok\ntest_cpu_busy_rejected (classifier_tests_receipt.ClassifierTests.test_cpu_busy_rejected) ... ok\ntest_cpu_regression_rejected (classifier_tests_receipt.ClassifierTests.test_cpu_regression_rejected) ... ok\ntest_exact_resident_classified (classifier_tests_receipt.ClassifierTests.test_exact_resident_classified) ... ok\ntest_exe_change_rejected (classifier_tests_receipt.ClassifierTests.test_exe_change_rejected) ... ok\ntest_missing_pinned_pid_returns_original (classifier_tests_receipt.ClassifierTests.test_missing_pinned_pid_returns_original) ... ok\ntest_nan_elapsed_rejected (classifier_tests_receipt.ClassifierTests.test_nan_elapsed_rejected) ... ok\ntest_negative_elapsed_rejected (classifier_tests_receipt.ClassifierTests.test_negative_elapsed_rejected) ... ok\ntest_not_own_ancestor_rejected (classifier_tests_receipt.ClassifierTests.test_not_own_ancestor_rejected) ... ok\ntest_observation_identity_change_rejected (classifier_tests_receipt.ClassifierTests.test_observation_identity_change_rejected) ... ok\ntest_observation_summary_tampering_rejected (classifier_tests_receipt.ClassifierTests.test_observation_summary_tampering_rejected) ... ok\ntest_observation_too_long_rejected (classifier_tests_receipt.ClassifierTests.test_observation_too_long_rejected) ... ok\ntest_observation_too_short_rejected (classifier_tests_receipt.ClassifierTests.test_observation_too_short_rejected) ... ok\ntest_parent_change_rejected (classifier_tests_receipt.ClassifierTests.test_parent_change_rejected) ... ok\ntest_parent_exe_mismatch_rejected (classifier_tests_receipt.ClassifierTests.test_parent_exe_mismatch_rejected) ... ok\ntest_parent_reuse_rejected (classifier_tests_receipt.ClassifierTests.test_parent_reuse_rejected) ... ok\ntest_parent_uid_mismatch_rejected (classifier_tests_receipt.ClassifierTests.test_parent_uid_mismatch_rejected) ... ok\ntest_permission_failure_rejected (classifier_tests_receipt.ClassifierTests.test_permission_failure_rejected) ... ok\ntest_pid_reuse_rejected (classifier_tests_receipt.ClassifierTests.test_pid_reuse_rejected) ... ok\ntest_process_disappeared_rejected (classifier_tests_receipt.ClassifierTests.test_process_disappeared_rejected) ... ok\ntest_read_busy_rejected (classifier_tests_receipt.ClassifierTests.test_read_busy_rejected) ... ok\ntest_read_regression_rejected (classifier_tests_receipt.ClassifierTests.test_read_regression_rejected) ... ok\ntest_slow_sampling_rejected (classifier_tests_receipt.ClassifierTests.test_slow_sampling_rejected) ... ok\ntest_uid_mismatch_rejected (classifier_tests_receipt.ClassifierTests.test_uid_mismatch_rejected) ... ok\ntest_unrelated_heavy_retained (classifier_tests_receipt.ClassifierTests.test_unrelated_heavy_retained) ... ok\ntest_write_busy_rejected (classifier_tests_receipt.ClassifierTests.test_write_busy_rejected) ... ok\ntest_write_regression_rejected (classifier_tests_receipt.ClassifierTests.test_write_regression_rejected) ... ok\ntest_wrong_evidence_sha_rejected (classifier_tests_receipt.ClassifierTests.test_wrong_evidence_sha_rejected) ... ok\ntest_zero_elapsed_rejected (classifier_tests_receipt.ClassifierTests.test_zero_elapsed_rejected) ... ok\n\n----------------------------------------------------------------------\nRan 29 tests in 0.013s\n\nOK\n"
+  },
+  "elapsed_seconds": 0.03979594999998426,
+  "max_rss_kib": 26488,
+  "findings": [
+    "Evidence supports classifying exact PID 601/start_ticks 700/UID 1000/VS Code executable as resident IDE control plane: parent 483 is shared own ancestor with the same executable.",
+    "Observed activity was 0.154998229 core over 30.000342773 seconds with 0 disk-read bytes and 12288 disk-write bytes; this is low background activity, not zero CPU.",
+    "V2 rejects negative counters, counter regression, nonfinite/zero/negative/slow fresh intervals, observation identity mismatch, summary mismatch, and parent PID reuse.",
+    "Every unrelated process returned by original >1 GiB gate remains returned. Identity mismatch or process/proc permission failure preserves the original blocking list.",
+    "No model source, frozen science plan, original prep watchdog thresholds, credentials or power settings were changed."
+  ],
+  "changes": [
+    "Added NEW ide_controlplane_v2.py at root request; preserved old helper and evidence.",
+    "Added only bounded synthetic tests and this review receipt in the assigned new directory."
+  ],
+  "scope_limitations": [
+    "Classifier is an evidence-bound operational classification, not proof of arbitrary Node program semantics. It must remain pinned to the exact recorded PID/start-time/executable and fresh ancestry/activity checks.",
+    "No live host process inspection was performed by this reviewer. Reviewed supplied host receipts only.",
+    "Actual render/prep/artifact gates remain separate and were not executed."
+  ],
+  "scientific_jobs": 0,
+  "power_changes": 0,
+  "credential_cmdline_environment_reads": 0,
+  "submit_upload_count": 0
+}

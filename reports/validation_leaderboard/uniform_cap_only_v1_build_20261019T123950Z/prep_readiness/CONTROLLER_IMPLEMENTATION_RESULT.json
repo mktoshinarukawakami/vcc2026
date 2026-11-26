@@ -1,0 +1,40 @@
+{
+  "status": "PASS_CODE_AND_MOCKED_TESTS_REAL_EXECUTION_NOT_VERIFIED",
+  "tests": 18,
+  "unittest_elapsed_s": 0.008,
+  "test_process_wall": "0:00.08",
+  "test_maxrss_kib": 28200,
+  "files": {
+    "prep_controller.py": "579e81d11f60350a23322fa1ee0c450f0b1b60a6663b30199018d4cab0ee5f2b",
+    "test_prep_controller.py": "99fd35025b08f353f4f1328fa2a637447530173933b9b61f6378f2e174b19682",
+    "CONTROLLER_READINESS.md": "6a2e4e51f306652e0e9e68ec46ab896217ddcf9b0e3a2c14d2d07615a024a3c1",
+    "CONTROLLER_TEST_ATTEMPT_01.log": "a62b3e11c454030df59192835eab393d214f98956f59e491f91451f010ac927a",
+    "CONTROLLER_TEST_ATTEMPT_01.resources": "15707d6e3cf91dec6b469286100948a4982d51de8756c62ba9d0364ac150b363"
+  },
+  "source_pins": {
+    "candidate_prep.py": "1fee296ba5fc3824679779d7a3057dc2831b41762e4f35a0f0cfd320f8384df3",
+    "shared_power_helper": "e86b39584bb55f6c8e11b7aeb5e4f0d27b4df596bdca8130121ada2df1617003",
+    "resource_authorization": "08aeeb87da6b417fde0d5af126de6081dbbf3761866b438be91ddea1ed721183"
+  },
+  "old_source_changes": 0,
+  "actual_actions": {
+    "power_changes": 0,
+    "scope_launches": 0,
+    "render": 0,
+    "prep": 0,
+    "credential_reads": 0,
+    "authentication": 0,
+    "submit": 0,
+    "upload": 0,
+    "safe_changes": 0
+  },
+  "watchdog_threshold_changes": 0,
+  "auth_is_build_gate": false,
+  "limitations": [
+    "Real power/scope/prep end-to-end success not verified.",
+    "Root must wait for render and output audits PASS before executing; heavy work remains serial.",
+    "SIGKILL/hostshutdown/powerloss do not run Python cleanup.",
+    "Rounded journal peaks and sampled RSS have distinct precision; absent values UNKNOWN."
+  ],
+  "at_utc": "2026-10-19T13:34:22.240053+00:00"
+}

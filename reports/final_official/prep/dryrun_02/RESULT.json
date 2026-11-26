@@ -1,0 +1,77 @@
+{
+ "mode": "dryrun",
+ "stage": "prep_dry_run",
+ "label": "J_prep_dry_run",
+ "started": "2026-10-27T08:50:55+09:00",
+ "preflight": {
+  "swap_free_gib": 47.99998092651367,
+  "disk_free_gib": 449.3522758483887,
+  "tmp_empty": true,
+  "ac_online": true,
+  "other_heavy": [],
+  "state": "READY_FOR_PREP"
+ },
+ "watchdog_sha256": "3fb2b3f738227b9bf08f50ec1061c94170a1b9d12f16f0e8ea84cfb3619522a5",
+ "thresholds": {
+  "E_PSI_FULL": 50.0,
+  "E_PSI_SECONDS": 300,
+  "GAP_S": 30.0,
+  "F_WINDOW_S": 1800,
+  "F_CPU_S": 60.0,
+  "F_IO_BYTES": 67108864,
+  "F_SWAP_GROW": 268435456.0,
+  "SWAP_STOP": 4.0
+ },
+ "patterns": {
+  "vcc-mock-def-full-prep-*.scope": "vcc-official-final-safe-v1-prep-*.scope",
+  "vcc-mockdef-J-prep-attempt2-*.scope": "vcc-finalsafe-J-prep-*.scope"
+ },
+ "wrapper_sha256": "a683d295be7abbcf05e6a8bf51a133b2aa5bed73e8d6252a4906077c2fb9c4c7",
+ "vcc": "/home/user/vcc_final_official/data/interim/production_runs/official_final_safe_v1/prep/prediction.vcc",
+ "original_a2_watch_bytecode_sha256": "775414bb743bfc0588607fc16358d719c220b6a87bb17be35339bdf54ab443f0",
+ "watch": {
+  "started": "2026-10-27T08:50:55+09:00",
+  "stops": [],
+  "observed": [
+   {
+    "at": "2026-10-27T08:54:30+09:00",
+    "code": "MEMAVAILABLE_LT_1GIB",
+    "message": "MemAvailable 0.93 GiB (OBSERVED only)"
+   }
+  ],
+  "peak_rss_gib": 0.0,
+  "peak_mem_gib": 0.0,
+  "peak_swap_scope_gib": 0.0,
+  "peak_sys_swap_used_gib": 24.409378051757812,
+  "min_swap_free_gib": 23.590621948242188,
+  "min_mem_available_gib": 0.3798561096191406,
+  "psi_peak": {},
+  "psi_full60_ge50_longest_s": 0.0,
+  "mem_available_lt1_seconds": 180.00944966999964,
+  "scopes_seen": [],
+  "wrapper_rc": 0,
+  "finished": "2026-10-27T09:03:06+09:00",
+  "elapsed_wall_s": 730.4,
+  "elapsed_monotonic_s": 730.4,
+  "journal_oom_lines": [],
+  "journal_clock_jump_lines": [],
+  "cumulative_tree": {}
+ },
+ "unknown_scope_patterns": [],
+ "finished": "2026-10-27T09:03:06+09:00",
+ "gate": {
+  "status": "PASS",
+  "estimated_ram_gib": 59.0,
+  "stored_entries": 2308938838,
+  "ram_review_above_gib": 64.0,
+  "entries_review_above": 2520000000,
+  "checks": {
+   "dry_run_complete": true,
+   "contexts": true,
+   "cells": true,
+   "genes": true,
+   "targets_verified": true
+  }
+ },
+ "status": "PASS"
+}

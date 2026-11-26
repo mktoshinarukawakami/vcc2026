@@ -1,0 +1,15 @@
+test_artifact_command_requires_exact_auditor_and_all_pinned_receipts (test_run_audit.Tests.test_artifact_command_requires_exact_auditor_and_all_pinned_receipts) ... ok
+test_check_only_never_constructs_power_or_scope (test_run_audit.Tests.test_check_only_never_constructs_power_or_scope) ... ok
+test_clean_environment_reads_only_named_platform_values (test_run_audit.Tests.test_clean_environment_reads_only_named_platform_values) ... ok
+test_cleanup_failure_defers_restore_using_exact_audit_adapter (test_run_audit.Tests.test_cleanup_failure_defers_restore_using_exact_audit_adapter) ... ok
+test_effective_6g2g_and_memory_high_exact (test_run_audit.Tests.test_effective_6g2g_and_memory_high_exact) ... ok
+test_exact_output_command_accepts_and_mutations_refuse (test_run_audit.Tests.test_exact_output_command_accepts_and_mutations_refuse) ... ok
+test_exact_scope_adapter_does_not_mutate_original_lifecycle (test_run_audit.Tests.test_exact_scope_adapter_does_not_mutate_original_lifecycle) ... ok
+test_pinned_sources_match (test_run_audit.Tests.test_pinned_sources_match) ... ok
+test_pure_ancestor_reader_detects_tighter_limit (test_run_audit.Tests.test_pure_ancestor_reader_detects_tighter_limit) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.028s
+
+OK
+{"status": "CHECK_ONLY_NO_SCOPE_OR_POWER_CHANGE", "wall_s": 1.845599990701885e-05, "power_restore_deferred": false}

@@ -1,0 +1,85 @@
+{
+ "render_rc": {
+  "rc": 0,
+  "seconds": 2152.2,
+  "finished": "2026-10-15 09:34:49"
+ },
+ "process": {
+  "exit_code": 0,
+  "killed_by_signal": false,
+  "unit": "item1-full-compat-render-20261015-085541.scope",
+  "unit_state_now": "inactive",
+  "oom_in_journal": false,
+  "journal_tail": [
+   "Started item1-full-compat-render-20261015-085541.scope - [systemd-run] /home/user/vcc/.venv/bin/python scripts/production/full_render_compat.py --phase render.",
+   "item1-full-compat-render-20261015-085541.scope: Consumed 2h 15min 6.283s CPU time over 39min 14.680s wall clock time, 20.9G memory peak, 1G memory swap peak."
+  ],
+  "log_has_traceback": false,
+  "log_has_gate_failure": false,
+  "log_has_noncanonical_stop": false,
+  "log_wrote_prediction": true
+ },
+ "run_dir_files": [
+  "art.json",
+  "frozen_before.json",
+  "part_A.h5ad",
+  "part_A.metrics.json",
+  "part_A.sha256",
+  "part_B.h5ad",
+  "part_B.metrics.json",
+  "part_B.sha256",
+  "part_C.h5ad",
+  "part_C.metrics.json",
+  "part_C.sha256",
+  "prediction.h5ad",
+  "prediction.sha256",
+  "render_rc.json",
+  "rows.json",
+  "run_meta.json",
+  "seed_map.tsv",
+  "spec_sha256.txt",
+  "validation_spec.json"
+ ],
+ "unexpected_files": [],
+ "tmp_or_incomplete_files": [],
+ "recorded_file_sha_match": {
+  "part_A": true,
+  "part_B": true,
+  "part_C": true,
+  "prediction": true
+ },
+ "blocks": {
+  "n_blocks": 900,
+  "n_expected": 900,
+  "duplicate_blocks": [],
+  "missing_blocks": [],
+  "block_order_equals_spec": true,
+  "targets_per_context": {
+   "A": 300,
+   "B": 300,
+   "C": 300
+  },
+  "cells_per_block_histogram": {
+   "400": 900
+  },
+  "n_cells": 360000,
+  "n_genes": 18533
+ },
+ "checks": {
+  "exit_code_0": true,
+  "no_signal": true,
+  "no_oom": true,
+  "renderer_finished": true,
+  "log_clean": true,
+  "blocks_900": true,
+  "targets_300_per_context": true,
+  "cells_400_per_target": true,
+  "total_cells_360000": true,
+  "genes_18533": true,
+  "no_missing_or_duplicate_blocks": true,
+  "block_order_equals_spec": true,
+  "no_tmp_incomplete_or_unexpected_files": true,
+  "recorded_file_shas_match": true
+ },
+ "verdict": "PASS"
+}

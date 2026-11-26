@@ -1,0 +1,58 @@
+{
+ "baseline_name": "toki315_20261013",
+ "baseline_git_sha": "9a6defb657d60e559bb51cff22b539dbdca50754",
+ "branch": "production/final-spec-preflight",
+ "worktree": "/home/user/vcc_final",
+ "production_config_sha256": "5a7b264fe2835972d3accacc31a69961e66564d11aeb5915b036ac607a439235",
+ "source_registry_sha256": {
+  "configs_datasets_yaml": "008158181d1064694e717b5a52c7dba5b9ae5db7d03ed516ad07c4cb8ade47c6",
+  "configs_canonical_genes_yaml": "99d45d3d5dd68875080b2b104dc9c1fee1b04c9feecf116fa284adaf8b127b13"
+ },
+ "validation_controls": {
+  "context_A.h5ad": {
+   "bytes": 224973316,
+   "sha256": "f22e71968487d3da9402769dcd0c73a47851fad4cd7dd25510283c923031fe3e"
+  },
+  "context_B.h5ad": {
+   "bytes": 210966111,
+   "sha256": "41557555b3febf6db19fd930b4dd7db88941840077bf985d14dfff959c782380"
+  },
+  "context_C.h5ad": {
+   "bytes": 226056691,
+   "sha256": "e090e7c7cfdd0006f689214ba38ba0cd2669578e89c9bc325b65f0bd940c02e0"
+  },
+  "gene_names.csv": {
+   "bytes": 119295,
+   "sha256": "25bfa66715e186bebabce7ac788bbcea47e2bf59ca70be1f8f3a06f2f0e47201"
+  },
+  "manifest.json": {
+   "bytes": 715,
+   "sha256": "2c2b5d425df817ca35e9edf08282d12494ce42913ba824375bf0f98a1cc676f5"
+  },
+  "pert_counts.csv": {
+   "bytes": 1906,
+   "sha256": "f57edd7b912ebd718efc7ee9d0f334772513e7cc418d133ce525470e373b3276"
+  }
+ },
+ "target_list": {
+  "path": "data/external/vcc_2026_controls/pert_counts.csv",
+  "sha256": "f57edd7b912ebd718efc7ee9d0f334772513e7cc418d133ce525470e373b3276"
+ },
+ "gene_axis": {
+  "path": "data/external/vcc_2026_controls/gene_names.csv",
+  "sha256": "25bfa66715e186bebabce7ac788bbcea47e2bf59ca70be1f8f3a06f2f0e47201",
+  "tracked_copy": "data/external/gene_names.csv",
+  "tracked_copy_sha256": "25bfa66715e186bebabce7ac788bbcea47e2bf59ca70be1f8f3a06f2f0e47201"
+ },
+ "toki315_semantic": {
+  "semantic_sha256": "00cdb4f6bfd497c5ecc1e87c243a71ca9384dfe0fd196aba4d8a91fb4e5d054d",
+  "max_counts_per_cell": 52219
+ },
+ "toki315_record_files_sha256": {
+  "baseline.yaml": "ad1debcea2bffcd829269beb84ac68ef5c9f1ef908cfd6f00c98a8b6ced902f1",
+  "baseline_config_sha256.txt": "34f337c99315fe01f1b437ffabf3e2a22feddf63a0a1d672ce46e5ce91e3c25e",
+  "inputs_sha256.csv": "06280a69eda4ad8d69a21929a0c2b22b96fdb0ce146abd29fa00ff599e3572cb",
+  "semantic_hash.json": "a229dabb0cbc2c1a6590841b5929f7cca97c14359c667c7dea5984f7c7ff0f55"
+ },
+ "toki315_record_commit_on_exp_branch": "ef8ca55"
+}

@@ -1,0 +1,24 @@
+test_dc_lid_or_missing_restore_permission_refused (test_render_readiness.AuthorizationTests.test_dc_lid_or_missing_restore_permission_refused) ... ok
+test_exact_approval_with_extra_prep_action_passes (test_render_readiness.AuthorizationTests.test_exact_approval_with_extra_prep_action_passes) ... ok
+test_refused_approval_never_touches_power (test_render_readiness.AuthorizationTests.test_refused_approval_never_touches_power) ... ok
+test_refuses_missing_or_false_user_approval (test_render_readiness.AuthorizationTests.test_refuses_missing_or_false_user_approval) ... ok
+test_wrong_candidate_plan_action_or_envelope_refused (test_render_readiness.AuthorizationTests.test_wrong_candidate_plan_action_or_envelope_refused) ... ok
+test_any_effective_mismatch_unknown_or_tighter_high_stops (test_render_readiness.GuardTests.test_any_effective_mismatch_unknown_or_tighter_high_stops) ... ok
+test_effective_limits_obey_tighter_ancestor (test_render_readiness.GuardTests.test_effective_limits_obey_tighter_ancestor) ... ok
+test_exact_approved_numeric_limits_pass (test_render_readiness.GuardTests.test_exact_approved_numeric_limits_pass) ... ok
+test_guard_main_never_execs_on_mismatched_same_scope_limits (test_render_readiness.GuardTests.test_guard_main_never_execs_on_mismatched_same_scope_limits) ... ok
+test_scope_stop_cannot_target_safe_or_broad_patterns (test_render_readiness.GuardTests.test_scope_stop_cannot_target_safe_or_broad_patterns) ... ok
+test_actual_signal_handler_paths_restore_and_restore_handlers (test_render_readiness.RestorationTests.test_actual_signal_handler_paths_restore_and_restore_handlers) ... ok
+test_body_failure_restores (test_render_readiness.RestorationTests.test_body_failure_restores) ... ok
+test_changed_original_sleep_or_lid_never_mutated (test_render_readiness.RestorationTests.test_changed_original_sleep_or_lid_never_mutated) ... ok
+test_child_scope_stops_before_power_restoration_on_signal (test_render_readiness.RestorationTests.test_child_scope_stops_before_power_restoration_on_signal) ... ok
+test_external_active_scheme_change_preserved_on_restore (test_render_readiness.RestorationTests.test_external_active_scheme_change_preserved_on_restore) ... ok
+test_non_sleep_mutation_makes_restore_verification_fail_honestly (test_render_readiness.RestorationTests.test_non_sleep_mutation_makes_restore_verification_fail_honestly) ... ok
+test_normal_exit_restores_exact_guid_and_value (test_render_readiness.RestorationTests.test_normal_exit_restores_exact_guid_and_value) ... ok
+test_partial_apply_failure_still_restores (test_render_readiness.RestorationTests.test_partial_apply_failure_still_restores) ... ok
+test_repeat_signal_during_restore_is_deferred (test_render_readiness.RestorationTests.test_repeat_signal_during_restore_is_deferred) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.003s
+
+OK

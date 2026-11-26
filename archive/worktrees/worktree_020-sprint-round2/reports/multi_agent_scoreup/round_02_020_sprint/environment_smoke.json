@@ -1,0 +1,13 @@
+{
+  "python": "3.11.16 (main, Sep  1 2026, 14:18:37) [Clang 22.1.3 ]",
+  "executable": "/home/user/vcc/worktrees/020-sprint-round2/.venv/bin/python",
+  "prefix": "/home/user/vcc/worktrees/020-sprint-round2/.venv",
+  "imports": {
+    "numpy": "2.0.2",
+    "scipy": "1.17.1",
+    "yaml": "6.0.3",
+    "pytest": "9.1.1"
+  },
+  "isolated_prefix": true,
+  "status": "PASS"
+}

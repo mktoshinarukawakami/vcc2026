@@ -1,0 +1,37 @@
+{
+ "schema": "uniform_cap_prep_controller_hotfix/1",
+ "utc": "2026-10-20T02:55:19+00:00",
+ "approved_by": "user (Claude Code chat 2026-10-20): 'please fix it. you can do better than codex.' after the dry-run AttributeError report",
+ "failed_attempt": {
+  "attempt_dir": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/prep_readiness/support_aware_dryrun_20261020_01",
+  "binding_dir": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/prep_integration/binding_dryrun_20261020_01",
+  "result": "STOP_PREP_CONTROLLER_REVIEW AttributeError 'str' object has no attribute 'open'; NO_SCOPE_LAUNCHED; prep_watch/dryrun not created; power unchanged"
+ },
+ "root_cause": "prep_controller.main line 296: cp.sha(__file__) passes a str; cp.sha requires a Path (path.open). Reproduced: load steps PASS with the exact driver chain in the clean env; failure is the result.update() kwargs evaluation.",
+ "fix": "cp.sha(__file__) -> cp.sha(Path(__file__)) (one token); pins re-chained: launch_v2 PINS[prep_controller], execute_candidate PINS[launch_v2], launch_support_prep SOURCE_PINS[driver, launch_v2, controller]",
+ "unchanged": "model, prediction, plan, watchdog (3fb2b3f7...), thresholds, resource envelope, power lifecycle, candidate_prep.py, lifecycle_safety.py, ide_controlplane_v2.py, render_launcher.py, Safe",
+ "old_sha256": {
+  "controller": "579e81d11f60350a23322fa1ee0c450f0b1b60a6663b30199018d4cab0ee5f2b",
+  "launch": "f6b30a28720f8a648e9d681f39501f0fa7ff2608ec1020b8776ae79248a77226",
+  "driver": "c6449f3287f5439b3ef1bf767aa8f77eafcd5cf620074b792d047d7eb5b6edc0",
+  "frontend": "97b8be5def3cfc8139f7eae83a21310194617ba1eb394bb116988a40955ecb6e"
+ },
+ "new_sha256": {
+  "controller": "aa4715fea9fa9fe7d1db1966908869914d06f00ebda472c33dabb6908eb579a4",
+  "launch": "08f231929cfbd78922be42e355833c391b275b40b9f3eddf6f3a830365765e11",
+  "driver": "9b5beec1ea162bd1a795d262e8b26007def253b6066cd187e53215c46fc80810",
+  "frontend": "ac1b6949b3fd77357ec9138f504f24e465bd49b7a88b7466c0912fc7f59a6b60"
+ },
+ "backups": {
+  "controller": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/prep_readiness/prep_controller.py.pre_fix_20261020",
+  "launch": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/safety_v2/launch_v2.py.pre_fix_20261020",
+  "driver": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/resume_20261020_01/execute_candidate.py.pre_fix_20261020",
+  "frontend": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/prep_integration/launch_support_prep.py.pre_fix_20261020"
+ },
+ "diffs": {
+  "controller": "--- /home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/prep_readiness/prep_controller.py.pre_fix_20261020\n+++ /home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/prep_readiness/prep_controller.py\n@@ -293,7 +293,7 @@\n         authorization = load_authorization(power_helper)\n         request = initial_request(args)\n         result.update(plan_sha256=cp.PLAN_SHA, prediction_sha256=args.prediction_sha256,\n-                      authorization_sha256=AUTHORIZATION_SHA, controller_sha256=cp.sha(__file__),\n+                      authorization_sha256=AUTHORIZATION_SHA, controller_sha256=cp.sha(Path(__file__)),\n                       prep_helper_sha256=PREP_HELPER_SHA, power_helper_sha256=POWER_HELPER_SHA)\n         if not args.execute:\n             result[\"status\"] = \"CHECK_ONLY_NO_PREP_OR_POWER_CHANGE\"\n",
+  "launch": "--- /home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/safety_v2/launch_v2.py.pre_fix_20261020\n+++ /home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/safety_v2/launch_v2.py\n@@ -18,7 +18,7 @@\n PINS = {\n     \"render_readiness/render_launcher.py\": \"e86b39584bb55f6c8e11b7aeb5e4f0d27b4df596bdca8130121ada2df1617003\",\n     \"prep_readiness/candidate_prep.py\": \"1fee296ba5fc3824679779d7a3057dc2831b41762e4f35a0f0cfd320f8384df3\",\n-    \"prep_readiness/prep_controller.py\": \"579e81d11f60350a23322fa1ee0c450f0b1b60a6663b30199018d4cab0ee5f2b\",\n+    \"prep_readiness/prep_controller.py\": \"aa4715fea9fa9fe7d1db1966908869914d06f00ebda472c33dabb6908eb579a4\",\n }\n \n \n",
+  "driver": "--- /home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/resume_20261020_01/execute_candidate.py.pre_fix_20261020\n+++ /home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/resume_20261020_01/execute_candidate.py\n@@ -14,7 +14,7 @@\n HERE = Path(__file__).resolve().parent\n BUILD = HERE.parent\n PINS = {\n-    'safety_v2/launch_v2.py': 'f6b30a28720f8a648e9d681f39501f0fa7ff2608ec1020b8776ae79248a77226',\n+    'safety_v2/launch_v2.py': '08f231929cfbd78922be42e355833c391b275b40b9f3eddf6f3a830365765e11',\n     'safety_v2/lifecycle_safety.py': '3ef36d1de74cfa1080344f580a83130e0bd397b88b333c5b649cd3b76f2d0e8c',\n     'resume_20261020_01/ide_controlplane_v2.py': '31edaf0c3b54bd9a524dac0a4112d7d738bda75d8bac94ce749b10600fae706e',\n }\n",
+  "frontend": "--- /home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/prep_integration/launch_support_prep.py.pre_fix_20261020\n+++ /home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/prep_integration/launch_support_prep.py\n@@ -28,12 +28,12 @@\n DIRECTIVE_SHA = \"d2a51aee400a0b2306f8d1716fb7f5a28435afd52b55b5cbbd39a5e4986f21c0\"\n DRIVER = BUILD / \"resume_20261020_01/execute_candidate.py\"\n SOURCE_PINS = {\n-    \"resume_20261020_01/execute_candidate.py\": \"c6449f3287f5439b3ef1bf767aa8f77eafcd5cf620074b792d047d7eb5b6edc0\",\n-    \"safety_v2/launch_v2.py\": \"f6b30a28720f8a648e9d681f39501f0fa7ff2608ec1020b8776ae79248a77226\",\n+    \"resume_20261020_01/execute_candidate.py\": \"9b5beec1ea162bd1a795d262e8b26007def253b6066cd187e53215c46fc80810\",\n+    \"safety_v2/launch_v2.py\": \"08f231929cfbd78922be42e355833c391b275b40b9f3eddf6f3a830365765e11\",\n     \"safety_v2/lifecycle_safety.py\": \"3ef36d1de74cfa1080344f580a83130e0bd397b88b333c5b649cd3b76f2d0e8c\",\n     \"resume_20261020_01/ide_controlplane_v2.py\": \"31edaf0c3b54bd9a524dac0a4112d7d738bda75d8bac94ce749b10600fae706e\",\n     \"prep_readiness/candidate_prep.py\": \"1fee296ba5fc3824679779d7a3057dc2831b41762e4f35a0f0cfd320f8384df3\",\n-    \"prep_readiness/prep_controller.py\": \"579e81d11f60350a23322fa1ee0c450f0b1b60a6663b30199018d4cab0ee5f2b\",\n+    \"prep_readiness/prep_controller.py\": \"aa4715fea9fa9fe7d1db1966908869914d06f00ebda472c33dabb6908eb579a4\",\n     \"render_readiness/render_launcher.py\": \"e86b39584bb55f6c8e11b7aeb5e4f0d27b4df596bdca8130121ada2df1617003\"\n }\n \n"
+ }
+}

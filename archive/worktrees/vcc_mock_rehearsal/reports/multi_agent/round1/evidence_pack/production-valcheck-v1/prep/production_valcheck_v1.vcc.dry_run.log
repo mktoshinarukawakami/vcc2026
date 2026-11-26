@@ -1,0 +1,12 @@
+This prediction has 2,397,716,529 stored entries (6,660 per cell); packaging it may need about 61 GiB of RAM, more than the ~25 GiB total on this machine.
+`vcc prep` may be killed by the OS with no error message. Run prep on a machine with more RAM, or reduce the prediction's density (fewer expressed genes per cell).
+This is an estimate — with swap, or if more RAM frees up, it may still complete.
+✓ dry run — no .vcc written
+  input:         /home/user/vcc_mock_rehearsal/data/interim/production_runs/validation_leaderboard/production_valcheck_v1/prediction_ABC.h5ad
+  output:        (dry run)
+  cells:         360000
+  genes:         18533  (encoding: float32)
+  perturbations: column 'target_gene' → 'target_gene'
+  contexts:      column 'context' → A=120000, B=120000, C=120000
+  targets:       verified against the official list
+  normalization: counts-preserved

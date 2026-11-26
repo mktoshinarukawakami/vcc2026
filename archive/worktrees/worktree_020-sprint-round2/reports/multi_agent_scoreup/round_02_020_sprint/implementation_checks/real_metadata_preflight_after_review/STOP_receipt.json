@@ -1,0 +1,17 @@
+{
+  "stage": "real-data preflight",
+  "status": "STOP",
+  "expected": "complete provenance/license/strict all-input guides",
+  "observed": [
+    "real fitting/evaluation not authorized",
+    "complete guide/cell provenance missing",
+    "all-source alias/canonical target blocks uncertified",
+    "Nadig license UNKNOWN",
+    "H1 38176 control keys repeated across 3 partitions; independence not established",
+    "Orion full cell ledger absent; retained Batch1 does not certify full dataset",
+    "GWPS bulk lacks actual guide/cell identity ledger",
+    "strict all-input guide rule fails known overlaps"
+  ],
+  "what_was_not_run": "real fit/evaluation, freeze, D/render/prep/submission",
+  "admissibility_sha256": "ae37e4158093c2f9f22b2c6a4a8c9cc9855f70222f23ea8e31c174cbb95489dd"
+}

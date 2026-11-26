@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "operational_status": "NOT_DONE_PENDING_RESOURCE_APPROVAL_POWER_INTEGRATION_AND_LIVE_GATES",
+  "tests": 33,
+  "test_log": "TEST_ATTEMPT_03.log",
+  "test_resources": "TEST_ATTEMPT_03.resources",
+  "test_wall_time": "0:00.19",
+  "test_maxrss_kib": 34280,
+  "watchdog_sha256": "3fb2b3f738227b9bf08f50ec1061c94170a1b9d12f16f0e8ea84cfb3619522a5",
+  "original_watchdog_a2_watch_bytecode_and_constants_unchanged": true,
+  "path_only_observers": [
+    "fs_marker",
+    "preptmp_stats"
+  ],
+  "original_thresholds_unchanged": true,
+  "prep_route": "dedicated_uncapped_scope_OOMPolicy_continue_actual_scope_guard_before_exec",
+  "auth_is_not_build_gate": true,
+  "power_lifecycle": "requires_parent_shared_temporary_ac_sleep_context_NOT_EXECUTED",
+  "jobs": {
+    "real_prep": 0,
+    "systemd_scope_launches": 0,
+    "power_changes": 0,
+    "auth_requests": 0,
+    "submit": 0,
+    "upload": 0,
+    "safe_changes": 0
+  },
+  "files": {
+    "CLI_AUTH_SOURCE_AUDIT.json": "33e31cb00ca3a9615bd6b46c1291ffd3b7f8e7f394ab17ae570b6c474015c52b",
+    "README.md": "75e94cb1cba9d0972912d19a92354047fac23a14199589e58a00a20ce29a02c7",
+    "TEST_ATTEMPT_01.json": "21324197c59228de8551c185b5da93a2d4d7f8a9681d887f8ce3fc6eb060adcf",
+    "TEST_ATTEMPT_02.log": "6309f93f82c69373333019bfc7313fba5f06297887233a23fd4200352f788366",
+    "TEST_ATTEMPT_02.resources": "336349893b711ed0c105bb86f3830a65a11d899ccb7ee73b321f200a1aef6b98",
+    "TEST_ATTEMPT_03.log": "ce40546c5454f3c0ef8f36fe9dbbeecd7ccc941412e39225582a617398fc833d",
+    "TEST_ATTEMPT_03.resources": "9f49d9b705108901eb4f279f4c3380f7d0f92c244a7fd9d7d2eb7935fc94dd25",
+    "candidate_prep.py": "1fee296ba5fc3824679779d7a3057dc2831b41762e4f35a0f0cfd320f8384df3",
+    "root_synthetic_tests.resources": "0799a160f3245273f6cfff6c4ea108e19ef0414285a876b54d6cb2ef35ef4ce6",
+    "test_candidate_prep.py": "ba76e8f4fd20a5501069ab922a66cd2bf50ac2848de3b7e36377a7acec511d23"
+  },
+  "at_utc": "2026-10-19T12:57:58.483342+00:00"
+}

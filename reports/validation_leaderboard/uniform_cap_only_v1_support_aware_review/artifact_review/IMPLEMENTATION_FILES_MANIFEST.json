@@ -1,0 +1,38 @@
+{
+  "utc": "2026-10-20T01:46:34.555983+00:00",
+  "status": "IMPLEMENTATION_REPORT_NOT_RUNTIME_MANIFEST",
+  "files": {
+    "README.md": {
+      "bytes": 4496,
+      "sha256": "cd882b80ea09f38259e14daccb64ac3636e0079ccbee19d768f4c7560c7c53fd"
+    },
+    "test_audit_support_artifact.py": {
+      "bytes": 4073,
+      "sha256": "ddc08872f1dfe02f3dcc5700206b37f682634924e2f76b00e0b540bc45a5fc4f"
+    },
+    "audit_support_artifact.py": {
+      "bytes": 14495,
+      "sha256": "d773946eab859f00110222e29176231834c6d8bb19b9735dc410dc2c023e854a"
+    },
+    "WORK_LOG.jsonl": {
+      "bytes": 1279,
+      "sha256": "7eddb9a740da5416233f3b098ac6e332e76156d15eb60d220878a922eb68a9d4"
+    },
+    "TEST_ATTEMPT_01.resources": {
+      "bytes": 783,
+      "sha256": "ed4028faacf4739b0285b6581308e2775abe4d1518165f11b5a7735c4464e76f"
+    },
+    "IMPLEMENTATION_RECEIPT.json": {
+      "bytes": 1032,
+      "sha256": "3ef0f8b25a8cb84d2733f09fe24c77f659f87f58f63d3c0f70d16521c1ba3c7c"
+    },
+    "TEST_ATTEMPT_01.log": {
+      "bytes": 1021,
+      "sha256": "c377a499499d5641c0a3dc656ca6225702bcbf0b8a6021166db10d3ee2f0fc5a"
+    },
+    "SOURCE_MANIFEST_TEMPLATE.json": {
+      "bytes": 6630,
+      "sha256": "060a8fed55ac73dc7450d2303066d37902c6cf6c6ec638f046f0e4f39d8fddb0"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_____________________ test_no_hardcode_in_production_path ______________________
+
+    def test_no_hardcode_in_production_path():
+        import re
+        import os
+        os.environ.setdefault("V11_TAG_IN", "unused")
+        hits = []
+        for name, src in production_sources().items():
+            code = src if name.endswith(".sh") else strip_docstrings(inspect.cleandoc(src) if src.startswith(" ") else src)
+            code = "\n".join(l for l in code.splitlines() if not l.strip().startswith("#"))
+            for label, pat in FORBIDDEN:
+                for m in re.finditer(pat, code):
+                    hits.append((name, label, code[max(0, m.start() - 40):m.end() + 20].replace("\n", " ")))
+        allowed = {("vcc2026.production.seeds", "loop-index seed")}   # legacy_toki315_v0 documents/implements the old order
+        bad = [h for h in hits if (h[0], h[1]) not in allowed]
+>       assert not bad, bad
+E       AssertionError: [('prep_inputs_from_spec', 'validation file name', "n'.join(spec.genes) + '\
+E         ')     (out / 'pert_counts.csv').write_t...nd_submit.sh', 'validation file name', 'EP_IN/gene_names.csv" --perts "$PREP_IN/pert_counts.csv" \\       --contexts')]
+E       assert not [('prep_inputs_from_spec', 'validation file name', "n'.join(spec.genes) + '\\n')     (out / 'pert_counts.csv').write_t...nd_submit.sh', 'validation file name', 'EP_IN/gene_names.csv" --perts "$PREP_IN/pert_counts.csv" \\       --contexts')]
+
+tests/production/test_final_spec.py:359: AssertionError
+=============================== warnings summary ===============================
+tests/production/test_final_spec.py::test_no_hardcode_in_production_path
+  /home/user/vcc/.venv/lib/python3.11/site-packages/anndata/_settings.py:16: DeprecationWarning: anndata will no longer support zarr v2 in the near future. Please prepare to upgrade to zarr>=3.
+    from .compat import old_positionals
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/production/test_final_spec.py::test_no_hardcode_in_production_path
+1 failed, 15 deselected, 1 warning in 1.60s

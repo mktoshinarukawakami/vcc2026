@@ -1,0 +1,136 @@
+{
+  "schema": "offline-isolated-research-environment-v1",
+  "source_environment": "/home/user/vcc/.venv/lib/python3.11/site-packages",
+  "new_environment": "/home/user/vcc/worktrees/020-sprint-round2/.venv",
+  "python": "3.11.16",
+  "dependency_method": "copy existing installed packages into isolated venv; no pip/network/globalcache writes",
+  "packages": [
+    {
+      "package_entry": "_pytest",
+      "source": "/home/user/vcc/.venv/lib/python3.11/site-packages/_pytest",
+      "files": 79,
+      "bytes": 1341344
+    },
+    {
+      "package_entry": "_yaml",
+      "source": "/home/user/vcc/.venv/lib/python3.11/site-packages/_yaml",
+      "files": 1,
+      "bytes": 1402
+    },
+    {
+      "package_entry": "iniconfig",
+      "source": "/home/user/vcc/.venv/lib/python3.11/site-packages/iniconfig",
+      "files": 5,
+      "bytes": 13823
+    },
+    {
+      "package_entry": "iniconfig-2.3.0.dist-info",
+      "source": "/home/user/vcc/.venv/lib/python3.11/site-packages/iniconfig-2.3.0.dist-info",
+      "files": 7,
+      "bytes": 4692
+    },
+    {
+      "package_entry": "numpy",
+      "source": "/home/user/vcc/.venv/lib/python3.11/site-packages/numpy",
+      "files": 922,
+      "bytes": 30298369
+    },
+    {
+      "package_entry": "numpy-2.0.2.dist-info",
+      "source": "/home/user/vcc/.venv/lib/python3.11/site-packages/numpy-2.0.2.dist-info",
+      "files": 7,
+      "bytes": 195247
+    },
+    {
+      "package_entry": "numpy.libs",
+      "source": "/home/user/vcc/.venv/lib/python3.11/site-packages/numpy.libs",
+      "files": 3,
+      "bytes": 39418643
+    },
+    {
+      "package_entry": "packaging",
+      "source": "/home/user/vcc/.venv/lib/python3.11/site-packages/packaging",
+      "files": 23,
+      "bytes": 481499
+    },
+    {
+      "package_entry": "packaging-26.3.dist-info",
+      "source": "/home/user/vcc/.venv/lib/python3.11/site-packages/packaging-26.3.dist-info",
+      "files": 8,
+      "bytes": 17858
+    },
+    {
+      "package_entry": "pluggy",
+      "source": "/home/user/vcc/.venv/lib/python3.11/site-packages/pluggy",
+      "files": 9,
+      "bytes": 58749
+    },
+    {
+      "package_entry": "pluggy-1.6.0.dist-info",
+      "source": "/home/user/vcc/.venv/lib/python3.11/site-packages/pluggy-1.6.0.dist-info",
+      "files": 7,
+      "bytes": 7248
+    },
+    {
+      "package_entry": "pygments",
+      "source": "/home/user/vcc/.venv/lib/python3.11/site-packages/pygments",
+      "files": 343,
+      "bytes": 4577209
+    },
+    {
+      "package_entry": "pygments-2.21.0.dist-info",
+      "source": "/home/user/vcc/.venv/lib/python3.11/site-packages/pygments-2.21.0.dist-info",
+      "files": 8,
+      "bytes": 44216
+    },
+    {
+      "package_entry": "pytest",
+      "source": "/home/user/vcc/.venv/lib/python3.11/site-packages/pytest",
+      "files": 3,
+      "bytes": 5819
+    },
+    {
+      "package_entry": "pytest-9.1.1.dist-info",
+      "source": "/home/user/vcc/.venv/lib/python3.11/site-packages/pytest-9.1.1.dist-info",
+      "files": 8,
+      "bytes": 16274
+    },
+    {
+      "package_entry": "pyyaml-6.0.3.dist-info",
+      "source": "/home/user/vcc/.venv/lib/python3.11/site-packages/pyyaml-6.0.3.dist-info",
+      "files": 7,
+      "bytes": 5626
+    },
+    {
+      "package_entry": "scipy",
+      "source": "/home/user/vcc/.venv/lib/python3.11/site-packages/scipy",
+      "files": 1416,
+      "bytes": 83181902
+    },
+    {
+      "package_entry": "scipy-1.17.1.dist-info",
+      "source": "/home/user/vcc/.venv/lib/python3.11/site-packages/scipy-1.17.1.dist-info",
+      "files": 6,
+      "bytes": 245204
+    },
+    {
+      "package_entry": "scipy.libs",
+      "source": "/home/user/vcc/.venv/lib/python3.11/site-packages/scipy.libs",
+      "files": 5,
+      "bytes": 30877053
+    },
+    {
+      "package_entry": "yaml",
+      "source": "/home/user/vcc/.venv/lib/python3.11/site-packages/yaml",
+      "files": 18,
+      "bytes": 2867682
+    }
+  ],
+  "total_bytes": 193659859,
+  "production_environment_changes": 0,
+  "initial_smoke_error": "pytest import: missing local py.py compatibility shim",
+  "offline_followup_copies": [
+    "py.py",
+    "typing_extensions.py"
+  ]
+}

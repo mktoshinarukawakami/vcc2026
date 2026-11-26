@@ -1,0 +1,27 @@
+{
+  "at_utc": "2026-10-19T10:10:39.143392+00:00",
+  "status": "PASS",
+  "checks": {
+    "15_ordered_sections": true,
+    "exact_commit_sha": true,
+    "all19_staged_paths_listed": true,
+    "100_synthetic_tests": true,
+    "suite_breakdown": true,
+    "live_adapter_not_complete": true,
+    "m_hook_not_connected": true,
+    "watchdog_not_done": true,
+    "resource_not_activated": true,
+    "source_unselected_no_gates": true,
+    "Safe_fresh_vcc_hash_scope": true,
+    "PB_closed_seed_no_go": true,
+    "backup_deadline_unresolved": true,
+    "login_no_secret_persistence": true,
+    "no_automated_login": true,
+    "wait_for_human": true
+  },
+  "checks_passed": 16,
+  "report_sha256": "faaa477fa4d31739ab8cbab5821c1e901f2e6599ab8139d485b1adccd4655471",
+  "login_runbook_sha256": "429faa2c1d75a176f77d0011df3997dc92033d58ee350e0cd6cd5b66962c58cc",
+  "elapsed_s": 0.0014510710025206208,
+  "maxrss_kib": 17492
+}

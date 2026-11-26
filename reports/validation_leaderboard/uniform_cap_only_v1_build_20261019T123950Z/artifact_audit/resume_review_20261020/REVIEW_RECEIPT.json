@@ -1,0 +1,81 @@
+{
+  "schema": "uniform_cap_artifact_auditor_resume_review/1",
+  "status": "CHANGES_NEEDED_BEFORE_INDEPENDENT_REAL_AUDIT",
+  "created_utc": "2026-10-19T23:31:37.809517+00:00",
+  "scope": "read-only source review plus tiny synthetic tests; no real artifact audit",
+  "required_files_read": [
+    "/home/user/vcc/AGENTS.md",
+    "/home/user/vcc/CODEX_HANDOVER_2026-10-19.md",
+    "/home/user/vcc/CLAUDE.md",
+    "/home/user/.codex/attachments/848c8119-11b5-446e-9bae-cedd112b0efc/Pasted text.txt"
+  ],
+  "original_sources_unchanged": true,
+  "source_sha256": {
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/artifact_audit/audit_vcc.py": "66f231bfde40f3d64147f41d17e2eb7719059e1001bbc7185a41db3dc5a010dd",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/artifact_audit/test_audit_vcc.py": "571b42a5d5f35fd60e1b6c437974fc81a77c5aab1c31958d8b142841f488ed54",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/audit_prediction.py": "bf8f9fecf24e39287cf831e75aa618f0ef32d8f9859516c9c5daf407ec7c2008",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/prep_readiness/prep_controller.py": "579e81d11f60350a23322fa1ee0c450f0b1b60a6663b30199018d4cab0ee5f2b",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/prep_readiness/candidate_prep.py": "1fee296ba5fc3824679779d7a3057dc2831b41762e4f35a0f0cfd320f8384df3",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/render_readiness/render_launcher.py": "e86b39584bb55f6c8e11b7aeb5e4f0d27b4df596bdca8130121ada2df1617003",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/RESOURCE_AUTHORIZATION.json": "08aeeb87da6b417fde0d5af126de6081dbbf3761866b438be91ddea1ed721183"
+  },
+  "synthetic_tests": {
+    "passed": 28,
+    "failed": 0,
+    "unittest_elapsed_s": 0.349,
+    "time_wall_s": 0.7,
+    "maximum_resident_set_size_kib": 59640,
+    "log": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/artifact_audit/resume_review_20261020/synthetic_resume_01.log",
+    "resources": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/artifact_audit/resume_review_20261020/synthetic_resume_01.resources"
+  },
+  "findings": [
+    {
+      "id": "TAR_GNU_EXTENSION_ACCEPTED",
+      "status": "VERIFIED_SYNTHETIC",
+      "severity": "strict archive contract gap",
+      "log": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/artifact_audit/resume_review_20261020/strictness_probe_01.log",
+      "actual": "tarfile hides GNU LongLink extension; original archive_members/decode_archive accepts archive with extra physical header",
+      "expected": "Canonical installed prep emits exactly two direct regular entries; physical unsupported metadata should STOP"
+    },
+    {
+      "id": "UNLISTED_FINAL_METADATA_ACCEPTED",
+      "status": "VERIFIED_SYNTHETIC",
+      "severity": "no-final-metadata proof gap",
+      "log": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/artifact_audit/resume_review_20261020/metadata_probe_01.log",
+      "actual": "Root final_contexts attribute and extra obs/final_context_label dataset accepted while actual contexts remain ABC",
+      "expected": "Exact allowed metadata/layout contract needed to prove no final D/E/F metadata"
+    },
+    {
+      "id": "RUNTIME_SOURCE_MANIFEST_MISSING",
+      "status": "VERIFIED_AT_INSPECTION",
+      "severity": "real audit integration prerequisite",
+      "path": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/artifact_audit/SOURCE_MANIFEST.json",
+      "exists_at_receipt": false
+    }
+  ],
+  "contract_checks_static": {
+    "ABC_300x400_18533_and900_blocks": "ENFORCED_IN_EXECUTE_REAL_AND_PROOFS",
+    "full_payload_streaming": "ENFORCED",
+    "zstd_exact_frame_completion": "ENFORCED_AND_SYNTHETIC_TRUNCATION_TEST_PASS",
+    "float32_exact_integer_semantic_comparison": "ENFORCED_AND_TINY_SYNTHETIC_PASS",
+    "numeric_obs_index": "EXPECTED_INSTALLED_PREP_FORMAT_AND_SYNTHETIC_PASS",
+    "size_sha_sidecar_prep_record_and_watchdog": "STATIC_BINDINGS_PRESENT",
+    "controller_result_path_and_current_code_hashes": "STATIC_BINDINGS_PRESENT",
+    "controller_internal_prep_result_sha256_equality": "NOT_EXPLICITLY_CHECKED_BY_ORIGINAL_AUDITOR; externally supplied full result SHA is checked",
+    "COMPLETE": "ONLY_WRITTEN_AFTER_INDEPENDENT_PASS_AND_FREEZE",
+    "human_auth_state": "READY_FOR_HUMAN_AUTH_AND_SUBMIT + STOP_PENDING_HUMAN_EPHEMERAL_AUTH"
+  },
+  "actual_artifact_status": "NOT_EVALUATED",
+  "real_artifacts_read": 0,
+  "actual_decompressions": 0,
+  "heavy_jobs": 0,
+  "credentials_read": 0,
+  "network_requests": 0,
+  "safe_mutations": 0,
+  "production_changes": 0,
+  "submit_count": 0,
+  "upload_count": 0,
+  "old_files_edited": 0,
+  "total_review_wall_s": "UNKNOWN_NOT_MEASURED",
+  "next_action": "Root decides new auditor revision, freezes source manifest, then independently invokes only after all real render/prep proofs pass."
+}

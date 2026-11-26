@@ -1,0 +1,82 @@
+# VIP bridge export (synthetic) memory record
+
+verdict: FAIL
+tmp dir: /home/user/vcc_exp/data/interim/vip_bridge_synthetic/N1/bridge.tmp.161129
+final dir: (not created)
+
+/usr/bin/time max RSS: 258076 kB = 0.246 GiB
+sampled largest process RSS: 257224 kB = 0.245 GiB
+elapsed (wall): 0:01.14
+major / minor page faults: 0 / 65485
+exit: 2  signal: None  bridge_error: unexpected matrix class dgTMatrix in RNA/counts: not converted, stopping 
+cgroup memory.max 2147483648  memory.swap.max 0
+cgroup memory.peak 0.239 GiB (anon + page cache)  memory.swap.peak 0
+sampled 1 s peaks: memory.current 0.235 GiB, anon 0.230 GiB, page cache 0.000 GiB
+memory.current after exit: 0.008 GiB
+memory.events: {'low': 0, 'high': 0, 'max': 0, 'oom': 0, 'oom_kill': 0, 'oom_group_kill': 0}
+
+export progress (last CHUNK line per vector): {}
+
+## step markers (VmRSS / VmHWM in GiB)
+- READ_START 2026-10-14T11:09:42 VmRSS 0.245 VmHWM 0.245
+- READ_COMPLETE 2026-10-14T11:09:42 VmRSS 0.245 VmHWM 0.245
+- DIRECT_SLOT_DISCOVERY_COMPLETE 2026-10-14T11:09:42 VmRSS 0.245 VmHWM 0.245
+- METADATA_EXPORT_COMPLETE 2026-10-14T11:09:42 VmRSS 0.245 VmHWM 0.245
+- RNA_COUNTS_EXPORT_START 2026-10-14T11:09:42 VmRSS 0.245 VmHWM 0.245
+
+## checks
+- exit_0_no_signal: FAIL
+- oom_0: PASS
+- oom_kill_0: PASS
+- swap_peak_0: PASS
+- markers_all_in_order: FAIL
+- bridge_complete_marker: FAIL
+- no_bridge_error: FAIL
+- object_manifest_parse: FAIL
+- final_absent_before_rename: PASS
+
+## pre-run checks
+synthetic case N1 cap 2G started 2026-10-14T11:09:41+09:00
+scope: unit=vip-bridge-synthetic-N1-20261014-110941 MemoryMax=2G MemorySwapMax=0 OOMPolicy=continue tmp=/home/user/vcc_exp/data/interim/vip_bridge_synthetic/N1/bridge.tmp.161129 final=/home/user/vcc_exp/data/interim/vip_bridge_synthetic/N1/bridge_cap2G
+launch: 2026-10-14T11:09:41+09:00
+scope exit: 2 at 2026-10-14T11:09:42+09:00
+
+## raw wrapper log
+```
+STEP READ_START 2026-10-14T11:09:42 VmRSS_GiB=0.245 VmHWM_GiB=0.245
+STEP READ_COMPLETE 2026-10-14T11:09:42 VmRSS_GiB=0.245 VmHWM_GiB=0.245
+STEP DIRECT_SLOT_DISCOVERY_COMPLETE 2026-10-14T11:09:42 VmRSS_GiB=0.245 VmHWM_GiB=0.245
+STEP METADATA_EXPORT_COMPLETE 2026-10-14T11:09:42 VmRSS_GiB=0.245 VmHWM_GiB=0.245
+STEP RNA_COUNTS_EXPORT_START 2026-10-14T11:09:42 VmRSS_GiB=0.245 VmHWM_GiB=0.245
+BRIDGE_ERROR unexpected matrix class dgTMatrix in RNA/counts: not converted, stopping 
+Command exited with non-zero status 2
+	Command being timed: "Rscript --vanilla /home/user/vcc_exp/scripts/vip_rds_bridge_export.R /home/user/vcc_exp/data/interim/vip_bridge_synthetic/N1/object.rds /home/user/vcc_exp/data/interim/vip_bridge_synthetic/N1/bridge.tmp.161129"
+	User time (seconds): 1.06
+	System time (seconds): 0.07
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.14
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 258076
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 65485
+	Voluntary context switches: 39
+	Involuntary context switches: 9
+	Swaps: 0
+	File system inputs: 552
+	File system outputs: 192
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 2
+CGROUP=/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/vip-bridge-synthetic-N1-20261014-110941.scope
+memory.max=2147483648 memory.swap.max=0
+memory.peak=256856064 memory.swap.peak=0 memory.current=8687616
+sampled_1s_peak current=252035072 anon=247418880 file=393216 max_proc_rss_kb=257224
+memory.events: low 0 high 0 max 0 oom 0 oom_kill 0 oom_group_kill 0 
+EXIT=2
+```

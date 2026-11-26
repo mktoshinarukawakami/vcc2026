@@ -1,0 +1,28 @@
+real bridge run 2 (exception retry) started 2026-10-14T14:59:47+09:00 run_id run2-20261014-145947
+run 1 guard: 20261014-093125 pid 148095 tmp /home/user/vcc_exp/data/interim/vip_k562_filtered_bridge.tmp.148095
+run 1 recorded as FAIL (vip_bridge_export_report.json, run 20261014-093125)
+vip_bridge_synthetic_test: PASS for exporter 9fbb1d78a63c4c16982b8f1ac11dd6a7ee884846e5ce2abe98ddbc5811b63daf
+vip_bridge_gc_stress: PASS for exporter 9fbb1d78a63c4c16982b8f1ac11dd6a7ee884846e5ce2abe98ddbc5811b63daf
+R.version.string: R version 4.5.2 (2025-10-31) 
+Matrix: 1.7.6 
+SeuratObject: 5.4.0 
+.libPaths():
+  /home/user/vcc_exp/.r-lib
+  /usr/local/lib/R/site-library
+  /usr/lib/R/site-library
+  /usr/lib/R/library
+
+input size=3611371127 md5=ac52c41233fc7a5a5c3810e0a075007f sha256=8012b3ac300034bb0ce6b22dfd258b1cc9581699bf93bfe7b0c52a8c4dbd9fe1
+approval checks: {'previous_run_id': True, 'permitted_real_runs': True, 'not_consumed': True, 'input_sha256': True, 'exporter_sha256': True, 'launcher_sha256': True, 'memory_max': True, 'memory_high': True, 'swap_max': True}
+free disk on data/interim: 568 GB
+heavy-process check: none
+systemctl --user is-system-running: running
+               total        used        free      shared  buff/cache   available
+Mem:            25Gi       2.0Gi        14Gi       3.7Mi       9.0Gi        23Gi
+Swap:           48Gi       423Mi        47Gi
+settings probe (memory.high memory.max memory.swap.max): 22548578304 23622320128 0
+approval consumed: 2026-10-14T15:00:02+09:00 run2-20261014-145947
+approval consumed; run 2 guard written: /home/user/vcc_exp/experiments/vip_k562_family_bulk/run_logs/bridge_real_run2_ATTEMPTED
+scope: unit=vip-bridge-real2-filtered-20261014-145947 MemoryHigh=21G MemoryMax=22G MemorySwapMax=0 OOMPolicy=continue tmp=/home/user/vcc_exp/data/interim/vip_k562_filtered_bridge.tmp.178297 final=/home/user/vcc_exp/data/interim/vip_k562_filtered_bridge
+launch: 2026-10-14T15:00:02+09:00
+scope exit: 0 at 2026-10-14T15:04:06+09:00

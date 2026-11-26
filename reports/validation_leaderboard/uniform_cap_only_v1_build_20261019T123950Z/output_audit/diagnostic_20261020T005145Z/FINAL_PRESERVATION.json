@@ -1,0 +1,102 @@
+{
+  "status": "PASS",
+  "utc": "2026-10-20T01:26:04.710382+00:00",
+  "preexisting_evidence": {
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_plan.yaml": {
+      "before": "68a2aa03fdda876785e36e3e66ce6c9093ed232c795279f00284e272cfa0f162",
+      "after": "68a2aa03fdda876785e36e3e66ce6c9093ed232c795279f00284e272cfa0f162",
+      "equal": true
+    },
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/CANDIDATE_METADATA.json": {
+      "before": "e7236bbcb2474df69710520d2e3b79c912a7b85180b23aa0f49c47d1e34f33ff",
+      "after": "e7236bbcb2474df69710520d2e3b79c912a7b85180b23aa0f49c47d1e34f33ff",
+      "equal": true
+    },
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/attempt_real_01/OUTPUT_AUDIT.json": {
+      "before": "005bed007f1b57775e82bbbae92d85bb83156719bb329e662a84566ea91e025e",
+      "after": "005bed007f1b57775e82bbbae92d85bb83156719bb329e662a84566ea91e025e",
+      "equal": true
+    },
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_result.md": {
+      "before": "6d446920a83451cfb7b8ac8acf1702556b2362c10c9fb42dff2fbbd56c247eef",
+      "after": "6d446920a83451cfb7b8ac8acf1702556b2362c10c9fb42dff2fbbd56c247eef",
+      "equal": true
+    },
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_result.json": {
+      "before": "43ffbd942f9866a4aeba203e4efa0c8c2af953960219596aa2aa8dc9a623853d",
+      "after": "43ffbd942f9866a4aeba203e4efa0c8c2af953960219596aa2aa8dc9a623853d",
+      "equal": true
+    }
+  },
+  "safe_small_frozen_references": {
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A4_sealed/split_manifest.json": {
+      "expected": "22a4950e50a282fd0e018384212621f3293d69add5606bad3301571e3929ad60",
+      "current": "22a4950e50a282fd0e018384212621f3293d69add5606bad3301571e3929ad60",
+      "equal": true
+    },
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/selection_frozen.json": {
+      "expected": "ed3536db9c8de8e082757c8e59edb1a511027826be467d86b1eb2b3f089b3de4",
+      "current": "ed3536db9c8de8e082757c8e59edb1a511027826be467d86b1eb2b3f089b3de4",
+      "equal": true
+    },
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/grid_v1a.json": {
+      "expected": "63758c57d78823c67109f78119240b8ae09131d48dc9e48207edd0fc20ae4576",
+      "current": "63758c57d78823c67109f78119240b8ae09131d48dc9e48207edd0fc20ae4576",
+      "equal": true
+    },
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent/round1/evidence_pack/production-valcheck-v1/MANIFEST.json": {
+      "expected": "41537e38a53414a1ef6facc0617065a0f8bc78fc0cbf305af22ac7068cdcd476",
+      "current": "41537e38a53414a1ef6facc0617065a0f8bc78fc0cbf305af22ac7068cdcd476",
+      "equal": true
+    },
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent/round1/evidence_pack/production-valcheck-v1/result/production_valcheck_v1_plan.yaml": {
+      "expected": "633e07af51db2f3cef5347120929480553fecebf45c3c154fecb0f4cf2bf3428",
+      "current": "633e07af51db2f3cef5347120929480553fecebf45c3c154fecb0f4cf2bf3428",
+      "equal": true
+    }
+  },
+  "safe_large_artifacts_rehashed": false,
+  "source_hashes_unchanged": true,
+  "source_file_count": 18,
+  "source_hashes": {
+    "configs/production.yaml": "bccb456c1f1a99eea2f3937cb9396e63cd2f0c556c66c587057693db81892aa9",
+    "configs/production_resources.yaml": "3dbfc1dc5f5b2ae815a404df5ed541fa365a2829815b93dccf9b996dddc073b2",
+    "configs/canonical_genes.yaml": "99d45d3d5dd68875080b2b104dc9c1fee1b04c9feecf116fa284adaf8b127b13",
+    "data/external/gene_names.csv": "25bfa66715e186bebabce7ac788bbcea47e2bf59ca70be1f8f3a06f2f0e47201",
+    "scripts/production/render_contexts.py": "d1912b81adbef3fc1e007a7768f69fb488291ecd2ca12143ce9937523c2a30d7",
+    "scripts/production/full_render_compat.py": "8d1f0158c81b7635fcaab7582e5b4a5c7759308eb6acafa4fe1063183ff6fe44",
+    "src/vcc2026/production/adapters/validation_abc.py": "33d1109f23d200cf4275055fef8fbd99578f2c01a3aac18ccfb92fd8021215f9",
+    "src/vcc2026/production/spec.py": "5b2fc4f8a6e7bd7ca4a7f740ecd85fb6405b0a7904c8f61e56e0f2a0b2c4fae7",
+    "src/vcc2026/production/m_policy.py": "7afd45bdb5219ec493bcce0fbb7e1e18921e8be5b3222787566d13f9f618424c",
+    "src/vcc2026/production/seeds.py": "62e7608e0f3a87766154070f3f681cf54e949501f58bf844f866864500f46afa",
+    "src/vcc2026/production/neighbors.py": "abfae27f088cb2bf45bac6820a72779063c47130623e3254b5de6229b25209e3",
+    "src/vcc2026/harmonize/genes.py": "4d7ac0d0db0063c239320a80b7d8970a2779bd3337e93843b1ba68d19bb80377",
+    "scripts/build_vcc_submission_v4.py": "d1be35b1ea665cf769f8c17e1b07c6841b72c865144ed515809e4ccf4279fbeb",
+    "scripts/build_v11_dualmoment_render.py": "3163571b932eb449505a29f6822f7594a5e1b45aaa43ad88384f482458a36756",
+    "scripts/dual_moment_emitter.py": "eda3a22ab80e5edb21ca38c6b9d3a1fcf29f5d6773a2bfb7abfca9ee000c7281",
+    "scripts/collapse_test_contextA.py": "8c827fdc3119056a5250b76800f5b81f6930538a834e91593fa820639e35a29a",
+    "scripts/build_voteagree_punchnorm_and_norm13.py": "3278a8ee9708bf8be50362a6e40cfbca1011aa16704e2e4048f4cca80ec372f3",
+    "scripts/renderer_pds_topline.py": "d7885cae7d679de9437030c5ec7461ddd569f8c094c8cb819389fc1460b1000b"
+  },
+  "tracked_diff_paths": {
+    "/home/user/vcc": [],
+    "/home/user/vcc/worktrees/uniform-cap-only-v1": [],
+    "/home/user/vcc_mock_rehearsal": []
+  },
+  "heads": {
+    "/home/user/vcc": "57bc39db7588e47de2be7d1e2d65e8be8e424da6",
+    "/home/user/vcc/worktrees/uniform-cap-only-v1": "5b780a8ce50bda5f1c1053a88082d9d73ce1b00c",
+    "/home/user/vcc_mock_rehearsal": "2745444872fc8f68910bd55a35364b4f925f84bf"
+  },
+  "vcc_exists": false,
+  "prep_watch_exists": false,
+  "safe_changes_performed": 0,
+  "existing_evidence_overwrites": 0,
+  "gate_changes": 0,
+  "render_count": 0,
+  "prep_count": 0,
+  "submit_count": 0,
+  "upload_count": 0,
+  "auth_calls": 0,
+  "candidate_status": "STOP_ONE_VARIABLE_OUTPUT_AUDIT_FAIL"
+}

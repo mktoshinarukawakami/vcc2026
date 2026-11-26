@@ -1,0 +1,1012 @@
+{
+  "schema": "A5-initial-bounded-readonly-evidence-v1",
+  "time_utc": "2026-10-18T04:00:34Z",
+  "evidence_pack_manifest_sha256": "41b51553a9573465ef4068da9a51317566f637f08abe0e3c69ea16b6e01d008b",
+  "expected_manifest_sha256": "41b51553a9573465ef4068da9a51317566f637f08abe0e3c69ea16b6e01d008b",
+  "evidence_pack_checks": [
+    {
+      "path": "evidence_pack/ROUND1_COORDINATOR_SYNTHESIS.md",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/ROUND1_candidate_scorecard.yaml",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/ROUND1_next_experiment_draft.yaml",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/USER_HANDOFF.txt",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/BASELINE_FACTS.yaml",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/MANIFEST.json",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/README.md",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/block_mapping_audit.json",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/block_mapping_audit.tsv",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/calibration/calibration_D.json",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/calibration/calibration_D.result.json",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/calibration/calibration_E.json",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/calibration/calibration_E.result.json",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/calibration/calibration_F.json",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/calibration/calibration_F.result.json",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/d_matrices/d_pb_hashes.json",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/mock_render/block_hashes.tsv",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/mock_render/output_validation.json",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/mock_render/output_validation.md",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/mock_render/prediction.concat.json",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/mock_render/prediction.sha256",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/mock_render/seed_map.tsv",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/prep/prep_dryrun_result.json",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/prep/prep_full_result.json",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/prep/prep_validation.json",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/prep/production_valcheck_v1.vcc.dry_run.log",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/prep/production_valcheck_v1.vcc.prep.log",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/prep/production_valcheck_v1.vcc.record.json",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/prep/production_valcheck_v1.vcc.sha256",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/prep/validation_metadata.json",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/prep/watchdog_dryrun.tsv",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/prep/watchdog_full.tsv",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/relabel/context_relabel_audit.json",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/relabel/prediction_ABC.semantic.json",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/result/leaderboard_status_raw.json",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/result/production_valcheck_v1_plan.sha256",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/result/production_valcheck_v1_plan.yaml",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/result/production_valcheck_v1_result.json",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/result/production_valcheck_v1_result.md",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/result/submission_record.json",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/spec/normalized_spec.json",
+      "sha256_match": true,
+      "bytes_match": true
+    },
+    {
+      "path": "evidence_pack/safe_frozen/spec/resolved_submission_spec.json",
+      "sha256_match": true,
+      "bytes_match": true
+    }
+  ],
+  "production_source_byte_checks": [
+    {
+      "path": "configs/production.yaml",
+      "sha256": "e62885857a62d2c25a907920b13af3f2875ce188ac0d0a3f04fa2714b039a1e6",
+      "matches_Safe_bytes": true
+    },
+    {
+      "path": "configs/production_resources.yaml",
+      "sha256": "3dbfc1dc5f5b2ae815a404df5ed541fa365a2829815b93dccf9b996dddc073b2",
+      "matches_Safe_bytes": true
+    },
+    {
+      "path": "scripts/production/run_pipeline.py",
+      "sha256": "2ec6b435ce8fa2e8f03c299f24a4eddda220f4902364cd0a51560f8e8a4109c1",
+      "matches_Safe_bytes": true
+    },
+    {
+      "path": "scripts/production/render_contexts.py",
+      "sha256": "91e48e6cd8a23f9f0841515e2b51fb95547778b138993bea5acfa4aa4b9b2794",
+      "matches_Safe_bytes": true
+    },
+    {
+      "path": "scripts/build_vcc_submission_v11_topline.py",
+      "sha256": "625971de1998b46d263f6d20d87ad5f6e3fe7e8fa9383e7762859a682e65815c",
+      "matches_Safe_bytes": true
+    },
+    {
+      "path": "scripts/dual_moment_emitter.py",
+      "sha256": "eda3a22ab80e5edb21ca38c6b9d3a1fcf29f5d6773a2bfb7abfca9ee000c7281",
+      "matches_Safe_bytes": true
+    },
+    {
+      "path": "src/vcc2026/production/neighbors.py",
+      "sha256": "abfae27f088cb2bf45bac6820a72779063c47130623e3254b5de6229b25209e3",
+      "matches_Safe_bytes": true
+    },
+    {
+      "path": "src/vcc2026/production/m_policy.py",
+      "sha256": "7afd45bdb5219ec493bcce0fbb7e1e18921e8be5b3222787566d13f9f618424c",
+      "matches_Safe_bytes": true
+    },
+    {
+      "path": "src/vcc2026/production/seeds.py",
+      "sha256": "62e7608e0f3a87766154070f3f681cf54e949501f58bf844f866864500f46afa",
+      "matches_Safe_bytes": true
+    },
+    {
+      "path": "src/vcc2026/production/adapters/official_final.py",
+      "sha256": "2de83b92e4cd07f94e2e3a976cae16f0af611dc0c9a81a35b94bb1f9cedda7c3",
+      "matches_Safe_bytes": true
+    },
+    {
+      "path": "src/vcc2026/production/preflight.py",
+      "sha256": "465c152d57d8f35ee892510d5f33dfb0666fdc6f714b081099187f9fbd3796bd",
+      "matches_Safe_bytes": true
+    }
+  ],
+  "prepared_npz_headers": [
+    {
+      "context": "H1",
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/H1.npz",
+      "bytes": 36096538,
+      "headers": [
+        {
+          "name": "targets.npy",
+          "uncompressed_bytes": 10928,
+          "compressed_bytes": 1987
+        },
+        {
+          "name": "genes.npy",
+          "uncompressed_bytes": 815580,
+          "compressed_bytes": 110476
+        },
+        {
+          "name": "lfc.npy",
+          "uncompressed_bytes": 22239728,
+          "compressed_bytes": 17598379
+        },
+        {
+          "name": "dcpm.npy",
+          "uncompressed_bytes": 22239728,
+          "compressed_bytes": 18315901
+        },
+        {
+          "name": "ctrl_cpm.npy",
+          "uncompressed_bytes": 74260,
+          "compressed_bytes": 60855
+        },
+        {
+          "name": "detected.npy",
+          "uncompressed_bytes": 18661,
+          "compressed_bytes": 1155
+        },
+        {
+          "name": "n_cells.npy",
+          "uncompressed_bytes": 2528,
+          "compressed_bytes": 828
+        },
+        {
+          "name": "target_ensembl.npy",
+          "uncompressed_bytes": 18128,
+          "compressed_bytes": 1674
+        },
+        {
+          "name": "target_symbol_source.npy",
+          "uncompressed_bytes": 21728,
+          "compressed_bytes": 222
+        },
+        {
+          "name": "kd_self_lfc.npy",
+          "uncompressed_bytes": 1328,
+          "compressed_bytes": 1154
+        },
+        {
+          "name": "total_umi.npy",
+          "uncompressed_bytes": 2528,
+          "compressed_bytes": 1459
+        },
+        {
+          "name": "ctrl_n_cells.npy",
+          "uncompressed_bytes": 136,
+          "compressed_bytes": 72
+        },
+        {
+          "name": "ctrl_total_umi.npy",
+          "uncompressed_bytes": 136,
+          "compressed_bytes": 74
+        },
+        {
+          "name": "axis_umi_fraction.npy",
+          "uncompressed_bytes": 136,
+          "compressed_bytes": 71
+        },
+        {
+          "name": "context_id.npy",
+          "uncompressed_bytes": 136,
+          "compressed_bytes": 73
+        },
+        {
+          "name": "cpm_basis.npy",
+          "uncompressed_bytes": 348,
+          "compressed_bytes": 156
+        }
+      ],
+      "content_values_read": false,
+      "current_content_hash": "NOT_RECOMPUTED"
+    },
+    {
+      "context": "K562_essential",
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/K562_essential.npz",
+      "bytes": 138463564,
+      "headers": [
+        {
+          "name": "targets.npy",
+          "uncompressed_bytes": 123548,
+          "compressed_bytes": 12324
+        },
+        {
+          "name": "genes.npy",
+          "uncompressed_bytes": 815580,
+          "compressed_bytes": 110476
+        },
+        {
+          "name": "lfc.npy",
+          "uncompressed_bytes": 152489652,
+          "compressed_bytes": 67638858
+        },
+        {
+          "name": "dcpm.npy",
+          "uncompressed_bytes": 152489652,
+          "compressed_bytes": 70633629
+        },
+        {
+          "name": "ctrl_cpm.npy",
+          "uncompressed_bytes": 74260,
+          "compressed_bytes": 33050
+        },
+        {
+          "name": "detected.npy",
+          "uncompressed_bytes": 18661,
+          "compressed_bytes": 3109
+        },
+        {
+          "name": "n_cells.npy",
+          "uncompressed_bytes": 16584,
+          "compressed_bytes": 3848
+        },
+        {
+          "name": "target_ensembl.npy",
+          "uncompressed_bytes": 123548,
+          "compressed_bytes": 10284
+        },
+        {
+          "name": "target_symbol_source.npy",
+          "uncompressed_bytes": 148232,
+          "compressed_bytes": 1230
+        },
+        {
+          "name": "kd_self_lfc.npy",
+          "uncompressed_bytes": 8356,
+          "compressed_bytes": 6427
+        },
+        {
+          "name": "total_umi.npy",
+          "uncompressed_bytes": 16584,
+          "compressed_bytes": 7827
+        },
+        {
+          "name": "ctrl_n_cells.npy",
+          "uncompressed_bytes": 136,
+          "compressed_bytes": 71
+        },
+        {
+          "name": "ctrl_total_umi.npy",
+          "uncompressed_bytes": 136,
+          "compressed_bytes": 73
+        },
+        {
+          "name": "axis_umi_fraction.npy",
+          "uncompressed_bytes": 136,
+          "compressed_bytes": 75
+        },
+        {
+          "name": "context_id.npy",
+          "uncompressed_bytes": 184,
+          "compressed_bytes": 100
+        },
+        {
+          "name": "cpm_basis.npy",
+          "uncompressed_bytes": 444,
+          "compressed_bytes": 181
+        }
+      ],
+      "content_values_read": false,
+      "current_content_hash": "NOT_RECOMPUTED"
+    },
+    {
+      "context": "RPE1",
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/RPE1.npz",
+      "bytes": 168325170,
+      "headers": [
+        {
+          "name": "targets.npy",
+          "uncompressed_bytes": 143528,
+          "compressed_bytes": 14347
+        },
+        {
+          "name": "genes.npy",
+          "uncompressed_bytes": 815580,
+          "compressed_bytes": 110476
+        },
+        {
+          "name": "lfc.npy",
+          "uncompressed_bytes": 177175608,
+          "compressed_bytes": 82404370
+        },
+        {
+          "name": "dcpm.npy",
+          "uncompressed_bytes": 177175608,
+          "compressed_bytes": 85722667
+        },
+        {
+          "name": "ctrl_cpm.npy",
+          "uncompressed_bytes": 74260,
+          "compressed_bytes": 34050
+        },
+        {
+          "name": "detected.npy",
+          "uncompressed_bytes": 18661,
+          "compressed_bytes": 3087
+        },
+        {
+          "name": "n_cells.npy",
+          "uncompressed_bytes": 19248,
+          "compressed_bytes": 4197
+        },
+        {
+          "name": "target_ensembl.npy",
+          "uncompressed_bytes": 143528,
+          "compressed_bytes": 11935
+        },
+        {
+          "name": "target_symbol_source.npy",
+          "uncompressed_bytes": 172208,
+          "compressed_bytes": 1344
+        },
+        {
+          "name": "kd_self_lfc.npy",
+          "uncompressed_bytes": 9688,
+          "compressed_bytes": 7299
+        },
+        {
+          "name": "total_umi.npy",
+          "uncompressed_bytes": 19248,
+          "compressed_bytes": 8918
+        },
+        {
+          "name": "ctrl_n_cells.npy",
+          "uncompressed_bytes": 136,
+          "compressed_bytes": 71
+        },
+        {
+          "name": "ctrl_total_umi.npy",
+          "uncompressed_bytes": 136,
+          "compressed_bytes": 73
+        },
+        {
+          "name": "axis_umi_fraction.npy",
+          "uncompressed_bytes": 136,
+          "compressed_bytes": 75
+        },
+        {
+          "name": "context_id.npy",
+          "uncompressed_bytes": 144,
+          "compressed_bytes": 78
+        },
+        {
+          "name": "cpm_basis.npy",
+          "uncompressed_bytes": 444,
+          "compressed_bytes": 181
+        }
+      ],
+      "content_values_read": false,
+      "current_content_hash": "NOT_RECOMPUTED"
+    },
+    {
+      "context": "Jurkat",
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/Jurkat.npz",
+      "bytes": 167577195,
+      "headers": [
+        {
+          "name": "targets.npy",
+          "uncompressed_bytes": 143708,
+          "compressed_bytes": 14406
+        },
+        {
+          "name": "genes.npy",
+          "uncompressed_bytes": 815580,
+          "compressed_bytes": 110476
+        },
+        {
+          "name": "lfc.npy",
+          "uncompressed_bytes": 177398004,
+          "compressed_bytes": 81930778
+        },
+        {
+          "name": "dcpm.npy",
+          "uncompressed_bytes": 177398004,
+          "compressed_bytes": 85447606
+        },
+        {
+          "name": "ctrl_cpm.npy",
+          "uncompressed_bytes": 74260,
+          "compressed_bytes": 34249
+        },
+        {
+          "name": "detected.npy",
+          "uncompressed_bytes": 18661,
+          "compressed_bytes": 3109
+        },
+        {
+          "name": "n_cells.npy",
+          "uncompressed_bytes": 19272,
+          "compressed_bytes": 4241
+        },
+        {
+          "name": "target_ensembl.npy",
+          "uncompressed_bytes": 143708,
+          "compressed_bytes": 12089
+        },
+        {
+          "name": "target_symbol_source.npy",
+          "uncompressed_bytes": 172424,
+          "compressed_bytes": 1373
+        },
+        {
+          "name": "kd_self_lfc.npy",
+          "uncompressed_bytes": 9700,
+          "compressed_bytes": 7507
+        },
+        {
+          "name": "total_umi.npy",
+          "uncompressed_bytes": 19272,
+          "compressed_bytes": 8876
+        },
+        {
+          "name": "ctrl_n_cells.npy",
+          "uncompressed_bytes": 136,
+          "compressed_bytes": 71
+        },
+        {
+          "name": "ctrl_total_umi.npy",
+          "uncompressed_bytes": 136,
+          "compressed_bytes": 73
+        },
+        {
+          "name": "axis_umi_fraction.npy",
+          "uncompressed_bytes": 136,
+          "compressed_bytes": 75
+        },
+        {
+          "name": "context_id.npy",
+          "uncompressed_bytes": 152,
+          "compressed_bytes": 83
+        },
+        {
+          "name": "cpm_basis.npy",
+          "uncompressed_bytes": 444,
+          "compressed_bytes": 181
+        }
+      ],
+      "content_values_read": false,
+      "current_content_hash": "NOT_RECOMPUTED"
+    },
+    {
+      "context": "HepG2",
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/HepG2.npz",
+      "bytes": 180957338,
+      "headers": [
+        {
+          "name": "targets.npy",
+          "uncompressed_bytes": 143708,
+          "compressed_bytes": 14495
+        },
+        {
+          "name": "genes.npy",
+          "uncompressed_bytes": 815580,
+          "compressed_bytes": 110476
+        },
+        {
+          "name": "lfc.npy",
+          "uncompressed_bytes": 177398004,
+          "compressed_bytes": 88721124
+        },
+        {
+          "name": "dcpm.npy",
+          "uncompressed_bytes": 177398004,
+          "compressed_bytes": 92036812
+        },
+        {
+          "name": "ctrl_cpm.npy",
+          "uncompressed_bytes": 74260,
+          "compressed_bytes": 35216
+        },
+        {
+          "name": "detected.npy",
+          "uncompressed_bytes": 18661,
+          "compressed_bytes": 3111
+        },
+        {
+          "name": "n_cells.npy",
+          "uncompressed_bytes": 19272,
+          "compressed_bytes": 3849
+        },
+        {
+          "name": "target_ensembl.npy",
+          "uncompressed_bytes": 143708,
+          "compressed_bytes": 12125
+        },
+        {
+          "name": "target_symbol_source.npy",
+          "uncompressed_bytes": 172424,
+          "compressed_bytes": 1344
+        },
+        {
+          "name": "kd_self_lfc.npy",
+          "uncompressed_bytes": 9700,
+          "compressed_bytes": 7511
+        },
+        {
+          "name": "total_umi.npy",
+          "uncompressed_bytes": 19272,
+          "compressed_bytes": 8793
+        },
+        {
+          "name": "ctrl_n_cells.npy",
+          "uncompressed_bytes": 136,
+          "compressed_bytes": 71
+        },
+        {
+          "name": "ctrl_total_umi.npy",
+          "uncompressed_bytes": 136,
+          "compressed_bytes": 73
+        },
+        {
+          "name": "axis_umi_fraction.npy",
+          "uncompressed_bytes": 136,
+          "compressed_bytes": 75
+        },
+        {
+          "name": "context_id.npy",
+          "uncompressed_bytes": 148,
+          "compressed_bytes": 80
+        },
+        {
+          "name": "cpm_basis.npy",
+          "uncompressed_bytes": 444,
+          "compressed_bytes": 181
+        }
+      ],
+      "content_values_read": false,
+      "current_content_hash": "NOT_RECOMPUTED"
+    },
+    {
+      "context": "K562_gwps",
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/K562_gwps.npz",
+      "bytes": 639078686,
+      "headers": [
+        {
+          "name": "targets.npy",
+          "uncompressed_bytes": 591308,
+          "compressed_bytes": 60241
+        },
+        {
+          "name": "genes.npy",
+          "uncompressed_bytes": 815580,
+          "compressed_bytes": 110476
+        },
+        {
+          "name": "lfc.npy",
+          "uncompressed_bytes": 730422724,
+          "compressed_bytes": 312210873
+        },
+        {
+          "name": "dcpm.npy",
+          "uncompressed_bytes": 730422724,
+          "compressed_bytes": 326536094
+        },
+        {
+          "name": "ctrl_cpm.npy",
+          "uncompressed_bytes": 74260,
+          "compressed_bytes": 33534
+        },
+        {
+          "name": "detected.npy",
+          "uncompressed_bytes": 18661,
+          "compressed_bytes": 3090
+        },
+        {
+          "name": "n_cells.npy",
+          "uncompressed_bytes": 78952,
+          "compressed_bytes": 18104
+        },
+        {
+          "name": "target_ensembl.npy",
+          "uncompressed_bytes": 591308,
+          "compressed_bytes": 34133
+        },
+        {
+          "name": "target_symbol_source.npy",
+          "uncompressed_bytes": 709544,
+          "compressed_bytes": 3812
+        },
+        {
+          "name": "kd_self_lfc.npy",
+          "uncompressed_bytes": 39540,
+          "compressed_bytes": 28556
+        },
+        {
+          "name": "total_umi.npy",
+          "uncompressed_bytes": 78952,
+          "compressed_bytes": 37194
+        },
+        {
+          "name": "ctrl_n_cells.npy",
+          "uncompressed_bytes": 136,
+          "compressed_bytes": 72
+        },
+        {
+          "name": "ctrl_total_umi.npy",
+          "uncompressed_bytes": 136,
+          "compressed_bytes": 73
+        },
+        {
+          "name": "axis_umi_fraction.npy",
+          "uncompressed_bytes": 136,
+          "compressed_bytes": 75
+        },
+        {
+          "name": "context_id.npy",
+          "uncompressed_bytes": 164,
+          "compressed_bytes": 90
+        },
+        {
+          "name": "cpm_basis.npy",
+          "uncompressed_bytes": 812,
+          "compressed_bytes": 267
+        }
+      ],
+      "content_values_read": false,
+      "current_content_hash": "NOT_RECOMPUTED"
+    },
+    {
+      "context": "HCT116",
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/HCT116.npz",
+      "bytes": 2165885566,
+      "headers": [
+        {
+          "name": "targets.npy",
+          "uncompressed_bytes": 805020,
+          "compressed_bytes": 110352
+        },
+        {
+          "name": "genes.npy",
+          "uncompressed_bytes": 815580,
+          "compressed_bytes": 110476
+        },
+        {
+          "name": "lfc.npy",
+          "uncompressed_bytes": 1356096804,
+          "compressed_bytes": 1068302276
+        },
+        {
+          "name": "dcpm.npy",
+          "uncompressed_bytes": 1356096804,
+          "compressed_bytes": 1097041654
+        },
+        {
+          "name": "ctrl_cpm.npy",
+          "uncompressed_bytes": 74260,
+          "compressed_bytes": 60076
+        },
+        {
+          "name": "detected.npy",
+          "uncompressed_bytes": 18661,
+          "compressed_bytes": 789
+        },
+        {
+          "name": "n_cells.npy",
+          "uncompressed_bytes": 146472,
+          "compressed_bytes": 32449
+        },
+        {
+          "name": "target_ensembl.npy",
+          "uncompressed_bytes": 1097708,
+          "compressed_bytes": 89308
+        },
+        {
+          "name": "target_symbol_source.npy",
+          "uncompressed_bytes": 1317224,
+          "compressed_bytes": 6714
+        },
+        {
+          "name": "kd_self_lfc.npy",
+          "uncompressed_bytes": 73300,
+          "compressed_bytes": 58730
+        },
+        {
+          "name": "total_umi.npy",
+          "uncompressed_bytes": 146472,
+          "compressed_bytes": 70069
+        },
+        {
+          "name": "ctrl_n_cells.npy",
+          "uncompressed_bytes": 136,
+          "compressed_bytes": 72
+        },
+        {
+          "name": "ctrl_total_umi.npy",
+          "uncompressed_bytes": 136,
+          "compressed_bytes": 73
+        },
+        {
+          "name": "axis_umi_fraction.npy",
+          "uncompressed_bytes": 136,
+          "compressed_bytes": 75
+        },
+        {
+          "name": "context_id.npy",
+          "uncompressed_bytes": 152,
+          "compressed_bytes": 80
+        },
+        {
+          "name": "cpm_basis.npy",
+          "uncompressed_bytes": 332,
+          "compressed_bytes": 151
+        }
+      ],
+      "content_values_read": false,
+      "current_content_hash": "NOT_RECOMPUTED"
+    },
+    {
+      "context": "HEK293T",
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/HEK293T.npz",
+      "bytes": 2250173946,
+      "headers": [
+        {
+          "name": "targets.npy",
+          "uncompressed_bytes": 805812,
+          "compressed_bytes": 110296
+        },
+        {
+          "name": "genes.npy",
+          "uncompressed_bytes": 815580,
+          "compressed_bytes": 110476
+        },
+        {
+          "name": "lfc.npy",
+          "uncompressed_bytes": 1357431180,
+          "compressed_bytes": 1108036743
+        },
+        {
+          "name": "dcpm.npy",
+          "uncompressed_bytes": 1357431180,
+          "compressed_bytes": 1141588352
+        },
+        {
+          "name": "ctrl_cpm.npy",
+          "uncompressed_bytes": 74260,
+          "compressed_bytes": 62855
+        },
+        {
+          "name": "detected.npy",
+          "uncompressed_bytes": 18661,
+          "compressed_bytes": 789
+        },
+        {
+          "name": "n_cells.npy",
+          "uncompressed_bytes": 146616,
+          "compressed_bytes": 33587
+        },
+        {
+          "name": "target_ensembl.npy",
+          "uncompressed_bytes": 1098788,
+          "compressed_bytes": 89259
+        },
+        {
+          "name": "target_symbol_source.npy",
+          "uncompressed_bytes": 1318520,
+          "compressed_bytes": 6703
+        },
+        {
+          "name": "kd_self_lfc.npy",
+          "uncompressed_bytes": 73372,
+          "compressed_bytes": 60512
+        },
+        {
+          "name": "total_umi.npy",
+          "uncompressed_bytes": 146616,
+          "compressed_bytes": 71695
+        },
+        {
+          "name": "ctrl_n_cells.npy",
+          "uncompressed_bytes": 136,
+          "compressed_bytes": 72
+        },
+        {
+          "name": "ctrl_total_umi.npy",
+          "uncompressed_bytes": 136,
+          "compressed_bytes": 74
+        },
+        {
+          "name": "axis_umi_fraction.npy",
+          "uncompressed_bytes": 136,
+          "compressed_bytes": 75
+        },
+        {
+          "name": "context_id.npy",
+          "uncompressed_bytes": 156,
+          "compressed_bytes": 85
+        },
+        {
+          "name": "cpm_basis.npy",
+          "uncompressed_bytes": 332,
+          "compressed_bytes": 151
+        }
+      ],
+      "content_values_read": false,
+      "current_content_hash": "NOT_RECOMPUTED"
+    }
+  ],
+  "visible_memory_bytes": {
+    "MemTotal": 27312947200,
+    "MemAvailable": 24588185600,
+    "SwapTotal": 51539607552,
+    "SwapFree": 51539378176
+  },
+  "visible_free_disk_bytes": 471830228992,
+  "nvidia_smi_path": null,
+  "nvcc_path": null,
+  "visible_nvidia_device_paths": [],
+  "visible_dxg": false,
+  "host_gpu_status": "UNVERIFIED outside sandbox; prior audit reports Intel integrated graphics and CPU-only STATE",
+  "host_process_status": "User attestation: no heavy jobs; PID namespace cannot independently verify host jobs",
+  "research_env_path": "/home/user/vcc/worktrees/020-sprint-round2/.venv",
+  "cache_directory": "/home/user/vcc/worktrees/020-sprint-round2/.research_cache",
+  "output_directory": "/home/user/vcc/worktrees/020-sprint-round2/research_outputs",
+  "research_paths_separate_from_Safe": true,
+  "isolated_import_smoke_record": "environment_smoke.json (PASS)",
+  "Safe_large_artifact_hash_audit_record": "safe_current_verification.json (PASS); not rehashed by A5",
+  "full_training_render_prep_submit_count_A5": 0,
+  "production_mutations_A5": 0,
+  "wall_seconds": 0.14496103400051652,
+  "peak_rss_kib": 19152
+}

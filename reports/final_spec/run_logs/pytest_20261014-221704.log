@@ -1,0 +1,8 @@
+.....                                                                    [100%]
+=============================== warnings summary ===============================
+tests/production/test_final_spec.py::test_T2_def_shared_list
+  /home/user/vcc/.venv/lib/python3.11/site-packages/anndata/_settings.py:16: DeprecationWarning: anndata will no longer support zarr v2 in the near future. Please prepare to upgrade to zarr>=3.
+    from .compat import old_positionals
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+5 passed, 11 deselected, 1 warning in 31.26s

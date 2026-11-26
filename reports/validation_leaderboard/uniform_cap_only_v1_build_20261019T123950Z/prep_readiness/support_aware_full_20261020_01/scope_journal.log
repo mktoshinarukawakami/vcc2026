@@ -1,0 +1,2 @@
+Started vcc-mock-def-full-prep-uco-full-20261020032138.scope - [systemd-run] /home/user/vcc/.venv/bin/python /home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/prep_readiness/candidate_prep.py --scope-child /home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/prep_watch/full/launch_config.json.
+vcc-mock-def-full-prep-uco-full-20261020032138.scope: Consumed 7min 50.675s CPU time over 14min 49.854s wall clock time, 22.4G memory peak, 34.1G memory swap peak.

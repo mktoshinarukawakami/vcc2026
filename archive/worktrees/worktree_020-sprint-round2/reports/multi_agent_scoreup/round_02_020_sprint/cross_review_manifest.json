@@ -1,0 +1,32 @@
+{
+  "schema": "round2-six-ring-crossreviews-v1",
+  "reviews": [
+    {
+      "path": "cross_review/A1_reviews_A2.md",
+      "sha256": "bdb82c7b00f74f2eb83a0c19bc1c77b5969ca85ba2dd672943e926c5b28bc2bb"
+    },
+    {
+      "path": "cross_review/A2_reviews_A3.md",
+      "sha256": "7bca4bf6310ce86b9e1f7c447a1b02a63761dddeb5efcafb5affe974c0ed9867"
+    },
+    {
+      "path": "cross_review/A3_reviews_A4.md",
+      "sha256": "8291be3c5862e7f8ab46959a5c558c0e472173a2715692375a51c34187bc1f5c"
+    },
+    {
+      "path": "cross_review/A4_reviews_A5.md",
+      "sha256": "bd6e8c3d8963c269d4a4a812da2e62f37260a9bc500351c2ad818de0ef46fc0c"
+    },
+    {
+      "path": "cross_review/A5_reviews_A6.md",
+      "sha256": "1cafd262f3de6e6c290163c2b94145cb4092748b5e2f0e83ffdbcc626ae25a3a"
+    },
+    {
+      "path": "cross_review/A6_reviews_A1.md",
+      "sha256": "40361f35c4676272aea9b54041680e17d94c81d8ca62a7f73881a2d4513b4f18"
+    }
+  ],
+  "all_six_complete": true,
+  "real_fit_evaluation_release": false,
+  "synthetic_implementation_release": true
+}

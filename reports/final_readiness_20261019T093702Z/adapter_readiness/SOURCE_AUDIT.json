@@ -1,0 +1,46 @@
+{
+  "commit_scope": "prototype code/tests excluded from report-only commit",
+  "created_utc": "2026-10-19T09:44:53.784990+00:00",
+  "downloads": 0,
+  "heavy_build_ready": false,
+  "heavy_jobs": 0,
+  "normalized_spec_schema": "1.0",
+  "official_adapter_complete": false,
+  "official_adapter_status": "PLACEHOLDER_NOT_IMPLEMENTED_REAL_RELEASE_UNKNOWN",
+  "own_code_sha256": {
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/adapter_readiness/synthetic_contract.py": "55da89fad58aeada56ee938ea937f08361de1643b3ed7a7178ec424c88961a3e",
+    "/home/user/vcc/reports/final_readiness_20261019T093702Z/adapter_readiness/test_synthetic_contract.py": "4075e59d378680d2b4ecf50cbfc952cb6a4bda7c5a3007bc102686a21c98dec2"
+  },
+  "production_integration_activated": false,
+  "prototype_schema": "INTERNAL_SYNTHETIC_ONLY_NOT_EXTERNAL_OFFICIAL_FORMAT",
+  "prototype_version": "0.1-provisional-internal",
+  "safe_writes": 0,
+  "schema": "isolated-synthetic-adapter-readiness-audit-v1",
+  "source_sha256": {
+    "/home/user/vcc_mock_rehearsal/src/vcc2026/production/adapters/mock_final.py": "8bd90d4f0a1554e2784b514acc3753526b195cfb254132dba137cb0f0608d839",
+    "/home/user/vcc_mock_rehearsal/src/vcc2026/production/adapters/official_final.py": "2de83b92e4cd07f94e2e3a976cae16f0af611dc0c9a81a35b94bb1f9cedda7c3",
+    "/home/user/vcc_mock_rehearsal/src/vcc2026/production/adapters/validation_abc.py": "33d1109f23d200cf4275055fef8fbd99578f2c01a3aac18ccfb92fd8021215f9",
+    "/home/user/vcc_mock_rehearsal/src/vcc2026/production/preflight.py": "465c152d57d8f35ee892510d5f33dfb0666fdc6f714b081099187f9fbd3796bd",
+    "/home/user/vcc_mock_rehearsal/src/vcc2026/production/spec.py": "5b2fc4f8a6e7bd7ca4a7f740ecd85fb6405b0a7904c8f61e56e0f2a0b2c4fae7",
+    "/home/user/vcc_mock_rehearsal/tests/production/test_final_spec.py": "7d8907c5c9ff3cd2d5e79943912c7e08e8a410d797fe468fe769d66470e9ca46"
+  },
+  "source_versions": {
+    "mock_final_adapter": "1",
+    "official_final_adapter": "0-placeholder",
+    "validation_abc_adapter": "1"
+  },
+  "submit_upload": 0,
+  "tests": {
+    "attempt2_errors": 3,
+    "attempt2_failures": 3,
+    "exit_code": 0,
+    "failure_evidence_preserved": true,
+    "final_attempt": 3,
+    "peak_rss_kib": 23344,
+    "production_suite_run": false,
+    "real_data_tests_run": false,
+    "swap": 0,
+    "tests_passed": 38,
+    "whole_command_wall_s": 0.18
+  }
+}

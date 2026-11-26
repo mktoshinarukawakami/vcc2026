@@ -1,0 +1,33 @@
+{
+ "at": "2026-10-16T15:25:40+09:00",
+ "vcc_sha256": "ec455ba9e3d023e8761f1a6910bee96a7349d4c32d38b37bb4a174bba98d711d",
+ "vcc_bytes": 3924049920,
+ "sha_file": "ec455ba9e3d023e8761f1a6910bee96a7349d4c32d38b37bb4a174bba98d711d",
+ "record_sha256": "ec455ba9e3d023e8761f1a6910bee96a7349d4c32d38b37bb4a174bba98d711d",
+ "record_bytes": 3924049920,
+ "j_result_vcc_sha256": "ec455ba9e3d023e8761f1a6910bee96a7349d4c32d38b37bb4a174bba98d711d",
+ "j_result_sha256": "c64628cb553efdfb74008316aeb6c5c3b41c566087396c7d96b4033bf7be3019",
+ "state_j_result_sha256": "c64628cb553efdfb74008316aeb6c5c3b41c566087396c7d96b4033bf7be3019",
+ "gate_state": "COMPLETE",
+ "gate_reasons": [
+  "prep artifact present; submit requires a separate explicit approval"
+ ],
+ "state_label": "COMPLETE_MOCK_ONLY",
+ "verdict": "PASS",
+ "j_status": "YELLOW_PASS_RESOURCE_INTENSIVE",
+ "mock_def_full_rehearsal": "passed_yellow",
+ "fourth_local_attempt_forbidden": true,
+ "samples": 342,
+ "max_sample_gap_s": 5.7,
+ "max_clock_jump_s": 0.0,
+ "submit_artifacts": [],
+ "checks": {
+  "vcc_sha_all_equal": true,
+  "bytes_equal": true,
+  "j_result_hash_equal": true,
+  "gate_COMPLETE": true,
+  "no_submit_artifacts": true,
+  "sampling_gap_le_30s": true,
+  "no_clock_jump": true
+ }
+}

@@ -1,0 +1,41 @@
+{
+  "panel": "official_300",
+  "sources": [
+    "HCT116",
+    "HEK293T",
+    "K562"
+  ],
+  "weights": {
+    "HCT116": 0.00035373239409656847,
+    "HEK293T": 0.2099194276358717,
+    "K562": 0.7897268399700318
+  },
+  "learned_weights": {
+    "HCT116": 0.00035373239409656847,
+    "HEK293T": 0.2099194276358717,
+    "K562": 0.7897268399700318
+  },
+  "equal_weights": {
+    "HCT116": 0.3333333333333333,
+    "HEK293T": 0.3333333333333333,
+    "K562": 0.3333333333333333
+  },
+  "cv_pds_learned": 0.6118005495971319,
+  "cv_pds_equal": 0.5971955840087307,
+  "used_learned": true,
+  "per_fold": {
+    "HCT116": {
+      "equal": 0.7509555555555556,
+      "learned": 0.7506333333333334
+    },
+    "HEK293T": {
+      "equal": 0.5077,
+      "learned": 0.5578555555555557
+    },
+    "K562": {
+      "equal": 0.5329311964706364,
+      "learned": 0.5269127599025067
+    }
+  },
+  "note": "pseudobulk-log2FC-space PDS proxy over the 3 official-panel delta-suppliers; essential sources (RPE1/Jurkat/HepG2) excluded -- 0/300 coverage, structure-only."
+}

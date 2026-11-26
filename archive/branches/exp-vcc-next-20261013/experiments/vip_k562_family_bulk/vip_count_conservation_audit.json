@@ -1,0 +1,17 @@
+{
+ "group_total_eq_ncount_sum": 2237,
+ "n_groups": 2237,
+ "target_eq_sum_of_guides": true,
+ "split_target_A_plus_B_eq_full": true,
+ "split_ntc_A_plus_B_eq_full": true,
+ "targets_plus_ntc_total": 222690400,
+ "selected_cells_ncount_total": 222690400,
+ "selected_total_conserved": true,
+ "official_plus_dropped_eq_source": true,
+ "dropped_feature_count_share_median": 0.025761793024309834,
+ "ctrl_cells_selected": 0,
+ "max_count_value": 23507,
+ "uint64_headroom_ok": true,
+ "unmeasured_official_counts_zero": true,
+ "pass": true
+}

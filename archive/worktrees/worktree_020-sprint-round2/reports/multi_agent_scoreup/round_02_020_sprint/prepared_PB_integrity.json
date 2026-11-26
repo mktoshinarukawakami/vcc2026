@@ -1,0 +1,142 @@
+{
+  "schema": "prepared-PB-integrity-v1",
+  "status": "PASS",
+  "checks": [
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/DATA_REPORT.md",
+      "expected_sha256": "6adf9c80d956973384a6eeaa83da9d95caf5e5918beb41cccf8a02a3a327fe5f",
+      "actual_sha256": "6adf9c80d956973384a6eeaa83da9d95caf5e5918beb41cccf8a02a3a327fe5f",
+      "bytes": 10877,
+      "PASS": true
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/analyze_overlap.py",
+      "expected_sha256": "bbfa15a2ae4e03cba3d3f2c86e541062d54f697429c598ae86ad0104f76972c9",
+      "actual_sha256": "bbfa15a2ae4e03cba3d3f2c86e541062d54f697429c598ae86ad0104f76972c9",
+      "bytes": 3216,
+      "PASS": true
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/build_log.txt",
+      "expected_sha256": "4ffd2a39fee0efb4ad6c9681258f3be1fdec67794f28b3be475f7c2cf1c14684",
+      "actual_sha256": "4ffd2a39fee0efb4ad6c9681258f3be1fdec67794f28b3be475f7c2cf1c14684",
+      "bytes": 2339,
+      "PASS": true
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/build_pb.py",
+      "expected_sha256": "a74f73ccd34eb6212167c1e25ccd7a1136031c704a3980a65f0ad94107e3df46",
+      "actual_sha256": "a74f73ccd34eb6212167c1e25ccd7a1136031c704a3980a65f0ad94107e3df46",
+      "bytes": 18591,
+      "PASS": true
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/build_stats.json",
+      "expected_sha256": "fbf4755d4968bd52b56eeda2331c0ec401829d5cba234dab8c3ba2088878ead6",
+      "actual_sha256": "fbf4755d4968bd52b56eeda2331c0ec401829d5cba234dab8c3ba2088878ead6",
+      "bytes": 10022,
+      "PASS": true
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/gen_registry.py",
+      "expected_sha256": "ee74891941ad62f3a3a3fbeeb572b9be88d8e0901af6b8cc80f3c548f705ecfa",
+      "actual_sha256": "ee74891941ad62f3a3a3fbeeb572b9be88d8e0901af6b8cc80f3c548f705ecfa",
+      "bytes": 13570,
+      "PASS": true
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/input_hashes.txt",
+      "expected_sha256": "a68deda593beb5e20444b188b2f6e9df02eb8b9d7f87d1b5fadaf7be864bb21b",
+      "actual_sha256": "a68deda593beb5e20444b188b2f6e9df02eb8b9d7f87d1b5fadaf7be864bb21b",
+      "bytes": 3234,
+      "PASS": true
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/H1.npz",
+      "expected_sha256": "1e1c1bf9a9abf398319a036518b55e053c560da2e9d2c637f60c3e76d7fa1dc3",
+      "actual_sha256": "1e1c1bf9a9abf398319a036518b55e053c560da2e9d2c637f60c3e76d7fa1dc3",
+      "bytes": 36096538,
+      "PASS": true
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/HCT116.npz",
+      "expected_sha256": "b256865db1ea948e7d846426c7cdd4b2aec3c3c486b1ce8680d6c632393a2bde",
+      "actual_sha256": "b256865db1ea948e7d846426c7cdd4b2aec3c3c486b1ce8680d6c632393a2bde",
+      "bytes": 2165885566,
+      "PASS": true
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/HEK293T.npz",
+      "expected_sha256": "6c19142c4a7632faf9f64ece63831142d3df4a374c9ccf55683e45c04a047da7",
+      "actual_sha256": "6c19142c4a7632faf9f64ece63831142d3df4a374c9ccf55683e45c04a047da7",
+      "bytes": 2250173946,
+      "PASS": true
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/HepG2.npz",
+      "expected_sha256": "bba38504c418e164c1c0465d3a5637002e3e8ce94239f2cb048be2507b93f6b9",
+      "actual_sha256": "bba38504c418e164c1c0465d3a5637002e3e8ce94239f2cb048be2507b93f6b9",
+      "bytes": 180957338,
+      "PASS": true
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/Jurkat.npz",
+      "expected_sha256": "3abc4cd1641102ccb2c0b02e07686b25f5867ad3000f513c47e6decadc0e96b9",
+      "actual_sha256": "3abc4cd1641102ccb2c0b02e07686b25f5867ad3000f513c47e6decadc0e96b9",
+      "bytes": 167577195,
+      "PASS": true
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/K562_essential.npz",
+      "expected_sha256": "005df2d7601e73146f23f6a0c567dee43305b957d030605918812085c5f8e834",
+      "actual_sha256": "005df2d7601e73146f23f6a0c567dee43305b957d030605918812085c5f8e834",
+      "bytes": 138463564,
+      "PASS": true
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/K562_gwps.npz",
+      "expected_sha256": "6038d3e2a8a1a8af1a86f47aa78efb1c3f2ef12248470faf783a3dbcdb3e111a",
+      "actual_sha256": "6038d3e2a8a1a8af1a86f47aa78efb1c3f2ef12248470faf783a3dbcdb3e111a",
+      "bytes": 639078686,
+      "PASS": true
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/RPE1.npz",
+      "expected_sha256": "d4fa7dfd76cd7b800cb644438dc0b4b85bdac9bbf9f26fc973aee2cd9c185f1b",
+      "actual_sha256": "d4fa7dfd76cd7b800cb644438dc0b4b85bdac9bbf9f26fc973aee2cd9c185f1b",
+      "bytes": 168325170,
+      "PASS": true
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/run_stdout.txt",
+      "expected_sha256": "aca0b9e565b90b6ca494c4d0060b31a657e845c9ae936f3dce759f2e1fd4c0d6",
+      "actual_sha256": "aca0b9e565b90b6ca494c4d0060b31a657e845c9ae936f3dce759f2e1fd4c0d6",
+      "bytes": 2372,
+      "PASS": true
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/shared_targets.json",
+      "expected_sha256": "d50a9f257686282ee18d04815d547414c8477f4eaaaae8b8e2d33f065508b41c",
+      "actual_sha256": "d50a9f257686282ee18d04815d547414c8477f4eaaaae8b8e2d33f065508b41c",
+      "bytes": 3380,
+      "PASS": true
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/shared_targets_pairwise_all.csv",
+      "expected_sha256": "13cb58a750b20ac141a5f75ef36d1043b0a62723c5b6ecf28a5417648af952a2",
+      "actual_sha256": "13cb58a750b20ac141a5f75ef36d1043b0a62723c5b6ecf28a5417648af952a2",
+      "bytes": 424,
+      "PASS": true
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/source_registry.yaml",
+      "expected_sha256": "fa9dfcdf3d62f07e5d09b39fcfd4416efea93cec3d803fdec9015907da54d925",
+      "actual_sha256": "fa9dfcdf3d62f07e5d09b39fcfd4416efea93cec3d803fdec9015907da54d925",
+      "bytes": 23863,
+      "PASS": true
+    }
+  ],
+  "wall_s": 20.332471035999333,
+  "peak_rss_kib": 33388,
+  "note": "byte integrity only, not provenance/guide/cell/license admissibility"
+}

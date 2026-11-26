@@ -1,0 +1,104 @@
+{
+  "at_utc": "2026-10-19T09:48:30.940389+00:00",
+  "status": "PASS",
+  "total_tests": 71,
+  "groups": [
+    {
+      "name": "adapter",
+      "command": [
+        "/home/user/vcc/.venv/bin/python",
+        "-I",
+        "-B",
+        "test_synthetic_contract.py"
+      ],
+      "cwd": "/home/user/vcc/reports/final_readiness_20261019T093702Z/adapter_readiness",
+      "exit_code": 0,
+      "tests_run": 38,
+      "expected_tests": 38,
+      "status": "PASS",
+      "wall_s": 0.3726352669982589,
+      "time_elapsed_s": 0.32,
+      "maxrss_kib": 23208,
+      "inputs_unchanged": true,
+      "source_sha256": {
+        "/home/user/vcc/reports/final_readiness_20261019T093702Z/adapter_readiness/test_synthetic_contract.py": "4075e59d378680d2b4ecf50cbfc952cb6a4bda7c5a3007bc102686a21c98dec2",
+        "/home/user/vcc/reports/final_readiness_20261019T093702Z/adapter_readiness/synthetic_contract.py": "55da89fad58aeada56ee938ea937f08361de1643b3ed7a7178ec424c88961a3e",
+        "/home/user/vcc/reports/final_readiness_20261019T093702Z/adapter_readiness/WATCHDOG_CROSS_REVIEW_RECEIPT.json": "81c1edb6931bbeda232e431f05d88a404b0e491f2b5e94c525c8e34a8e0f6cf3"
+      },
+      "log": "/home/user/vcc/reports/final_readiness_20261019T093702Z/INDEPENDENT_TESTS/adapter.log",
+      "resources": "/home/user/vcc/reports/final_readiness_20261019T093702Z/INDEPENDENT_TESTS/adapter.resources",
+      "real_data_evaluation": false,
+      "production_activation": false
+    },
+    {
+      "name": "watchdog",
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "-v",
+        "test_watchdog"
+      ],
+      "cwd": "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog",
+      "exit_code": 0,
+      "tests_run": 27,
+      "expected_tests": 27,
+      "status": "PASS",
+      "wall_s": 0.16635853899788344,
+      "time_elapsed_s": 0.16,
+      "maxrss_kib": 23496,
+      "inputs_unchanged": true,
+      "source_sha256": {
+        "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog/watchdog_rules.py": "1ec64931384f34530baa7fac97df009e6411b638cf49f478773451dac88087fa",
+        "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog/AUDIT_ADDENDUM_V2.json": "fc8300c8e908d2bf30f7d233010b6147988d887cd380faec2bebd6ca05bb9899",
+        "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog/test_watchdog.py": "2129a95d24cc5d981b470e8a0e4a6336ec2eefddc53ac7b57e54fb5bc6b68b23",
+        "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog/RESOURCE_CONSISTENCY_AUDIT.json": "581be32eb842facfcb02a1a3a113bc9094e8fc1006e57378bf23143f1accfcac",
+        "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog/resource_policy.py": "1ea674c6b6b3e4327f7ace92868b55a2af0e54a4317d11e8606521c20115425f",
+        "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog/AUDIT.json": "7901cd2b97f67a3f774911182b66a36d1984f05502b883f7f5dafef3ddfc3adf",
+        "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog/RESOURCE_POLICY_PENDING_REVIEW.json": "bc715d56c63895997a384779aec0350d673f85a1b73b2bc38e2caacd42b66813",
+        "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog/TEST_RESULT.json": "27d4ca9d25806da20f7b343ca5437ac22f9500c11a9bbd6eaea0c2f8aec57147",
+        "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog/RESOURCE_MALFORMED_LIMIT_REPRO_V1.json": "aacd845fba733c52d4985512146e1e4bd2ce0d4df3f91d5cb3ee60047d494c3b",
+        "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog/TEST_RESULT_V2.json": "7a4c247e75a8be4de26c6cc69da92d5ffbd41590889775f09a10102515e518fe",
+        "/home/user/vcc/reports/final_readiness_20261019T093702Z/watchdog/RULESET.json": "3ee9eca1226d8d9b79046d9e19a6c7152d5ab0fd5e0f53bef90e9e5e92ac6374"
+      },
+      "log": "/home/user/vcc/reports/final_readiness_20261019T093702Z/INDEPENDENT_TESTS/watchdog.log",
+      "resources": "/home/user/vcc/reports/final_readiness_20261019T093702Z/INDEPENDENT_TESTS/watchdog.resources",
+      "real_data_evaluation": false,
+      "production_activation": false
+    },
+    {
+      "name": "operator",
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "-v",
+        "test_account_readiness"
+      ],
+      "cwd": "/home/user/vcc/reports/final_readiness_20261019T093702Z/operator_readiness",
+      "exit_code": 0,
+      "tests_run": 6,
+      "expected_tests": 6,
+      "status": "PASS",
+      "wall_s": 0.06497208200016757,
+      "time_elapsed_s": 0.04,
+      "maxrss_kib": 15948,
+      "inputs_unchanged": true,
+      "source_sha256": {
+        "/home/user/vcc/reports/final_readiness_20261019T093702Z/operator_readiness/test_account_readiness.py": "112d21f50269536f22cc6e0c13d91d765007eb1d9ac4d52abbf56f68dd0e514d",
+        "/home/user/vcc/reports/final_readiness_20261019T093702Z/operator_readiness/account_readiness_check.py": "31e38006d6827966fd608d3137670e92db4577293fc3967c0166fc0435b14f2a"
+      },
+      "log": "/home/user/vcc/reports/final_readiness_20261019T093702Z/INDEPENDENT_TESTS/operator.log",
+      "resources": "/home/user/vcc/reports/final_readiness_20261019T093702Z/INDEPENDENT_TESTS/operator.resources",
+      "real_data_evaluation": false,
+      "production_activation": false
+    }
+  ],
+  "m_guard": "Pending own final changes; run separately after owner final",
+  "heavy_jobs": 0,
+  "downloads": 0,
+  "submit_upload": 0,
+  "safe_changes": 0
+}

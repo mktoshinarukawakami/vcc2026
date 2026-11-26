@@ -1,0 +1,66 @@
+{
+  "recorded_utc": "2026-10-19T13:13:19.427019+00:00",
+  "status": "IMPLEMENTED_SYNTHETICALLY_TESTED_NOT_OPERATIONALLY_EXECUTED",
+  "current_test_receipt": "SYNTHETIC_TEST_RECEIPT_V2.json",
+  "independent_review_path": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/prep_readiness/RENDER_LAUNCHER_CROSS_REVIEW.json",
+  "independent_review_sha256": "a00df24069e49256c044eb8bd37bf9510065d5e051ecb178c188e32db0d4759c",
+  "files": {
+    "README.md": {
+      "bytes": 6841,
+      "sha256": "dd54251c1814516cb728ca5a17a0ecbf983c2a18df5ee26677c071c49003ff60"
+    },
+    "SYNTHETIC_TEST_RECEIPT.json": {
+      "bytes": 954,
+      "sha256": "9c5ae24662daf60e56aa910080052da8bb0b2e92d9be5727830993a983f07a42"
+    },
+    "SYNTHETIC_TEST_RECEIPT_V2.json": {
+      "bytes": 1272,
+      "sha256": "b57acf717d99a8add47aa85aaf4c0e3f20edb89510e8c971b12e8eeee45ea7ab"
+    },
+    "TEST_ATTEMPT_01.stderr.log": {
+      "bytes": 2579,
+      "sha256": "a307894bc2f6b96cf2cbfb6b33de70ad6d9ecbdb3da4b405521b2c0358bf7d3e"
+    },
+    "TEST_ATTEMPT_01.stdout.log": {
+      "bytes": 120,
+      "sha256": "8346074dc8acf395d394793f1cf3eadcd45e823723f608c6bad7da79fb65f827"
+    },
+    "TEST_ATTEMPT_02.stderr.log": {
+      "bytes": 2883,
+      "sha256": "be9f9a98cc5356652d243039896404197deba21d2d902dde53ac88486d00df28"
+    },
+    "TEST_ATTEMPT_02.stdout.log": {
+      "bytes": 120,
+      "sha256": "8346074dc8acf395d394793f1cf3eadcd45e823723f608c6bad7da79fb65f827"
+    },
+    "TEST_ATTEMPT_03.stderr.log": {
+      "bytes": 3505,
+      "sha256": "65ee8143a16b430f5748c92e004df59558a6d5aa952b104f553b5bba4af134b2"
+    },
+    "TEST_ATTEMPT_03.stdout.log": {
+      "bytes": 120,
+      "sha256": "8346074dc8acf395d394793f1cf3eadcd45e823723f608c6bad7da79fb65f827"
+    },
+    "render_launcher.py": {
+      "bytes": 27721,
+      "sha256": "e86b39584bb55f6c8e11b7aeb5e4f0d27b4df596bdca8130121ada2df1617003"
+    },
+    "scope_guard.py": {
+      "bytes": 4259,
+      "sha256": "02bd66d2aa6a1790aadb3c61fd00a4acff4b6d0b980add4a91ce2923ecac58b9"
+    },
+    "test_render_readiness.py": {
+      "bytes": 14447,
+      "sha256": "a00e7fc79592a5ad86446cce69f0c1122f0c19306360a675e1a09730b4fe6c02"
+    }
+  },
+  "source_edits": "new reportdir prototypes only; existing production files and frozen plan untouched",
+  "real_power_changes": 0,
+  "real_systemd_scopes": 0,
+  "real_render": 0,
+  "real_prep": 0,
+  "credential_operations": 0,
+  "network_requests": 0,
+  "safe_mutations": 0,
+  "remaining": "Explicit per-candidate resource and temporary power authorization, current actual preflight, actual accepted scope evidence, render, independent output audit; all NOT_DONE."
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "round2-scientific-implementation-owner-v1",
+  "writer": "/root/round2_sealed_initial (A4)",
+  "allowed_new_directory": "reports/multi_agent_scoreup/round_02_020_sprint/implementation/",
+  "synthetic_outputs": "reports/multi_agent_scoreup/round_02_020_sprint/implementation_checks/",
+  "Safe_prior_inputs_inherited_initial_reports": "immutable",
+  "real_fit_evaluation": "STOP",
+  "thresholds": "current handoff unchanged; MSE convention/joint proposal distinctions explicit before any real metric",
+  "reviewer": "A6 independent after writer completes",
+  "crossreview_complete": true
+}

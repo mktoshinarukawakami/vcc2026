@@ -1,0 +1,70 @@
+{
+  "status": "PASS_STATIC_AND_SYNTHETIC_ONLY",
+  "operational_readiness": "NOT_VERIFIED",
+  "at_utc": "2026-10-19T13:07:41.300211+00:00",
+  "reviewer": "cap_resource_audit",
+  "source_sha256": {
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/render_readiness/render_launcher.py": "e86b39584bb55f6c8e11b7aeb5e4f0d27b4df596bdca8130121ada2df1617003",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/render_readiness/scope_guard.py": "02bd66d2aa6a1790aadb3c61fd00a4acff4b6d0b980add4a91ce2923ecac58b9",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/render_readiness/test_render_readiness.py": "a00e7fc79592a5ad86446cce69f0c1122f0c19306360a675e1a09730b4fe6c02"
+  },
+  "checks": {
+    "missing_permission_prevents_scope_or_power": true,
+    "default_check_only_no_scope_or_power": true,
+    "immutable_plan_and_pinned_metadata": true,
+    "render_exec_argv_from_sealed_metadata_unmodified": true,
+    "same_scope_effective_limits_exact_23G_8G_before_exec": true,
+    "all_nonroot_ancestor_limits_and_memory_high_checked": true,
+    "missing_nonroot_controller_refused": true,
+    "scope_stop_limited_to_owned_candidate_unit": true,
+    "exited_driver_not_treated_as_proof_scope_empty": true,
+    "signal_cleanup_scope_before_power_restore": true,
+    "original_snapshot_persisted_before_power_mutation": true,
+    "captured_AC180_restored_on_same_GUID": true,
+    "DC_lid_hibernate_preserved_or_mismatch_reported": true,
+    "no_os_environment_or_token_value_reads": true,
+    "new_attempt_exclusive_and_no_historical_overwrite_path_observed": true
+  },
+  "findings": [
+    {
+      "id": "CGROUP_ROOT_CONTROLLER_FILES",
+      "before": "effective_limits included unified root, which has no memory.max/swap.max/high on this host; guard would always STOP",
+      "status": "FIXED_AND_VERIFIED",
+      "evidence": "source skips only hierarchy root; realistic synthetic hierarchy lacking root controller files passed; missing nonroot controller regression passed"
+    },
+    {
+      "id": "EXITED_SYSTEMD_RUN_CLIENT",
+      "before": "cleanup returned when client poll finished without verifying actual named scope",
+      "status": "FIXED_AND_VERIFIED",
+      "evidence": "source now queries/cleans actual named unit regardless driver status; loaded-unit/exited-client and collected-unit regressions passed"
+    }
+  ],
+  "independent_tests": {
+    "command": "python3 -m unittest discover -v",
+    "cwd": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/render_readiness",
+    "tests": 23,
+    "failures": 0,
+    "errors": 0,
+    "elapsed_unittest_s": 0.005,
+    "scope_power_render_calls": "MOCKED_ONLY",
+    "additional_check": "independent tiny realistic cgroup fixture effective memory.max24696061952 memory.swap.max8589934592 memory.highmax PASS"
+  },
+  "limitations": [
+    "No real Windows power changes, systemd scopes, render or signals against real jobs were executed.",
+    "Real user resource approval remains required.",
+    "Resource maxima are sampled lower bounds; journal summaries preserved separately.",
+    "Shared helper real prep lifecycle integration remains NOT_DONE.",
+    "Real cleanup failure is reported and requires manual review; synthetic PASS does not prove operational success."
+  ],
+  "actual_actions": {
+    "real_power_changes": 0,
+    "real_scope_launches": 0,
+    "render": 0,
+    "prep": 0,
+    "credential_reads": 0,
+    "auth_network": 0,
+    "safe_changes": 0,
+    "submit": 0,
+    "upload": 0
+  }
+}

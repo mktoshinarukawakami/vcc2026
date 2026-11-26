@@ -1,0 +1,505 @@
+registry_version: round_02_020_sprint/A3 v1 (2026-10-17)
+producer: 'A3 Data Adapter & Provenance; code: A3_data/build_pb.py, analyze_overlap.py, gen_registry.py'
+contract: ROUND2_BRIEF.md 'Shared data contract' (targets, genes, lfc, dcpm, ctrl_cpm, detected, n_cells) + Coordinator addendum 2026-10-17 (total_umi int64[n_t],
+  ctrl_total_umi int64, ctrl_n_cells int64; K562_gwps values are estimates); optional extras documented in DATA_REPORT.md
+gene_axis:
+  genes: 18,533 symbols, exact order of data/external/vcc_2026_controls/gene_names.csv (header dropped)
+  resolved_to_ensembl: 18102
+  unresolved_always_undetected: 431
+  inputs:
+  - path: /home/user/vcc/data/external/vcc_2026_controls/gene_names.csv
+    bytes: 119295
+    mtime: 2026-08-19 18:34:18.000000000 +0900
+    sha256: 25bfa66715e186bebabce7ac788bbcea47e2bf59ca70be1f8f3a06f2f0e47201
+  - path: /home/user/vcc/data/raw/orion/metadata/gene_metadata.parquet
+    bytes: 881915
+    mtime: 2026-08-23 10:56:50.830493051 +0900
+    sha256: 33900a0dbaeafb84601c7c8ba7c6642c440774fc3f49613dab11cf1f2bf0fdbf
+  - path: /home/user/vcc/configs/canonical_genes.yaml
+    bytes: 1670
+    mtime: 2026-08-23 11:54:55.541630612 +0900
+    sha256: 99d45d3d5dd68875080b2b104dc9c1fee1b04c9feecf116fa284adaf8b127b13
+  - path: /home/user/vcc/src/vcc2026/harmonize/genes.py
+    bytes: 9031
+    mtime: 2026-08-23 12:38:04.608109850 +0900
+    sha256: 4d7ac0d0db0063c239320a80b7d8970a2779bd3337e93843b1ba68d19bb80377
+f1_k562_choice: K562_essential (Replogle 2022 K562 essential, single-cell pseudobulk). K562_gwps is provided as a training/input context.
+shared_targets: A3_data/shared_targets.json, A3_data/shared_targets_pairwise_all.csv (by target symbol)
+contexts:
+  H1:
+    dataset_id: vcc2025
+    cell_line: H1
+    context: none
+    assay: 10x Flex (probe-based fixed RNA), CRISPRi dual-guide, 300 targets
+    publication_source: Arc Virtual Cell Challenge 2025 H1 hESC data (public GCS gs://arc-institute-virtual-cell-atlas/virtual-cell-challenge/2025/ train+validation+test
+      merged)
+    license: 'UNVERIFIED (configs/datasets.yaml: GCS bucket carries no licence statement)'
+    provenance_notes: 'docs/dataset_notes/vcc2025.md (2026-09-15: 3 partitions merged, NTC pooled 114,528 cells; val/test lack var gene_id -> symbol fallback)'
+    inputs:
+    - path: /home/user/vcc/data/processed/vcc2025/pseudobulk.parquet
+      bytes: 11615632
+      mtime: 2026-09-15 16:37:02.900583044 +0900
+      sha256: c596bd3d1bffaa3e7b4fd906884aa9ae172f44f747bcdb50e2ad2d49849686b8
+    upstream_raw: []
+    output:
+      npz: /home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/H1.npz
+      sha256: 1e1c1bf9a9abf398319a036518b55e053c560da2e9d2c637f60c3e76d7fa1dc3
+      bytes: 36096538
+    n_targets: 300
+    n_targets_n_cells_ge20: 300
+    n_targets_n_cells_ge50: 298
+    median_n_cells: 1071.0
+    n_genes_detected_of_18533: 17681
+    vcc300_panel_targets_present: 25
+    ctrl_n_cells: 114528
+    axis_umi_fraction: 1.0
+    cpm_basis: counts / total_umi * 1e6; total_umi = sum of counts on the 18,102-gene resolved axis
+    qc:
+      r3_kd_self_target:
+        n_targets_evaluable: 299
+        median_self_lfc: -3.7941
+        frac_self_lfc_lt0: 1.0
+        frac_self_lfc_lt_minus0.5: 0.9967
+        n_targets_evaluable_ctrl_cpm_ge5: 296
+        median_self_lfc_ctrl_cpm_ge5: -3.8049
+        threshold: -0.5
+        status: PASS
+      nan_in_detected_columns: 0
+      inf_count: 0
+      non_nan_in_undetected_columns: 0
+      target_symbol_collisions: 0
+      rows_with_differing_detected_mask: 151
+      genes_set_undetected_due_to_mask_disagreement: 16
+      status: PASS
+      genes_removed_by_own_var_panel_override: 0
+    allowed_role: training (source context); licence UNVERIFIED -> Coordinator to confirm
+    sealed_fold: none
+    caveats:
+    - 10x Flex probe assay (different chemistry); CPM basis = axis sum; only 300 targets (25/300 overlap with the VCC2026 panel per notes).
+    - 16 genes detected in validation/test partitions but not train were set undetected (AND mask, R2).
+  K562_essential:
+    dataset_id: replogle
+    cell_line: K562
+    context: none
+    assay: 10x Chromium 3' scRNA-seq, CRISPRi dual-sgRNA (dCas9-KRAB)
+    publication_source: Replogle et al. 2022, Cell (CRISPRi Perturb-seq)
+    license: CC BY 4.0 (figshare 20029387; VERIFIED per configs/datasets.yaml)
+    provenance_notes: docs/dataset_notes/replogle.md
+    inputs:
+    - &id001
+      path: /home/user/vcc/data/processed/replogle/pseudobulk.parquet
+      bytes: 99369577
+      mtime: 2026-09-15 16:36:58.526786349 +0900
+      sha256: 283b5468c28313d218ce7ff5b6ff3a3e32258c3e90128319dba4fffc5d0acb36
+    upstream_raw:
+    - path: /home/user/vcc/data/raw/replogle/k562_essential_control_de.h5ad
+      bytes: 4948575138
+      mtime: 2026-08-23 11:01:04.756595128 +0900
+      integrity: size+mtime only (file >2 GB, not hashed)
+    output:
+      npz: /home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/K562_essential.npz
+      sha256: 005df2d7601e73146f23f6a0c567dee43305b957d030605918812085c5f8e834
+      bytes: 138463564
+    n_targets: 2057
+    n_targets_n_cells_ge20: 2021
+    n_targets_n_cells_ge50: 1832
+    median_n_cells: 121.0
+    n_genes_detected_of_18533: 7795
+    vcc300_panel_targets_present: 0
+    ctrl_n_cells: 10691
+    axis_umi_fraction: 0.6769
+    cpm_basis: counts / total_umi * 1e6; total_umi = sum of author obs UMI_count (whole transcriptome; X holds only the expressed-gene subset)
+    qc:
+      r3_kd_self_target:
+        n_targets_evaluable: 1649
+        median_self_lfc: -2.3692
+        frac_self_lfc_lt0: 0.997
+        frac_self_lfc_lt_minus0.5: 0.9685
+        n_targets_evaluable_ctrl_cpm_ge5: 1649
+        median_self_lfc_ctrl_cpm_ge5: -2.3692
+        threshold: -0.5
+        status: PASS
+      nan_in_detected_columns: 0
+      inf_count: 0
+      non_nan_in_undetected_columns: 0
+      target_symbol_collisions: 0
+      rows_with_differing_detected_mask: 0
+      genes_set_undetected_due_to_mask_disagreement: 0
+      status: PASS
+      genes_removed_by_own_var_panel_override: 0
+    allowed_role: training + evaluation
+    sealed_fold: F1 (K562-like) held-out truth
+    caveats:
+    - Same cell line as K562_gwps (different screen). When F1 is held out, K562_gwps (and any K562 data) must also be removed from training labels.
+    - Source var has 8,563 expressed genes -> 7,795/18,533 detected; the rest NaN.
+    - Same sgRNA library design as RPE1/Jurkat/HepG2 (guide-level leakage across those contexts is possible; A4 to decide).
+  RPE1:
+    dataset_id: replogle
+    cell_line: RPE1
+    context: none
+    assay: 10x Chromium 3' scRNA-seq, CRISPRi dual-sgRNA (dCas9-KRAB)
+    publication_source: Replogle et al. 2022, Cell (CRISPRi Perturb-seq)
+    license: CC BY 4.0 (figshare 20029387; VERIFIED per configs/datasets.yaml)
+    provenance_notes: docs/dataset_notes/replogle.md
+    inputs:
+    - *id001
+    upstream_raw:
+    - path: /home/user/vcc/data/raw/replogle/rpe1_essential_raw_singlecell_01.h5ad
+      bytes: 8700873216
+      mtime: 2026-08-23 19:30:00.233127558 +0900
+      integrity: size+mtime only (file >2 GB, not hashed)
+    output:
+      npz: /home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/RPE1.npz
+      sha256: d4fa7dfd76cd7b800cb644438dc0b4b85bdac9bbf9f26fc973aee2cd9c185f1b
+      bytes: 168325170
+    n_targets: 2390
+    n_targets_n_cells_ge20: 2201
+    n_targets_n_cells_ge50: 1608
+    median_n_cells: 72.0
+    n_genes_detected_of_18533: 8116
+    vcc300_panel_targets_present: 0
+    ctrl_n_cells: 11485
+    axis_umi_fraction: 0.6972
+    cpm_basis: counts / total_umi * 1e6; total_umi = sum of author obs UMI_count (whole transcriptome; X holds only the expressed-gene subset)
+    qc:
+      r3_kd_self_target:
+        n_targets_evaluable: 1879
+        median_self_lfc: -3.1131
+        frac_self_lfc_lt0: 0.9952
+        frac_self_lfc_lt_minus0.5: 0.9766
+        n_targets_evaluable_ctrl_cpm_ge5: 1879
+        median_self_lfc_ctrl_cpm_ge5: -3.1131
+        threshold: -0.5
+        status: PASS
+      nan_in_detected_columns: 0
+      inf_count: 0
+      non_nan_in_undetected_columns: 0
+      target_symbol_collisions: 0
+      rows_with_differing_detected_mask: 0
+      genes_set_undetected_due_to_mask_disagreement: 0
+      status: PASS
+      genes_removed_by_own_var_panel_override: 0
+    allowed_role: training + evaluation
+    sealed_fold: F4
+    caveats:
+    - Essential-gene panel; same library/pipeline as K562_essential.
+  Jurkat:
+    dataset_id: nadig
+    cell_line: Jurkat
+    context: none
+    assay: 10x Chromium 3' scRNA-seq, CRISPRi dual-sgRNA (Replogle library design)
+    publication_source: Nadig et al. 2025, Nature Genetics (TRADE); GEO GSE264667
+    license: 'UNVERIFIED (configs/datasets.yaml: ''VERIFY''; GEO public deposit, bioRxiv version cc_by_nc_nd)'
+    provenance_notes: docs/dataset_notes/nadig.md
+    inputs:
+    - &id002
+      path: /home/user/vcc/data/processed/nadig/pseudobulk.parquet
+      bytes: 109036997
+      mtime: 2026-09-15 16:37:02.612036277 +0900
+      sha256: 0c6dc9cdfb583d881432f802211b1c2eb9b8007f261c4e7eeeaf2d8e830947ba
+    upstream_raw:
+    - path: /home/user/vcc/data/raw/nadig/jurkat_raw_singlecell_01.h5ad
+      bytes: 9366490264
+      mtime: 2026-08-23 13:54:54.940897322 +0900
+      integrity: size+mtime only (file >2 GB, not hashed)
+    output:
+      npz: /home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/Jurkat.npz
+      sha256: 3abc4cd1641102ccb2c0b02e07686b25f5867ad3000f513c47e6decadc0e96b9
+      bytes: 167577195
+    n_targets: 2393
+    n_targets_n_cells_ge20: 2270
+    n_targets_n_cells_ge50: 1815
+    median_n_cells: 83.0
+    n_genes_detected_of_18533: 8125
+    vcc300_panel_targets_present: 0
+    ctrl_n_cells: 12013
+    axis_umi_fraction: 0.7048
+    cpm_basis: counts / total_umi * 1e6; total_umi = sum of author obs UMI_count (whole transcriptome; X holds only the expressed-gene subset)
+    qc:
+      r3_kd_self_target:
+        n_targets_evaluable: 1933
+        median_self_lfc: -2.6544
+        frac_self_lfc_lt0: 0.9897
+        frac_self_lfc_lt_minus0.5: 0.9369
+        n_targets_evaluable_ctrl_cpm_ge5: 1933
+        median_self_lfc_ctrl_cpm_ge5: -2.6544
+        threshold: -0.5
+        status: PASS
+      nan_in_detected_columns: 0
+      inf_count: 0
+      non_nan_in_undetected_columns: 0
+      target_symbol_collisions: 0
+      rows_with_differing_detected_mask: 0
+      genes_set_undetected_due_to_mask_disagreement: 0
+      status: PASS
+      genes_removed_by_own_var_panel_override: 1803
+    allowed_role: training (source context)
+    sealed_fold: none (not a sealed fold in the brief)
+    caveats:
+    - Essential-gene panel (Nadig); lowest depth (median ~10k UMI/cell).
+    - 'UPSTREAM R2 BUG FIXED HERE: processed/nadig/pseudobulk.parquet stores the UNION of the Jurkat+HepG2 var panels as detected_mask; 1,803 HepG2-only genes are
+      structural zeros in Jurkat and are set undetected (NaN) here using the raw Jurkat h5ad var panel.'
+  HepG2:
+    dataset_id: nadig
+    cell_line: HepG2
+    context: none
+    assay: 10x Chromium 3' scRNA-seq, CRISPRi dual-sgRNA (Replogle library design)
+    publication_source: Nadig et al. 2025, Nature Genetics (TRADE); GEO GSE264667
+    license: 'UNVERIFIED (configs/datasets.yaml: ''VERIFY''; GEO public deposit, bioRxiv version cc_by_nc_nd)'
+    provenance_notes: docs/dataset_notes/nadig.md
+    inputs:
+    - *id002
+    upstream_raw:
+    - path: /home/user/vcc/data/raw/nadig/hepg2_raw_singlecell_01.h5ad
+      bytes: 5614460941
+      mtime: 2026-08-23 13:54:44.824572044 +0900
+      integrity: size+mtime only (file >2 GB, not hashed)
+    output:
+      npz: /home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/HepG2.npz
+      sha256: bba38504c418e164c1c0465d3a5637002e3e8ce94239f2cb048be2507b93f6b9
+      bytes: 180957338
+    n_targets: 2393
+    n_targets_n_cells_ge20: 2160
+    n_targets_n_cells_ge50: 1061
+    median_n_cells: 45.0
+    n_genes_detected_of_18533: 8866
+    vcc300_panel_targets_present: 0
+    ctrl_n_cells: 4976
+    axis_umi_fraction: 0.7233
+    cpm_basis: counts / total_umi * 1e6; total_umi = sum of author obs UMI_count (whole transcriptome; X holds only the expressed-gene subset)
+    qc:
+      r3_kd_self_target:
+        n_targets_evaluable: 1940
+        median_self_lfc: -2.7958
+        frac_self_lfc_lt0: 0.9933
+        frac_self_lfc_lt_minus0.5: 0.9722
+        n_targets_evaluable_ctrl_cpm_ge5: 1940
+        median_self_lfc_ctrl_cpm_ge5: -2.7958
+        threshold: -0.5
+        status: PASS
+      nan_in_detected_columns: 0
+      inf_count: 0
+      non_nan_in_undetected_columns: 0
+      target_symbol_collisions: 0
+      rows_with_differing_detected_mask: 0
+      genes_set_undetected_due_to_mask_disagreement: 0
+      status: PASS
+      genes_removed_by_own_var_panel_override: 1062
+    allowed_role: training (source context)
+    sealed_fold: none (not a sealed fold in the brief)
+    caveats:
+    - Essential-gene panel (Nadig); fewest NTC cells (4,976).
+    - 'UPSTREAM R2 BUG FIXED HERE: 1,062 Jurkat-only genes (union mask in processed/nadig/pseudobulk.parquet) set undetected using the raw HepG2 h5ad var panel.'
+  K562_gwps:
+    dataset_id: replogle_k562_gwps_bulk
+    cell_line: K562
+    context: none
+    assay: 10x Chromium 3' scRNA-seq CRISPRi (genome-wide), author per-condition mean counts (not single-cell)
+    publication_source: Replogle et al. 2022, Cell, K562 genome-wide screen, author condition-level bulk file K562_gwps_raw_bulk_01.h5ad
+    license: CC BY 4.0 (figshare 20029387)
+    provenance_notes: reports/replogle_gwps_bulk_investigation.md, reports/gwps_raw_audit_and_replicate_check.md, reports/k562_norm_ncells_audit.md, reports/nadig_k562gw_qc.md
+    inputs:
+    - path: /home/user/vcc/data/interim/replogle_k562_gwps_bulk_shrinkable.parquet
+      bytes: 395452332
+      mtime: 2026-09-06 15:06:18.266648591 +0900
+      sha256: d69afda6f36b1cbe71062b023671887378862a5b02efd6dc6e84b4339ef0daae
+    - path: /home/user/vcc/data/interim/replogle_k562_gwps_bulk_ntc_cpm_axis.npy
+      bytes: 144944
+      mtime: 2026-09-06 15:06:03.833452019 +0900
+      sha256: 6e4fb1ed1f1553fd62a8f8583f9acf17df5ef3f0099ed663b18b54c2538f49bd
+    - path: /home/user/vcc/data/raw/replogle/K562_gwps_raw_bulk_01.h5ad
+      bytes: 374587922
+      mtime: 2026-08-29 11:08:29.444898203 +0900
+      sha256: 7cec96b3b76169abbf6b6ab9d10bf00d71d942d89e63292351f745e130b154db
+    - path: /home/user/vcc/data/interim/replogle_k562_gwps_bulk_delta.parquet
+      bytes: 711609640
+      mtime: 2026-08-29 11:29:17.124164023 +0900
+      sha256: 2dbc8f5906e76b641904ce7c157ba8c7a3abc272949c885b0cc654d31c5787a0
+    upstream_raw: []
+    output:
+      npz: /home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/K562_gwps.npz
+      sha256: 6038d3e2a8a1a8af1a86f47aa78efb1c3f2ef12248470faf783a3dbcdb3e111a
+      bytes: 639078686
+    n_targets: 9853
+    n_targets_n_cells_ge20: 9782
+    n_targets_n_cells_ge50: 9352
+    median_n_cells: 183.0
+    n_genes_detected_of_18533: 7541
+    vcc300_panel_targets_present: 271
+    ctrl_n_cells: 77484
+    axis_umi_fraction: 0.6838
+    cpm_basis: per-condition mean counts / mean UMI_count_unfiltered * 1e6, num_cells_unfiltered-weighted mean over guide-pair rows
+    qc:
+      r3_kd_self_target:
+        n_targets_evaluable: 7285
+        median_self_lfc: -2.3728
+        frac_self_lfc_lt0: 0.9901
+        frac_self_lfc_lt_minus0.5: 0.9404
+        n_targets_evaluable_ctrl_cpm_ge5: 7285
+        median_self_lfc_ctrl_cpm_ge5: -2.3728
+        threshold: -0.5
+        status: PASS
+      nan_in_detected_columns: 0
+      inf_count: 0
+      non_nan_in_undetected_columns: 0
+      target_symbol_collisions: 0
+      rows_with_differing_detected_mask: 0
+      genes_set_undetected_due_to_mask_disagreement: 0
+      status: PASS
+      genes_removed_by_own_var_panel_override: 0
+    allowed_role: training (source/input context); alternative F1 truth only if the Coordinator chooses it
+    sealed_fold: not the F1 primary
+    caveats:
+    - Reconstructed from author condition-level per-cell MEAN counts (CPM = mean/mean), not a true pseudobulk sum; num_cells_unfiltered weights.
+    - 'Documented reconstruction concerns: reports/gwps_raw_audit_and_replicate_check.md (near-zero concordance vs Orion with the 1e-9 log recipe), reports/k562_norm_ncells_audit.md
+      (norm vs n_cells rho=-0.96).'
+    - Agrees with Nadig DESeq2 K562-GW LFC (same screen) at per-target cosine ~0.93 (reports/nadig_k562gw_qc.md) - not an independent replicate.
+    - This is the K562 source the frozen Safe production uses (vote source) -> a Safe-analog for F1 must drop it too.
+    - total_umi / ctrl_total_umi / ctrl_n_cells are ESTIMATES (weighted mean UMI x num_cells_unfiltered), not count sums.
+  HCT116:
+    dataset_id: orion
+    cell_line: HCT116
+    context: none
+    assay: FiCS Perturb-seq (10x Chromium), CRISPRi dual-guide, genome-wide
+    publication_source: X-Atlas/Orion, Huang et al. 2025 (HF Xaira-Therapeutics/X-Atlas-Orion)
+    license: 'cc-by-nc-sa-4.0 (VERIFIED; human decision 2026-08-23: OK to use)'
+    provenance_notes: docs/dataset_notes/orion.md; GRCh38 2024-A reference
+    inputs:
+    - &id003
+      path: /home/user/vcc/data/processed/orion/pseudobulk.parquet
+      bytes: 1172106433
+      mtime: 2026-09-15 16:36:53.429869902 +0900
+      sha256: 8e90f385d9614f859d395594fb3303a6de145a2329bf03ca3f7beee70d80d8e1
+    upstream_raw: []
+    output:
+      npz: /home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/HCT116.npz
+      sha256: b256865db1ea948e7d846426c7cdd4b2aec3c3c486b1ce8680d6c632393a2bde
+      bytes: 2165885566
+    n_targets: 18293
+    n_targets_n_cells_ge20: 17768
+    n_targets_n_cells_ge50: 16305
+    median_n_cells: 150.0
+    n_genes_detected_of_18533: 18102
+    vcc300_panel_targets_present: 300
+    ctrl_n_cells: 165777
+    axis_umi_fraction: 0.7106
+    cpm_basis: counts / total_umi * 1e6; total_umi = sum of obs total_counts (all 38,606 source genes)
+    qc:
+      r3_kd_self_target:
+        n_targets_evaluable: 17373
+        median_self_lfc: -0.8299
+        frac_self_lfc_lt0: 0.913
+        frac_self_lfc_lt_minus0.5: 0.5812
+        n_targets_evaluable_ctrl_cpm_ge5: 9699
+        median_self_lfc_ctrl_cpm_ge5: -1.4548
+        threshold: -0.5
+        status: PASS
+      nan_in_detected_columns: 0
+      inf_count: 0
+      non_nan_in_undetected_columns: 0
+      target_symbol_collisions: 0
+      rows_with_differing_detected_mask: 0
+      genes_set_undetected_due_to_mask_disagreement: 0
+      status: PASS
+      genes_removed_by_own_var_panel_override: 0
+    allowed_role: training + evaluation
+    sealed_fold: F2
+    caveats:
+    - Genome-wide (18k targets); CPM basis = total_counts over all 38,606 source genes. R3 median -0.83 (all), -1.45 (ctrl_cpm>=5); 58% of targets below -0.5.
+  HEK293T:
+    dataset_id: orion
+    cell_line: HEK293T
+    context: none
+    assay: FiCS Perturb-seq (10x Chromium), CRISPRi dual-guide, genome-wide
+    publication_source: X-Atlas/Orion, Huang et al. 2025 (HF Xaira-Therapeutics/X-Atlas-Orion)
+    license: 'cc-by-nc-sa-4.0 (VERIFIED; human decision 2026-08-23: OK to use)'
+    provenance_notes: docs/dataset_notes/orion.md; GRCh38 2024-A reference
+    inputs:
+    - *id003
+    upstream_raw: []
+    output:
+      npz: /home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/HEK293T.npz
+      sha256: 6c19142c4a7632faf9f64ece63831142d3df4a374c9ccf55683e45c04a047da7
+      bytes: 2250173946
+    n_targets: 18311
+    n_targets_n_cells_ge20: 17978
+    n_targets_n_cells_ge50: 17094
+    median_n_cells: 200.0
+    n_genes_detected_of_18533: 18102
+    vcc300_panel_targets_present: 300
+    ctrl_n_cells: 218838
+    axis_umi_fraction: 0.7369
+    cpm_basis: counts / total_umi * 1e6; total_umi = sum of obs total_counts (all 38,606 source genes)
+    qc:
+      r3_kd_self_target:
+        n_targets_evaluable: 17391
+        median_self_lfc: -0.5972
+        frac_self_lfc_lt0: 0.9122
+        frac_self_lfc_lt_minus0.5: 0.5516
+        n_targets_evaluable_ctrl_cpm_ge5: 10473
+        median_self_lfc_ctrl_cpm_ge5: -0.8672
+        threshold: -0.5
+        status: PASS
+      nan_in_detected_columns: 0
+      inf_count: 0
+      non_nan_in_undetected_columns: 0
+      target_symbol_collisions: 0
+      rows_with_differing_detected_mask: 0
+      genes_set_undetected_due_to_mask_disagreement: 0
+      status: PASS
+      genes_removed_by_own_var_panel_override: 0
+    allowed_role: training + evaluation
+    sealed_fold: F3
+    caveats:
+    - 'Genome-wide (18k targets). R3 PASS but WEAK: median self-lfc -0.60 (all evaluable), -0.87 on targets with ctrl_cpm>=5; only 55% of targets below -0.5. Filter
+      on kd_self_lfc for training labels.'
+excluded:
+  'jiang (30 contexts: A549/BxPC3/HAP1/HT29/K562/MCF7 x IFNB/IFNG/INS/TGFB1/TNFA)':
+    input:
+      path: /home/user/vcc/data/processed/jiang/pseudobulk.parquet
+      bytes: 51482255
+      mtime: 2026-09-15 16:36:54.683515417 +0900
+      sha256: 29d77d140e4f43daeeb36709433f00cf08e7a19f8c45e5c19983205ba7d83842
+    reason:
+    - Not in the ROUND2_BRIEF allowed-source list (needs Coordinator/human approval).
+    - 'QC incomplete: formal R3 (per-target Wilcoxon kd_check + NTC split-half) run only for TGFB1 (A549, K562); IFNG/TNFA/IFNB/INS have only the pseudobulk self-log2FC
+      proxy (docs/dataset_notes/jiang.md).'
+    - Stimulated contexts only (no unstimulated 'none'); 45-62 targets per context; median 2.8-7.1k UMI/cell; ~40% of source gene symbols unresolved.
+    - Its K562 contexts would leak into the F1 (K562) hold-out.
+  marson_cd4t (GSE314342 CD4+ T):
+    reason: FORBIDDEN by ROUND2_BRIEF without new human approval; not read.
+  vip_k562*:
+    reason: FORBIDDEN by ROUND2_BRIEF without new human approval; not read.
+  KOLF (KOLF2.1J):
+    reason: FORBIDDEN by ROUND2_BRIEF (separate track); not read.
+  VCC2026 hidden perturbation truth:
+    reason: FORBIDDEN; none used. Only gene_names.csv (axis) and pert_counts.csv (panel target list, for coverage counts) were read from data/external/vcc_2026_controls/.
+    inputs:
+    - path: /home/user/vcc/data/external/vcc_2026_controls/pert_counts.csv
+      bytes: 1906
+      mtime: 2026-08-19 18:34:18.000000000 +0900
+      sha256: f57edd7b912ebd718efc7ee9d0f334772513e7cc418d133ce525470e373b3276
+  Nadig DE summary statistics (K562 GenomeWide / Essential LFC + lfcSE, figshare 29498366):
+    inputs:
+    - path: /home/user/vcc/data/raw/nadig_de/K562GenomeWide_Log2FoldChange.csv.gz
+      bytes: 686607840
+      mtime: 2026-10-10 10:24:51.317731428 +0900
+      sha256: aaee81fd9aabd3f2b712b70b3cffe52948a87d0211b45fae59a70aa84116acdd
+    - path: /home/user/vcc/data/raw/nadig_de/K562GenomeWide_lfcSE.csv.gz
+      bytes: 649608328
+      mtime: 2026-10-10 11:02:40.181509847 +0900
+      sha256: 5372fa21ae91d3dfd5a5cd197dcbb8a17a7bc298013bca8426ca921e9d8a09e3
+    - path: /home/user/vcc/data/raw/nadig_de/K562Essential_Log2FoldChange.csv.gz
+      bytes: 148695780
+      mtime: 2026-10-10 11:10:31.681462906 +0900
+      sha256: ffdbde946c26199653dfcb2420728da15ea8808aabd33f5971343e7c80ed1847
+    - path: /home/user/vcc/data/raw/nadig_de/K562Essential_lfcSE.csv.gz
+      bytes: 141702965
+      mtime: 2026-10-10 11:18:52.865406328 +0900
+      sha256: eab28245693480a4d70988c79f3b7581a8dd92e3a9687ca966cc55852f240721
+    reason: Allowed source but NOT convertible to the npz contract (DESeq2 LFC/SE only; no counts, so no CPM/dcpm/ctrl_cpm). Available as an auxiliary K562 lfc label
+      set / replicate check.
+  data/raw/lincs:
+    reason: Not in the allowed-source list; not read.
+  K562 GWPS raw single-cell (K562_gwps_raw_singlecell_01.h5ad, 65.8 GB):
+    reason: Not downloaded (user hold; no large downloads in this sprint).

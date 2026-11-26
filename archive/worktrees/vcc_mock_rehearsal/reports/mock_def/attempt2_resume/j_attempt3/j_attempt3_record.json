@@ -1,0 +1,114 @@
+{
+ "attempt_id": "j-full-prep-attempt3",
+ "mode": "attempt",
+ "started": "2026-10-16T14:50:24+09:00",
+ "watchdog": {
+  "path": "reports/mock_def/attempt2_resume/orchestrate.py",
+  "sha256": "3fb2b3f738227b9bf08f50ec1061c94170a1b9d12f16f0e8ea84cfb3619522a5",
+  "thresholds": {
+   "E_PSI_FULL": 50.0,
+   "E_PSI_SECONDS": 300,
+   "GAP_S": 30.0,
+   "F_WINDOW_S": 1800,
+   "F_CPU_S": 60.0,
+   "F_IO_BYTES": 67108864,
+   "F_SWAP_GROW": 268435456.0,
+   "SWAP_STOP": 4.0
+  },
+  "module_overrides": {
+   "A2": "j-full-prep-attempt3",
+   "A2D": "reports/mock_def/attempt2_resume/j_attempt3",
+   "A2REC": "reports/mock_def/attempt2_resume/j_attempt3/j_attempt3_record.json"
+  }
+ },
+ "wrapper": {
+  "path": "reports/mock_def/attempt2_resume/j_attempt3/j_prep_only.py",
+  "sha256": "250f98c69acca0707080acd617b91b84d8f69af2eac08894c85f9db205d36fb1",
+  "label": "J_prep_attempt2-3"
+ },
+ "precheck": {
+  "verdict": "PASS",
+  "failed": [],
+  "record": "reports/mock_def/attempt2_resume/j_attempt3/j_attempt3_precheck.json",
+  "sha256": "611a98d1c8c111b41478a30a3059acb0733cb09c8e285fbb2ebbf0258a03a8ec"
+ },
+ "approval_consumed": {
+  "at": "2026-10-16T14:55:22+09:00",
+  "record": "reports/mock_def/j_full_prep_attempt3_approval.consumed.yaml",
+  "sha256": "21be2dc2a8395683fc987ec2adfab6c48bee3368e46eeee892fd7ddabd843df9"
+ },
+ "previous_logs_moved_aside": {
+  "data/interim/production_runs/mock_def_full/mock_only/prediction.vcc.prep.log": {
+   "to": "data/interim/production_runs/mock_def_full/mock_only/prediction.vcc.prep.log.j_attempt2_stopped",
+   "sha256": "b6563f355efbc61f151e5a41e5c9c6e26a29329ab2f032dc2ac6147bc94c03bd",
+   "equals_at_j_stop3_copy": true
+  },
+  "data/interim/production_runs/mock_def_full/logs/prep.log": {
+   "to": "data/interim/production_runs/mock_def_full/logs/prep.log.j_attempt2_stopped",
+   "sha256": "305fe1d4cfbcad9f517184d04748aa41bb5ac669484b7c42653cd3242a431a98",
+   "equals_at_j_stop3_copy": true
+  }
+ },
+ "state_transition": {
+  "before": "308176241bebc65c10349040805cbef9482827aec8081da2421a1c1c7cee400a",
+  "after": "b56ba0d97457447cf697a7fc0a59a59911c09927c0c20879c6632b0685bf05ef"
+ },
+ "dry_run_status": "accepted_from_previous_attempt",
+ "watch": {
+  "started": "2026-10-16T14:55:22+09:00",
+  "stops": [],
+  "observed": [
+   {
+    "at": "2026-10-16T14:59:48+09:00",
+    "code": "SWAP_GT_4GIB",
+    "message": "prep scope swap peak 4.21 GiB (J rule: OBSERVED, not a STOP)"
+   },
+   {
+    "at": "2026-10-16T15:03:38+09:00",
+    "code": "MEMAVAILABLE_LT_1GIB",
+    "message": "MemAvailable 0.98 GiB (OBSERVED only)"
+   }
+  ],
+  "peak_rss_gib": 23.090206146240234,
+  "peak_mem_gib": 23.736793518066406,
+  "peak_swap_scope_gib": 34.957027435302734,
+  "peak_sys_swap_used_gib": 35.817684173583984,
+  "min_swap_free_gib": 12.182315826416016,
+  "min_mem_available_gib": 0.5096855163574219,
+  "psi_peak": {
+   "some_avg10": 55.18,
+   "some_avg60": 29.09,
+   "some_avg300": 10.23,
+   "full_avg10": 55.18,
+   "full_avg60": 29.09,
+   "full_avg300": 10.23
+  },
+  "psi_full60_ge50_longest_s": 0.0,
+  "mem_available_lt1_seconds": 225.6815533500012,
+  "scopes_seen": [
+   "vcc-mock-def-full-prep-145723.scope"
+  ],
+  "wrapper_rc": 0,
+  "finished": "2026-10-16T15:23:53+09:00",
+  "elapsed_wall_s": 1710.9,
+  "elapsed_monotonic_s": 1710.9,
+  "journal_oom_lines": [],
+  "journal_clock_jump_lines": [],
+  "cumulative_tree": {
+   "rchar": 129821160991,
+   "wchar": 73299657982,
+   "read_bytes": 259652550656,
+   "write_bytes": 73310482432,
+   "cpu_s": 927.4399999999999
+  },
+  "cgroup_cpu_usage_s": 932.975732
+ },
+ "j_result": {
+  "path": "reports/mock_def/j_attempt3_result.json",
+  "sha256": "c64628cb553efdfb74008316aeb6c5c3b41c566087396c7d96b4033bf7be3019",
+  "j_status": "YELLOW_PASS_RESOURCE_INTENSIVE",
+  "failed": []
+ },
+ "status": "DONE",
+ "finished": "2026-10-16T15:24:04+09:00"
+}

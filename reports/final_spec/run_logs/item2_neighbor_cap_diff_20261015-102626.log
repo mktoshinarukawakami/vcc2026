@@ -1,0 +1,25 @@
+verdict PASS
+  ok   locked_inputs_verified
+  ok   specs_identical_except_policy
+  ok   uniform_cap_all_contexts
+  ok   pairs_promoter_equal_toki315
+  ok   pairs_gated_table_equal_toki315
+  ok   gated_count_equals_toki315_table
+  ok   legacy_reproduces_frozen_cpm_render
+  ok   pb_render_unchanged
+  ok   no_nan_inf
+  ok   source_coverage_unchanged
+  ok   seed_map_unchanged
+  ok   target_list_unchanged
+  ok   gene_axis_unchanged
+  ok   preflight_pass_both
+  ok   no_cache_reusable_across_policy
+  ok   E1_A_bytewise_equal_frozen
+  ok   E2_B_changes_only_gated
+  ok   E2_B_no_promoter_change
+  ok   E2_B_values_equal_cap_rule
+  ok   E2_B_no_renormalization
+  ok   E2_C_changes_only_gated
+  ok   E2_C_no_promoter_change
+  ok   E2_C_values_equal_cap_rule
+  ok   E2_C_no_renormalization

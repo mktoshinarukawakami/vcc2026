@@ -1,0 +1,8 @@
+# Submission account, checked by scripts/production/account_check.py right before any `vcc submit`
+# (prep_and_submit.sh). No secret, token, password or email belongs in this file.
+expected_team_id: Fw2nY4ZmIxMozDnzFKPC     # team "Toshi" (same team as とき315号)
+expected_team_name: Toshi
+# Backup operator: same team, own credentials, can_submit, has read the runbook, knows the prep artifact
+# location, no shared token. Until decided it blocks the FORMAL (final-adapter) submit only.
+backup_operator_status: unresolved
+backup_operator_deadline: "2026-10-21"

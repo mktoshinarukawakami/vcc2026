@@ -1,0 +1,51 @@
+{
+ "mode": "dryrun",
+ "at": "2026-10-16T16:25:46+09:00",
+ "unit": "vcc-mock-def-full-prep-valcheck-dryrun-161403",
+ "argv": [
+  "systemd-run",
+  "--user",
+  "--scope",
+  "--quiet",
+  "--unit=vcc-mock-def-full-prep-valcheck-dryrun-161403",
+  "-p",
+  "OOMPolicy=continue",
+  "--",
+  "env",
+  "TMPDIR=/home/user/vcc_mock_rehearsal/data/interim/_preptmp",
+  "vcc",
+  "prep",
+  "/home/user/vcc_mock_rehearsal/data/interim/production_runs/validation_leaderboard/production_valcheck_v1/prediction_ABC.h5ad",
+  "-g",
+  "/home/user/vcc_mock_rehearsal/data/external/vcc_2026_controls/gene_names.csv",
+  "--perts",
+  "/home/user/vcc_mock_rehearsal/data/external/vcc_2026_controls/pert_counts.csv",
+  "--dry-run"
+ ],
+ "vcc_args": [
+  "vcc",
+  "prep",
+  "/home/user/vcc_mock_rehearsal/data/interim/production_runs/validation_leaderboard/production_valcheck_v1/prediction_ABC.h5ad",
+  "-g",
+  "/home/user/vcc_mock_rehearsal/data/external/vcc_2026_controls/gene_names.csv",
+  "--perts",
+  "/home/user/vcc_mock_rehearsal/data/external/vcc_2026_controls/pert_counts.csv",
+  "--dry-run"
+ ],
+ "rc": 0,
+ "seconds": 702.9,
+ "log": "/home/user/vcc_mock_rehearsal/data/interim/production_runs/validation_leaderboard/production_valcheck_v1/production_valcheck_v1.vcc.dry_run.log",
+ "log_sha256": "ac4a536bc10f67c313fcedf36e53b20400942bb35fc17423fd34b43f0488f6cc",
+ "input_h5ad": "/home/user/vcc_mock_rehearsal/data/interim/production_runs/validation_leaderboard/production_valcheck_v1/prediction_ABC.h5ad",
+ "genes": "/home/user/vcc_mock_rehearsal/data/external/vcc_2026_controls/gene_names.csv",
+ "genes_sha256": "25bfa66715e186bebabce7ac788bbcea47e2bf59ca70be1f8f3a06f2f0e47201",
+ "perts": "/home/user/vcc_mock_rehearsal/data/external/vcc_2026_controls/pert_counts.csv",
+ "perts_sha256": "f57edd7b912ebd718efc7ee9d0f334772513e7cc418d133ce525470e373b3276",
+ "memory_peak_gib": 23.7,
+ "swap_peak_gib": 23.5,
+ "oom": false,
+ "journal": [
+  "Started vcc-mock-def-full-prep-valcheck-dryrun-161403.scope - [systemd-run] /usr/bin/env TMPDIR=/home/user/vcc_mock_rehearsal/data/interim/_preptmp vcc prep /home/user/vcc_mock_rehearsal/data/interim/production_runs/validation_leaderboard/production_valcheck_v1/prediction_ABC.h5ad -g /home/user/vcc_mock_rehearsal/data/external/vcc_2026_controls/gene_names.csv --perts /home/user/vcc_mock_rehearsal/data/external/vcc_2026_controls/pert_counts.csv --dry-run.",
+  "vcc-mock-def-full-prep-valcheck-dryrun-161403.scope: Consumed 7min 42.331s CPU time over 11min 42.911s wall clock time, 23.7G memory peak, 23.5G memory swap peak."
+ ]
+}

@@ -1,0 +1,74 @@
+schema: round2-coordinator-decision-v1
+date_JST: '2026-10-18'
+verdict: HOLD_NEEDS_DATA
+lightweight_report_status: COMPLETE_AUDIT_GUARDS_AND_REPORT
+scientific_benchmark_status: BLOCKED_BEFORE_REAL_DATA_FIT
+research_worktree: /home/user/vcc/worktrees/020-sprint-round2
+research_branch: research/020-sprint-round2
+approved_base_sha: 2745444872fc8f68910bd55a35364b4f925f84bf
+safe:
+  model: production-valcheck-v1
+  status: FROZEN_PRESERVED
+  Overall: 0.14943430570404284
+  code_SHA: 2745444872fc8f68910bd55a35364b4f925f84bf
+  production_changes: 0
+evidence_pack_manifest_SHA256: 41b51553a9573465ef4068da9a51317566f637f08abe0e3c69ea16b6e01d008b
+roles:
+  independent_initial_reports: 6
+  cross_reviews: 6
+  unanimous_real_data_verdict: HOLD_NEEDS_DATA
+candidates:
+  state_pb_v1: HOLD_NEEDS_DATA
+  linear_tensor_pb_v1: HOLD_NEEDS_DATA
+  conditional_CPM_direction: NOT_IMPLEMENTED_CONDITION_NOT_MET
+performance_winner: null
+next_feasibility_priority: linear_tensor_pb_v1
+priority_basis: smallest CPU implementation and auditability; no measured performance win
+alpha_selected: null
+metrics:
+  Safe_heldout: null
+  linear_heldout: null
+  STATE_heldout: null
+  hard_gates: NOT_EVALUATED
+  official_Overall_projection: null
+real_fit_count: 0
+real_evaluation_count: 0
+new_STATE_training_count: 0
+blockers:
+  - missing complete namespaced guide and cell provenance for all candidate inputs
+  - strict all-input guide-disjoint condition fails shared guide libraries
+  - unresolved H1 repeated control provenance and nonindependent pooling
+  - Nadig raw Jurkat and HepG2 dataset-specific license unknown
+  - production Safe versus research reference fidelity and output units unproven
+  - real accepted sealed manifest not released
+  - STATE input features and checkpoint use eligibility unproven
+preserved_protocol:
+  thresholds: USER_HANDOFF_UNCHANGED
+  guide_policy: all-input guide-disjoint
+  alternate_label_only_policy: PROPOSAL_NOT_ADOPTED
+  inherited_per_gate_fold_requirement: 3_of_4_or_3_of_3
+  joint_fold_requirement: CONSERVATIVE_PROPOSAL_NOT_ADOPTED
+  disagreement_action: HOLD_PROTOCOL
+  primary_MSE: inherited scale-optimal single-fold scalar proxy, never deployment m
+  synthetic_selection: fixed grid and alpha within outer training contexts only
+  leaderboard_selection: false
+implementation_verification:
+  synthetic_tests: 39_PASS
+  independent_Red_Team_canaries: 12_PASS
+  open_critical_major_in_metadata_toy_scope: 0
+  real_source_precondition_blockers: UNRESOLVED
+  production_or_performance_release: false
+allowed_remaining_scope: none; stop after lightweight report
+next_experiment: next_experiment_draft.yaml
+stop_after_lightweight_report: true
+prohibited_actions_executed:
+  heavy_training: 0
+  large_download: 0
+  KOLF_download: 0
+  D_build: 0
+  render: 0
+  prep: 0
+  submit_upload: 0
+  Safe_change: 0
+  push: 0
+local_commits_created: 0

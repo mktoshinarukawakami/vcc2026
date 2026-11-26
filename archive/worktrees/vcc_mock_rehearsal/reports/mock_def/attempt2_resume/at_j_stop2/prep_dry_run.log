@@ -1,0 +1,18 @@
+# argv: ['systemd-run', '--user', '--scope', '--quiet', '--unit=vcc-mock-def-full-prep-dry-run-105924', '-p', 'OOMPolicy=continue', '--', 'bash', 'scripts/production/prep_and_submit.sh', '/home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/prediction.h5ad', '/home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/mock_only/prediction.vcc', '/home/user/vcc_mock_rehearsal/reports/mock_def/normalized_spec.json', '--dry-run']
+# env_extra: None
+[2026-10-16T10:59:25+0900] prep dry-run start: /home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/prediction.h5ad
+  [2026-10-16T10:59:55+0900] vcc prep --dry-run running (0 min)
+  [2026-10-16T11:00:25+0900] vcc prep --dry-run running (1 min)
+  [2026-10-16T11:00:55+0900] vcc prep --dry-run running (1 min)
+  [2026-10-16T11:01:25+0900] vcc prep --dry-run running (2 min)
+  [2026-10-16T11:01:55+0900] vcc prep --dry-run running (2 min)
+  [2026-10-16T11:02:25+0900] vcc prep --dry-run running (3 min)
+  [2026-10-16T11:02:55+0900] vcc prep --dry-run running (3 min)
+  [2026-10-16T11:03:25+0900] vcc prep --dry-run running (4 min)
+  [2026-10-16T11:03:55+0900] vcc prep --dry-run running (4 min)
+  [2026-10-16T11:04:25+0900] vcc prep --dry-run running (5 min)
+  [2026-10-16T11:04:55+0900] vcc prep --dry-run running (5 min)
+  [2026-10-16T11:05:25+0900] vcc prep --dry-run running (6 min)
+  [2026-10-16T11:05:55+0900] vcc prep --dry-run running (6 min)
+  [2026-10-16T11:06:25+0900] vcc prep --dry-run running (7 min)
+[2026-10-16T11:06:25+0900] prep dry-run finished in 420 s, exit 0; log /home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/mock_only/prediction.vcc.dry_run.log

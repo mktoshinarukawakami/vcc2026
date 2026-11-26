@@ -1,0 +1,155 @@
+{
+ "schema": "disk_cleanup/1",
+ "approved_by": "user 2026-10-22: 'AとBを削除'",
+ "utc": "2026-10-22T02:51:24+00:00",
+ "total_bytes": 165385070512,
+ "files": [
+  {
+   "tier": "A_parts_concatenated_into_kept_prediction",
+   "path": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/part_A.h5ad",
+   "bytes": 6635976552,
+   "sidecar_sha256": "dfacc17bbf72b926b72c5694afd43e479dc5d6def21de81e76581eb28949971d",
+   "mtime": "2026-10-20T08:47:52"
+  },
+  {
+   "tier": "A_parts_concatenated_into_kept_prediction",
+   "path": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/part_B.h5ad",
+   "bytes": 6075774824,
+   "sidecar_sha256": "e5a121027fa661a7d974e91af4c99f3bd7489b41fdb7432212e26ab27384fec1",
+   "mtime": "2026-10-20T08:58:22"
+  },
+  {
+   "tier": "A_parts_concatenated_into_kept_prediction",
+   "path": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/part_C.h5ad",
+   "bytes": 6491273064,
+   "sidecar_sha256": "ff633ea68a80da22360fb00b1b7c17691680fcd3734eb3822e7bd5754fc56d29",
+   "mtime": "2026-10-20T09:08:59"
+  },
+  {
+   "tier": "A_parts_concatenated_into_kept_prediction",
+   "path": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/calibrated_m_v1/part_A.h5ad",
+   "bytes": 6635976552,
+   "sidecar_sha256": "789757926c9f7215a82dfb0477e30c587dbabb569b953bb93a8856f83ffc271a",
+   "mtime": "2026-10-21T13:29:06"
+  },
+  {
+   "tier": "A_parts_concatenated_into_kept_prediction",
+   "path": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/calibrated_m_v1/part_B.h5ad",
+   "bytes": 6075643752,
+   "sidecar_sha256": "f02b650cb2d6e7e5357bc24c611279b5534b9596dcf1587dd852467d20c34fd3",
+   "mtime": "2026-10-21T13:36:29"
+  },
+  {
+   "tier": "A_parts_concatenated_into_kept_prediction",
+   "path": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/calibrated_m_v1/part_C.h5ad",
+   "bytes": 6491273064,
+   "sidecar_sha256": "81b51c7100ef1a95570996091b4e10bffe6aedd84c77d6be3d11c738e873704f",
+   "mtime": "2026-10-21T13:44:51"
+  },
+  {
+   "tier": "A_parts_concatenated_into_kept_prediction",
+   "path": "/home/user/vcc/data/interim/production_runs/mock_def_full/part_D.h5ad",
+   "bytes": 6634927976,
+   "sidecar_sha256": "c6098db9af1308ee9756f6fcd84940aa26d8c1d410827af636fcf859e6f2f4d2",
+   "mtime": "2026-10-15T23:27:10"
+  },
+  {
+   "tier": "A_parts_concatenated_into_kept_prediction",
+   "path": "/home/user/vcc/data/interim/production_runs/mock_def_full/part_E.h5ad",
+   "bytes": 6079051624,
+   "sidecar_sha256": "5d44a2b1fc066b4c02bea4ecfbad5bbfbd8f524f47029755352b9c9ff7270101",
+   "mtime": "2026-10-15T23:34:00"
+  },
+  {
+   "tier": "A_parts_concatenated_into_kept_prediction",
+   "path": "/home/user/vcc/data/interim/production_runs/mock_def_full/part_F.h5ad",
+   "bytes": 6490879848,
+   "sidecar_sha256": "b3015a90b5cbedc0d24f3da9f98b616143c4317033feb4f852001f207eb73769",
+   "mtime": "2026-10-15T23:41:39"
+  },
+  {
+   "tier": "A_parts_concatenated_into_kept_prediction",
+   "path": "/home/user/vcc_rehearsal/data/interim/production_runs/rehearsal1/part_A.h5ad",
+   "bytes": 6633092968,
+   "sidecar_sha256": "a887694595f0157ade52b3df9098af79146c24365e95cf3b6bfd3194cf21fcc7",
+   "mtime": "2026-10-10T16:18:23"
+  },
+  {
+   "tier": "A_parts_concatenated_into_kept_prediction",
+   "path": "/home/user/vcc_rehearsal/data/interim/production_runs/rehearsal1/part_B.h5ad",
+   "bytes": 6078527336,
+   "sidecar_sha256": "7fe1a7e8be4b8f9b7c7a6afe8b65ea28bb72c4363a0eb498da6286d6cb6b2ca9",
+   "mtime": "2026-10-10T16:35:33"
+  },
+  {
+   "tier": "A_parts_concatenated_into_kept_prediction",
+   "path": "/home/user/vcc_rehearsal/data/interim/production_runs/rehearsal1/part_C.h5ad",
+   "bytes": 6494156648,
+   "sidecar_sha256": "77c706ceff25211cb4886aba0bf96125eb69ea54915edd9788a3370c1ebe68d6",
+   "mtime": "2026-10-10T16:53:15"
+  },
+  {
+   "tier": "B_scored_rerenderable_unreferenced",
+   "path": "/home/user/vcc/data/interim/vcc_submission_v11_topline_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom_dualmoment_pbamp0.2_pbanti0.75_pbvoteagree-punchnorm1.15_tokis315-exprgain-a05/prediction_v11_topline.h5ad",
+   "bytes": 19194088176,
+   "sidecar_sha256": null,
+   "mtime": "2026-10-10T18:20:33"
+  },
+  {
+   "tier": "B_scored_rerenderable_unreferenced",
+   "path": "/home/user/vcc/data/interim/vcc_submission_v11_topline_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom_dualmoment_pbamp0.2_pbanti0.75_pbvoteagree-punchnorm1.15_tokis315-exprgain-a05/pred_tokis315_exprgain_a05.vcc",
+   "bytes": 3922493440,
+   "sidecar_sha256": "ed73750088e97fecca40d696692b4aee518dc01dcf2ede3e695a79a09a97c2e8",
+   "mtime": "2026-10-10T19:55:45"
+  },
+  {
+   "tier": "B_scored_rerenderable_unreferenced",
+   "path": "/home/user/vcc/data/interim/vcc_submission_v11_topline_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom_dualmoment_pbamp0.2_pbanti0.75_pbvoteagree-punchnorm1.15_tokis315-slotB-w2/prediction_v11_topline.h5ad",
+   "bytes": 19196742912,
+   "sidecar_sha256": null,
+   "mtime": "2026-10-09T19:11:03"
+  },
+  {
+   "tier": "B_scored_rerenderable_unreferenced",
+   "path": "/home/user/vcc/data/interim/vcc_submission_v11_topline_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom_dualmoment_pbamp0.2_pbanti0.75_pbvoteagree-punchnorm1.15_tokis315-slotB-w2/pred_tokis315_slotB_w2.vcc",
+   "bytes": 3922903040,
+   "sidecar_sha256": "2ad4ce9c11cd37b826ecb8b96ca5afc4d19d5983e4e577097c946cfa80f870ff",
+   "mtime": "2026-10-09T20:16:49"
+  },
+  {
+   "tier": "B_scored_rerenderable_unreferenced",
+   "path": "/home/user/vcc_rehearsal/data/interim/production_runs/rehearsal1/prediction.h5ad",
+   "bytes": 19205490528,
+   "sidecar_sha256": "c17516937d623d4cca9074ff508252a2961413d0183b8830d955ea97d4795138",
+   "mtime": "2026-10-10T16:54:05"
+  },
+  {
+   "tier": "B_scored_rerenderable_unreferenced",
+   "path": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/prediction.h5ad",
+   "bytes": 19202912128,
+   "sidecar_sha256": "bfa81530c616ed3b1f33d9d07ffc3d1c4c8c8c3d0687e13942b9558d854522a8",
+   "mtime": "2026-10-20T09:10:57"
+  },
+  {
+   "tier": "B_scored_rerenderable_unreferenced",
+   "path": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/uniform_cap_only_v1.vcc",
+   "bytes": 3923886080,
+   "sidecar_sha256": "a1cf70375c4bb5ffb03a3b7624233b2c7dff217578c33b16e8ecea6ee2e197fb",
+   "mtime": "2026-10-20T12:36:23"
+  }
+ ],
+ "free_bytes_before": 360356950016,
+ "status": "DELETED",
+ "kept": [
+  "toki315 build (compat baseline)",
+  "code-referenced old builds",
+  "production-valcheck-v1 artifacts",
+  "mock_def_full prediction.h5ad",
+  "calibrated_m_v1 prediction.h5ad + .vcc",
+  "data/raw",
+  "eval_bundle_v2",
+  "pulmonary_vascular_remodeling*"
+ ],
+ "deleted_count": 19,
+ "free_bytes_after": 525742120960
+}

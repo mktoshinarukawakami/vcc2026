@@ -1,0 +1,92 @@
+{
+  "schema": "uniform_cap_prep_resume_independent_review/1",
+  "reviewed_utc": "2026-10-19T23:31:40Z",
+  "reviewed_jst": "2026-10-20T08:31:40+09:00",
+  "status": "STOP_BEFORE_REAL_PREP_PENDING_CLEANUP_FAILURE_REVIEW",
+  "claims_label": "VERIFIED_SOURCE_AND_SYNTHETIC_TESTS",
+  "source_hashes": {
+    "candidate_prep.py": "1fee296ba5fc3824679779d7a3057dc2831b41762e4f35a0f0cfd320f8384df3",
+    "prep_controller.py": "579e81d11f60350a23322fa1ee0c450f0b1b60a6663b30199018d4cab0ee5f2b",
+    "render_launcher.py": "e86b39584bb55f6c8e11b7aeb5e4f0d27b4df596bdca8130121ada2df1617003",
+    "original_watchdog": "3fb2b3f738227b9bf08f50ec1061c94170a1b9d12f16f0e8ea84cfb3619522a5",
+    "plan": "68a2aa03fdda876785e36e3e66ce6c9093ed232c795279f00284e272cfa0f162",
+    "resource_authorization": "08aeeb87da6b417fde0d5af126de6081dbbf3761866b438be91ddea1ed721183"
+  },
+  "independent_existing_tests": {
+    "status": "PASS",
+    "count": 51,
+    "wall_s": 0.23,
+    "maxrss_kib": 33396,
+    "log": "EXISTING_TESTS.log",
+    "resources": "EXISTING_TESTS.resources"
+  },
+  "findings": [
+    {
+      "id": "PREP_CLEANUP_FAILURE_RESTORES_WHILE_SCOPE_MAY_RUN",
+      "severity": "BLOCK_REAL_PREP_PENDING_REVIEW",
+      "status": "VERIFIED_SYNTHETIC_BUG_REPRODUCED",
+      "source": "prep_controller.controlled_prep inner finally plus render_launcher.temporary_ac_sleep unconditional restoration finally",
+      "description": "Normal, executor-exception and first-signal paths clean the owned scope before power restoration when cleanup succeeds. If cleanup raises due to failed stop/unknown state/remaining processes, temporary_ac_sleep still restores AC sleep180. Synthetic own scope remains active. Therefore the unconditional claim that own scope is stopped before restoration does not hold on this path.",
+      "reproduction": "CLEANUP_FAILURE_REPRODUCTION.json",
+      "reproduction_script": "reproduce_cleanup_failure.py",
+      "maxrss_kib": 28948,
+      "wall_s": 0.07,
+      "fix_applied": false,
+      "root_notified": true
+    },
+    {
+      "id": "RAW_RENDER_RECEIPT_INTERFACE_MISMATCH",
+      "severity": "INTEGRATION_BINDING_REQUIRED",
+      "status": "VERIFIED_SOURCE",
+      "description": "audit_prediction.audit_production requires top-level integer rc=0. The pinned render launcher writes render_returncode and status RENDER_PROCESS_EXITED_0_PENDING_OUTPUT_AUDIT. Passing its raw RENDER_RECEIPT directly fails. A new immutable completion-binding JSON can preserve and hash the raw receipt while exposing rc only after all source completion/scope/returncode checks. Prep separately requires top-level PASS and prediction_sha256 on both render and one-variable audit receipts.",
+      "fix_applied": false,
+      "root_notified": true
+    }
+  ],
+  "source_checks": {
+    "authorization_plan_and_helpers_pinned": "PASS",
+    "auth_or_quota_not_build_gate": "PASS",
+    "cli_prep_route_local_no_auth_context": "PASS_SOURCE_AND_RESTRICTED_IMPORT_AST_TEST",
+    "ambient_environment_not_read_for_scope_exec_env": "PASS",
+    "fresh_controller_AC_monotonic_60s": "PASS_SYNTHETIC",
+    "successful_valcheck_prep_prestart_swap_45GiB_disk_100GiB": "PASS_SOURCE_AND_BOUNDARY_TESTS",
+    "dryrun_resource_stop_above_64GiB_or_2520000000_entries": "PASS_BOUNDARY_TESTS",
+    "scope_all_ancestors_uncapped_before_cli_exec": "PASS_SYNTHETIC",
+    "original_watchdog_a2_watch_bytecode_and_constants_unchanged": "PASS",
+    "all_original_Safe_Path_globals_rebound": "PASS",
+    "candidate_only_scope_path_view": "PASS",
+    "no_threshold_relaxation_or_new_PID_exemption": "PASS_SOURCE",
+    "missing_journal_peaks_remain_UNKNOWN": "PASS",
+    "normal_exception_signal_cleanup_before_restore": "PASS_ONLY_IF_CLEANUP_SUCCEEDS",
+    "cleanup_failure_before_restore": "FAIL",
+    "actual_fresh_render_output_audit": "NOT_AVAILABLE_AT_REVIEW_TIME"
+  },
+  "current_evidence": {
+    "input_audit": "Top-level PASS;31 original lock objects recorded PASS. This review did not independently reread full objects.",
+    "attempt_real_02": "STOP_RENDER_REVIEW before render exec; other process exceeds1GiB. This historical receipt must not be promoted to a PASS receipt.",
+    "eventual_prep_inputs_required": "Fresh render completion binding plus actual same-prediction OUTPUT_AUDIT PASS, SHA-pinned input audit, resource authorization, fresh preflight; full prep also same-prediction dryrun RESULT PASS."
+  },
+  "execution_interface": {
+    "controller_default": "check-only",
+    "mandatory_flags": ["--mode", "--prediction", "--prediction-sha256", "--render-audit", "--render-audit-sha256", "--one-variable-audit", "--one-variable-audit-sha256", "--input-audit", "--input-audit-sha256", "--attempt-dir"],
+    "full_additional_flags": ["--dryrun-receipt", "--dryrun-receipt-sha256"],
+    "real_execution_flag": "--execute",
+    "attempt_directory": "A new direct child of prep_readiness; each candidate prep mode is single-use.",
+    "real_execution_allowed_by_this_review": false
+  },
+  "actions": {
+    "existing_files_edited": 0,
+    "production_code_changes": 0,
+    "Safe_changes": 0,
+    "real_power_changes": 0,
+    "real_scope_launches": 0,
+    "real_prep_runs": 0,
+    "heavy_jobs": 0,
+    "credential_reads": 0,
+    "environment_dumps": 0,
+    "network_calls": 0,
+    "submit_count": 0,
+    "upload_count": 0
+  },
+  "limitations": "Synthetic tests/source review do not prove real resource readiness or successful full prep. Actual auth/account/quota remain UNKNOWN. No request/plan/gate/source/artifact was changed."
+}

@@ -1,0 +1,7 @@
+{
+ "schema": "plan_pre_run_correction/1",
+ "utc": "2026-10-28T06:00:22+00:00",
+ "metrics_computed_before_this_record": 0,
+ "clarification": "criteria 'strong-quartile improvement >= 0.10' and 'MSE proxy reduction >= 10%' are evaluated on the median over the 3 folds (like the 'median centred cosine' criterion); 'improved in 3/3 folds', 'no fold worse than 0.02' and 'PDS-like degradation <= 0.01' are per fold",
+ "thresholds_or_formulas_changed": false
+}

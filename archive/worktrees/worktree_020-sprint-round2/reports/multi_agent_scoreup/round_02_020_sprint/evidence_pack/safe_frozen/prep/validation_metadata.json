@@ -1,0 +1,25 @@
+{
+ "validation_experiment": true,
+ "mock_only": false,
+ "candidate": "production-valcheck-v1",
+ "submission_message": "production-valcheck-v1: uniform cap + calibrated m + stable seeds",
+ "submissions_allowed": 1,
+ "contexts": [
+  "A",
+  "B",
+  "C"
+ ],
+ "relabel": {
+  "D": "A",
+  "E": "B",
+  "F": "C"
+ },
+ "source_mock_prediction_sha256": "e5dbf21fc0c4f2df587f14d7d3d8b27821205d2e67bceb6d621599d2a3cdfe72",
+ "source_mock_semantic_sha256": "13d1a6ae88c2383952d3de452eea6e5ec519bf5ca347baa96cbf201ac25a793b",
+ "counts_only_semantic_sha256": "b3824eb277a5edcbe8baef75a5fc348f20345274fb24a2a12bdf2ebb32510603",
+ "resolved_spec_sha256": "b99746de6238a81ffaf0a19784ebd7c55f46bd13136309c384ef76dcef757141",
+ "validation_copy_sha256": "14fd66691beb9690cbc4a488edea689bb7ef03f27407138c4b35995cdd0303c7",
+ "vcc_sha256": "fd75b979074719ecd2fe75a3483a5e1cb1026823696df2aa75ae812e2f59195c",
+ "plan_sha256": "633e07af51db2f3cef5347120929480553fecebf45c3c154fecb0f4cf2bf3428",
+ "not_final_def_artifact": true
+}

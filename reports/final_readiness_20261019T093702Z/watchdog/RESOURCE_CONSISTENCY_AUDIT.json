@@ -1,0 +1,174 @@
+{
+  "status": "STOP_RESOURCE_POLICY_REVIEW",
+  "policy_sha256": "b0bdcb1297d668e950a9dbd35670dcd198a902b8fb6025b2ff24cf1a45043c2c",
+  "ruleset_sha256": "3518cf50636b2d436dc8e9f10bc08bf670d19cc11f5a18c03b0cf1e3e39e2e4f",
+  "conflicts": [
+    "DISK_ALLOCATION_REVIEW_PENDING",
+    "RUNTIME_WATCHDOG_RULESET_NOT_BOUND",
+    "dmat:YAML_LAUNCHER_DOC_SCOPE_CONFLICT",
+    "dmat:documentation:SOURCE_OF_TRUTH_NOT_WIRED",
+    "dmat:effective_scope:UNKNOWN_LIMITS",
+    "dmat:launcher:SOURCE_OF_TRUTH_NOT_WIRED",
+    "dmat:launcher:memory_max_bytes:EXCEEDS_CURRENT_AUTHORIZATION",
+    "dmat:launcher:memory_swap_max_bytes:EXCEEDS_CURRENT_AUTHORIZATION",
+    "dmat:yaml:SOURCE_OF_TRUTH_NOT_WIRED",
+    "dmat:yaml:memory_max_bytes:EXCEEDS_CURRENT_AUTHORIZATION",
+    "dmat:yaml:memory_swap_max_bytes:EXCEEDS_CURRENT_AUTHORIZATION",
+    "outer_runner:YAML_LAUNCHER_DOC_SCOPE_CONFLICT",
+    "outer_runner:documentation:SOURCE_OF_TRUTH_NOT_WIRED",
+    "outer_runner:effective_scope:UNKNOWN_LIMITS",
+    "outer_runner:launcher:SOURCE_OF_TRUTH_NOT_WIRED",
+    "outer_runner:launcher:memory_max_bytes:EXCEEDS_CURRENT_AUTHORIZATION",
+    "outer_runner:launcher:memory_swap_max_bytes:EXCEEDS_CURRENT_AUTHORIZATION",
+    "outer_runner:yaml:UNKNOWN_LIMITS",
+    "prep:YAML_LAUNCHER_DOC_SCOPE_CONFLICT",
+    "prep:documentation:SOURCE_OF_TRUTH_NOT_WIRED",
+    "prep:effective_scope:UNKNOWN_LIMITS",
+    "prep:launcher:SOURCE_OF_TRUTH_NOT_WIRED",
+    "prep:launcher:memory_max_bytes:UNCAPPED_OUTSIDE_CURRENT_AUTHORIZATION",
+    "prep:launcher:memory_swap_max_bytes:UNCAPPED_OUTSIDE_CURRENT_AUTHORIZATION",
+    "prep:yaml:SOURCE_OF_TRUTH_NOT_WIRED",
+    "prep:yaml:memory_max_bytes:UNCAPPED_OUTSIDE_CURRENT_AUTHORIZATION",
+    "prep:yaml:memory_swap_max_bytes:UNCAPPED_OUTSIDE_CURRENT_AUTHORIZATION",
+    "render:YAML_LAUNCHER_DOC_SCOPE_CONFLICT",
+    "render:documentation:SOURCE_OF_TRUTH_NOT_WIRED",
+    "render:effective_scope:UNKNOWN_LIMITS",
+    "render:launcher:SOURCE_OF_TRUTH_NOT_WIRED",
+    "render:launcher:memory_max_bytes:EXCEEDS_CURRENT_AUTHORIZATION",
+    "render:launcher:memory_swap_max_bytes:EXCEEDS_CURRENT_AUTHORIZATION",
+    "render:yaml:SOURCE_OF_TRUTH_NOT_WIRED",
+    "render:yaml:memory_max_bytes:EXCEEDS_CURRENT_AUTHORIZATION",
+    "render:yaml:memory_swap_max_bytes:EXCEEDS_CURRENT_AUTHORIZATION"
+  ],
+  "historical_safe_envelope_modified": false,
+  "selected_or_increased_limits": null,
+  "launch_authorized": false,
+  "operational_activation": "NOT_DONE",
+  "observations": {
+    "stages": {
+      "dmat": {
+        "launcher": {
+          "memory_max_bytes": 24696061952,
+          "memory_swap_max_bytes": 8589934592,
+          "policy_sha256": null
+        },
+        "documentation": {
+          "memory_max_bytes": 6442450944,
+          "memory_swap_max_bytes": 2147483648,
+          "policy_sha256": null
+        },
+        "yaml": {
+          "memory_max_bytes": 24696061952,
+          "memory_swap_max_bytes": 8589934592,
+          "policy_sha256": null
+        }
+      },
+      "render": {
+        "launcher": {
+          "memory_max_bytes": 24696061952,
+          "memory_swap_max_bytes": 8589934592,
+          "policy_sha256": null
+        },
+        "documentation": {
+          "memory_max_bytes": 6442450944,
+          "memory_swap_max_bytes": 2147483648,
+          "policy_sha256": null
+        },
+        "yaml": {
+          "memory_max_bytes": 24696061952,
+          "memory_swap_max_bytes": 8589934592,
+          "policy_sha256": null
+        }
+      },
+      "prep": {
+        "launcher": {
+          "memory_max_bytes": null,
+          "memory_swap_max_bytes": null,
+          "policy_sha256": null
+        },
+        "documentation": {
+          "memory_max_bytes": 6442450944,
+          "memory_swap_max_bytes": 2147483648,
+          "policy_sha256": null
+        },
+        "yaml": {
+          "memory_max_bytes": null,
+          "memory_swap_max_bytes": null,
+          "policy_sha256": null
+        }
+      },
+      "outer_runner": {
+        "launcher": {
+          "memory_max_bytes": 24696061952,
+          "memory_swap_max_bytes": 8589934592,
+          "policy_sha256": null
+        },
+        "documentation": {
+          "memory_max_bytes": 6442450944,
+          "memory_swap_max_bytes": 2147483648,
+          "policy_sha256": null
+        }
+      }
+    },
+    "disk_allocation_decision": "PENDING_HUMAN_REVIEW",
+    "watchdog_rules_sha256": null,
+    "observation_scope": "fixed source only, no live scopes or disk traversal"
+  },
+  "source_sha256": {
+    "/home/user/vcc_mock_rehearsal/reports/mock_def/attempt2_resume/orchestrate.py": {
+      "sha256": "3fb2b3f738227b9bf08f50ec1061c94170a1b9d12f16f0e8ea84cfb3619522a5",
+      "bytes": 58913
+    },
+    "/home/user/vcc_mock_rehearsal/configs/production_resources.yaml": {
+      "sha256": "3dbfc1dc5f5b2ae815a404df5ed541fa365a2829815b93dccf9b996dddc073b2",
+      "bytes": 769
+    },
+    "/home/user/vcc_mock_rehearsal/configs/production.yaml": {
+      "sha256": "e62885857a62d2c25a907920b13af3f2875ce188ac0d0a3f04fa2714b039a1e6",
+      "bytes": 3422
+    },
+    "/home/user/vcc_mock_rehearsal/scripts/production/mock_def_rehearsal.py": {
+      "sha256": "6c48aa0c81ae42a5d83698a27bde67b3a57755c22174055dde04f4584ccc8f2b",
+      "bytes": 22243
+    },
+    "/home/user/vcc_mock_rehearsal/scripts/production/run_pipeline.py": {
+      "sha256": "2ec6b435ce8fa2e8f03c299f24a4eddda220f4902364cd0a51560f8e8a4109c1",
+      "bytes": 36292
+    },
+    "/home/user/vcc_mock_rehearsal/scripts/production/prep_and_submit.sh": {
+      "sha256": "4f089a17f4472372910ce9cb84f6cdf697e69afcab10b9415654e4a3c3b14395",
+      "bytes": 7226
+    },
+    "/home/user/vcc_mock_rehearsal/docs/production_schedule.md": {
+      "sha256": "470aa14b10c59796160d8fcb7a04a77c6dd0684a597005855f9a3ea7d4a9f617",
+      "bytes": 3541
+    },
+    "/home/user/vcc/AGENTS.md": {
+      "sha256": "902b549393fb744fbb5ea9589cf8c64d76421ccb8475f0a7f29b33efb11bb93d",
+      "bytes": 1434
+    },
+    "/home/user/vcc/CLAUDE.md": {
+      "sha256": "44fdfed41041c795f2faa1bd6c05247e81a3ab11f199811beace0dc23bb5d891",
+      "bytes": 11148
+    },
+    "/home/user/vcc/CODEX_HANDOVER_2026-10-19.md": {
+      "sha256": "528bd0ffa245ddbccce85e7c23dbea45afe123310e10aadf9ffc47647d8db219",
+      "bytes": 23686
+    },
+    "/home/user/.codex/attachments/73d58a30-3364-480b-80d1-470d8bfd1213/Pasted text.txt": {
+      "sha256": "90a4e0ec0425503dbd2861b8d91d606d3c97172087832c58fa0eb1ffe1c58874",
+      "bytes": 8010
+    }
+  },
+  "disk_swap_gate_audit": {
+    "watchdog_prestart_swap_free_bytes": 48318382080,
+    "watchdog_prestart_disk_free_bytes": 85899345920,
+    "runtime_swap_free_stop_lt_bytes": 8589934592,
+    "runtime_swap_used_stop_ge_fraction": 0.9,
+    "production_yaml_min_free_gb_literal": 80,
+    "shell_gate_literal": "df -BG result >=80; retained as written",
+    "disk_usage_human_boundary_gb": 200,
+    "additional_disk_approval": "PENDING",
+    "host_available_swap_is_not_scope_swap_limit": true
+  }
+}

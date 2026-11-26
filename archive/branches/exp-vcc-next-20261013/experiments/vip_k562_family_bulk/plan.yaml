@@ -1,0 +1,256 @@
+# Experiment 3: vip_k562_family_bulk -- VIP K562 genome-wide CRISPRi (Zenodo 18460279), official Seurat RDS.
+# Status history is append-only: the D1 FAIL below is never removed or overwritten.
+experiment: vip_k562_family_bulk
+status: closed_rejected_reproducibility          # 2026-10-14 final (user): rejected by hard vetoes on directional
+                                                 # reproducibility, not by a count of failed gates. Data kept, not deleted.
+                                                 # previous: closed_rejected -> bridge_exported_pending_pseudobulk_design
+                                                 # history: blocked_pending_bridge_export -> blocked_local_memory (run 1 FAIL at 22G)
+                                                 # -> blocked_pending_exception_retry -> bridge_exported_pending_audit_review
+vip_bridge_memory_class: green
+local_real_rds_runs_remaining: 0                 # approval consumed by run 2; no further local reads of the RDS
+no_local_original_rds_runs_remaining: true       # user 2026-10-14: genome_wide_filtered.rds is never readRDS-ed locally again
+bridge_input_read_only: data/interim/vip_k562_filtered_bridge/   # hashes re-verified before every use; never rewritten or copied
+vip_bridge_run_1: failed_oom_exporter_chunk_retention_bug
+vip_bridge_exception_retry_approved: true        # approval file: bridge_exception_approval_20261014.yaml
+vip_bridge_exception_retry_limit: 1              # last local real-RDS run; a third local attempt is forbidden
+vip_r_readrds_analysis_path: closed_failed_memory  # in-R analysis after readRDS (D1 load-only / D2 smoke): closed
+vip_biological_candidate: rejected_preregistered_gates   # 2026-10-14: centered cos 0.016, strong-Q 0.017, top-100 sign 0.530,
+                                                 # VIP split-half 0.011 (fail); retrieval p 0.001, split positive 0.79 (pass)
+heavy_build_allowed: false
+d_matrix_allowed: false
+render_allowed: false
+prep_allowed: false
+submit_allowed: false
+bins_allowed: false                              # binA/binB/binC: never fetched
+pseudobulk_allowed: false                        # not even after a bridge PASS; needs a new user decision
+
+input:
+  file: data/raw/vip_k562/genome_wide_filtered.rds
+  size_bytes: 3611371127
+  md5: ac52c41233fc7a5a5c3810e0a075007f
+  sha256: 8012b3ac300034bb0ce6b22dfd258b1cc9581699bf93bfe7b0c52a8c4dbd9fe1
+
+history:
+  - date: 2026-10-14
+    stage: D1_load_only            # scripts/vip_rds_load_only.R via scripts/vip_capped_stage.sh d1
+    unit: vip-d1-20261014-084522.scope
+    cap: {MemoryMax: 20G, MemorySwapMax: 0, OOMPolicy: continue}
+    result: FAIL
+    readRDS_seconds: 92.7
+    peak_rss_after_readRDS_gib: 19.466   # VmHWM in-process, printed right after readRDS
+    whole_run_max_rss_gib: 19.970        # /usr/bin/time -v, 20,940,056 kB
+    cgroup_memory_peak_gib: 20.000
+    swap_peak: 0
+    oom: 1
+    oom_kill: 1
+    exit: 137                            # SIGKILL
+    note: killed ~55 s after readRDS in the accessor phase (LayerData etc.); exact call not identifiable
+    records: [vip_filtered_load_only.md, vip_filtered_load_only_memory.txt, run_logs/d1_20261014-084522_wrapper.log]
+  - date: 2026-10-14
+    stage: D2_smoke
+    result: NOT_RUN                      # D1 FAIL -> D2 forbidden
+  - date: 2026-10-14
+    stage: bridge_synthetic_test       # scripts/vip_bridge_validate.py synthetic-suite
+    result: PASS                         # 6/6: S1, S2 exact; S1/S2 chunk7 byte-identical; N1 (dgTMatrix) stopped; N2 (100M) killed, no final dir
+    records: [vip_bridge_synthetic_test.md, vip_bridge_synthetic_test.json]
+  - date: 2026-10-14
+    stage: bridge_real                   # the one allowed real run; code at commit 250777b
+    unit: vip-bridge-real-filtered-20261014-093125.scope
+    cap: {MemoryMax: 22G, MemorySwapMax: 0, OOMPolicy: continue}
+    result: FAIL
+    markers_reached: [READ_START, READ_COMPLETE, DIRECT_SLOT_DISCOVERY_COMPLETE, METADATA_EXPORT_COMPLETE, RNA_COUNTS_EXPORT_START]
+    vmrss_at_read_complete_gib: 19.477   # readRDS 2 min; slot discovery + metadata export added only 0.013 GiB
+    whole_run_max_rss_gib: 21.964        # /usr/bin/time -v, 23,030,604 kB
+    cgroup_memory_peak_gib: 22.000
+    swap_peak: 0
+    oom: 1
+    oom_kill: 1
+    exit: 137                            # SIGKILL
+    killed_during: RNA counts i.bin write (300,720,128 of 1,697,140,332 entries = 17.7 %)
+    final_dir_created: false
+    partial_tmp_left: data/interim/vip_k562_filtered_bridge.tmp.148095   # 1.3 GB; never used as model input
+    facts_from_fully_written_small_files: {Dim: [19068, 326247], nnz: 1697140332, median_nnz_per_cell: 5316,
+                                           dgCMatrix_gib: 18.968}   # dim.bin / p.bin only, diagnostic use
+    root_cause: >-
+      exporter defect, verified on synthetic data (scripts/vip_bridge_gc_diag.R, run_logs/bridge_gc_diag.txt):
+      each chunk's subset copy + writeBin buffer stays as uncollected garbage because R's GC trigger scales with
+      the ~19.5 GiB heap; anon memory rose linearly 19.48 -> 21.72 GiB while 1.2 GB of i.bin was written.
+      Synthetic 8 GiB heap, same write loop: +3.157 GiB without gc vs +0.000 GiB with gc() after every chunk.
+    records: [vip_bridge_memory.txt, vip_bridge_export_report.md, run_logs/bridge_real_20261014-093125_wrapper.log,
+              run_logs/bridge_real_20261014-093125_wrapper.log.timeseries.csv, run_logs/bridge_gc_diag.txt]
+  - date: 2026-10-14
+    stage: exception_retry_preparation    # user approved exception B (one more local real run, 22G, swap 0)
+    run1_partial_tmp: deleted after inventory (vip_bridge_run1_partial_inventory.tsv, vip_bridge_run1_partial_summary.md)
+    exporter_fix: rm(chunk) + gc() after every writeBin, gc() after every vector (+ CHUNK progress lines);
+                  diff vip_bridge_exporter_fix.diff; sha256 95cb1d7b... -> 9fbb1d78a63c4c16982b8f1ac11dd6a7ee884846e5ce2abe98ddbc5811b63daf
+    synthetic_suite_rerun: PASS 6/6 with the fixed exporter
+    gc_stress_test: PASS (vip_bridge_gc_stress.md) -- T1 small matrix 156+156 chunks, H1 heap-scaled 100+100 chunks;
+                    RSS first10/last10 median diff 0.0 MiB both; control (run-1 exporter) +2366 MiB -> test is sensitive
+    approval_file: bridge_exception_approval_20261014.yaml (unconsumed; gate + atomic consumption tested on a copy)
+    finding_before_run2: >-
+      PASS condition 8 "cgroup memory.peak < 22 GiB" is structurally unreachable while the export writes ~20 GB inside
+      the scope: page cache is charged to the scope and fills it to MemoryMax (no OOM). H1 with the real run's
+      2.52 GiB headroom: memory.peak = 7.2568 GiB = cap, anon flat 4.716 GiB, page cache 3.25 GiB, max events 3373,
+      oom 0. Probe with MemoryHigh = cap - 1 GiB: memory.peak 6.26 GiB < cap, high events 3978, max 0, oom 0, same speed.
+      Per the instruction (deviation -> report without reading the real RDS), run 2 was NOT started.
+    run2: NOT_STARTED (pending user decision on condition 8)
+  - date: 2026-10-14
+    stage: option_b_preparation          # user decision: option (b), condition 8 amended (memory.peak record-only)
+    launcher_change: run 2 scope only gets MemoryHigh=21G (MemoryMax=22G, MemorySwapMax=0 unchanged); in-scope check of
+                     memory.high/max/swap.max before R starts (+ throw-away probe scope before the approval is consumed);
+                     sampler adds file_dirty / file_writeback / kernel; classify-run2 after the audit.
+                     sha256 e2be9de7... -> b9e2bfb19487a06a228b4be814f20adf967ca46d09433baea2bffd4552925074
+    exporter: unchanged 9fbb1d78a63c4c16982b8f1ac11dd6a7ee884846e5ce2abe98ddbc5811b63daf
+    approval_file: amended (memory_high 21G, required list, memory_peak record_only), unconsumed
+    synthetic_suite: PASS 6/6, outputs byte-identical to the pre-change exports (S1 27/27, S2 33/33, both chunk7)
+    gc_stress_memoryhigh: PASS -- H1 high 6407M / max 7431M: memory.peak 6.259 GiB < max, max events 0, high 3698,
+                          oom 0, RSS first10/last10 4.716/4.716; control (250777b) throttled under MemoryHigh, +1770 MiB,
+                          stopped manually after 8 min (synthetic only)
+    classification_rules: vip_bridge_run2_classification_rules.yaml (pre-registered; high-events threshold 47070)
+  - date: 2026-10-14
+    stage: bridge_real_run2              # the last local real-RDS run (exception); code at commit ebc2a22
+    run_id: run2-20261014-145947
+    unit: vip-bridge-real2-filtered-20261014-145947.scope
+    cap: {MemoryHigh: 21G, MemoryMax: 22G, MemorySwapMax: 0, OOMPolicy: continue}
+    effective_settings: {memory.high: 22548578304, memory.max: 23622320128, memory.swap.max: 0}   # verified in-scope before R
+    approval: consumed 2026-10-14T15:00:02+09:00 by run2-20261014-145947; guard run_logs/bridge_real_run2_ATTEMPTED
+    result: GREEN_PASS
+    markers: all 9 in order; BRIDGE_COMPLETE 15:04:04 (readRDS 85 s, RNA i/x 85+85 chunks in 151 s)
+    max_rss_gib: 19.863
+    vmrss_read_complete_gib: 19.477
+    cgroup_memory_peak_gib: 21.002        # record only; at the sampled peak: anon 19.70, page cache 1.22, dirty 0.18, kernel 0.07 GiB
+    memory_events: {high: 8817, max: 0, oom: 0, oom_kill: 0}
+    swap_peak: 0
+    export_completion: 100 %             # RNA__counts i 85/85, x 85/85; GDO__counts 1/1, 1/1
+    atomic_rename: data/interim/vip_k562_filtered_bridge (19.217 GiB, 36 files; sha256 in vip_bridge_matrix_audit.json)
+    audit: >-
+      PASS. First audit attempt did not run (launcher bug: real2's exported VIP_EXPECT_* variables leaked into the 8G
+      audit scope, whose in-scope check then stopped it with exit 4 before reading anything); classification
+      INCOMPLETE_AUDIT as pre-registered; audit re-run on the exported files only (8G, swap 0) -> PASS; classification
+      re-run -> GREEN_PASS. The RDS was not read again.
+    csc: RNA 19068 x 326247 nnz 1697140332, GDO 57050 x 326247 nnz 9300535; structure/values ok, max|x-round(x)| 0,
+         NaN/Inf/negative 0, explicit zeros 0, empty columns 0, no duplicate features/cells
+    per_cell: nCount_RNA and nFeature_RNA equal for 326247/326247 cells; metadata order identical; GDO also 326247/326247
+    ntc_candidates: {gene: {NO-TARGET: 7949 (471 guides, = manifest 7949 per part), CTRL: 66 (CTRLg1 36, CTRLg2 30)}}
+    vcc300: {exact_symbol: 124, unmapped: 176, alias_candidate: 0, ensembl_unique: 0, ge20_cells: 118, ge40_cells: 79}
+    run1_consistency: p.bin and dim.bin sha256 identical to run 1's fully written partial files
+    records: [vip_bridge_run2_memory.txt, vip_bridge_run2_export_report.md, vip_bridge_matrix_audit.md,
+              vip_bridge_run2_classification.md, run_logs/bridge_real_run2_20261014-145947_*]
+
+python_rds_parser:
+  status: not_approved                   # 2026-10-14 user decision
+  forbidden: [pyreadr on the Seurat object, rdata on the full 3.6 GB RDS, rds2py on the full RDS,
+              new R-serialization parser, streaming parser that picks counts while decompressing,
+              running the real file on a "only a few GB" prediction]
+  reasons:
+    - pyreadr does not support S4 objects / lists
+    - the public rdata / rds2py paths build the whole object tree
+    - no demonstrated memory advantage
+    - verifying a custom serialization parser is itself the main risk before the deadline
+
+bridge_export:                            # approved 2026-10-14; a separate conversion stage, NOT a retry of D1
+  scripts: [scripts/vip_rds_bridge_export.R, scripts/vip_bridge_stage.sh, scripts/vip_bridge_validate.py,
+            scripts/vip_bridge_synthetic_make.R]
+  cap: {MemoryMax: 22G, MemorySwapMax: 0, OOMPolicy: continue}   # 22G is the bridge-only maximum; never 23-25G
+  real_runs_allowed: 1                    # one real run only, enforced by a guard file in the stage script
+  synthetic_test_required_first: true     # any synthetic FAIL -> the real RDS is not read
+  tmp_dir: data/interim/vip_k562_filtered_bridge.tmp.<pid>/
+  final_dir: data/interim/vip_k562_filtered_bridge/   # created only by atomic rename after every check passes
+  in_R_allowed: [readRDS, methods::slot, methods::slotNames, names, class, rownames, colnames, writeBin,
+                 writeLines, saveRDS of small metadata, gc, flush.console]
+  in_R_forbidden: [LayerData, GetAssayData, Layers, Cells, Features, FetchData, 'obj[["RNA"]]', 'obj$...',
+                   NormalizeData, ScaleData, JoinLayers, UpdateSeuratObject, as.matrix, Matrix::writeMM,
+                   sparse products, rowSums/colSums, pseudobulk, full-value scans, big list->JSON]
+  matrix_format: dgCMatrix only (Dim int32, p int32, i int32 zero-based, x float64, little-endian);
+                 other classes -> report and stop, no conversion, no densify
+  step_markers: [READ_START, READ_COMPLETE, DIRECT_SLOT_DISCOVERY_COMPLETE, METADATA_EXPORT_COMPLETE,
+                 RNA_COUNTS_EXPORT_START, RNA_COUNTS_EXPORT_COMPLETE, GUIDE_EXPORT_COMPLETE, MANIFEST_COMPLETE,
+                 BRIDGE_COMPLETE]
+  on_fail:                                # TRIGGERED 2026-10-14 (see history: bridge_real)
+    status: blocked_local_memory
+    forbidden: [cap 23-25G, swap, Python custom RDS parser, same attempt on bin RDS files, retrying the filtered object]
+    next_priority:
+      - run the same bridge exporter once on a >= 64 GiB machine / HPC
+      - if unavailable: vip_k562_family_bulk -> closed_inaccessible
+      - focus on the toki315 safe model and the production D/E/F preflight
+  after_pass_still_forbidden: [pseudobulk, guide merge, Replogle comparison, split-half, K562 consensus, gap-fill,
+                               D matrix, render, prep, submit, bin A/B/C]
+
+replogle_comparison_preregistered:        # 2026-10-14, BEFORE any VIP pseudobulk exists; nothing computed yet
+  comparator: Replogle K562 GWPS bulk reconstruction (production K562 source); K562 Essential shares 0 of the 124 targets
+  pass_all_of:
+    shared_targets_n_ge20: ">= 80"                       # preflight: 108 (VIP n>=20 and in GWPS)
+    centered_cosine_median: ">= 0.10"
+    strong_response_top_quartile_cosine_median: ">= 0.25"
+    top100_sign_agreement_median: ">= 0.55"
+    same_target_retrieval: "> 99th percentile of 1000 target-label permutations"
+    vip_split_half_cosine_median: ">= 0.20"
+    positive_split_half_cosine_fraction: ">= 0.70"
+    nan_inf: "= 0"
+  definitions:
+    - reuse the existing K562-Essential comparison definitions as they are (shrink_partial_eval.py / nadig_replicate_check.py)
+    - common measured genes only; unmeasured masked
+    - each target's own gene excluded
+    - retrieval: every VCC 300 target gene removed from the gene axis
+    - same pseudocount (3e5), across-target centering, strong-quartile definition
+    - no new metric definitions may be added after seeing results
+  any_fail: vip_k562_family_bulk -> closed_rejected; no integration of any kind
+
+pseudobulk_design_history:
+  - date: 2026-10-14
+    stage: pseudobulk_design_and_metadata_preflight
+    scripts: {design_library_and_preflight: scripts/vip_pseudobulk_design.py, synthetic_tests: scripts/vip_pseudobulk_synthetic_test.py}
+    bridge_hashes: 36/36 match
+    expected_metadata: 7/7 match (326247 cells, 48 samples, NO-TARGET 7949, CTRL 66, VCC 124 / 118 / 79)
+    sample_control_gate: PASS (min NTC per sample 36; 0 samples < 20; 0 % target cells in low-NTC samples)
+    feature_axis: FAIL gate (unique yield 0.9498 < 0.95; exact 18111, unmapped 952, ambiguous 5; on the pipeline's
+                  internal 18102-gene axis VIP measures 18097 = 99.97 %; 417 of 422 unmeasured official genes are
+                  old symbols the pipeline cannot resolve)
+    replogle_overlap: GWPS 114 / with VIP n>=20 108 (>= 80 PASS); K562 Essential 0
+    k562_uncovered_29_in_vip: 10 (all n>=20)
+    io_memory: PASS (0.81 GiB read, peak RAM 1.51 GiB, temp 0.36 GiB)
+    synthetic_tests: PASS 21/21
+    split_half_finding: specified rule unbalanced (target A 4824 / B 1146; NTC A 6513 / B 1436; 27 eligible);
+                        continuous-alternation fix proposed, not adopted
+    verdict: STOP (feature gate) -> real extraction not started; decisions pending (feature gate, split rule, comparator)
+  - date: 2026-10-14
+    stage: user_decisions_after_preflight
+    feature_gate: >-
+      rule set by the user after the preflight value was observed: rounded_yield_3dp = round_half_up(exact_yield, 3),
+      PASS if >= 0.950. exact_yield 0.9498112020, rounded_yield_3dp 0.950 -> PASS. Auxiliary: internal axis coverage
+      18097 / 18102 = 0.9997 (diagnostic only). No HGNC alias table; unmapped / ambiguous unused; unmeasured masked.
+    split_half: continuous alternation adopted (target A/B 2985/2985, NTC 3975/3974 for every seed; eligible per seed
+                77/79/79/78/79, all five seeds 76)
+    comparator: Replogle K562 GWPS (K562 Essential unused, 0 shared targets); pre-registered thresholds unchanged
+    preflight_rerun: PASS
+    evaluation_definitions: vip_evaluation_definitions.yaml (committed before any aggregation)
+    allowed_next: [real x/i aggregation, count conservation audit, target-pooled response, guide-balanced response,
+                   five-seed split-half, Replogle GWPS comparison, 1000 label permutations]
+    still_forbidden: [Replogle-VIP consensus, blend weight, 10-target gap-fill, D matrix, render, prep, submit]
+  - date: 2026-10-14
+    stage: real_extraction_and_preregistered_evaluation   # code: extraction 228d0c5+ (vip_pseudobulk_extract.py), compare (vip_replogle_compare.py)
+    extraction: 13919 cells (5970 target + 7949 NO-TARGET) -> 2237 groups, 48.6 s; anon 1.41 GiB (projected 1.51), oom 0, swap 0
+    count_conservation_audit: PASS (all exact identities; total 222690400 conserved; CTRL 0)
+    kd_sanity: 124/124 own gene measured, median own-gene delta -0.853, 100 % negative, 77 % < -0.5
+    guide_diagnostics: pooled vs guide-balanced centered cos 0.881; between-guide centered cos median -0.008; top-100 sign 0.42
+    split_half: assignment hashes 5/5 distinct (target and NTC), overlap 0, union full, no shared NTC; eligible per seed
+                77/79/79/78/79, all seeds 76; split deltas independently recomputed (max diff 1e-15)
+    comparison: {shared: 108 PASS, centered_cos_median: 0.0158 FAIL, strong_quartile_cos: 0.0168 FAIL,
+                 top100_sign: 0.530 FAIL, retrieval: 0.705 vs null q99 0.569 (p 0.001, top-1 12 %) PASS,
+                 split_half_median: 0.0109 FAIL, split_half_positive_frac: 0.79 PASS, nan_inf: 0 PASS}
+    verdict: FAIL -> closed_rejected (pre-registered rule); no consensus / blend / gap-fill / D / render / prep / submit
+
+final_decision:                          # user, 2026-10-14 (after the pre-registered evaluation; results unchanged)
+  status: closed_rejected_reproducibility
+  basis: hard vetoes on directional reproducibility, not a majority count of gates
+  fail_classification:
+    top100_sign_agreement:          {observed: 0.530, threshold: 0.55, preregistered: FAIL, interpretation: borderline_insufficient,
+                                     note: not a rejection reason on its own}
+    vip_split_half_centered_cos:    {observed: 0.011, threshold: 0.20, class: hard_FAIL, note: far below threshold; decisive veto on source reliability}
+    vip_gwps_centered_cos:          {observed: 0.016, threshold: 0.10, class: hard_FAIL, note: veto on whole-transcriptome transferability}
+    strong_quartile_centered_cos:   {observed: 0.017, threshold: 0.25, class: hard_FAIL, note: most important veto; does not reproduce even for strong-response targets}
+    same_target_retrieval:          {observed: 0.705, null_q99: 0.569, perm_p: 0.001, class: PASS,
+                                     note: shows sparse target-specific signal; NOT grounds for integrating whole-transcriptome deltas}
+  unchanged: [treating top-100 as borderline does not change the decision, split-half is not changed to PASS]
+  forbidden_with_vip: [blend, gap-fill, top-gene-only use, strong-target-only use, weight sweep]
+  next: toki315 production-safe model and the D/E/F preflight

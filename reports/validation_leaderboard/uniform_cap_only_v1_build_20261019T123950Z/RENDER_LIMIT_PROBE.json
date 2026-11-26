@@ -1,0 +1,18 @@
+{
+  "utc_recorded": "2026-10-19T12:54:21.049583+00:00",
+  "kind": "LOW_MEMORY_SCOPE_OBSERVATION_ONLY",
+  "unit": "vcc-uniform-cap-render-limit-probe.scope",
+  "properties": {
+    "MemoryMax": "23G",
+    "MemorySwapMax": "8G",
+    "OOMPolicy": "continue"
+  },
+  "effective_memory_max_bytes": 24696061952,
+  "effective_memory_swap_max_bytes": 8589934592,
+  "memory_high": "max",
+  "finite_ancestor_tighter_limit": false,
+  "maxrss_kib_observed": 429388,
+  "exit_code": 0,
+  "actual_render_or_prep_executed": false,
+  "resource_exception_authorization": "PENDING; probe does not grant heavy-run authorization"
+}

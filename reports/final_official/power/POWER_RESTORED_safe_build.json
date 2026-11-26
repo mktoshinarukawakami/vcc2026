@@ -1,0 +1,14 @@
+{
+ "event": "POWER_RESTORED_VERIFIED",
+ "utc": "2026-10-27T00:30:47+00:00",
+ "restored": {
+  "scheme_guid": "381b4222-f694-41f0-9685-ff5bb260df2e",
+  "active_guid": "381b4222-f694-41f0-9685-ff5bb260df2e",
+  "sleep_ac_seconds": 180,
+  "sleep_dc_seconds": 180,
+  "hibernate_ac_seconds": 0,
+  "hibernate_dc_seconds": 2147483647,
+  "lid_ac": 0,
+  "lid_dc": 0
+ }
+}

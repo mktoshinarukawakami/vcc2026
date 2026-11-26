@@ -1,0 +1,39 @@
+{
+  "at_utc": "2026-10-19T08:59:17.322317+00:00",
+  "status": "PASS",
+  "checks": {
+    "four_requested_outputs_exist": true,
+    "ready_zero": true,
+    "category_counts_consistent": true,
+    "all_SUBMITTED_have_entry_ID": true,
+    "seven_gate_FAIL_records": true,
+    "STATE_not_evaluated": true,
+    "pb_closed_exact": true,
+    "reopen_no_verified_basis": true,
+    "seed_no_go": true,
+    "NO_GO_reason_and_unused_slot": true,
+    "quota_identity_UNKNOWN": true,
+    "no_auth_or_submit": true,
+    "no_production_or_Safe_changes": true,
+    "Safe_hash_PASS": true,
+    "old_Slot_A_STALE": true,
+    "scope_not_today_usage": true,
+    "draft_not_frozen": true,
+    "no_fake_A_thresholds": true,
+    "B_C_D_gated": true,
+    "prior_proposals_superseded": true,
+    "wait_for_human": true
+  },
+  "checks_passed": 21,
+  "input_report_sha256": {
+    "/home/user/vcc/reports/validation_leaderboard/today_candidate_inventory.md": "ed7a29da7df3fae82843a10899a0e8e86fc6f6e3a28f373a5694926819d24cf3",
+    "/home/user/vcc/reports/validation_leaderboard/today_candidate_inventory.json": "001a8cb0adeb4ddad8dbcaf11eeec77ed75ff6742e4fd4ef7fb016f8d71a1a95",
+    "/home/user/vcc/reports/validation_leaderboard/today_submission_decision.yaml": "25178663fb4229c608a95defb6a5b481d941361934edaa1d88c5b375e6cd4b49",
+    "/home/user/vcc/reports/validation_leaderboard/pb_route_final_closure.md": "aa247cedc8fea5d2ed4188d546bc08899836e90c48b7f0ecb2e34723030bddc6"
+  },
+  "elapsed_s": 0.001160938001703471,
+  "maxrss_kib": 17648,
+  "model_evaluations": 0,
+  "submit_count": 0,
+  "upload_count": 0
+}

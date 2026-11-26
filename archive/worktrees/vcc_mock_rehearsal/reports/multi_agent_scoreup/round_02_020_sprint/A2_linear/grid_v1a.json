@@ -1,0 +1,160 @@
+{
+ "_note": "grid_v1a = grid_v1 (pre-registered 2026-10-17) x kd_gate in {null, -0.5}. Amendment decided 2026-10-19 BEFORE any real-data result, following A3's advice to filter TRAINING LABELS on kd_self_lfc (HEK293T R3 weak). kd_gate is a FoldProblem parameter (labels only; inputs never gated). Selection: nested inner hold-outs, VAL targets of input contexts only (A4 PROTOCOL sections 3/5).",
+ "mean": [
+  {
+   "kappa": [
+    1.0,
+    0.25
+   ],
+   "mean_mode": [
+    "zero",
+    "avg",
+    "avg_fit"
+   ],
+   "lam_shared": 0.01,
+   "kd_gate": [
+    null,
+    -0.5
+   ]
+  }
+ ],
+ "ridge_stack": [
+  {
+   "kappa": [
+    1.0,
+    0.25
+   ],
+   "rho": [
+    1.0,
+    0.5
+   ],
+   "gene_features": [
+    [
+     "bias",
+     "expr_tgt",
+     "expr_src",
+     "expr_absdiff"
+    ],
+    [
+     "bias",
+     "expr_tgt",
+     "expr_src",
+     "expr_absdiff",
+     "ctx_sim"
+    ]
+   ],
+   "target_features": [
+    [
+     "one"
+    ],
+    [
+     "one",
+     "energy",
+     "ncells"
+    ]
+   ],
+   "lam_shared": 0.01,
+   "lam_dev": [
+    null,
+    1.0
+   ],
+   "lam_gene": [
+    null,
+    10.0,
+    1000.0
+   ],
+   "mean_mode": "avg_fit",
+   "kd_gate": [
+    null,
+    -0.5
+   ]
+  }
+ ],
+ "rrr": [
+  {
+   "kappa": [
+    1.0,
+    0.25
+   ],
+   "r": [
+    64,
+    256
+   ],
+   "k": [
+    8,
+    32
+   ],
+   "lam": [
+    0.001,
+    0.1
+   ],
+   "sim_interaction": [
+    false,
+    true
+   ],
+   "rho": 1.0,
+   "mean_mode": "avg_fit",
+   "kd_gate": [
+    null,
+    -0.5
+   ]
+  }
+ ],
+ "tensor": [
+  {
+   "kappa": [
+    1.0,
+    0.25
+   ],
+   "r": [
+    64,
+    256
+   ],
+   "k": [
+    8,
+    32
+   ],
+   "lam_u": 0.01,
+   "lam_A": 0.01,
+   "context_map": "kernel",
+   "tau": [
+    0.0,
+    20.0
+   ],
+   "n_iter": 100,
+   "mean_mode": "avg_fit",
+   "kd_gate": [
+    null,
+    -0.5
+   ]
+  },
+  {
+   "kappa": [
+    1.0,
+    0.25
+   ],
+   "r": [
+    64,
+    256
+   ],
+   "k": [
+    8,
+    32
+   ],
+   "lam_u": 0.01,
+   "lam_A": 0.01,
+   "context_map": "linear",
+   "emb_dim": [
+    1,
+    2
+   ],
+   "emb_pen": 10.0,
+   "n_iter": 100,
+   "mean_mode": "avg_fit",
+   "kd_gate": [
+    null,
+    -0.5
+   ]
+  }
+ ]
+}

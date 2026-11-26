@@ -1,0 +1,13 @@
+{
+  "status": "REGISTERED_NOT_RENDERED_RESOURCE_PREFLIGHT_PENDING",
+  "plan_path": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_plan.yaml",
+  "plan_sha256": "68a2aa03fdda876785e36e3e66ce6c9093ed232c795279f00284e272cfa0f162",
+  "plan_mode": "0o444",
+  "utc": "2026-10-19T12:49:19.296965+00:00",
+  "auth_is_not_a_build_gate": true,
+  "operator_accepted_unknown_quota_build_waste_risk": true,
+  "render": 0,
+  "prep": 0,
+  "submit": 0,
+  "upload": 0
+}

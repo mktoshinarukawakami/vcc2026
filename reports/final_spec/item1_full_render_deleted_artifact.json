@@ -1,0 +1,123 @@
+{
+ "path": "/home/user/vcc/data/interim/production_runs/item1_full_compat",
+ "realpath": "/home/user/vcc/data/interim/production_runs/item1_full_compat",
+ "deleted_files": [
+  {
+   "path": "/home/user/vcc/data/interim/production_runs/item1_full_compat/prediction.h5ad",
+   "realpath": "/home/user/vcc/data/interim/production_runs/item1_full_compat/prediction.h5ad",
+   "bytes": 19202912128,
+   "sha256": "d02e64934c77ca6340ca725ba1d4ef7fe0196b7b3ea730f33ed155503be001b2"
+  },
+  {
+   "path": "/home/user/vcc/data/interim/production_runs/item1_full_compat/part_A.h5ad",
+   "realpath": "/home/user/vcc/data/interim/production_runs/item1_full_compat/part_A.h5ad",
+   "bytes": 6635976552,
+   "sha256": "dfacc17bbf72b926b72c5694afd43e479dc5d6def21de81e76581eb28949971d"
+  },
+  {
+   "path": "/home/user/vcc/data/interim/production_runs/item1_full_compat/part_B.h5ad",
+   "realpath": "/home/user/vcc/data/interim/production_runs/item1_full_compat/part_B.h5ad",
+   "bytes": 6075774824,
+   "sha256": "63eb3a0fd7c634586edc896a2e7853204eb2591c427189cdf3a4d8793c73ee40"
+  },
+  {
+   "path": "/home/user/vcc/data/interim/production_runs/item1_full_compat/part_C.h5ad",
+   "realpath": "/home/user/vcc/data/interim/production_runs/item1_full_compat/part_C.h5ad",
+   "bytes": 6491404136,
+   "sha256": "6ad71be16aa71c691f64aa3ddb879f3437abf9a1a602871174bafc103e6c9fe4"
+  }
+ ],
+ "total_bytes": 38406067640,
+ "kept_in_run_dir": [
+  "art.json",
+  "frozen_after.json",
+  "frozen_before.json",
+  "part_A.metrics.json",
+  "part_A.sha256",
+  "part_B.metrics.json",
+  "part_B.sha256",
+  "part_C.metrics.json",
+  "part_C.sha256",
+  "precheck.json",
+  "prediction.sha256",
+  "render_rc.json",
+  "rows.json",
+  "run_meta.json",
+  "seed_map.tsv",
+  "spec_sha256.txt",
+  "validation_spec.json"
+ ],
+ "semantic_sha256": "00cdb4f6bfd497c5ecc1e87c243a71ca9384dfe0fd196aba4d8a91fb4e5d054d",
+ "baseline_artifact_path": "/home/user/vcc/data/interim/vcc_submission_v11_topline_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom_dualmoment_pbamp0.2_pbanti0.75_pbvoteagree-punchnorm1.15_mctx-b095-k200/prediction_v11_topline.h5ad",
+ "baseline_artifact_sha256": "d02e64934c77ca6340ca725ba1d4ef7fe0196b7b3ea730f33ed155503be001b2",
+ "baseline_semantic_sha256": "00cdb4f6bfd497c5ecc1e87c243a71ca9384dfe0fd196aba4d8a91fb4e5d054d",
+ "parts": {
+  "A": {
+   "sha256": "dfacc17bbf72b926b72c5694afd43e479dc5d6def21de81e76581eb28949971d",
+   "recorded_sha256": "dfacc17bbf72b926b72c5694afd43e479dc5d6def21de81e76581eb28949971d",
+   "n_blocks": 300,
+   "blocks_equal_baseline": true
+  },
+  "B": {
+   "sha256": "63eb3a0fd7c634586edc896a2e7853204eb2591c427189cdf3a4d8793c73ee40",
+   "recorded_sha256": "63eb3a0fd7c634586edc896a2e7853204eb2591c427189cdf3a4d8793c73ee40",
+   "n_blocks": 300,
+   "blocks_equal_baseline": true
+  },
+  "C": {
+   "sha256": "6ad71be16aa71c691f64aa3ddb879f3437abf9a1a602871174bafc103e6c9fe4",
+   "recorded_sha256": "6ad71be16aa71c691f64aa3ddb879f3437abf9a1a602871174bafc103e6c9fe4",
+   "n_blocks": 300,
+   "blocks_equal_baseline": true
+  }
+ },
+ "equality_confirmation": "prediction.h5ad is byte-identical to the toki315 baseline prediction (file SHA-256) and has the same semantic SHA-256; each part's 300 block hashes equal the baseline's",
+ "deletion_reason": "duplicate of the frozen toki315 baseline prediction produced by the Item 1 full-render compatibility check (user decision 2026-10-15, section D); 36 GB",
+ "related_reports": [
+  "reports/final_spec/item1_full_render_compat.json",
+  "reports/final_spec/item1_full_render_compat.md",
+  "reports/final_spec/item1_full_render_block_hashes.tsv",
+  "reports/final_spec/item1_full_render_precheck.json"
+ ],
+ "related_logs": [
+  "reports/final_spec/run_logs/item1_full_compat_render_20261015-085541.log",
+  "reports/final_spec/run_logs/item1_full_compat_compare_20261015-100432.log"
+ ],
+ "head_at_deletion": "5b780a8ce50bda5f1c1053a88082d9d73ce1b00c",
+ "deleting_commit": "the commit that adds this file (see git log)",
+ "checks": {
+  "run_dir_realpath_is_expected": true,
+  "run_dir_not_symlink": true,
+  "targets_inside_run_dir_not_symlinks": true,
+  "targets_not_baseline_or_locked": true,
+  "reports_and_logs_exist": true,
+  "compat_report_pass": true,
+  "prediction_file_sha_equals_baseline": true,
+  "prediction_semantic_sha_equals_baseline": true,
+  "part_A_sha_recorded_and_blocks_equal_baseline": true,
+  "part_B_sha_recorded_and_blocks_equal_baseline": true,
+  "part_C_sha_recorded_and_blocks_equal_baseline": true
+ },
+ "verdict": "PASS",
+ "deleted": true,
+ "deleted_at": "2026-10-15T11:53:03+09:00",
+ "remaining_after_deletion": [
+  "art.json",
+  "frozen_after.json",
+  "frozen_before.json",
+  "part_A.metrics.json",
+  "part_A.sha256",
+  "part_B.metrics.json",
+  "part_B.sha256",
+  "part_C.metrics.json",
+  "part_C.sha256",
+  "precheck.json",
+  "prediction.sha256",
+  "render_rc.json",
+  "rows.json",
+  "run_meta.json",
+  "seed_map.tsv",
+  "spec_sha256.txt",
+  "validation_spec.json"
+ ]
+}

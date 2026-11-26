@@ -1,0 +1,2 @@
+seed,de_wilcoxon_lfc_nmae,expr_mse_unbiased_capped_norm,de_wilcoxon_direction_fidelity_yield_raw,de_wilcoxon_direction_reach_raw,de_wilcoxon_sig_jaccard,pds_cosine,avg_score
+11,-0.2272156436481911,0.0,0.4174841559686909,-0.1064265070011629,0.0609448002084059,0.1453116198084702,0.0483497375560354

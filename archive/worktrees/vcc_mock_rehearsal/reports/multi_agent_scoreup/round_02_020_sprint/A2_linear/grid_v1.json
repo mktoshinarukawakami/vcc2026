@@ -1,0 +1,23 @@
+{
+ "_note": "linear_tensor_pb_v1 PRE-REGISTERED hyperparameter grid (2026-10-17, written before any real-data fit). Used only by `select` on the VAL targets of the sealed folds; one global config is chosen by linear_tensor_pb.choose_config and frozen. Test targets are never scored by A2 code.",
+ "mean": [
+  {"kappa": [1.0, 0.25], "mean_mode": ["zero", "avg", "avg_fit"], "lam_shared": 0.01}
+ ],
+ "ridge_stack": [
+  {"kappa": [1.0, 0.25], "rho": [1.0, 0.5],
+   "gene_features": [["bias", "expr_tgt", "expr_src", "expr_absdiff"],
+                     ["bias", "expr_tgt", "expr_src", "expr_absdiff", "ctx_sim"]],
+   "target_features": [["one"], ["one", "energy", "ncells"]],
+   "lam_shared": 0.01, "lam_dev": [null, 1.0], "lam_gene": [null, 10.0, 1000.0], "mean_mode": "avg_fit"}
+ ],
+ "rrr": [
+  {"kappa": [1.0, 0.25], "r": [64, 256], "k": [8, 32], "lam": [0.001, 0.1],
+   "sim_interaction": [false, true], "rho": 1.0, "mean_mode": "avg_fit"}
+ ],
+ "tensor": [
+  {"kappa": [1.0, 0.25], "r": [64, 256], "k": [8, 32], "lam_u": 0.01, "lam_A": 0.01,
+   "context_map": "kernel", "tau": [0.0, 20.0], "n_iter": 100, "mean_mode": "avg_fit"},
+  {"kappa": [1.0, 0.25], "r": [64, 256], "k": [8, 32], "lam_u": 0.01, "lam_A": 0.01,
+   "context_map": "linear", "emb_dim": [1, 2], "emb_pen": 10.0, "n_iter": 100, "mean_mode": "avg_fit"}
+ ]
+}

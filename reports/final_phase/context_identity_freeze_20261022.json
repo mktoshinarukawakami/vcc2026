@@ -1,0 +1,91 @@
+{
+ "schema": "context_identity_freeze/1",
+ "frozen_utc": "2026-10-22T08:01:58+00:00",
+ "status": "FROZEN",
+ "directive": "user 2026-10-22: 'Context identityをfreeze' (authoritative report context_identification_DEF.md; original reports unchanged)",
+ "identities": {
+  "D": {
+   "identity": "MOLM-13",
+   "depmap_id": "ACH-000362",
+   "lineage": "AML / myeloid",
+   "confidence": "high",
+   "score": 0.878,
+   "gap_to_2nd": 0.091,
+   "runner_up": [
+    "MOLM-14 (same patient)",
+    "MV4-11"
+   ]
+  },
+  "E": {
+   "identity": "U-87 MG",
+   "depmap_id": "ACH-000075",
+   "lineage": "GBM / mesenchymal tumor",
+   "confidence": "high",
+   "score": 0.812,
+   "gap_to_2nd": 0.25
+  },
+  "F": {
+   "identity": "fibroblast-like group",
+   "exact_line": "unknown",
+   "confidence_lineage": "medium_high",
+   "confidence_exact_line": "low",
+   "top_hits": [
+    "ABM-T0009 0.668",
+    "Hs 281.T 0.651",
+    "Hs 229.T 0.644",
+    "TIG-3 TD 0.629"
+   ],
+   "gap_to_2nd": 0.017
+  }
+ },
+ "positive_control": {
+  "A": "JURKAT (ACH-000995) rank 1, score 0.859, gap 0.112"
+ },
+ "corrections_to_earlier_calls": {
+  "B": "HeLa (0.774, gap 0.407), not RPE-1 (RPE1-ss* ranks 56-143)",
+  "C": "CAL-33 (HNSCC, male)"
+ },
+ "robustness": {
+  "n_var_genes_tested": [
+   1000,
+   3000,
+   5000
+  ],
+  "top1_unchanged_all_contexts": true
+ },
+ "method": "Pearson of (context - mean of 6 VCC contexts) vs (CCLE line - CCLE mean) over top-N CCLE-variable genes; v1 (CCLE-mean-centred query) failed positive controls and was rejected",
+ "ccle": {
+  "release": "DepMap Public 24Q4",
+  "doi": "10.25452/figshare.plus.27993248.v1",
+  "license": "CC BY 4.0",
+  "dir": "/home/user/vcc/data/external/depmap_24q4",
+  "md5": {
+   "Model.csv": "675210d17675f3517b0ce39a3c274f16",
+   "OmicsExpressionProteinCodingGenesTPMLogp1.csv": "71794802b750ce77c422dad0720a40af",
+   "CRISPRGeneEffect.csv": "6edf7ade09b9b34199210b559d4745d3"
+  },
+  "n_lines_expression": 1673
+ },
+ "input_sha256": {
+  "test_data/manifest.json": "7fd5a2ea490c40b6d156dd189db2c8cbddedabab13dec1c27b69089a04b34e28",
+  "test_data/gene_names.csv": "25bfa66715e186bebabce7ac788bbcea47e2bf59ca70be1f8f3a06f2f0e47201",
+  "test_data/pert_counts.csv": "6a472047d58ddb2a59b2345f962dabaf4120276c381a5e97ec19ea03f640b118",
+  "test_data/context_D.h5ad": "97dfff32570748677fef6ee732955f71af5e7596a3747a11aac36903206a0d13",
+  "test_data/context_E.h5ad": "1942a0b6e00331da4503a9f67101a002564675bc775c2b8534a9628941436e93",
+  "test_data/context_F.h5ad": "5d835a036045fdf3849b5c3f8633282498aba75038ef77c999e596815a2ee38c",
+  "data/external/vcc_2026_controls/context_A.h5ad": "f22e71968487d3da9402769dcd0c73a47851fad4cd7dd25510283c923031fe3e",
+  "data/external/vcc_2026_controls/context_B.h5ad": "41557555b3febf6db19fd930b4dd7db88941840077bf985d14dfff959c782380",
+  "data/external/vcc_2026_controls/context_C.h5ad": "e090e7c7cfdd0006f689214ba38ba0cd2669578e89c9bc325b65f0bd940c02e0"
+ },
+ "script_sha256": {
+  "scripts/match_context_to_ccle.py": "448c917459823364dc9201805fbc47b92b3b5b1030f11bc0004419cc7432947a",
+  "scripts/identify_context.py": "9b7e4340f216690f96c53f764611a86d6ac3bfd8ead3f9006ac4eba49e58f717"
+ },
+ "report_sha256": {
+  "reports/context_identification_DEF.md": "daf4707472f23c0c7f95ffc8d39fdfe792e84a7d767a802c71d62346ea7d5024",
+  "reports/context_ccle_match_20261022.md": "457a2e6804cedbb7725e01711bff362d3369ae229ebb38d88788cbf01c5b0811",
+  "reports/context_identification_D.md": "fb1e7ef05de6827eb64b8d2b1bb7784d43a0839523e7aa08774ce956944c8968",
+  "reports/context_identification_E.md": "c59632207be1212152a9fc5bb17a0c126151e493c54837ab37826dbbb10af7e0",
+  "reports/context_identification_F.md": "609d55cceacfa11973ca63844a61098f73846fe28cc93e6dc6cc13481ab781b1"
+ }
+}

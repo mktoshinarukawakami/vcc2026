@@ -1,0 +1,42 @@
+# Exception approval (user, 2026-10-14) for ONE more local real-RDS bridge run (run 2), option (b) as amended:
+# MemoryHigh=21G / MemoryMax=22G / MemorySwapMax=0 on the run 2 scope only; exporter = gc-fixed version, unchanged.
+# Checked and consumed (atomic replace) by: scripts/vip_bridge_stage.sh real2. Run 1 stays recorded as FAIL.
+approval_date: '2026-10-14'
+amended: '2026-10-14 (option b: MemoryHigh 21G; memory.peak no longer a sole pass/fail condition)'
+previous_run_id: '20261014-093125'
+previous_guard_file: experiments/vip_k562_family_bulk/run_logs/bridge_real_ATTEMPTED
+previous_failure_report: experiments/vip_k562_family_bulk/vip_bridge_export_report.md
+previous_memory_report: experiments/vip_k562_family_bulk/vip_bridge_memory.txt
+approved_reason: confirmed_chunk_copy_retention_bug
+approved_change: rm_chunk_and_gc_after_each_write
+memory_high: 21G
+memory_max: 22G
+memory_swap_max: 0
+permitted_real_runs: 1
+prior_attempt_must_remain_recorded: true
+third_local_attempt_forbidden: true
+required:
+  - r_exit_code_zero
+  - no_signal
+  - oom_zero
+  - oom_kill_zero
+  - swap_peak_zero
+  - bridge_complete
+  - atomic_rename_complete
+  - csc_audit_pass
+  - ncount_all_cells_match
+  - nfeature_all_cells_match
+  - metadata_cell_order_match
+memory_high_events: [allowed, record_count]
+memory_max_events: [classify_yellow_if_nonzero, not_data_corruption_by_itself]
+memory_peak: [record_only, do_not_use_as_sole_pass_fail_condition]
+expected_input_rds_sha256: 8012b3ac300034bb0ce6b22dfd258b1cc9581699bf93bfe7b0c52a8c4dbd9fe1
+fixed_exporter_sha256: 9fbb1d78a63c4c16982b8f1ac11dd6a7ee884846e5ce2abe98ddbc5811b63daf
+fixed_launcher_sha256: b9e2bfb19487a06a228b4be814f20adf967ca46d09433baea2bffd4552925074
+previous_launcher_sha256: e2be9de7b92233214095c277932bfc42e5fd781e6ad8ba7f8f3f44e6fec00754
+validator_sha256_informational: 230ec0257bc8311c421c744aa1dbebc07793a8e12d7f240e39b78356e3fc0fe3
+consumed: true
+consumed_at: '2026-10-14T15:00:02+09:00'
+consumed_by_run_id: run2-20261014-145947
+consumed_tmp_dir: /home/user/vcc_exp/data/interim/vip_k562_filtered_bridge.tmp.178297
+# (consumed_at / consumed_by_run_id / consumed_tmp_dir are added by the launcher when run 2 starts)

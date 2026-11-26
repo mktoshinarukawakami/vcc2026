@@ -1,0 +1,77 @@
+{
+  "schema": "six-independent-initial-reports-v1",
+  "mechanism": "six separate agents, fork_turns none, at most3 concurrent, no subdelegation, initial reports did not read new peer reports",
+  "reports": [
+    {
+      "role": "A1",
+      "path": "reports/multi_agent_scoreup/round_02_020_sprint/agents/state_engineer.md",
+      "sha256": "bd3e3dcd0c1c4996d6233bfb61c0b0ea8caa3397418529fab331abf8cdc05a0c",
+      "reported_verdict": "HOLD_NEEDS_DATA",
+      "mentions": [
+        "GO_LIGHTWEIGHT",
+        "HOLD_NEEDS_DATA",
+        "REJECT"
+      ],
+      "bytes": 24263
+    },
+    {
+      "role": "A2",
+      "path": "reports/multi_agent_scoreup/round_02_020_sprint/agents/linear_modeler.md",
+      "sha256": "0dc4c31f79e8503eb3a5bd39f29c3cec962125411233348d39b1bd5988ec4d03",
+      "reported_verdict": "HOLD_NEEDS_DATA",
+      "mentions": [
+        "GO_LIGHTWEIGHT",
+        "HOLD_NEEDS_DATA"
+      ],
+      "bytes": 29428
+    },
+    {
+      "role": "A3",
+      "path": "reports/multi_agent_scoreup/round_02_020_sprint/agents/data_adapter.md",
+      "sha256": "18ceb00e7f260838412b3a37d36bc0749360b54891b9ecc0d39ce8d3771bd86b",
+      "reported_verdict": "HOLD_NEEDS_DATA",
+      "mentions": [
+        "GO_LIGHTWEIGHT",
+        "HOLD_NEEDS_DATA"
+      ],
+      "bytes": 20444
+    },
+    {
+      "role": "A4",
+      "path": "reports/multi_agent_scoreup/round_02_020_sprint/agents/sealed_validation.md",
+      "sha256": "d6f5f48ab8d4b140df244869c308b85fa7861b2557d03698e12a2a85aaca078f",
+      "reported_verdict": "HOLD_NEEDS_DATA",
+      "mentions": [
+        "GO_LIGHTWEIGHT",
+        "HOLD_NEEDS_DATA",
+        "REJECT"
+      ],
+      "bytes": 30894
+    },
+    {
+      "role": "A5",
+      "path": "reports/multi_agent_scoreup/round_02_020_sprint/agents/production_integration.md",
+      "sha256": "e01eb43d85801e616986433f65a7efb874a1e761b50e3a8ca3480d04153f13c6",
+      "reported_verdict": "HOLD_NEEDS_DATA",
+      "mentions": [
+        "GO_LIGHTWEIGHT",
+        "HOLD_NEEDS_DATA"
+      ],
+      "bytes": 28175
+    },
+    {
+      "role": "A6",
+      "path": "reports/multi_agent_scoreup/round_02_020_sprint/agents/red_team_initial.md",
+      "sha256": "34804ed9bc9ae24fe97f049f508f29966a3f0a79ed84cf1d296c6d4457cbb7ca",
+      "reported_verdict": "HOLD_NEEDS_DATA",
+      "mentions": [
+        "GO_LIGHTWEIGHT",
+        "HOLD_NEEDS_DATA",
+        "POST_FINAL_ONLY",
+        "REJECT"
+      ],
+      "bytes": 31342
+    }
+  ],
+  "independent_initial_phase_complete": true
+}

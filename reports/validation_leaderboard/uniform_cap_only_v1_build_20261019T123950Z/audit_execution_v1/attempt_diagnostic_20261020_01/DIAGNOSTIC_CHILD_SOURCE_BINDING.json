@@ -1,0 +1,14 @@
+{
+  "schema": "uniform_cap_diagnostic_launch_binding/1",
+  "source_manifest_sha256": "7fa6d1d58f1dc9f74bca30b865ad874a6112a67602dd3c2715560635379ae98b",
+  "frontend_sha256": "aeb535dc89f5ffb893b2c150c798fc30f71075e87b742d7562e61b28a0796926",
+  "diagnostic_sha256": "ed4e8e76a37116b014f9255c98f5262dd0dd06dc981d19250eb5dc4f71fa589f",
+  "frozen_runner_sha256": "509606612144e354339fbfaa247882003a6e8ad60bd8d478df65b9876def3d21",
+  "frozen_source_byte_changes": 0,
+  "model_or_gate_changes": 0,
+  "submit_count": 0,
+  "upload_count": 0,
+  "adaptation": "isolated output auditor path/new source pin/exact scope-child frontend forwarding only",
+  "config_launcher_sha256_semantics": "Frozen original audit runner SHA; frontend and diagnostic bound separately by manifest",
+  "scope_command_adaptations": []
+}

@@ -1,0 +1,21 @@
+{
+  "status": "PASS_FINAL_RUNTIME_AND_REPORT_ADDENDUM",
+  "utc": "2026-10-20T01:48:02.130871+00:00",
+  "reviewer": "resume_classifier_review",
+  "final_source_sha256": {
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/support_aware_audit.py": "c7d56713bbae8864769c5d53dc358b183bf89b4829bed197816dea849621fa73",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/audit_launcher.py": "63de6f1829ac384f8dbb6cc23231e5b04932c752ac8398305c69e249a4132c47",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/support_math.py": "206d6449f5c9bb14fe22414f050ff83b565940a856fe8fff8dac43717a67cc96"
+  },
+  "checked": [
+    "New isolated frontend interpreter explicitly uses same .venv-ce path as render.",
+    "Actual support auditor requires sys.prefix .venv-ce and exact NumPy2.4.6 before recording audit start.",
+    "JSON records actual numerical runtime.",
+    "MD reports actual post-review SHA separately from expected and uses dynamic changed/UNKNOWN model-prediction flag.",
+    "Earlier6synthetic compare/forwarding tests and11render-environment math tests still cover unchanged implementation bodies."
+  ],
+  "actual_audit_or_data_runs": 0,
+  "power_changes": 0,
+  "auth_calls": 0,
+  "submit_upload_count": 0
+}

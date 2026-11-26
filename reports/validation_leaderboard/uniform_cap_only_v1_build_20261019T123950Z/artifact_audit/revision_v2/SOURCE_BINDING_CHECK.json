@@ -1,0 +1,22 @@
+{
+  "status": "PASS_SOURCE_BINDING_CHECK_ONLY",
+  "created_utc": "2026-10-19T23:37:58.075814+00:00",
+  "manifest_sha256": "3f162c96e7d059a525ce2fe709dc6b8bd1e977b464c36838bd73768e59ffa33a",
+  "auditor_sha256": "9a31ade04ba4535405c4657e93010e30dfdc1d5932daf9f253f7c92647b84bf9",
+  "sources_verified": 17,
+  "resolved_runtime_roles": [
+    "lifecycle_safety",
+    "lifecycle_wrapper",
+    "power_helper",
+    "prep_controller",
+    "prep_helper",
+    "process_classifier",
+    "root_driver"
+  ],
+  "actual_artifact_status": "NOT_EVALUATED",
+  "real_artifacts_read": 0,
+  "auth_calls": 0,
+  "heavy_jobs": 0,
+  "submit_count": 0,
+  "upload_count": 0
+}

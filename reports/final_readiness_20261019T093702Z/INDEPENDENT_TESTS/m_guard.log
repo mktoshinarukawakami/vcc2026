@@ -1,0 +1,34 @@
+test_169_continues_unchanged (test_m_guard.MGuardTests.test_169_continues_unchanged) ... ok
+test_boolean_or_string_m_is_not_accepted_as_numeric (test_m_guard.MGuardTests.test_boolean_or_string_m_is_not_accepted_as_numeric) ... ok
+test_cli_missing_file_reports_stop_and_does_not_overwrite (test_m_guard.MGuardTests.test_cli_missing_file_reports_stop_and_does_not_overwrite) ... ok
+test_complete_stop_report_unknown_resolved_spec_and_energy (test_m_guard.MGuardTests.test_complete_stop_report_unknown_resolved_spec_and_energy) ... ok
+test_deterministic_and_input_not_mutated (test_m_guard.MGuardTests.test_deterministic_and_input_not_mutated) ... ok
+test_duplicate_key_json_is_rejected (test_m_guard.MGuardTests.test_duplicate_key_json_is_rejected) ... ok
+test_exact_170_continues (test_m_guard.MGuardTests.test_exact_170_continues) ... ok
+test_first_representable_value_above_170_stops_without_epsilon (test_m_guard.MGuardTests.test_first_representable_value_above_170_stops_without_epsilon) ... ok
+test_inconsistent_derived_m_stops (test_m_guard.MGuardTests.test_inconsistent_derived_m_stops) ... ok
+test_infinity_stops_and_is_json_safe (test_m_guard.MGuardTests.test_infinity_stops_and_is_json_safe) ... ok
+test_known_resolved_sha_and_energy_are_preserved_without_claiming_rehash (test_m_guard.MGuardTests.test_known_resolved_sha_and_energy_are_preserved_without_claiming_rehash) ... ok
+test_large_over_cap_stops_without_clamp (test_m_guard.MGuardTests.test_large_over_cap_stops_without_clamp) ... ok
+test_malformed_evidence_label_stops_with_complete_report (test_m_guard.MGuardTests.test_malformed_evidence_label_stops_with_complete_report) ... ok
+test_missing_artifact_hash_stops (test_m_guard.MGuardTests.test_missing_artifact_hash_stops) ... ok
+test_missing_artifact_stops_with_complete_report (test_m_guard.MGuardTests.test_missing_artifact_stops_with_complete_report) ... ok
+test_missing_expected_hash_stops (test_m_guard.MGuardTests.test_missing_expected_hash_stops) ... ok
+test_missing_provenance_hash_stops (test_m_guard.MGuardTests.test_missing_provenance_hash_stops) ... ok
+test_nan_stops_and_is_json_safe (test_m_guard.MGuardTests.test_nan_stops_and_is_json_safe) ... ok
+test_policy_cap_cannot_be_relaxed (test_m_guard.MGuardTests.test_policy_cap_cannot_be_relaxed) ... ok
+test_prederive_bad_claim_and_missing_hash_fail_closed (test_m_guard.MGuardTests.test_prederive_bad_claim_and_missing_hash_fail_closed) ... ok
+test_prederive_over_cap_reports_required_m_before_artifact_exists (test_m_guard.MGuardTests.test_prederive_over_cap_reports_required_m_before_artifact_exists) ... ok
+test_ratio_invalid_zero_claim_stops (test_m_guard.MGuardTests.test_ratio_invalid_zero_claim_stops) ... ok
+test_resealed_D_hash_mismatch_stops (test_m_guard.MGuardTests.test_resealed_D_hash_mismatch_stops) ... ok
+test_stored_at_cap_cannot_hide_uncapped_recomputed_requirement (test_m_guard.MGuardTests.test_stored_at_cap_cannot_hide_uncapped_recomputed_requirement) ... ok
+test_synthetic_continuation_is_never_real_production_pass (test_m_guard.MGuardTests.test_synthetic_continuation_is_never_real_production_pass) ... ok
+test_tampered_body_and_resealed_wrong_run_both_stop (test_m_guard.MGuardTests.test_tampered_body_and_resealed_wrong_run_both_stop) ... ok
+test_unknown_expected_field_stops (test_m_guard.MGuardTests.test_unknown_expected_field_stops) ... ok
+test_within_cap_prederive_never_bypasses_missing_artifact (test_m_guard.MGuardTests.test_within_cap_prederive_never_bypasses_missing_artifact) ... ok
+test_zero_and_negative_stop (test_m_guard.MGuardTests.test_zero_and_negative_stop) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.010s
+
+OK

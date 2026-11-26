@@ -1,0 +1,22 @@
+{
+  "utc": "2026-10-19T13:35:35.435731+00:00",
+  "pid": 19240,
+  "uid": 1000,
+  "pid_namespace_inode": 4026532221,
+  "mount_namespace_inode": 4026532219,
+  "readable_processes": 40,
+  "permission_denied_processes": 0,
+  "rss_gt_1gib": [
+    {
+      "pid": 618,
+      "ppid": 533,
+      "rss_bytes": 1331331072,
+      "swap_bytes": 0,
+      "comm": "MainThread",
+      "cgroup": "0::/init.scope"
+    }
+  ],
+  "cmdline_or_environment_read": false,
+  "processes_stopped": 0,
+  "model_render_started": false
+}

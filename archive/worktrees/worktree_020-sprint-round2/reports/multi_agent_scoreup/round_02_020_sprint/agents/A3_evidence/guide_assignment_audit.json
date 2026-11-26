@@ -1,0 +1,1950 @@
+{
+  "exact_pair_cross_context_assignment_mismatches": {
+    "K562_essential+Jurkat": [
+      {
+        "guide": "ALG1L_-_125655482.23-ENST00000340333.3|ALG1L_-_125655452.23-ENST00000340333.3",
+        "K562_essential": [
+          [
+            "ENSG00000189366",
+            "ENSG00000189366"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "ALG1L",
+            "ALG1L"
+          ]
+        ]
+      },
+      {
+        "guide": "ARHGAP11B_-_30918382.23-P1P2|ARHGAP11B_-_30918429.23-P1P2",
+        "K562_essential": [
+          [
+            "ENSG00000284906",
+            "ENSG00000284906"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "ENSG00000285077",
+            "ARHGAP11B"
+          ]
+        ]
+      },
+      {
+        "guide": "CCDC144NL_+_20771514.23-P1|CCDC144NL_+_20771332.23-P1",
+        "K562_essential": [
+          [
+            "ENSG00000205212",
+            "ENSG00000205212"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "ENSG00000291074",
+            "CCDC144NL"
+          ]
+        ]
+      },
+      {
+        "guide": "CCDC144NL_-_20799255.23-P2|CCDC144NL_+_20799243.23-P2",
+        "K562_essential": [
+          [
+            "ENSG00000205212",
+            "ENSG00000205212"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "ENSG00000291074",
+            "CCDC144NL"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2AB_+_26033417.23-P1P2|HIST1H2AB_+_26033710.23-P1P2",
+        "K562_essential": [
+          [
+            "ENSG00000278463",
+            "H2AC4"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "HIST1H2AB",
+            "HIST1H2AB"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2AE_-_26217209.23-P1P2|HIST1H2AE_-_26217364.23-P1P2",
+        "K562_essential": [
+          [
+            "ENSG00000277075",
+            "H2AC8"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "HIST1H2AE",
+            "HIST1H2AE"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2AI_+_27775962.23-ENST00000358739.3|HIST1H2AI_-_27775977.23-ENST00000358739.3",
+        "K562_essential": [
+          [
+            "ENSG00000196747",
+            "H2AC13"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "HIST1H2AI",
+            "HIST1H2AI"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2BB_-_26043875.23-P1P2|HIST1H2BB_-_26043881.23-P1P2",
+        "K562_essential": [
+          [
+            "ENSG00000276410",
+            "H2BC3"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "HIST1H2BB",
+            "HIST1H2BB"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2BE_+_26184421.23-ENST00000356530.3|HIST1H2BE_+_26184396.23-ENST00000356530.3",
+        "K562_essential": [
+          [
+            "ENSG00000274290",
+            "H2BC6"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "HIST1H2BE",
+            "HIST1H2BE"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2BJ_-_27100591.23-P1P2|HIST1H2BJ_-_27100913.23-P1P2",
+        "K562_essential": [
+          [
+            "ENSG00000124635",
+            "H2BC11"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "HIST1H2BJ",
+            "HIST1H2BJ"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2BL_-_27775680.23-P1P2|HIST1H2BL_-_27775105.23-P1P2",
+        "K562_essential": [
+          [
+            "ENSG00000185130",
+            "H2BC13"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "HIST1H2BL",
+            "HIST1H2BL"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2BM_+_27782830.23-P1P2|HIST1H2BM_+_27782850.23-P1P2",
+        "K562_essential": [
+          [
+            "ENSG00000273703",
+            "H2BC14"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "HIST1H2BM",
+            "HIST1H2BM"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST2H2AA3_+_149814282.23-ENST00000369161.3|HIST2H2AA3_-_149814302.23-ENST00000369161.3",
+        "K562_essential": [
+          [
+            "ENSG00000203812",
+            "ENSG00000203812"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "HIST2H2AA3",
+            "HIST2H2AA3"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST2H2BE_-_149858212.23-P1P2|HIST2H2BE_+_149858162.23-P1P2",
+        "K562_essential": [
+          [
+            "ENSG00000184678",
+            "H2BC21"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "HIST2H2BE",
+            "HIST2H2BE"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST2H2BF_-_149783762.23-P1P2|HIST2H2BF_+_149783484.23-P1P2",
+        "K562_essential": [
+          [
+            "ENSG00000203814",
+            "H2BC18"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "HIST2H2BF",
+            "HIST2H2BF"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST2H3A_+_149824198.23-P1P2|HIST2H3A_+_149824178.23-P1P2",
+        "K562_essential": [
+          [
+            "ENSG00000203852",
+            "H3C15"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "HIST2H3A",
+            "HIST2H3A"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST2H3D_-_149784861.23-ENST00000331491.1|HIST2H3D_-_149785258.23-ENST00000331491.1",
+        "K562_essential": [
+          [
+            "ENSG00000183598",
+            "H3C13"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "HIST2H3D",
+            "HIST2H3D"
+          ]
+        ]
+      },
+      {
+        "guide": "HSPA14_-_14880699.23-P1P2|HSPA14_-_14880317.23-P1P2",
+        "K562_essential": [
+          [
+            "ENSG00000284024",
+            "MSANTD7"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "ENSG00000187522",
+            "HSPA14"
+          ]
+        ]
+      },
+      {
+        "guide": "MTRNR2L1_+_22022917.23-P1P2|MTRNR2L1_+_22023007.23-P1P2",
+        "K562_essential": [
+          [
+            "ENSG00000256618",
+            "ENSG00000256618"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "MTRNR2L1",
+            "MTRNR2L1"
+          ]
+        ]
+      },
+      {
+        "guide": "RPS10-NUDT3_-_34393845.23-P1P2|RPS10-NUDT3_-_34393835.23-P1P2",
+        "K562_essential": [
+          [
+            "ENSG00000270800",
+            "ENSG00000270800"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "RPS10-NUDT3",
+            "RPS10-NUDT3"
+          ]
+        ]
+      }
+    ],
+    "K562_essential+HepG2": [
+      {
+        "guide": "ALG1L_-_125655482.23-ENST00000340333.3|ALG1L_-_125655452.23-ENST00000340333.3",
+        "K562_essential": [
+          [
+            "ENSG00000189366",
+            "ENSG00000189366"
+          ]
+        ],
+        "HepG2": [
+          [
+            "ALG1L",
+            "ALG1L"
+          ]
+        ]
+      },
+      {
+        "guide": "ARHGAP11B_-_30918382.23-P1P2|ARHGAP11B_-_30918429.23-P1P2",
+        "K562_essential": [
+          [
+            "ENSG00000284906",
+            "ENSG00000284906"
+          ]
+        ],
+        "HepG2": [
+          [
+            "ENSG00000285077",
+            "ARHGAP11B"
+          ]
+        ]
+      },
+      {
+        "guide": "CCDC144NL_+_20771514.23-P1|CCDC144NL_+_20771332.23-P1",
+        "K562_essential": [
+          [
+            "ENSG00000205212",
+            "ENSG00000205212"
+          ]
+        ],
+        "HepG2": [
+          [
+            "ENSG00000291074",
+            "CCDC144NL"
+          ]
+        ]
+      },
+      {
+        "guide": "CCDC144NL_-_20799255.23-P2|CCDC144NL_+_20799243.23-P2",
+        "K562_essential": [
+          [
+            "ENSG00000205212",
+            "ENSG00000205212"
+          ]
+        ],
+        "HepG2": [
+          [
+            "ENSG00000291074",
+            "CCDC144NL"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2AB_+_26033417.23-P1P2|HIST1H2AB_+_26033710.23-P1P2",
+        "K562_essential": [
+          [
+            "ENSG00000278463",
+            "H2AC4"
+          ]
+        ],
+        "HepG2": [
+          [
+            "HIST1H2AB",
+            "HIST1H2AB"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2AE_-_26217209.23-P1P2|HIST1H2AE_-_26217364.23-P1P2",
+        "K562_essential": [
+          [
+            "ENSG00000277075",
+            "H2AC8"
+          ]
+        ],
+        "HepG2": [
+          [
+            "HIST1H2AE",
+            "HIST1H2AE"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2AI_+_27775962.23-ENST00000358739.3|HIST1H2AI_-_27775977.23-ENST00000358739.3",
+        "K562_essential": [
+          [
+            "ENSG00000196747",
+            "H2AC13"
+          ]
+        ],
+        "HepG2": [
+          [
+            "HIST1H2AI",
+            "HIST1H2AI"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2BB_-_26043875.23-P1P2|HIST1H2BB_-_26043881.23-P1P2",
+        "K562_essential": [
+          [
+            "ENSG00000276410",
+            "H2BC3"
+          ]
+        ],
+        "HepG2": [
+          [
+            "HIST1H2BB",
+            "HIST1H2BB"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2BC_-_26124168.23-P1P2|HIST1H2BC_-_26124187.23-P1P2",
+        "K562_essential": [
+          [
+            "ENSG00000180596",
+            "H2BC4"
+          ]
+        ],
+        "HepG2": [
+          [
+            "HIST1H2BC",
+            "HIST1H2BC"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2BE_+_26184421.23-ENST00000356530.3|HIST1H2BE_+_26184396.23-ENST00000356530.3",
+        "K562_essential": [
+          [
+            "ENSG00000274290",
+            "H2BC6"
+          ]
+        ],
+        "HepG2": [
+          [
+            "HIST1H2BE",
+            "HIST1H2BE"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2BJ_-_27100591.23-P1P2|HIST1H2BJ_-_27100913.23-P1P2",
+        "K562_essential": [
+          [
+            "ENSG00000124635",
+            "H2BC11"
+          ]
+        ],
+        "HepG2": [
+          [
+            "HIST1H2BJ",
+            "HIST1H2BJ"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2BL_-_27775680.23-P1P2|HIST1H2BL_-_27775105.23-P1P2",
+        "K562_essential": [
+          [
+            "ENSG00000185130",
+            "H2BC13"
+          ]
+        ],
+        "HepG2": [
+          [
+            "HIST1H2BL",
+            "HIST1H2BL"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2BM_+_27782830.23-P1P2|HIST1H2BM_+_27782850.23-P1P2",
+        "K562_essential": [
+          [
+            "ENSG00000273703",
+            "H2BC14"
+          ]
+        ],
+        "HepG2": [
+          [
+            "HIST1H2BM",
+            "HIST1H2BM"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST2H2AA3_+_149814282.23-ENST00000369161.3|HIST2H2AA3_-_149814302.23-ENST00000369161.3",
+        "K562_essential": [
+          [
+            "ENSG00000203812",
+            "ENSG00000203812"
+          ]
+        ],
+        "HepG2": [
+          [
+            "HIST2H2AA3",
+            "HIST2H2AA3"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST2H2BE_-_149858212.23-P1P2|HIST2H2BE_+_149858162.23-P1P2",
+        "K562_essential": [
+          [
+            "ENSG00000184678",
+            "H2BC21"
+          ]
+        ],
+        "HepG2": [
+          [
+            "HIST2H2BE",
+            "HIST2H2BE"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST2H2BF_-_149783762.23-P1P2|HIST2H2BF_+_149783484.23-P1P2",
+        "K562_essential": [
+          [
+            "ENSG00000203814",
+            "H2BC18"
+          ]
+        ],
+        "HepG2": [
+          [
+            "HIST2H2BF",
+            "HIST2H2BF"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST2H3A_+_149824198.23-P1P2|HIST2H3A_+_149824178.23-P1P2",
+        "K562_essential": [
+          [
+            "ENSG00000203852",
+            "H3C15"
+          ]
+        ],
+        "HepG2": [
+          [
+            "HIST2H3A",
+            "HIST2H3A"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST2H3D_-_149784861.23-ENST00000331491.1|HIST2H3D_-_149785258.23-ENST00000331491.1",
+        "K562_essential": [
+          [
+            "ENSG00000183598",
+            "H3C13"
+          ]
+        ],
+        "HepG2": [
+          [
+            "HIST2H3D",
+            "HIST2H3D"
+          ]
+        ]
+      },
+      {
+        "guide": "HSPA14_-_14880699.23-P1P2|HSPA14_-_14880317.23-P1P2",
+        "K562_essential": [
+          [
+            "ENSG00000284024",
+            "MSANTD7"
+          ]
+        ],
+        "HepG2": [
+          [
+            "ENSG00000187522",
+            "HSPA14"
+          ]
+        ]
+      },
+      {
+        "guide": "MTRNR2L1_+_22022917.23-P1P2|MTRNR2L1_+_22023007.23-P1P2",
+        "K562_essential": [
+          [
+            "ENSG00000256618",
+            "ENSG00000256618"
+          ]
+        ],
+        "HepG2": [
+          [
+            "MTRNR2L1",
+            "MTRNR2L1"
+          ]
+        ]
+      },
+      {
+        "guide": "RPS10-NUDT3_-_34393845.23-P1P2|RPS10-NUDT3_-_34393835.23-P1P2",
+        "K562_essential": [
+          [
+            "ENSG00000270800",
+            "ENSG00000270800"
+          ]
+        ],
+        "HepG2": [
+          [
+            "RPS10-NUDT3",
+            "RPS10-NUDT3"
+          ]
+        ]
+      }
+    ],
+    "RPE1+Jurkat": [
+      {
+        "guide": "ALG1L_-_125655482.23-ENST00000340333.3|ALG1L_-_125655452.23-ENST00000340333.3",
+        "RPE1": [
+          [
+            "ENSG00000189366",
+            "ENSG00000189366"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "ALG1L",
+            "ALG1L"
+          ]
+        ]
+      },
+      {
+        "guide": "ARHGAP11B_-_30918382.23-P1P2|ARHGAP11B_-_30918429.23-P1P2",
+        "RPE1": [
+          [
+            "ENSG00000284906",
+            "ENSG00000284906"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "ENSG00000285077",
+            "ARHGAP11B"
+          ]
+        ]
+      },
+      {
+        "guide": "CCDC144NL_+_20771514.23-P1|CCDC144NL_+_20771332.23-P1",
+        "RPE1": [
+          [
+            "ENSG00000205212",
+            "ENSG00000205212"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "ENSG00000291074",
+            "CCDC144NL"
+          ]
+        ]
+      },
+      {
+        "guide": "CCDC144NL_-_20799255.23-P2|CCDC144NL_+_20799243.23-P2",
+        "RPE1": [
+          [
+            "ENSG00000205212",
+            "ENSG00000205212"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "ENSG00000291074",
+            "CCDC144NL"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2AB_+_26033417.23-P1P2|HIST1H2AB_+_26033710.23-P1P2",
+        "RPE1": [
+          [
+            "ENSG00000278463",
+            "H2AC4"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "HIST1H2AB",
+            "HIST1H2AB"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2AE_-_26217209.23-P1P2|HIST1H2AE_-_26217364.23-P1P2",
+        "RPE1": [
+          [
+            "ENSG00000277075",
+            "H2AC8"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "HIST1H2AE",
+            "HIST1H2AE"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2AI_+_27775962.23-ENST00000358739.3|HIST1H2AI_-_27775977.23-ENST00000358739.3",
+        "RPE1": [
+          [
+            "ENSG00000196747",
+            "H2AC13"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "HIST1H2AI",
+            "HIST1H2AI"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2BB_-_26043875.23-P1P2|HIST1H2BB_-_26043881.23-P1P2",
+        "RPE1": [
+          [
+            "ENSG00000276410",
+            "H2BC3"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "HIST1H2BB",
+            "HIST1H2BB"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2BE_+_26184421.23-ENST00000356530.3|HIST1H2BE_+_26184396.23-ENST00000356530.3",
+        "RPE1": [
+          [
+            "ENSG00000274290",
+            "H2BC6"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "HIST1H2BE",
+            "HIST1H2BE"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2BJ_-_27100591.23-P1P2|HIST1H2BJ_-_27100913.23-P1P2",
+        "RPE1": [
+          [
+            "ENSG00000124635",
+            "H2BC11"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "HIST1H2BJ",
+            "HIST1H2BJ"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2BL_-_27775680.23-P1P2|HIST1H2BL_-_27775105.23-P1P2",
+        "RPE1": [
+          [
+            "ENSG00000185130",
+            "H2BC13"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "HIST1H2BL",
+            "HIST1H2BL"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2BM_+_27782830.23-P1P2|HIST1H2BM_+_27782850.23-P1P2",
+        "RPE1": [
+          [
+            "ENSG00000273703",
+            "H2BC14"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "HIST1H2BM",
+            "HIST1H2BM"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST2H2AA3_+_149814282.23-ENST00000369161.3|HIST2H2AA3_-_149814302.23-ENST00000369161.3",
+        "RPE1": [
+          [
+            "ENSG00000203812",
+            "ENSG00000203812"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "HIST2H2AA3",
+            "HIST2H2AA3"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST2H2BE_-_149858212.23-P1P2|HIST2H2BE_+_149858162.23-P1P2",
+        "RPE1": [
+          [
+            "ENSG00000184678",
+            "H2BC21"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "HIST2H2BE",
+            "HIST2H2BE"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST2H2BF_-_149783762.23-P1P2|HIST2H2BF_+_149783484.23-P1P2",
+        "RPE1": [
+          [
+            "ENSG00000203814",
+            "H2BC18"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "HIST2H2BF",
+            "HIST2H2BF"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST2H3A_+_149824198.23-P1P2|HIST2H3A_+_149824178.23-P1P2",
+        "RPE1": [
+          [
+            "ENSG00000203852",
+            "H3C15"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "HIST2H3A",
+            "HIST2H3A"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST2H3D_-_149784861.23-ENST00000331491.1|HIST2H3D_-_149785258.23-ENST00000331491.1",
+        "RPE1": [
+          [
+            "ENSG00000183598",
+            "H3C13"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "HIST2H3D",
+            "HIST2H3D"
+          ]
+        ]
+      },
+      {
+        "guide": "HSPA14_-_14880699.23-P1P2|HSPA14_-_14880317.23-P1P2",
+        "RPE1": [
+          [
+            "ENSG00000284024",
+            "MSANTD7"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "ENSG00000187522",
+            "HSPA14"
+          ]
+        ]
+      },
+      {
+        "guide": "MTRNR2L1_+_22022917.23-P1P2|MTRNR2L1_+_22023007.23-P1P2",
+        "RPE1": [
+          [
+            "ENSG00000256618",
+            "ENSG00000256618"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "MTRNR2L1",
+            "MTRNR2L1"
+          ]
+        ]
+      },
+      {
+        "guide": "RPS10-NUDT3_-_34393845.23-P1P2|RPS10-NUDT3_-_34393835.23-P1P2",
+        "RPE1": [
+          [
+            "ENSG00000270800",
+            "ENSG00000270800"
+          ]
+        ],
+        "Jurkat": [
+          [
+            "RPS10-NUDT3",
+            "RPS10-NUDT3"
+          ]
+        ]
+      }
+    ],
+    "RPE1+HepG2": [
+      {
+        "guide": "ALG1L_-_125655482.23-ENST00000340333.3|ALG1L_-_125655452.23-ENST00000340333.3",
+        "RPE1": [
+          [
+            "ENSG00000189366",
+            "ENSG00000189366"
+          ]
+        ],
+        "HepG2": [
+          [
+            "ALG1L",
+            "ALG1L"
+          ]
+        ]
+      },
+      {
+        "guide": "ARHGAP11B_-_30918382.23-P1P2|ARHGAP11B_-_30918429.23-P1P2",
+        "RPE1": [
+          [
+            "ENSG00000284906",
+            "ENSG00000284906"
+          ]
+        ],
+        "HepG2": [
+          [
+            "ENSG00000285077",
+            "ARHGAP11B"
+          ]
+        ]
+      },
+      {
+        "guide": "C5orf30_+_102594537.23-P1P2|C5orf30_+_102594501.23-P1P2",
+        "RPE1": [
+          [
+            "ENSG00000181751",
+            "MACIR"
+          ]
+        ],
+        "HepG2": [
+          [
+            "C5orf30",
+            "C5orf30"
+          ]
+        ]
+      },
+      {
+        "guide": "CCDC144NL_+_20771514.23-P1|CCDC144NL_+_20771332.23-P1",
+        "RPE1": [
+          [
+            "ENSG00000205212",
+            "ENSG00000205212"
+          ]
+        ],
+        "HepG2": [
+          [
+            "ENSG00000291074",
+            "CCDC144NL"
+          ]
+        ]
+      },
+      {
+        "guide": "CCDC144NL_-_20799255.23-P2|CCDC144NL_+_20799243.23-P2",
+        "RPE1": [
+          [
+            "ENSG00000205212",
+            "ENSG00000205212"
+          ]
+        ],
+        "HepG2": [
+          [
+            "ENSG00000291074",
+            "CCDC144NL"
+          ]
+        ]
+      },
+      {
+        "guide": "FAM102B_+_109102701.23-P1P2|FAM102B_-_109102969.23-P1P2",
+        "RPE1": [
+          [
+            "ENSG00000162636",
+            "EEIG2"
+          ]
+        ],
+        "HepG2": [
+          [
+            "FAM102B",
+            "FAM102B"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2AB_+_26033417.23-P1P2|HIST1H2AB_+_26033710.23-P1P2",
+        "RPE1": [
+          [
+            "ENSG00000278463",
+            "H2AC4"
+          ]
+        ],
+        "HepG2": [
+          [
+            "HIST1H2AB",
+            "HIST1H2AB"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2AE_-_26217209.23-P1P2|HIST1H2AE_-_26217364.23-P1P2",
+        "RPE1": [
+          [
+            "ENSG00000277075",
+            "H2AC8"
+          ]
+        ],
+        "HepG2": [
+          [
+            "HIST1H2AE",
+            "HIST1H2AE"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2AI_+_27775962.23-ENST00000358739.3|HIST1H2AI_-_27775977.23-ENST00000358739.3",
+        "RPE1": [
+          [
+            "ENSG00000196747",
+            "H2AC13"
+          ]
+        ],
+        "HepG2": [
+          [
+            "HIST1H2AI",
+            "HIST1H2AI"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2BB_-_26043875.23-P1P2|HIST1H2BB_-_26043881.23-P1P2",
+        "RPE1": [
+          [
+            "ENSG00000276410",
+            "H2BC3"
+          ]
+        ],
+        "HepG2": [
+          [
+            "HIST1H2BB",
+            "HIST1H2BB"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2BC_-_26124168.23-P1P2|HIST1H2BC_-_26124187.23-P1P2",
+        "RPE1": [
+          [
+            "ENSG00000180596",
+            "H2BC4"
+          ]
+        ],
+        "HepG2": [
+          [
+            "HIST1H2BC",
+            "HIST1H2BC"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2BE_+_26184421.23-ENST00000356530.3|HIST1H2BE_+_26184396.23-ENST00000356530.3",
+        "RPE1": [
+          [
+            "ENSG00000274290",
+            "H2BC6"
+          ]
+        ],
+        "HepG2": [
+          [
+            "HIST1H2BE",
+            "HIST1H2BE"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2BJ_-_27100591.23-P1P2|HIST1H2BJ_-_27100913.23-P1P2",
+        "RPE1": [
+          [
+            "ENSG00000124635",
+            "H2BC11"
+          ]
+        ],
+        "HepG2": [
+          [
+            "HIST1H2BJ",
+            "HIST1H2BJ"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2BL_-_27775680.23-P1P2|HIST1H2BL_-_27775105.23-P1P2",
+        "RPE1": [
+          [
+            "ENSG00000185130",
+            "H2BC13"
+          ]
+        ],
+        "HepG2": [
+          [
+            "HIST1H2BL",
+            "HIST1H2BL"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2BM_+_27782830.23-P1P2|HIST1H2BM_+_27782850.23-P1P2",
+        "RPE1": [
+          [
+            "ENSG00000273703",
+            "H2BC14"
+          ]
+        ],
+        "HepG2": [
+          [
+            "HIST1H2BM",
+            "HIST1H2BM"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST2H2AA3_+_149814282.23-ENST00000369161.3|HIST2H2AA3_-_149814302.23-ENST00000369161.3",
+        "RPE1": [
+          [
+            "ENSG00000203812",
+            "ENSG00000203812"
+          ]
+        ],
+        "HepG2": [
+          [
+            "HIST2H2AA3",
+            "HIST2H2AA3"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST2H2BE_-_149858212.23-P1P2|HIST2H2BE_+_149858162.23-P1P2",
+        "RPE1": [
+          [
+            "ENSG00000184678",
+            "H2BC21"
+          ]
+        ],
+        "HepG2": [
+          [
+            "HIST2H2BE",
+            "HIST2H2BE"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST2H2BF_-_149783762.23-P1P2|HIST2H2BF_+_149783484.23-P1P2",
+        "RPE1": [
+          [
+            "ENSG00000203814",
+            "H2BC18"
+          ]
+        ],
+        "HepG2": [
+          [
+            "HIST2H2BF",
+            "HIST2H2BF"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST2H3A_+_149824198.23-P1P2|HIST2H3A_+_149824178.23-P1P2",
+        "RPE1": [
+          [
+            "ENSG00000203852",
+            "H3C15"
+          ]
+        ],
+        "HepG2": [
+          [
+            "HIST2H3A",
+            "HIST2H3A"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST2H3D_-_149784861.23-ENST00000331491.1|HIST2H3D_-_149785258.23-ENST00000331491.1",
+        "RPE1": [
+          [
+            "ENSG00000183598",
+            "H3C13"
+          ]
+        ],
+        "HepG2": [
+          [
+            "HIST2H3D",
+            "HIST2H3D"
+          ]
+        ]
+      },
+      {
+        "guide": "HSPA14_-_14880699.23-P1P2|HSPA14_-_14880317.23-P1P2",
+        "RPE1": [
+          [
+            "ENSG00000284024",
+            "MSANTD7"
+          ]
+        ],
+        "HepG2": [
+          [
+            "ENSG00000187522",
+            "HSPA14"
+          ]
+        ]
+      },
+      {
+        "guide": "MTRNR2L1_+_22022917.23-P1P2|MTRNR2L1_+_22023007.23-P1P2",
+        "RPE1": [
+          [
+            "ENSG00000256618",
+            "ENSG00000256618"
+          ]
+        ],
+        "HepG2": [
+          [
+            "MTRNR2L1",
+            "MTRNR2L1"
+          ]
+        ]
+      },
+      {
+        "guide": "RPS10-NUDT3_-_34393845.23-P1P2|RPS10-NUDT3_-_34393835.23-P1P2",
+        "RPE1": [
+          [
+            "ENSG00000270800",
+            "ENSG00000270800"
+          ]
+        ],
+        "HepG2": [
+          [
+            "RPS10-NUDT3",
+            "RPS10-NUDT3"
+          ]
+        ]
+      }
+    ],
+    "Jurkat+HepG2": [
+      {
+        "guide": "C5orf30_+_102594537.23-P1P2|C5orf30_+_102594501.23-P1P2",
+        "Jurkat": [
+          [
+            "ENSG00000181751",
+            "MACIR"
+          ]
+        ],
+        "HepG2": [
+          [
+            "C5orf30",
+            "C5orf30"
+          ]
+        ]
+      },
+      {
+        "guide": "FAM102B_+_109102701.23-P1P2|FAM102B_-_109102969.23-P1P2",
+        "Jurkat": [
+          [
+            "ENSG00000162636",
+            "EEIG2"
+          ]
+        ],
+        "HepG2": [
+          [
+            "FAM102B",
+            "FAM102B"
+          ]
+        ]
+      },
+      {
+        "guide": "HIST1H2BC_-_26124168.23-P1P2|HIST1H2BC_-_26124187.23-P1P2",
+        "Jurkat": [
+          [
+            "ENSG00000180596",
+            "H2BC4"
+          ]
+        ],
+        "HepG2": [
+          [
+            "HIST1H2BC",
+            "HIST1H2BC"
+          ]
+        ]
+      }
+    ]
+  },
+  "atomic_guides_with_ensembl_or_symbol_assignment_mismatch": 46,
+  "atomic_mismatch_examples": [
+    {
+      "atomic_guide": "HIST1H2AB_+_26033417.23-P1P2",
+      "assignments": [
+        [
+          "HepG2",
+          "HIST1H2AB",
+          "HIST1H2AB"
+        ],
+        [
+          "Jurkat",
+          "HIST1H2AB",
+          "HIST1H2AB"
+        ],
+        [
+          "K562_essential",
+          "ENSG00000278463",
+          "H2AC4"
+        ],
+        [
+          "RPE1",
+          "ENSG00000278463",
+          "H2AC4"
+        ]
+      ]
+    },
+    {
+      "atomic_guide": "HIST1H2AB_+_26033710.23-P1P2",
+      "assignments": [
+        [
+          "HepG2",
+          "HIST1H2AB",
+          "HIST1H2AB"
+        ],
+        [
+          "Jurkat",
+          "HIST1H2AB",
+          "HIST1H2AB"
+        ],
+        [
+          "K562_essential",
+          "ENSG00000278463",
+          "H2AC4"
+        ],
+        [
+          "RPE1",
+          "ENSG00000278463",
+          "H2AC4"
+        ]
+      ]
+    },
+    {
+      "atomic_guide": "HIST1H2BM_+_27782830.23-P1P2",
+      "assignments": [
+        [
+          "HepG2",
+          "HIST1H2BM",
+          "HIST1H2BM"
+        ],
+        [
+          "Jurkat",
+          "HIST1H2BM",
+          "HIST1H2BM"
+        ],
+        [
+          "K562_essential",
+          "ENSG00000273703",
+          "H2BC14"
+        ],
+        [
+          "RPE1",
+          "ENSG00000273703",
+          "H2BC14"
+        ]
+      ]
+    },
+    {
+      "atomic_guide": "HIST1H2BM_+_27782850.23-P1P2",
+      "assignments": [
+        [
+          "HepG2",
+          "HIST1H2BM",
+          "HIST1H2BM"
+        ],
+        [
+          "Jurkat",
+          "HIST1H2BM",
+          "HIST1H2BM"
+        ],
+        [
+          "K562_essential",
+          "ENSG00000273703",
+          "H2BC14"
+        ],
+        [
+          "RPE1",
+          "ENSG00000273703",
+          "H2BC14"
+        ]
+      ]
+    },
+    {
+      "atomic_guide": "HIST1H2AE_-_26217209.23-P1P2",
+      "assignments": [
+        [
+          "HepG2",
+          "HIST1H2AE",
+          "HIST1H2AE"
+        ],
+        [
+          "Jurkat",
+          "HIST1H2AE",
+          "HIST1H2AE"
+        ],
+        [
+          "K562_essential",
+          "ENSG00000277075",
+          "H2AC8"
+        ],
+        [
+          "RPE1",
+          "ENSG00000277075",
+          "H2AC8"
+        ]
+      ]
+    },
+    {
+      "atomic_guide": "HIST1H2AE_-_26217364.23-P1P2",
+      "assignments": [
+        [
+          "HepG2",
+          "HIST1H2AE",
+          "HIST1H2AE"
+        ],
+        [
+          "Jurkat",
+          "HIST1H2AE",
+          "HIST1H2AE"
+        ],
+        [
+          "K562_essential",
+          "ENSG00000277075",
+          "H2AC8"
+        ],
+        [
+          "RPE1",
+          "ENSG00000277075",
+          "H2AC8"
+        ]
+      ]
+    },
+    {
+      "atomic_guide": "CCDC144NL_+_20771514.23-P1",
+      "assignments": [
+        [
+          "HepG2",
+          "ENSG00000291074",
+          "CCDC144NL"
+        ],
+        [
+          "Jurkat",
+          "ENSG00000291074",
+          "CCDC144NL"
+        ],
+        [
+          "K562_essential",
+          "ENSG00000205212",
+          "ENSG00000205212"
+        ],
+        [
+          "RPE1",
+          "ENSG00000205212",
+          "ENSG00000205212"
+        ]
+      ]
+    },
+    {
+      "atomic_guide": "CCDC144NL_+_20771332.23-P1",
+      "assignments": [
+        [
+          "HepG2",
+          "ENSG00000291074",
+          "CCDC144NL"
+        ],
+        [
+          "Jurkat",
+          "ENSG00000291074",
+          "CCDC144NL"
+        ],
+        [
+          "K562_essential",
+          "ENSG00000205212",
+          "ENSG00000205212"
+        ],
+        [
+          "RPE1",
+          "ENSG00000205212",
+          "ENSG00000205212"
+        ]
+      ]
+    },
+    {
+      "atomic_guide": "ALG1L_-_125655482.23-ENST00000340333.3",
+      "assignments": [
+        [
+          "HepG2",
+          "ALG1L",
+          "ALG1L"
+        ],
+        [
+          "Jurkat",
+          "ALG1L",
+          "ALG1L"
+        ],
+        [
+          "K562_essential",
+          "ENSG00000189366",
+          "ENSG00000189366"
+        ],
+        [
+          "RPE1",
+          "ENSG00000189366",
+          "ENSG00000189366"
+        ]
+      ]
+    },
+    {
+      "atomic_guide": "ALG1L_-_125655452.23-ENST00000340333.3",
+      "assignments": [
+        [
+          "HepG2",
+          "ALG1L",
+          "ALG1L"
+        ],
+        [
+          "Jurkat",
+          "ALG1L",
+          "ALG1L"
+        ],
+        [
+          "K562_essential",
+          "ENSG00000189366",
+          "ENSG00000189366"
+        ],
+        [
+          "RPE1",
+          "ENSG00000189366",
+          "ENSG00000189366"
+        ]
+      ]
+    },
+    {
+      "atomic_guide": "HIST1H2BL_-_27775680.23-P1P2",
+      "assignments": [
+        [
+          "HepG2",
+          "HIST1H2BL",
+          "HIST1H2BL"
+        ],
+        [
+          "Jurkat",
+          "HIST1H2BL",
+          "HIST1H2BL"
+        ],
+        [
+          "K562_essential",
+          "ENSG00000185130",
+          "H2BC13"
+        ],
+        [
+          "RPE1",
+          "ENSG00000185130",
+          "H2BC13"
+        ]
+      ]
+    },
+    {
+      "atomic_guide": "HIST1H2BL_-_27775105.23-P1P2",
+      "assignments": [
+        [
+          "HepG2",
+          "HIST1H2BL",
+          "HIST1H2BL"
+        ],
+        [
+          "Jurkat",
+          "HIST1H2BL",
+          "HIST1H2BL"
+        ],
+        [
+          "K562_essential",
+          "ENSG00000185130",
+          "H2BC13"
+        ],
+        [
+          "RPE1",
+          "ENSG00000185130",
+          "H2BC13"
+        ]
+      ]
+    },
+    {
+      "atomic_guide": "HIST2H2BF_-_149783762.23-P1P2",
+      "assignments": [
+        [
+          "HepG2",
+          "HIST2H2BF",
+          "HIST2H2BF"
+        ],
+        [
+          "Jurkat",
+          "HIST2H2BF",
+          "HIST2H2BF"
+        ],
+        [
+          "K562_essential",
+          "ENSG00000203814",
+          "H2BC18"
+        ],
+        [
+          "RPE1",
+          "ENSG00000203814",
+          "H2BC18"
+        ]
+      ]
+    },
+    {
+      "atomic_guide": "HIST2H2BF_+_149783484.23-P1P2",
+      "assignments": [
+        [
+          "HepG2",
+          "HIST2H2BF",
+          "HIST2H2BF"
+        ],
+        [
+          "Jurkat",
+          "HIST2H2BF",
+          "HIST2H2BF"
+        ],
+        [
+          "K562_essential",
+          "ENSG00000203814",
+          "H2BC18"
+        ],
+        [
+          "RPE1",
+          "ENSG00000203814",
+          "H2BC18"
+        ]
+      ]
+    },
+    {
+      "atomic_guide": "HIST1H2BJ_-_27100591.23-P1P2",
+      "assignments": [
+        [
+          "HepG2",
+          "HIST1H2BJ",
+          "HIST1H2BJ"
+        ],
+        [
+          "Jurkat",
+          "HIST1H2BJ",
+          "HIST1H2BJ"
+        ],
+        [
+          "K562_essential",
+          "ENSG00000124635",
+          "H2BC11"
+        ],
+        [
+          "RPE1",
+          "ENSG00000124635",
+          "H2BC11"
+        ]
+      ]
+    },
+    {
+      "atomic_guide": "HIST1H2BJ_-_27100913.23-P1P2",
+      "assignments": [
+        [
+          "HepG2",
+          "HIST1H2BJ",
+          "HIST1H2BJ"
+        ],
+        [
+          "Jurkat",
+          "HIST1H2BJ",
+          "HIST1H2BJ"
+        ],
+        [
+          "K562_essential",
+          "ENSG00000124635",
+          "H2BC11"
+        ],
+        [
+          "RPE1",
+          "ENSG00000124635",
+          "H2BC11"
+        ]
+      ]
+    },
+    {
+      "atomic_guide": "HIST2H2AA3_+_149814282.23-ENST00000369161.3",
+      "assignments": [
+        [
+          "HepG2",
+          "HIST2H2AA3",
+          "HIST2H2AA3"
+        ],
+        [
+          "Jurkat",
+          "HIST2H2AA3",
+          "HIST2H2AA3"
+        ],
+        [
+          "K562_essential",
+          "ENSG00000203812",
+          "ENSG00000203812"
+        ],
+        [
+          "RPE1",
+          "ENSG00000203812",
+          "ENSG00000203812"
+        ]
+      ]
+    },
+    {
+      "atomic_guide": "HIST2H2AA3_-_149814302.23-ENST00000369161.3",
+      "assignments": [
+        [
+          "HepG2",
+          "HIST2H2AA3",
+          "HIST2H2AA3"
+        ],
+        [
+          "Jurkat",
+          "HIST2H2AA3",
+          "HIST2H2AA3"
+        ],
+        [
+          "K562_essential",
+          "ENSG00000203812",
+          "ENSG00000203812"
+        ],
+        [
+          "RPE1",
+          "ENSG00000203812",
+          "ENSG00000203812"
+        ]
+      ]
+    },
+    {
+      "atomic_guide": "ARHGAP11B_-_30918382.23-P1P2",
+      "assignments": [
+        [
+          "HepG2",
+          "ENSG00000285077",
+          "ARHGAP11B"
+        ],
+        [
+          "Jurkat",
+          "ENSG00000285077",
+          "ARHGAP11B"
+        ],
+        [
+          "K562_essential",
+          "ENSG00000284906",
+          "ENSG00000284906"
+        ],
+        [
+          "RPE1",
+          "ENSG00000284906",
+          "ENSG00000284906"
+        ]
+      ]
+    },
+    {
+      "atomic_guide": "ARHGAP11B_-_30918429.23-P1P2",
+      "assignments": [
+        [
+          "HepG2",
+          "ENSG00000285077",
+          "ARHGAP11B"
+        ],
+        [
+          "Jurkat",
+          "ENSG00000285077",
+          "ARHGAP11B"
+        ],
+        [
+          "K562_essential",
+          "ENSG00000284906",
+          "ENSG00000284906"
+        ],
+        [
+          "RPE1",
+          "ENSG00000284906",
+          "ENSG00000284906"
+        ]
+      ]
+    },
+    {
+      "atomic_guide": "RPS10-NUDT3_-_34393845.23-P1P2",
+      "assignments": [
+        [
+          "HepG2",
+          "RPS10-NUDT3",
+          "RPS10-NUDT3"
+        ],
+        [
+          "Jurkat",
+          "RPS10-NUDT3",
+          "RPS10-NUDT3"
+        ],
+        [
+          "K562_essential",
+          "ENSG00000270800",
+          "ENSG00000270800"
+        ],
+        [
+          "RPE1",
+          "ENSG00000270800",
+          "ENSG00000270800"
+        ]
+      ]
+    },
+    {
+      "atomic_guide": "RPS10-NUDT3_-_34393835.23-P1P2",
+      "assignments": [
+        [
+          "HepG2",
+          "RPS10-NUDT3",
+          "RPS10-NUDT3"
+        ],
+        [
+          "Jurkat",
+          "RPS10-NUDT3",
+          "RPS10-NUDT3"
+        ],
+        [
+          "K562_essential",
+          "ENSG00000270800",
+          "ENSG00000270800"
+        ],
+        [
+          "RPE1",
+          "ENSG00000270800",
+          "ENSG00000270800"
+        ]
+      ]
+    },
+    {
+      "atomic_guide": "HIST2H3A_+_149824198.23-P1P2",
+      "assignments": [
+        [
+          "HepG2",
+          "HIST2H3A",
+          "HIST2H3A"
+        ],
+        [
+          "Jurkat",
+          "HIST2H3A",
+          "HIST2H3A"
+        ],
+        [
+          "K562_essential",
+          "ENSG00000203852",
+          "H3C15"
+        ],
+        [
+          "RPE1",
+          "ENSG00000203852",
+          "H3C15"
+        ]
+      ]
+    },
+    {
+      "atomic_guide": "HIST2H3A_+_149824178.23-P1P2",
+      "assignments": [
+        [
+          "HepG2",
+          "HIST2H3A",
+          "HIST2H3A"
+        ],
+        [
+          "Jurkat",
+          "HIST2H3A",
+          "HIST2H3A"
+        ],
+        [
+          "K562_essential",
+          "ENSG00000203852",
+          "H3C15"
+        ],
+        [
+          "RPE1",
+          "ENSG00000203852",
+          "H3C15"
+        ]
+      ]
+    },
+    {
+      "atomic_guide": "HSPA14_-_14880699.23-P1P2",
+      "assignments": [
+        [
+          "HepG2",
+          "ENSG00000187522",
+          "HSPA14"
+        ],
+        [
+          "Jurkat",
+          "ENSG00000187522",
+          "HSPA14"
+        ],
+        [
+          "K562_essential",
+          "ENSG00000284024",
+          "MSANTD7"
+        ],
+        [
+          "RPE1",
+          "ENSG00000284024",
+          "MSANTD7"
+        ]
+      ]
+    }
+  ],
+  "note": "target symbols taken from existing NPZ canonical mapping; no response truth loaded",
+  "wall_seconds": 0.4426748752593994,
+  "max_rss_MiB": 233.04296875
+}

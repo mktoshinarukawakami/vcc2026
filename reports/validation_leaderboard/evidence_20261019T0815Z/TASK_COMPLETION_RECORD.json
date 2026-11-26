@@ -1,0 +1,48 @@
+{
+  "completed_utc": "2026-10-19T09:00:43.132343+00:00",
+  "completed_jst": "2026-10-19T18:00:43.132343+09:00",
+  "task_state": "COMPLETE_REQUESTED_RECORDS_STOPPED_WAITING_FOR_HUMAN",
+  "decision": "NO_GO",
+  "reason": "no preregistered, audited, unsubmitted candidate is ready",
+  "ready_and_unsubmitted_count": 0,
+  "actual_quota": "UNKNOWN_NO_USER_WORKING_TOKEN",
+  "pb_status": "closed_rejected_by_preregistered_gates",
+  "seed_validation_status": "PROHIBITED_FOR_VALIDATION",
+  "unused_slot_is_acceptable": true,
+  "submit_count_this_work": 0,
+  "upload_count_this_work": 0,
+  "production_code_changes": 0,
+  "Safe_changes": 0,
+  "new_build_render_prep_download_model_jobs": 0,
+  "auth_or_quota_api_calls": 0,
+  "source_or_frozen_file_overwrites": 0,
+  "root_validation": {
+    "path": "/home/user/vcc/reports/validation_leaderboard/evidence_20261019T0815Z/FINAL_DOCUMENT_VALIDATION.json",
+    "checks_passed": 21,
+    "status": "PASS"
+  },
+  "independent_final_review": {
+    "path": "/home/user/vcc/reports/validation_leaderboard/evidence_20261019T0815Z/FINAL_CROSS_REVIEW_20261019T085957984401Z.json",
+    "sha256": "76579695aab22cd505e28bf852a42b2f21d42134994f96b3fdada5a06a22aa4b",
+    "status": "PASS",
+    "checks_passed_reported_by_reviewer": 24
+  },
+  "requested_outputs": {
+    "/home/user/vcc/reports/validation_leaderboard/today_candidate_inventory.md": "ed7a29da7df3fae82843a10899a0e8e86fc6f6e3a28f373a5694926819d24cf3",
+    "/home/user/vcc/reports/validation_leaderboard/today_candidate_inventory.json": "001a8cb0adeb4ddad8dbcaf11eeec77ed75ff6742e4fd4ef7fb016f8d71a1a95",
+    "/home/user/vcc/reports/validation_leaderboard/today_submission_decision.yaml": "25178663fb4229c608a95defb6a5b481d941361934edaa1d88c5b375e6cd4b49",
+    "/home/user/vcc/reports/validation_leaderboard/pb_route_final_closure.md": "aa247cedc8fea5d2ed4188d546bc08899836e90c48b7f0ecb2e34723030bddc6"
+  },
+  "all_new_reports_root": "/home/user/vcc/reports/validation_leaderboard",
+  "first_recorded_observation_utc": "2026-10-19T08:39:08.459425+00:00",
+  "recorded_interval_s": 1294.672918,
+  "whole_turn_elapsed_s": "UNKNOWN (initial attachment/instruction reading not timestamped)",
+  "whole_turn_peak_memory": "UNKNOWN (individual process RSS captured in receipts; no aggregate measurement)",
+  "Safe_full_vcc_hash_elapsed_s": 4.1001104269998905,
+  "Safe_full_vcc_hash_maxrss_kib": 34604,
+  "next_track": "A new perturbation source evidence qualification draft only; new source/hypothesis UNKNOWN/HOLD; B blocked until A; C new independent evidence; D POST_FINAL_ONLY",
+  "new_preregistration_is_frozen": false,
+  "after_report": "Wait for next human judgment; perform no new execution",
+  "elapsed_s_this_writer": 0.0023450720000255387,
+  "maxrss_kib_this_writer": 17584
+}

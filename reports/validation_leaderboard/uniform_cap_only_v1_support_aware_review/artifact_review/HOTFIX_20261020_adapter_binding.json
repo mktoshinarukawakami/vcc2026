@@ -1,0 +1,16 @@
+{
+ "schema": "uniform_cap_artifact_adapter_hotfix_binding/1",
+ "utc": "2026-10-20T03:18:34+00:00",
+ "approved_by": "user (Claude Code chat 2026-10-20): 'approved. please proceed.' in reply to the proposal to bind the prep-controller hotfix in the artifact adapter",
+ "reason": "adapter source_manifest() required original digests for all original V2 manifest sources AND current bytes to match; after the approved prep-controller hotfix (HOTFIX_20261020_prep_controller_sha_path.json, c6461c35...) both cannot hold for prep_controller/launch_v2/execute_candidate",
+ "change": "hotfixed_sources(): accept exactly the 3 hotfixed runtime sources + frontend iff each equals its immutable .pre_fix_20261020 backup (sha == original pin) with exactly the recorded substitutions; source_manifest() uses those digests and requires the HOTFIX record pinned. 2 tests added.",
+ "unchanged": "all V2 payload/archive/zstd/metadata/900-block semantic/prep PASS/watchdog/threshold/lifecycle/driver/classifier/freeze checks; frozen V2 audit_vcc_v2.py and its manifest untouched",
+ "old_sha256": {
+  "adapter": "d773946eab859f00110222e29176231834c6d8bb19b9735dc410dc2c023e854a",
+  "test": "ddc08872f1dfe02f3dcc5700206b37f682634924e2f76b00e0b540bc45a5fc4f"
+ },
+ "new_sha256": {
+  "adapter": "963184373426743a1e8ff8ec540cd9256b399d6bf8b95b047c47c2b4a7834ac5",
+  "test": "9f4e8fe4d1335854a7f6b7683b46b6eda0ae864470eef0c38dd2ebc496930e3b"
+ }
+}

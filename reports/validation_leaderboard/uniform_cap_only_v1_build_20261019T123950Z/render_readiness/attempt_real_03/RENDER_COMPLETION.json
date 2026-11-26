@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "scope": "render execution/completion only; independent count/one-variable audit is next",
+  "rc": 0,
+  "candidate": "uniform-cap-only-v1",
+  "prediction_sha256": "bfa81530c616ed3b1f33d9d07ffc3d1c4c8c8c3d0687e13942b9558d854522a8",
+  "prediction_bytes": 19202912128,
+  "plan_sha256": "68a2aa03fdda876785e36e3e66ce6c9093ed232c795279f00284e272cfa0f162",
+  "raw_receipt_sha256": "703e98eb2fee92dfb370b139118d77ccad5ad680861ae6b5fc331033e8549f28",
+  "same_scope_guard_sha256": "a527ee0fe3f578f2997885e7373e2ce367674dbab2695af59648148025b8344f",
+  "safety_receipt_sha256": "bef3d07b655b57fe64f528c3e0d0baaba0fa72afb490cddd930c7ae44cc72884",
+  "execution_binding_sha256": "20b6f1b2f38689047cf7798967a4db519c0f488c3b32445ac68f1c873d50b12b",
+  "verified_empty_scope": {
+    "LoadState": "not-found",
+    "ActiveState": "inactive",
+    "ControlGroup": "",
+    "query_returncode": 0
+  },
+  "power_restored": {
+    "scheme_guid": "381b4222-f694-41f0-9685-ff5bb260df2e",
+    "active_guid": "381b4222-f694-41f0-9685-ff5bb260df2e",
+    "sleep_ac_seconds": 180,
+    "sleep_dc_seconds": 180,
+    "hibernate_ac_seconds": 0,
+    "hibernate_dc_seconds": 2147483647,
+    "lid_ac": 0,
+    "lid_dc": 0
+  },
+  "render_wall_s": 2086.218365412,
+  "audit_elapsed_s": 122.09760516300003,
+  "auditor_maxrss_kib": 34592,
+  "submit_count": 0,
+  "upload_count": 0,
+  "Safe_changes": 0,
+  "auth": "NOT_PERFORMED",
+  "account": "UNKNOWN",
+  "quota": "UNKNOWN",
+  "created_utc": "2026-10-20T00:13:48.885392+00:00"
+}

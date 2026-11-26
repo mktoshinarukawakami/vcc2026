@@ -1,0 +1,93 @@
+{
+  "utc": "2026-10-19T13:36:35.179262+00:00",
+  "probe": "Same approved launcher function called without launching, while attached to execution tool",
+  "ancestry": [
+    {
+      "pid": 19453,
+      "ppid": 19452,
+      "comm": "python3",
+      "executable": "/usr/bin/python3.14",
+      "rss_bytes": 19828736
+    },
+    {
+      "pid": 19452,
+      "ppid": 746,
+      "comm": "bash",
+      "executable": "/usr/bin/bash",
+      "rss_bytes": 3772416
+    },
+    {
+      "pid": 746,
+      "ppid": 618,
+      "comm": "codex",
+      "executable": "/home/user/.vscode-server/extensions/openai.chatgpt-26.1007.21434-linux-x64/bin/linux-x86_64/codex",
+      "rss_bytes": 435060736
+    },
+    {
+      "pid": 618,
+      "ppid": 533,
+      "comm": "MainThread",
+      "executable": "/home/user/.vscode-server/bin/6d62b1d5dace93a33b3a6d3eca1317bd5e15bcb1/node",
+      "rss_bytes": 1331351552
+    },
+    {
+      "pid": 533,
+      "ppid": 529,
+      "comm": "MainThread",
+      "executable": "/home/user/.vscode-server/bin/6d62b1d5dace93a33b3a6d3eca1317bd5e15bcb1/node",
+      "rss_bytes": 169529344
+    },
+    {
+      "pid": 529,
+      "ppid": 442,
+      "comm": "sh",
+      "executable": "/usr/bin/dash",
+      "rss_bytes": 2052096
+    },
+    {
+      "pid": 442,
+      "ppid": 441,
+      "comm": "sh",
+      "executable": "/usr/bin/dash",
+      "rss_bytes": 2056192
+    },
+    {
+      "pid": 441,
+      "ppid": 440,
+      "comm": "sh",
+      "executable": "/usr/bin/dash",
+      "rss_bytes": 2035712
+    },
+    {
+      "pid": 440,
+      "ppid": 439,
+      "comm": "Relay(441)",
+      "executable": "UNKNOWN",
+      "rss_bytes": 1347584
+    },
+    {
+      "pid": 439,
+      "ppid": 2,
+      "comm": "SessionLeader",
+      "executable": "UNKNOWN",
+      "rss_bytes": 1138688
+    },
+    {
+      "pid": 2,
+      "ppid": 1,
+      "comm": "init-systemd(Ub",
+      "executable": "UNKNOWN",
+      "rss_bytes": 2256896
+    },
+    {
+      "pid": 1,
+      "ppid": 0,
+      "comm": "systemd",
+      "executable": "UNKNOWN",
+      "rss_bytes": 15663104
+    }
+  ],
+  "same_guard_other_heavy_processes": [],
+  "cmdline_or_environment_read": false,
+  "scope_power_render_started": false
+}

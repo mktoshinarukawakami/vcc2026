@@ -1,0 +1,39 @@
+{
+  "created_utc": "2026-10-19T05:51:02.305884+00:00",
+  "status": "WAITING_FOR_EXISTING_SERIAL_DECIDE",
+  "monitor_exec_session_id": 15448,
+  "monitor_script": "monitor_decide.py",
+  "last_status_check_utc": "2026-10-19T05:47:49.092991+00:00",
+  "next_check_not_before_utc": "2026-10-19T06:02:49.092991+00:00",
+  "last_observation": "best finished rc0 14:33:31 JST; mean_of_other_contexts running. Only best.json persisted.",
+  "primary_best": {
+    "verdict": "FAIL",
+    "alpha": null,
+    "reason": "all four alpha PDS guard ineligible",
+    "alpha1_information_only_joint_folds_all_statistical": 0,
+    "source_sha256": "2ea13b11ec6aeb02611cbfe320913cc15faa8353ba7ada166164dbc20bd716c2",
+    "pb_route": "STOP per user rule",
+    "state": "NOT_EVALUATED"
+  },
+  "task3": "DONE FINAL_RELEASE_PREPARATION.md; external questions unsent",
+  "source_audit": "SOURCE_TIMELINE_AUDIT.md: per-worker wrapper identity UNKNOWN and past parallel authorization UNKNOWN",
+  "next_after_done": [
+    "Inspect all7 log exitcodes/output presence; if stopped/noDONE or failures report evidence and await rerun approval. No model rerun allowed.",
+    "Run python3 build_sealed_reports_v2.py --output-dir <thisdir>/sealed_stage_<new unique timestamp>. Builder rejects missing/invalid outputs and writes local staging only.",
+    "Review all staged reports/data and validation; do not choose diagnostic candidate posthoc.",
+    "Run python3 finalize_sealed_collection_v2.py --stage <newstage> with require_escalated. User explicitly authorized exactSafe SEALED_RESULTS.md and sealed_results.json adds and cache removal aftercollection. Script exactpath guards, noactivejob, code/frozen checks before/after, excludes overwrite. Cache record and FINAL_VERIFICATION in main thisdir.",
+    "Read completed time-v resource logs and save new DECIDE_RESOURCE_SUMMARY.json to document times/RSS; no modelcode imported.",
+    "Run python3 build_round2_report_v3.py --sealed <stage>/sealed_results.json --cleanup <thisdir>/CACHE_CLEANUP_RECORD.json --verification <thisdir>/FINAL_VERIFICATION.json. Creates main reports/.../ROUND2_TRACK_A_REPORT.md exclusive.",
+    "Validate all requested outputs21 headings/shas/baseline tables and exactSafe reportcopies, finalize worklog elapsed/memory/failure counts. Stop and report user judgement."
+  ],
+  "must_not": [
+    "No fullD/render/prep/STATEtraining/download/newdecide",
+    "No commits/tags/pushes/submit/upload/token",
+    "No frozen input overwrite; no pulmonary project traversal",
+    "New files exclusive create; preserve prior files. Only append session WORK_LOG.jsonl."
+  ],
+  "safe_mutations_so_far": 0,
+  "new_heavy_jobs": 0,
+  "submissions": 0,
+  "cache_deleted": false
+}

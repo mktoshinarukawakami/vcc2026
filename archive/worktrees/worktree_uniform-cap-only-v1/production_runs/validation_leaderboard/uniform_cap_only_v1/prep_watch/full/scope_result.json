@@ -1,0 +1,32 @@
+{
+  "mode": "full",
+  "rc": 0,
+  "seconds": 889.9287572339999,
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "--quiet",
+    "--unit=vcc-mock-def-full-prep-uco-full-20261020032138",
+    "-p",
+    "OOMPolicy=continue",
+    "--",
+    "/home/user/vcc/.venv/bin/python",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/prep_readiness/candidate_prep.py",
+    "--scope-child",
+    "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/prep_watch/full/launch_config.json"
+  ],
+  "prep_argv": [
+    "/home/user/.local/bin/vcc",
+    "prep",
+    "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/prediction.h5ad",
+    "-g",
+    "/home/user/vcc/data/external/vcc_2026_controls/gene_names.csv",
+    "--perts",
+    "/home/user/vcc/data/external/vcc_2026_controls/pert_counts.csv",
+    "-o",
+    "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/uniform_cap_only_v1.vcc"
+  ],
+  "log": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/uniform_cap_only_v1.vcc.prep.log",
+  "log_sha256": "03dc26252d687887451ef748619d245d34f348b3aa3e1e4e7a2e0a4a688431fd"
+}

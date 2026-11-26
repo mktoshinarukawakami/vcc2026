@@ -1,0 +1,18 @@
+{
+  "utc": "2026-10-20T00:23:07.712038+00:00",
+  "status": "STOP_REVIEW_EVIDENCE_ONLY",
+  "files": {
+    "WORK_LOG.jsonl": {
+      "bytes": 866,
+      "sha256": "5c6217b9a7f49255b3da3e97444e98ed30c527fc36d3cb7612267aed97e0a85e"
+    },
+    "STOP_REVIEW.md": {
+      "bytes": 2614,
+      "sha256": "794a1e95c0427a70cff53364202508f1e17a786a1d6679ff1bf89f4f14f5a0a5"
+    },
+    "STOP_REVIEW.json": {
+      "bytes": 10531,
+      "sha256": "a6d55285e8127cb190d9831094e0609ddc4b55000c835ee1f52501627d31e64e"
+    }
+  }
+}

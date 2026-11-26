@@ -1,0 +1,58 @@
+{
+  "schema": "uniform_cap_support_aware_prep_integration_review/1",
+  "status": "STATIC_AND_SYNTHETIC_READY_PENDING_REAL_SUPPORT_AWARE_PASS",
+  "frontend": {"path": "launch_support_prep.py", "sha256": "97b8be5def3cfc8139f7eae83a21310194617ba1eb394bb116988a40955ecb6e"},
+  "tests": {"status": "PASS", "count": 8, "source_sha256": "3e89cda7880cb3f3fa86216fbc88f3f0b795145760e7ee21a3e8d7d1fe876312", "wall_s": 0.11, "maxrss_kib": 26436, "log": "TEST_ATTEMPT_01.log", "resources": "TEST_ATTEMPT_01.resources"},
+  "directive": {"sha256": "d2a51aee400a0b2306f8d1716fb7f5a28435afd52b55b5cbbd39a5e4986f21c0", "read_full": true, "scope": "One support-aware audit, conditional dry/full prep/artifact audit, originalFAIL preserved, same model/prediction/plan, human auth only after artifact"},
+  "genuine_separate_PASS": {
+    "path": "../SUPPORT_AWARE_AUDIT.json",
+    "required_schema": "support_aware_output_audit/1",
+    "candidate_status": "ELIGIBLE_FOR_PREP_BY_OPERATOR_EXCEPTION",
+    "old_failure": {"path": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/attempt_real_01/OUTPUT_AUDIT.json", "sha256": "005bed007f1b57775e82bbbae92d85bb83156719bb329e662a84566ea91e025e", "status": "FAIL"},
+    "flags": {"original_preregistered_verdict": "FAIL", "post_hoc_rule_correction": true, "score_seen": false, "model_or_prediction_changed": false},
+    "admission": "New actual support-aware PASS is passed as --one-variable-audit. Original strict receipt is never rewritten, cloned to PASS, or used as that argument."
+  },
+  "why_existing_corrected_prep_is_reusable": [
+    "prep_controller.initial_request and candidate_prep.validate_request require one-variable audit PASS and matching prediction SHA; they do not hardcode strict185changedblocks or require audit receipts under the oldBUILD directory.",
+    "Original execute_candidate.py c6449f3287f5439b3ef1bf767aa8f77eafcd5cf620074b792d047d7eb5b6edc0 composes pinned launch_v2/lifecycle safety and classifier; frontend execs these exact original bytes.",
+    "New frontend writes a separate immutable PREP_OPERATOR_EXCEPTION_BINDING before exec. That is admission evidence only; actual controller/safety/execution/prep receipts remain separate with their original schema.",
+    "The private actual scope child rehashes the same support-audit reference and request, verifies uncapped effective limits/ancestors, and then execs the unchanged prep command."
+  ],
+  "exact_successful_watchdog": {
+    "path": "/home/user/vcc_mock_rehearsal/reports/mock_def/attempt2_resume/orchestrate.py",
+    "sha256": "3fb2b3f738227b9bf08f50ec1061c94170a1b9d12f16f0e8ea84cfb3619522a5",
+    "historical_validation_prep_record_sha256": "deae20460fd345ee6d9f0187247d4a778313eb4e2ecd647686cda28228ee8f25",
+    "historical_record": "/home/user/vcc_mock_rehearsal/data/interim/production_runs/validation_leaderboard/production_valcheck_v1/prep_validation.json",
+    "historical_success": "overall verdictPASS; dry/full wrapper_rc0, stops[], journal_oom_lines[]; full scope command OOMPolicy=continue without explicit memory/swap caps",
+    "historical_validation_launcher_sha256": "e65c1a6f421dc49e4ccfd33218ee4cf03a606ee733ca773fd42dacb2345851f2",
+    "historical_validation_wrapper_sha256": "572f4d19d9e93206da51376840b93e9a6e087cd49888bc12492867543d537992",
+    "constants": {"E_PSI_FULL": 50.0, "E_PSI_SECONDS": 300, "GAP_S": 30.0, "F_WINDOW_S": 1800, "F_CPU_S": 60.0, "F_IO_BYTES": 67108864, "F_SWAP_GROW": 268435456.0, "SWAP_STOP": 4.0},
+    "rules_preserved": [
+      "Nonzero prep/wrapper exit or OOM prevents PASS.",
+      "Stop if system swapused>=90percent or SwapFree<8GiB.",
+      "Stop if prep scope PSI fullavg60>=50 continuously for300seconds.",
+      "Stop if no filesystem/temp count progress for1800seconds AND cgroupCPU<60seconds AND process-treeCPU<60seconds AND process-treeIO<64MiB AND system swap grew>.25GiB over that window AND swap grew by any positive amount over recent300seconds.",
+      "Stop on AC offline>60seconds, wall/monotonic divergence magnitude>10seconds, or monitor gap>30seconds.",
+      "Reboot pending is pre-startSTOP and runtimeOBSERVE. MemAvailable<1GiB and prep-scope swappeak>4GiB are OBSERVE only."
+    ],
+    "important_precision": "F_SWAP_GROW>.25GiB applies to the1800second window; the recent300second condition is positive growth, not another>.25GiB threshold."
+  },
+  "resources": {
+    "authorization_sha256": "08aeeb87da6b417fde0d5af126de6081dbbf3761866b438be91ddea1ed721183",
+    "prep": "uncapped MemoryMax/MemorySwapMax with OOMPolicy=continue; original successful watchdog; actual child and all ancestors prove max",
+    "power": "previously authorized AC standby180seconds to0, same scheme/DC/lid/hibernate unchanged; restore180 after exact owned scope stopped and verified empty; V2 failure defers restore atAC0",
+    "prestart": "fresh continuous60second AC; sleep0; hibernate0; lid0; no reboot; no other heavy job; SwapFree>=45GiB; diskfree>=100GiB; PSI available; empty private TMPDIR",
+    "dryrun_admission": "estimated RAM<=64GiB and stored entries<=2520000000; same-prediction dryrunPASS required before full",
+    "pending_6G2G_prototype_used_for_prep": false,
+    "historical_resource_numbers_are_current_candidate_measurements": false
+  },
+  "artifact_adapter_constraints": [
+    "Old artifact_v2.validate_proofs582-588 requires originalscannerSHA/rawstrictPASS and185/715, so it cannot admit the new genuine support-aware result directly.",
+    "Use a separate explicit operator-proof admission adapter, never fabricate old rawPASS or185changedblocks. Validate new support-aware resultSHA, preserved originalFAIL, operatorYAML/directive binding, and runtime actual block rows/counts.",
+    "Retain all downstream original v2 .vcc tar/zstd/installed-writer-metadata checks, decoded semantic+900block comparison, hashes/sidecar/COMPLETE, ABC300x400x18533, source/spec pins, actual prep resource/lifecycle/controller/driver/classifier proofs, and submit/upload0 checks.",
+    "Validate PREP_OPERATOR_EXCEPTION_BINDING separately as pre-exec admission proof; actual prepPASS must come from original controller/fullprep receipts, not this new binding.",
+    "Only artifact auditPASS yields READY_FOR_HUMAN_AUTH_AND_SUBMIT; auth/quota UNKNOWN still stops submission."
+  ],
+  "actions": {"existing_sources_changed": 0, "watchdog_changes": 0, "model_changes": 0, "D_or_prediction_reads": 0, "actual_power_changes": 0, "scope_launches": 0, "real_prep_runs": 0, "auth_or_token_operations": 0, "submit_count": 0, "upload_count": 0, "Safe_changes": 0},
+  "limits": "Static and synthetic integration review only. Live resource readiness, candidate dryrun/fullprep, artifact audit and auth/quota remain for root execution; no success is claimed for those stages here."
+}

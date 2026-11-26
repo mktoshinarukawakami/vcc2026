@@ -1,0 +1,37 @@
+{
+ "attempt_id": "j-full-prep-attempt3",
+ "mode": "precheck_only",
+ "started": "2026-10-16T14:46:20+09:00",
+ "watchdog": {
+  "path": "reports/mock_def/attempt2_resume/orchestrate.py",
+  "sha256": "3fb2b3f738227b9bf08f50ec1061c94170a1b9d12f16f0e8ea84cfb3619522a5",
+  "thresholds": {
+   "E_PSI_FULL": 50.0,
+   "E_PSI_SECONDS": 300,
+   "GAP_S": 30.0,
+   "F_WINDOW_S": 1800,
+   "F_CPU_S": 60.0,
+   "F_IO_BYTES": 67108864,
+   "F_SWAP_GROW": 268435456.0,
+   "SWAP_STOP": 4.0
+  },
+  "module_overrides": {
+   "A2": "j-full-prep-attempt3",
+   "A2D": "reports/mock_def/attempt2_resume/j_attempt3",
+   "A2REC": "reports/mock_def/attempt2_resume/j_attempt3/j_attempt3_record.json"
+  }
+ },
+ "wrapper": {
+  "path": "reports/mock_def/attempt2_resume/j_attempt3/j_prep_only.py",
+  "sha256": "250f98c69acca0707080acd617b91b84d8f69af2eac08894c85f9db205d36fb1",
+  "label": "J_prep_attempt2-3"
+ },
+ "precheck": {
+  "verdict": "PASS",
+  "failed": [],
+  "record": "reports/mock_def/attempt2_resume/j_attempt3/j_attempt3_precheck.precheck_only.json",
+  "sha256": "2344850e4edfea7fae2d6c5e6d93dad013dbeadd138de9f6332e72808e009d2f"
+ },
+ "status": "PRECHECK_ONLY",
+ "finished": "2026-10-16T14:50:17+09:00"
+}

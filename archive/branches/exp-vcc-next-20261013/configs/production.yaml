@@ -1,0 +1,55 @@
+# Production pipeline config (10/15 rehearsal and the final submission).
+# Run with: .venv-ce/bin/python3 scripts/production/run_pipeline.py --root <worktree> --config configs/production.yaml
+# Every value that changes the model lives here, not in code. Record the git commit + this file's
+# sha256 with every run (run_pipeline.py does this in the run manifest).
+
+base_seed: 111101          # SeedSequence(base_seed).spawn(len(contexts)) -> one child per context
+contexts: [A, B, C]
+cells_per_pert: 400
+n_genes: 18533
+controls_dir: data/external/vcc_2026_controls   # relative to --root
+
+# Stage "dmat": the D-matrix builder (scripts/build_vcc_submission_v11_topline.py, V11_ABLATE_ONLY=1).
+# Env values copied from the recorded recipe in reports/self_best_checksums.md.
+dmat:
+  common_env:
+    V11_WEIGHTS: ratio
+    V11_WEIGHTS_RATIO: "3:1:1"
+    V11_NO_STRUCT: "1"
+    V11_SHRINK: "0.6"
+    V11_ZRAMP: "1"
+    V11_LFC_CLIP_MULT: "1.0"
+    RENDERER_CTRLCOV_SOLVER: svds
+    V11_ABLATE_ONLY: "1"
+  cpm_env:                 # CPM side + per-target norm source
+    V11_PSEUDO_COUNT: "100000"
+  pb_env:                  # pseudobulk direction source
+    V11_PSEUDO_COUNT: "300000"
+    V11_VOTE_AGREEMENT_SHRINK: "0.5"
+  cpm_tag: ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000
+  pb_tag: ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc300000_voteagree0.5
+
+render:
+  k_collapse: 200
+  untested_cpm_below: 5.0
+  # CPM-side D file suffix per context. "_nb50" = with the 2-50kb neighbour cap (the documented design).
+  # The submitted とき315号 used "" for B and C by mistake (see docs/current_base_recipe.md).
+  # DECISION PENDING (user): keep "_nb50" everywhere, or "" for B/C to mirror とき315号.
+  cpm_d_suffix: {A: _nb50, B: _nb50, C: _nb50}
+  m_initial: {A: 1.54, B: 1.595, C: 1.6607}   # とき315号's values; re-fit by m_rule below
+  m_rule:
+    target: 0.95           # estimated B/claim
+    tolerance: 0.01        # relative; outside -> one more render at m*sqrt(target/ratio)
+    max_renders: 2
+    m_cap: 1.7
+  report_npred: true
+
+gates:                     # any failure stops the pipeline (exit code 2), nothing downstream runs
+  b_over_claim_max: 1.0
+  diffcos_median_min: 0.98
+  diffcos_low: 0.9
+  diffcos_low_max: 10
+
+prep:
+  tmpdir: data/interim/_preptmp   # must be on the large disk, never /tmp (13GB tmpfs)
+  min_free_gb: 80

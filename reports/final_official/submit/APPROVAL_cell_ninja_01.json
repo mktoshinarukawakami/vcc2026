@@ -1,0 +1,30 @@
+{
+ "schema": "final_submit_approval/1",
+ "utc": "2026-10-28T02:19:45+00:00",
+ "artifact": "/home/user/vcc_final_official/data/interim/production_runs/official_final_safe_v1/prep/prediction.vcc",
+ "vcc_sha256": "6a477008fb302764c47697d59fd69311c23c70a0ea3b5d26b298e7e3426c71c1",
+ "model_name": "Cell Ninja",
+ "flags": "-m only",
+ "user_words": [
+  "model nameはCell Ninjaでお願いします",
+  "（(a) 今回だけの例外として直接提出、(b) 先に担当者を決める）と、「Cell Ninja として提出してよい 承認します"
+ ],
+ "interpretation": "approval to submit Safe as 'Cell Ninja' now; (b) cannot coexist with submitting now and the user earlier said the backup operator needs no action now, so (a) one-time exception: direct `vcc submit -m` once, bypassing the account_check backup-operator guard",
+ "backup_operator_status": "unresolved (exception for this one submission only)",
+ "pre_submit_checks": {
+  "final_phase": true,
+  "contexts": [
+   "D",
+   "E",
+   "F"
+  ],
+  "panel_id": "vcc2026-test-1",
+  "accepting_submissions": true,
+  "can_submit": true,
+  "blockers": [],
+  "team": "Toshi",
+  "team_id": "Fw2nY4ZmIxMozDnzFKPC",
+  "cli": "vcc 0.3.0",
+  "deadline": "2026-11-06T00:00:00Z"
+ }
+}

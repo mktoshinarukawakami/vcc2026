@@ -1,0 +1,15 @@
+{
+ "schema": "final_safe_build_resume/1",
+ "utc": "2026-10-23T07:46:54+00:00",
+ "interruption": "WSL VM restart (boot 2026-10-23 16:19 JST; consistent with the user's wsl --shutdown for the vhdx compaction; C: free 111G -> 288G)",
+ "state_before": {
+  "G": "PASS",
+  "H1_pairs": "rc 0",
+  "H1_dmat_cpm": "rc 0, 6084 s, mem 18.7 GiB, swap 0.08 GiB (GREEN)",
+  "H1_dmat_pb": "started 2026-10-22 19:10; killed by the VM shutdown mid-run (log reached context D z-ramp); no result, nothing cached",
+  "run_manifest_state": "READY_FOR_DMAT"
+ },
+ "action": "relaunch the same committed driver (HEAD 94b1b61, same spec c78f9ee5, same cache root) with --all; G stays PASS, H1 re-runs: pairs/dmat_cpm reused from cache, dmat_pb recomputed from scratch",
+ "not_a_retry_after_failure": true,
+ "power": "AC sleep still 0 (temporary build setting), AC online"
+}

@@ -1,0 +1,18 @@
+verdict PASS  semantic 00cdb4f6bfd497c5ecc1e87c243a71ca9384dfe0fd196aba4d8a91fb4e5d054d
+  ok   render_rc_0
+  ok   raw_pb_d_not_used
+  ok   baseline_rescan_reproduces_recorded_semantic
+  ok   semantic_sha_equal
+  ok   n_cells_360000
+  ok   n_genes_18533
+  ok   all_blocks_sha_equal
+  ok   all_block_totals_equal
+  ok   per_context_totals_equal
+  ok   overall_total_equal
+  ok   layout_all_equal
+  ok   layout_equals_spec
+  ok   seed_map_render_cells
+  ok   seed_map_ipf
+  ok   seed_map_collapse
+  ok   frozen_baseline_unchanged
+  ok   code_unchanged_vs_commit

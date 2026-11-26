@@ -1,0 +1,191 @@
+== stage preflight
+   ok (19s)
+== stage pairs
+   ok (0s)
+== stage prom
+   ok (1s)
+== stage nb50
+   ok (1s)
+== stage render
+   ok (103s)
+{
+ "spec": {
+  "spec_sha256": "24913fc71bd6e69d49964325d5080a4b73b9e5b8f478b3a8e3208b0a7dd7fc37",
+  "contexts_equal": true,
+  "target_lists_equal": true,
+  "target_list_sha256": "c9c4c9a69f76afd4507e9a7619fe9925c19ff34e5878c7854493683b23bea5ca",
+  "baseline_target_list_sha256": "c9c4c9a69f76afd4507e9a7619fe9925c19ff34e5878c7854493683b23bea5ca",
+  "gene_axis_equal": true,
+  "control_hashes_equal_baseline": true,
+  "output_cells_all_400": true
+ },
+ "pipeline_rc": 0,
+ "pipeline_manifest": "/home/user/vcc_final/data/interim/production_runs/validation_compat/manifest.json",
+ "pairs": {
+  "A": {
+   "promoter_pairs_equal": true,
+   "promoter_n": 66,
+   "promoter_gate_pass": 47,
+   "pairs_2_50kb_sha_equal": true,
+   "pairs_2_50kb_gated_sha_equal": true,
+   "gated_2_50_n": 227
+  },
+  "B": {
+   "promoter_pairs_equal": true,
+   "promoter_n": 66,
+   "promoter_gate_pass": 47,
+   "pairs_2_50kb_sha_equal": true,
+   "pairs_2_50kb_gated_sha_equal": true,
+   "gated_2_50_n": 227
+  },
+  "C": {
+   "promoter_pairs_equal": true,
+   "promoter_n": 66,
+   "promoter_gate_pass": 47,
+   "pairs_2_50kb_sha_equal": true,
+   "pairs_2_50kb_gated_sha_equal": true,
+   "gated_2_50_n": 227
+  }
+ },
+ "d_matrices": {
+  "A": {
+   "cpm_render_sha_equal": true,
+   "pb_prom_sha_equal": false,
+   "pb_render_sha_equal": false,
+   "cpm_cap_applied": true
+  },
+  "B": {
+   "cpm_render_sha_equal": true,
+   "pb_prom_sha_equal": false,
+   "pb_render_sha_equal": false,
+   "cpm_cap_applied": false
+  },
+  "C": {
+   "cpm_render_sha_equal": true,
+   "pb_prom_sha_equal": false,
+   "pb_render_sha_equal": false,
+   "cpm_cap_applied": false
+  }
+ },
+ "pb_exact_input_check": {
+  "A": {
+   "override_entries": 47,
+   "override_entries_identical": true,
+   "raw_drift_max_abs": 1.3766765505351941e-14,
+   "pb_final_on_recorded_prom_sha_equal": true
+  },
+  "B": {
+   "override_entries": 47,
+   "override_entries_identical": true,
+   "raw_drift_max_abs": 3.3306690738754696e-15,
+   "pb_final_on_recorded_prom_sha_equal": true
+  },
+  "C": {
+   "override_entries": 47,
+   "override_entries_identical": true,
+   "raw_drift_max_abs": 5.828670879282072e-16,
+   "pb_final_on_recorded_prom_sha_equal": true
+  }
+ },
+ "render_first_n": {
+  "first_n": 5,
+  "per_context": {
+   "A": {
+    "rows": 2000,
+    "rows_identical": true,
+    "differing_entries": 0,
+    "obs_target_equal": true,
+    "obs_context_equal": true
+   },
+   "B": {
+    "rows": 2000,
+    "rows_identical": true,
+    "differing_entries": 0,
+    "obs_target_equal": true,
+    "obs_context_equal": true
+   },
+   "C": {
+    "rows": 2000,
+    "rows_identical": true,
+    "differing_entries": 0,
+    "obs_target_equal": true,
+    "obs_context_equal": true
+   }
+  }
+ },
+ "render_first_n_on_baseline_files": {
+  "rc": 0,
+  "per_context": {
+   "A": {
+    "rows": 2000,
+    "rows_identical": true
+   },
+   "B": {
+    "rows": 2000,
+    "rows_identical": true
+   },
+   "C": {
+    "rows": 2000,
+    "rows_identical": true
+   }
+  }
+ },
+ "seed_map": {
+  "rows": 45,
+  "render_cell_draws_match_original_rng_master": true
+ },
+ "output_layout": {
+  "rows_expected": 360000,
+  "rows_baseline": 360000,
+  "target_order_equal": true,
+  "context_order_equal": true
+ },
+ "source_coverage": {
+  "A": {
+   "K562_gwps": 271,
+   "HCT116": 300,
+   "HEK293T": 300,
+   "zero_sources": 0,
+   "n": 300
+  },
+  "B": {
+   "K562_gwps": 271,
+   "HCT116": 300,
+   "HEK293T": 300,
+   "zero_sources": 0,
+   "n": 300
+  },
+  "C": {
+   "K562_gwps": 271,
+   "HCT116": 300,
+   "HEK293T": 300,
+   "zero_sources": 0,
+   "n": 300
+  }
+ },
+ "final_semantic_hash": "not computed (lightweight compat; full render not run)",
+ "verdict": "PASS"
+}
+	Command being timed: "/home/user/vcc/.venv/bin/python scripts/production/validation_compat.py --root /home/user/vcc_final --first-n 5"
+	User time (seconds): 342.63
+	System time (seconds): 120.28
+	Percent of CPU this job got: 191%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:01.97
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 18098812
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 133
+	Minor (reclaiming a frame) page faults: 2384000
+	Voluntary context switches: 5138
+	Involuntary context switches: 5571
+	Swaps: 0
+	File system inputs: 2444584
+	File system outputs: 1262840
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

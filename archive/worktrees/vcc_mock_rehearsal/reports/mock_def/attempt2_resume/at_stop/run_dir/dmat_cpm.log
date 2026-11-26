@@ -1,0 +1,36 @@
+# argv: ['systemd-run', '--user', '--scope', '--quiet', '--unit=vcc-mock-def-full-dmat-cpm-123155', '-p', 'OOMPolicy=continue', '-p', 'MemoryMax=23G', '-p', 'MemorySwapMax=8G', '--', '/home/user/vcc/.venv/bin/python', 'scripts/build_vcc_submission_v11_topline.py']
+# env_extra: {'V11_WEIGHTS': 'ratio', 'V11_WEIGHTS_RATIO': '3:1:1', 'V11_NO_STRUCT': '1', 'V11_SHRINK': '0.6', 'V11_ZRAMP': '1', 'V11_LFC_CLIP_MULT': '1.0', 'RENDERER_CTRLCOV_SOLVER': 'svds', 'V11_ABLATE_ONLY': '1', 'V11_PSEUDO_COUNT': '100000', 'VCC_STAGE_JOB': '/home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/dmat_cpm_job.json'}
+weight mode=ratio  vote weights: {'K562': 0.6, 'HCT116': 0.2, 'HEK293T': 0.2}
+
+18533 genes, 300 targets; target list c9c4c9a69f76 shared by ['D', 'E', 'F']
+
+building 3 delta-supplier sources (HCT116, HEK293T, K562-GWPS), reference pseudo_count=100000...
+  gene axis: 18102/18533 official genes resolve to the canonical axis
+  HCT116: 300/300 targets covered
+  HEK293T: 300/300 targets covered
+  K562: 271/300 targets covered
+
+donor-side SVD-4 per supplier...
+
+weighted sign vote across the 3 suppliers...
+  0/300 targets -> panel-mean fallback
+
+[ablation] V11_NO_STRUCT=1 -- skipping essential-source structure deflation
+  context D: ctrl-cov-20 deflated, |D| p99=0.9353
+  context D: z-ramp inflation ...
+    n_real_est=519.0 -> n_pred_after=497.9  k_sel=749.3  null_gate=0
+    lfc_clip(mult=1.0): bound=0.4887 clip_val=0.4887
+  context E: ctrl-cov-20 deflated, |D| p99=0.9352
+  context E: z-ramp inflation ...
+    n_real_est=505.4 -> n_pred_after=487.2  k_sel=723.6  null_gate=0
+    lfc_clip(mult=1.0): bound=0.5258 clip_val=0.5258
+  context F: ctrl-cov-20 deflated, |D| p99=0.9355
+  context F: z-ramp inflation ...
+    n_real_est=478.5 -> n_pred_after=463.5  k_sel=682.4  null_gate=0
+    lfc_clip(mult=1.0): bound=0.5182 clip_val=0.5182
+
+checking delta-matrix degeneracy (first context of this target list)...
+ - [CHECK PASSED] all 300 delta rows are pairwise distinct (no duplicates)
+ - [CHECK] mean per-gene variance ACROSS the 300 perturbations' delta rows = 0.0228428 (nonzero, real cross-perturbation signal)
+
+[production] D matrices saved (V11_ABLATE_ONLY)

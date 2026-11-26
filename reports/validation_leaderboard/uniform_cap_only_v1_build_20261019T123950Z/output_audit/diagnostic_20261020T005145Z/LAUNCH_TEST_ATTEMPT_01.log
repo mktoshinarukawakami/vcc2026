@@ -1,0 +1,11 @@
+test_frontend_flag_preserves_parent_auditor_remainder (test_launch_diagnostic.Tests.test_frontend_flag_preserves_parent_auditor_remainder) ... ok
+test_immutable_manifest_and_source_self_pins (test_launch_diagnostic.Tests.test_immutable_manifest_and_source_self_pins) ... ok
+test_manifest_wrong_sha_writable_or_extra_source_refused (test_launch_diagnostic.Tests.test_manifest_wrong_sha_writable_or_extra_source_refused) ... ok
+test_new_diagnostic_only_output_prefix_and_frozen_sources_unchanged (test_launch_diagnostic.Tests.test_new_diagnostic_only_output_prefix_and_frozen_sources_unchanged) ... ok
+test_parent_child_forwarding_changes_only_frontend_and_manifest_arguments (test_launch_diagnostic.Tests.test_parent_child_forwarding_changes_only_frontend_and_manifest_arguments) ... ok
+test_wrong_child_prefix_refused_without_popen (test_launch_diagnostic.Tests.test_wrong_child_prefix_refused_without_popen) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.017s
+
+OK

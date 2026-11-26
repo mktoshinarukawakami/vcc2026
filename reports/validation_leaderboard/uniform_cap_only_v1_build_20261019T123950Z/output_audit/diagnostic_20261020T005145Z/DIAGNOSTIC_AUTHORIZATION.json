@@ -1,0 +1,35 @@
+{
+  "utc": "2026-10-20T00:52:13.869448+00:00",
+  "user_authorization": "Read-only diagnosis of mismatched block target sets and A equality; preserve preregistered FAIL and gates; no authentication operations.",
+  "candidate": "uniform-cap-only-v1",
+  "original_candidate_status": "STOP_ONE_VARIABLE_OUTPUT_AUDIT_FAIL",
+  "allowed": [
+    "chunked candidate scan",
+    "compare locked historical parentblock table",
+    "save all900 block hashes, actual/expected/missing/extra targetsets,UMItotals and semanticSHA",
+    "static source inspection",
+    "small targeted followup reads if required to explain mismatch"
+  ],
+  "prohibited": [
+    "render",
+    "prep",
+    "submit",
+    "upload",
+    "newcandidate",
+    "gatechanges",
+    "source/model/m/seed changes",
+    "credential/token operations",
+    "Safe modifications"
+  ],
+  "resource_policy": {
+    "memory_max": "6G",
+    "memory_swap_max": "2G",
+    "heavy_jobs": "serial",
+    "temporary_AC_sleep": "Existing approved180->0->restore; restoreafterverifiedownedjobempty"
+  },
+  "evidence_original_report_sha256": "6d446920a83451cfb7b8ac8acf1702556b2362c10c9fb42dff2fbbd56c247eef",
+  "original_failure_receipt_sha256": "005bed007f1b57775e82bbbae92d85bb83156719bb329e662a84566ea91e025e",
+  "submit_count": 0,
+  "upload_count": 0,
+  "auth_calls": 0
+}

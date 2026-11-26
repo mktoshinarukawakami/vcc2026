@@ -1,0 +1,11 @@
+{
+ "accepted_max": 0.96,
+ "accepted_min": 0.94,
+ "calibration_artifact_sha256": "a5d56b2fc9fcabf54b5c53cb067d9e5a074f6c7546e9b058fe76454cdc76ebfe",
+ "context_id": "D",
+ "final_render_seeds_equal_calibration": true,
+ "m": 1.535430634510876,
+ "rendered_B": 0.22157434808036006,
+ "rendered_b_over_claim": 0.9478641658273895,
+ "rendered_claim": 0.23376170981941075
+}

@@ -1,0 +1,28 @@
+{
+  "candidate": "uniform-cap-only-v1",
+  "mode": "dryrun",
+  "prediction_path": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/prediction.h5ad",
+  "prediction_sha256": "bfa81530c616ed3b1f33d9d07ffc3d1c4c8c8c3d0687e13942b9558d854522a8",
+  "plan_path": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_plan.yaml",
+  "plan_sha256": "68a2aa03fdda876785e36e3e66ce6c9093ed232c795279f00284e272cfa0f162",
+  "resource_authorization": {
+    "path": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/RESOURCE_AUTHORIZATION.json",
+    "sha256": "08aeeb87da6b417fde0d5af126de6081dbbf3761866b438be91ddea1ed721183"
+  },
+  "input_audit": {
+    "path": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/INPUT_HASH_AUDIT.json",
+    "sha256": "ebe755d5592946b98dec07eef07efeef58be2e11133e830365b08b218254b596"
+  },
+  "render_audit": {
+    "path": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/render_readiness/attempt_real_03/RENDER_COMPLETION.json",
+    "sha256": "14f256257f0cdc7c7d31adfa91c6d6a1fa4b846978f4594c31c60a673bc1c59a"
+  },
+  "one_variable_audit": {
+    "path": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/SUPPORT_AWARE_AUDIT.json",
+    "sha256": "9f3ffb9e56d8845fe7d97be7356b9acf3244a68315c48a2fd86858513cd6fe14"
+  },
+  "resource_preflight": {
+    "path": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/prep_readiness/support_aware_dryrun_20261020_02/RESOURCE_PREFLIGHT.json",
+    "sha256": "6248c2e5809788d1cfa1109c793da2b08c25af1c0c2bdc46c486425b21ef7e2f"
+  }
+}

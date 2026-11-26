@@ -1,0 +1,163 @@
+# TEMPLATE for experiments/020_sprint/<winner>/plan.yaml (A5, Round 2, 2026-10-17). Fill every <...> BEFORE any
+# challenger render; freeze (sha256 file next to it) BEFORE the validation result is seen. Rationale and line refs:
+# A5_integration/INTEGRATION_PLAN.md. Labels: VERIFIED / UNVERIFIED / ESTIMATE as in that file.
+schema: sprint020_plan/1
+candidate: <state_pb_v1 | linear_tensor_pb_v1>
+stage: 1                                   # Stage 1 = PB direction generator only
+submission_message: "<user-specified at submission time; never guessed>"   # vcc submit -m only, never -d
+submit_allowed: false                      # flips only by a separate explicit human approval, recorded below
+submissions_allowed: 1                     # one validation submission; second = new human decision
+fixed_at: <ISO-8601 JST>
+plan_sha256_file: plan.yaml.sha256
+
+parent_safe:
+  name: production-valcheck-v1
+  entry_id: hJ6rKdMfhVja1qIBo3zH
+  overall: 0.14943430570404284
+  raw: {PDS: 0.8182422891118544, MSE: 0.919139672388138, NMAE: 0.9533946851790481, FID: 0.5048579622032493,
+        REACH: 0.13667428900154888, JAC: 0.030873446092457384}
+  worktree: /home/user/vcc_mock_rehearsal
+  git_sha: 2745444872fc8f68910bd55a35364b4f925f84bf
+  spec_sha256: 5eb3d5b4ce8237317adeb42e000eb686932ca11849e00c51b1bcad3d2db151ab
+  resolved_spec_sha256: b99746de6238a81ffaf0a19784ebd7c55f46bd13136309c384ef76dcef757141
+  cache_root: data/interim/production_cache/mock_def_full        # READ-ONLY; never a challenger cache root
+  run_dir: data/interim/production_runs/mock_def_full            # READ-ONLY
+  prediction_sha256_mock_DEF: e5dbf21fc0c4f2df587f14d7d3d8b27821205d2e67bceb6d621599d2a3cdfe72
+  derived_m: {D: 1.535430634510876, E: 1.591029519452897, F: 1.6596656603695497}
+  B_at_m1: {D: 0.09419689293295372, E: 0.08915064506664855, F: 0.09102373119181618}
+  claim: {D: 0.23376170981941075, E: 0.23755127165566842, F: 0.263919965069599}   # = 300*c_ctrl/(G-1), controls only
+  nb50_sha256:
+    D: {D_cpm_render: 30da5ffd10eec2b94f6e837c80ae69b6cb40f0c3d0ae6f5e0e225d8da561c69c,
+        D_pb_render: d4c89071bc7776f0d293e53aca247a34b96c12fc690e56353d7f13e880ba9560}
+    E: {D_cpm_render: 5260ee95e67b370adfd7dd3314008d09ba67768ab07fe674480a00f091f28b04,
+        D_pb_render: a045fd9f79fe709c0a813af5d330e748867f484bd74e7fcaff7b88877e6e7869}
+    F: {D_cpm_render: 5472b66bb208b7ac87f3ae0fadbd8573f4da69552ac1a69b90662a69ef087120,
+        D_pb_render: 54a4ecd324ca377933afdabbc79de4fb6361a1114d8c3a4afb9d61e81bce0c8e}
+    rows_json: b20ab3deb08a4cf3d6d7da1489a8611d3dc210486eb3a97a627eec2fb8c5a982
+  evidence_pack: reports/multi_agent/round1/evidence_pack/production-valcheck-v1/
+  evidence_pack_manifest_sha256: 41537e38a53414a1ef6facc0617065a0f8bc78fc0cbf305af22ac7068cdcd476   # MANIFEST.json as of 2026-10-17
+
+challenger:
+  branch: sprint020/<winner>-stage1        # from commit 2745444
+  worktree: /home/user/vcc_sprint020_<winner>
+  code_git_sha: <commit on the branch>     # must be clean (git_key without +dirty)
+  run_id: sprint020_<winner>_s1            # must not exist before; != mock_def_full
+  cache_root: data/interim/production_cache/sprint020_<winner>_s1   # must not exist before; != Safe's
+  config: configs/production_sprint020_<winner>.yaml   # = byte copy of production.yaml + pb_direction block
+  config_sha256: <...>
+  spec: <copy of Safe's normalized mock spec>   # spec_sha256 MUST equal parent_safe.spec_sha256 (same keyed seeds)
+  integration_path: <A_full_rebuild | B_sha_pinned_safe_d>   # B only with human approval recorded below
+  path_B_approval: "<null | {by: user, at: ISO, text: ...}>"
+
+model:
+  winner: <state_pb_v1 | linear_tensor_pb_v1>
+  selection_record: <path to Coordinator STATE-vs-linear decision + A4 gate report sha256>
+  model_code_sha256: <sha256 over the model/inference code files, listed>
+  model_artifact_sha256: <weights / coefficients file sha256>   # STATE: official ArcInstitute/state only
+  hyperparameters: <frozen dict, identical to the sealed-evaluation run>
+  refit_policy: <refit_all_sources_all_targets_frozen_hparams | other (human decision)>
+  training_data:
+    a3_registry: {path: A3_data/source_registry.yaml, sha256: <...>}
+    a3_sha256sums: {path: A3_data/SHA256SUMS.txt, sha256: <...>}
+    contexts_used: {<context_id>: <npz sha256>}           # allowed sources only; QC PASS only
+    forbidden_absent_check: [CD4_Marson_GSE314342, VIP_K562, hidden_VCC_truth, KOLF]   # asserted absent
+  split:
+    manifest: A4_sealed/split_manifest.json
+    manifest_sha256: <...>
+    a4_report_sha256: <...>
+  inference_inputs:
+    controls:
+      D: {file: data/external/vcc_2026_controls/context_A.h5ad, sha256: f22e71968487d3da9402769dcd0c73a47851fad4cd7dd25510283c923031fe3e}
+      E: {file: data/external/vcc_2026_controls/context_B.h5ad, sha256: 41557555b3febf6db19fd930b4dd7db88941840077bf985d14dfff959c782380}
+      F: {file: data/external/vcc_2026_controls/context_C.h5ad, sha256: e090e7c7cfdd0006f689214ba38ba0cd2669578e89c9bc325b65f0bd940c02e0}
+    validation_targets: rows.json of Safe nb50 (300, identical for D/E/F)
+  d_new_sha256: {D: <...>, E: <...>, F: <...>}   # float64 (300,18533), rows == Safe rows.json, own gene 0, finite
+  d_new_mask_sha256: {D: <...>, E: <...>, F: <...>}   # genes absent from all sources (CLAUDE.md R2)
+
+single_changed_variable:
+  name: PB direction generator (nb50 D_pb_render)
+  rule: >
+    D_pb(alpha)_i = cap50(cisfix(g_c * renorm((1-alpha) S_i + alpha N'_i, ||S_i||), S)),
+    S = Safe-chain D_pb_render (rebuilt or SHA-pinned), N'_i = N_i ||S_i|| / ||N_i||, N = D_new with own gene 0,
+    cisfix = 47 gated promoter entries set to S, cap50 = neighbors.apply_cap with the Safe pairs table;
+    alpha == 0 returns S untouched.
+  selected_alpha: <0.25 | 0.5 | 0.75 | 1.0>     # from A4 VAL rule; one alpha for all contexts; never changed after
+  energy_rule: <R-E | R-N>                       # A5 recommends R-E
+  g_c: {D: <...>, E: <...>, F: <...>}            # R-E only; = sqrt(Bhat(S_c)/Bhat(blend_c)); 1.0 under R-N
+
+unchanged_variables:          # must be byte- or semantically identical to parent_safe (G1 witnesses)
+  - spec (same sha256, contexts D/E/F, target order, 400 cells, gene axis e7f9a3...)
+  - CPM-side D chain and D_cpm_render (pc 1e5, 3:1:1 vote, donor SVD-4, ctrl-cov k=20, shrink 0.6, z-ramp, clip 1.0x NTC bound, promoter override, uniform 2-50 kb cap)
+  - Safe PB chain producing S (pc 3e5, vote-agreement 0.5, anti_share 0.75, 1.15 x CPM norm, cap)
+  - emitter (dual-moment IPF, pool_k 4, 100 iterations, floor 0.001), collapse k=200 untested < 5 CPM
+  - seeds (keyed_v1, global 111101, context ids D/E/F), neighbor policy uniform_cis_cap_v1
+  - coverage fallback (panel-mean template), vote weights 3:1:1, self_log2fc source
+  - m policy (calibrate_b_claim, target 0.95, window [0.94, 0.96], calibration_m 1.0, m_cap 1.7), pb_amplitude_abs 0.2 / pb_reference_shrink 0.6
+  - output validation, relabel D->A E->B F->C procedure, prep wrapper + J attempt-3 watchdog (orchestrate.py sha 3fb2b3...), submit script pattern
+
+pre_render_gates:             # any FAIL -> STOP before calibrate; nothing is re-tuned
+  G0_integrity: D_new finite, shape (300,18533), rows/genes sha exact, own gene 0, mask recorded, alpha in allowed set
+  G1_noop_equivalence:
+    path_A: D_cpm_render and S equal Safe nb50 sha256; else max|diff| <= 1e-10 on every matrix (PASS_WITH_TOLERANCE, recorded); else STOP
+    path_B: every pinned file sha256 == EP d_pb_hashes.json; alpha=0 output sha == Safe D_pb_render
+  G2_ipf_screen: max projection error < 0.02 over 900 (context,target); predicted diff-cos median >= 0.98, <= 10 targets < 0.9
+  G3_m_prediction: "predicted m <= 1.65 every context; R-E: |Bhat(S_c)/B_at_m1_c - 1| <= 0.03 else STOP the R-E path"
+pipeline_gates:               # existing, unchanged (exit 2/5/6)
+  calibrate: "derived m <= 1.7; final B/claim in [0.94, 0.96]; R-E: |m_c/m_safe_c - 1| <= 0.03 (else STOP, human)"
+  render: diffcos median >= 0.98, n_low <= 10, collapse pb diff 0, negative counts 0
+  validate: output validation PASS
+  relabel: audit PASS (all checks), 900/900 block mapping
+  prep: watchdog PASS, prep validation PASS, vcc sha == record
+  pb_only_witness: per-target mean-CPM profile challenger vs Safe cosine >= 0.999 (CPM moment unchanged; ESTIMATE threshold)
+
+expected_metric_ranges:       # ESTIMATE defaults; Coordinator overwrites from A4 TEST results before freezing
+  basis: "dOverall ~ -0.19 dMSE, +0.37 dPDS (consult 3.4); REACH noise +-0.015 from PB-only cell rearrangement"
+  overall: [0.155, 0.185]
+  pds: [0.805, 0.825]
+  mse: [0.75, 0.88]
+  nmae: [0.950, 0.957]
+  fid: [0.495, 0.510]
+  reach: [0.120, 0.155]
+  jac: [0.029, 0.032]
+
+score_target:
+  sprint_goal_overall: 0.200            # +0.050566 over Safe, needs Stage 2 as well
+  user_target_scenario: {MSE_le: 0.75, REACH_ge: 0.22, FID_ge: 0.515, PDS_ge: 0.81, overall_approx: 0.203}
+  stage1_target: {overall_ge: 0.175, MSE_le: 0.80, PDS_ge: 0.81}
+  note: "ESTIMATE: with other metrics flat, MSE 0.80 -> Overall ~0.172; Overall 0.175 needs MSE ~<=0.785"
+
+stage1_decision:              # evaluated in this order on the single validation result (raw vcc status --json)
+  STOP_if_any: {overall_lt: 0.165, mse_gt: 0.86, pds_lt: 0.80, fid_lt: 0.49}
+  PROCEED_if_all: {overall_ge: 0.175, mse_le: 0.80, pds_ge: 0.81}
+  HUMAN_DECISION: everything else (incl. overall in [0.165, 0.175), or overall >= 0.175 with mse in (0.80, 0.86] or pds in [0.80, 0.81))
+  after:
+    PROCEED: freeze Stage-1 PB generator; Stage 2 (CPM direction) may be planned as a new single-variable plan
+    STOP: Safe stays the production profile; PB route closed for the sprint; no rescue run
+    HUMAN_DECISION: no automatic action, no resubmission
+
+hard_fail_gates:              # integrity -> immediate STOP regardless of score
+  - any pre_render or pipeline gate FAIL
+  - any Safe artifact (cache, run dir, evidence pack, registry file) changed (sha recheck before and after)
+  - leakage / forbidden-source detection, or plan field changed after freezing
+
+resource_estimate:            # VERIFIED stage timings (rehearsal_state.json, rehearsal1, EP prep); totals ESTIMATE
+  path_A_hours: [7.5, 10.0]   # pairs 0.05, dmat_cpm 2.7-3.5, dmat_pb 3.1-5.3, calib 0.35, render 0.39, validate 0.03, relabel 0.23, prep 0.47-0.55, submit+score 0.6
+  path_B_hours: [2.0, 2.5]
+  d_new_build: "<linear: ESTIMATE <= 1 h CPU | STATE: cloud, UNVERIFIED>"
+  peak_ram_gib: {dmat: 18.4, render: 20.1, prep: 24.0, prep_swap: 35.5}   # whole machine; no concurrent jobs
+  disk_gb: [15, 20]          # human OK required (data/ ~400 GB > CLAUDE.md 200 GB line)
+  approvals_needed: [prep run, submission, path B (if chosen), disk]
+
+rollback:
+  safe: nothing to roll back; Safe is never modified (sha recheck of parent_safe artifacts before/after)
+  challenger: branch/worktree/cache/run dir kept for audit; deletion only on human request
+  production_profile: remains Safe unless PROCEED AND a separate human approval
+
+prohibited_rescue:            # never done after any failure or result
+  - re-tuning alpha, g_c, m, m_cap, target_ratio, accepted window, pb_amplitude, clips, caps
+  - per-context alpha or using D_new for a subset of contexts
+  - editing / regenerating D_new or the model after seeing any score; switching STATE<->linear post hoc
+  - changing the split manifest or A4 gates; relaxing any gate; editing calibration artifacts or resolved spec
+  - a second validation submission; using the validation leaderboard as a tuning signal
+  - using Safe's cache dir as challenger cache; adoption/relabel of cache artifacts
+  - bundling any Stage-2 (CPM) or other change into this run

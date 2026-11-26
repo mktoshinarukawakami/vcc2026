@@ -1,0 +1,44 @@
+{
+  "utc": "2026-10-19T23:33:49.137726+00:00",
+  "classified_other_heavy": [],
+  "classification_events": [
+    {
+      "event": "RESIDENT_IDE_PROCESS_CLASSIFIED",
+      "utc": "2026-10-19T23:33:50Z",
+      "identity": {
+        "pid": 601,
+        "ppid": 483,
+        "uid": 1000,
+        "exe": "/home/user/.vscode-server/bin/6d62b1d5dace93a33b3a6d3eca1317bd5e15bcb1/node",
+        "start_ticks": 700
+      },
+      "cpu_core_fraction": 0.14992264726022175,
+      "evidence_sha256": "3a7bf400d33ee75057129ce6554111e9172fc83fff153428f60b1af3a8deb313",
+      "reason": "resident VSCode sibling with verified common own ancestor and low activity; not a scientific job"
+    }
+  ],
+  "memory_bytes": {
+    "MemTotal": 27312930816,
+    "MemAvailable": 23012573184,
+    "SwapTotal": 51539607552,
+    "SwapFree": 51539607552
+  },
+  "disk_free_bytes": 445097623552,
+  "ac_online": 1,
+  "power": {
+    "scheme_guid": "381b4222-f694-41f0-9685-ff5bb260df2e",
+    "active_guid": "381b4222-f694-41f0-9685-ff5bb260df2e",
+    "sleep_ac_seconds": 180,
+    "sleep_dc_seconds": 180,
+    "hibernate_ac_seconds": 0,
+    "hibernate_dc_seconds": 2147483647,
+    "lid_ac": 0,
+    "lid_dc": 0
+  },
+  "reboot": {
+    "cbc_reboot_pending": false,
+    "wu_reboot_required": false
+  },
+  "scope_list": "UNIT       LOAD   ACTIVE SUB     DESCRIPTION\ninit.scope loaded active running System and Service Manager\n\nLegend: LOAD   \u2192 Reflects whether the unit definition was properly loaded.\n        ACTIVE \u2192 The high-level unit activation state, i.e. generalization of SUB.\n        SUB    \u2192 The low-level unit activation state, values depend on unit type.\n\n1 loaded units listed.\nTo show all installed unit files use 'systemctl list-unit-files'.\n",
+  "operations": "readonly readiness; no power changes or scientific jobs"
+}

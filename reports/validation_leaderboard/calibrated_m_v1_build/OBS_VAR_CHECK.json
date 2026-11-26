@@ -1,0 +1,21 @@
+{
+ "parent": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/prediction.h5ad",
+ "candidate": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/calibrated_m_v1/prediction.h5ad",
+ "shape_parent": [
+  360000,
+  18533
+ ],
+ "shape_candidate": [
+  360000,
+  18533
+ ],
+ "obs_columns_equal": true,
+ "var_columns_equal": true,
+ "obs_sha_parent": "e64e3eac8fb94abeab7fc94500934c9605fa22d403ac3cf7568d345bfe2afd43",
+ "obs_sha_candidate": "e64e3eac8fb94abeab7fc94500934c9605fa22d403ac3cf7568d345bfe2afd43",
+ "var_sha_parent": "80dfd842b960d508dd49c944e62ec5e6b6252d5232fa60ea260694b86ccb2688",
+ "var_sha_candidate": "80dfd842b960d508dd49c944e62ec5e6b6252d5232fa60ea260694b86ccb2688",
+ "x_dtype_parent": "int32",
+ "x_dtype_candidate": "int32",
+ "status": "PASS"
+}

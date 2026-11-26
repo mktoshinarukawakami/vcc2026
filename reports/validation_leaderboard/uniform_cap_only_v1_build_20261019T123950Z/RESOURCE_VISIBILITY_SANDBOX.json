@@ -1,0 +1,13 @@
+{
+  "utc": "2026-10-19T13:35:33.398086+00:00",
+  "pid": 2,
+  "uid": 1000,
+  "pid_namespace_inode": 4026532357,
+  "mount_namespace_inode": 4026532229,
+  "readable_processes": 2,
+  "permission_denied_processes": 0,
+  "rss_gt_1gib": [],
+  "cmdline_or_environment_read": false,
+  "processes_stopped": 0,
+  "model_render_started": false
+}

@@ -1,0 +1,68 @@
+{
+ "gate_state": "READY_FOR_PREP",
+ "gate_reasons": [
+  "prep not done: no artifact"
+ ],
+ "cache_nodes": {
+  "D/pairs": "reusable",
+  "D/dmat_cpm": "reusable",
+  "D/dmat_pb": "reusable",
+  "D/prom_cpm": "reusable",
+  "D/prom_pb": "reusable",
+  "D/nb50": "reusable",
+  "E/pairs": "reusable",
+  "E/dmat_cpm": "reusable",
+  "E/dmat_pb": "reusable",
+  "E/prom_cpm": "reusable",
+  "E/prom_pb": "reusable",
+  "E/nb50": "reusable",
+  "F/pairs": "reusable",
+  "F/dmat_cpm": "reusable",
+  "F/dmat_pb": "reusable",
+  "F/prom_cpm": "reusable",
+  "F/prom_pb": "reusable",
+  "F/nb50": "reusable"
+ },
+ "prediction_sha_ok": true,
+ "parts_ok": {
+  "D": true,
+  "E": true,
+  "F": true
+ },
+ "output_validation_for_this_prediction": true,
+ "block_hashes_sha_ok": true,
+ "resolved": {
+  "ok": true,
+  "sha": "b99746de6238a81ffaf0a19784ebd7c55f46bd13136309c384ef76dcef757141",
+  "reason": "verified"
+ },
+ "calibration_ok": {
+  "D": true,
+  "E": true,
+  "F": true
+ },
+ "nul_bytes_in_run_records": {
+  "calibration_D.json": false,
+  "dmat_cpm_result.json": false,
+  "resolved_submission_spec.json": false,
+  "output_validation.json": false,
+  "part_F.render_key.json": false,
+  "calibration_F.json": false,
+  "part_D.render_key.json": false,
+  "dmat_pb_job.json": false,
+  "calibration_D.result.json": false,
+  "part_E.render_key.json": false,
+  "render_artifacts.json": false,
+  "part_F.metrics.json": false,
+  "calibration_E.json": false,
+  "part_D.metrics.json": false,
+  "calibration_F.result.json": false,
+  "dmat_pb_result.json": false,
+  "dmat_cpm_job.json": false,
+  "manifest.json": false,
+  "part_E.metrics.json": false,
+  "calibration_E.result.json": false,
+  "prediction.concat.json": false
+ },
+ "verdict": "PASS"
+}

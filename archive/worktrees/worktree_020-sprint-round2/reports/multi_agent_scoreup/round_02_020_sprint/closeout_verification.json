@@ -1,0 +1,64 @@
+{
+  "schema": "round2-final-closeout-verification-v1",
+  "UTC": "2026-10-18T04:29:33.221003+00:00",
+  "scope": "lightweight report and synthetic guard verification; actual scientific benchmark remains BLOCKED",
+  "checks": {
+    "required_outputs": "PASS",
+    "initial_reports_manifest.json": "PASS_6_HASHES_UNCHANGED",
+    "cross_review_manifest.json": "PASS_6_HASHES_UNCHANGED",
+    "implementation_review_snapshot": "PASS_28_HASHES_UNCHANGED",
+    "final_code_test_doctor_redteam_binding": "PASS",
+    "real_preconditions": "BLOCKED_EXPECTED_NOT_WAIVED",
+    "no_real_metrics_or_split_acceptance": "PASS",
+    "new_json_parse": {
+      "status": "PASS",
+      "files": 40
+    },
+    "new_root_yaml_parse": "PASS",
+    "root_final_document_local_links": {
+      "status": "PASS",
+      "count": 38
+    },
+    "git_scoped": {
+      "research_HEAD": "2745444872fc8f68910bd55a35364b4f925f84bf",
+      "research_branch": "research/020-sprint-round2",
+      "Safe_HEAD": "2745444872fc8f68910bd55a35364b4f925f84bf",
+      "tracked_changes_research": 0,
+      "tracked_changes_Safe": 0,
+      "commits_after_base": 0,
+      "staging": 0,
+      "tracked_diff_check": "PASS_EMPTY_DIFF",
+      "new_scope_untracked_before_receipt_manifest_sidecar": 295,
+      "untracked_scope": "AGENTS.md and current Round2 only; environment and pytest fixtures may be gitignored"
+    }
+  },
+  "code_quality_scope": "metadata/toy only; no real candidate quality claim",
+  "tests": {
+    "writer_synthetic_tests": 39,
+    "independent_redteam_canaries": 12,
+    "writer_wall_s": 2.3026103020001756,
+    "writer_peak_rss_kib": 121052
+  },
+  "new_toy_fitting_occurred": true,
+  "real_fit_count": 0,
+  "real_metric_count": 0,
+  "new_STATE_training_count": 0,
+  "prohibited_action_counts": {
+    "full_training": 0,
+    "large_download": 0,
+    "D_build": 0,
+    "render": 0,
+    "prep": 0,
+    "submit_upload": 0,
+    "Safe_changes": 0,
+    "push": 0
+  },
+  "excluded_scope": "all pulmonary_vascular_remodeling* projects; not traversed in continuation",
+  "fixture_scope": {
+    "files": 20,
+    "bytes": 15642,
+    "kind": "synthetic pytest fixtures only, never real data"
+  },
+  "manifest_convention": "All current report artifacts plus research AGENTS; excludes only ARTIFACT_MANIFEST.json and SHA256SUMS.txt to avoid self-reference. venv/cache/output excluded and separately measured. SHA256SUMS pins the manifest too; no Safe/PB binary is copied.",
+  "stop_after_report": true
+}

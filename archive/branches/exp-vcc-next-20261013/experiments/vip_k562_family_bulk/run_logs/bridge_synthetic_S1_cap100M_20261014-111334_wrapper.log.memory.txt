@@ -1,0 +1,71 @@
+# VIP bridge export (synthetic) memory record
+
+verdict: FAIL
+tmp dir: /home/user/vcc_exp/data/interim/vip_bridge_synthetic/S1/bridge.tmp.164999
+final dir: (not created)
+
+/usr/bin/time max RSS: 114132 kB = 0.109 GiB
+sampled largest process RSS: 15592 kB = 0.015 GiB
+elapsed (wall): 0:00.32
+major / minor page faults: 0 / 29930
+exit: 137  signal: 9  bridge_error: None
+cgroup memory.max 104857600  memory.swap.max 0
+cgroup memory.peak 0.098 GiB (anon + page cache)  memory.swap.peak 0
+sampled 1 s peaks: memory.current 0.004 GiB, anon 0.002 GiB, page cache 0.000 GiB
+memory.current after exit: 0.005 GiB
+memory.events: {'low': 0, 'high': 0, 'max': 42, 'oom': 1, 'oom_kill': 1, 'oom_group_kill': 0}
+
+export progress (last CHUNK line per vector): {}
+
+## step markers (VmRSS / VmHWM in GiB)
+
+## checks
+- exit_0_no_signal: FAIL
+- oom_0: FAIL
+- oom_kill_0: FAIL
+- swap_peak_0: PASS
+- markers_all_in_order: FAIL
+- bridge_complete_marker: FAIL
+- no_bridge_error: PASS
+- object_manifest_parse: FAIL
+- final_absent_before_rename: PASS
+
+## pre-run checks
+synthetic case S1 cap 100M started 2026-10-14T11:13:34+09:00
+scope: unit=vip-bridge-synthetic-S1-20261014-111334 MemoryMax=100M MemorySwapMax=0 OOMPolicy=continue tmp=/home/user/vcc_exp/data/interim/vip_bridge_synthetic/S1/bridge.tmp.164999 final=/home/user/vcc_exp/data/interim/vip_bridge_synthetic/S1/bridge_cap100M
+launch: 2026-10-14T11:13:34+09:00
+scope exit: 137 at 2026-10-14T11:13:35+09:00
+
+## raw wrapper log
+```
+Command terminated by signal 9
+	Command being timed: "Rscript --vanilla /home/user/vcc_exp/scripts/vip_rds_bridge_export.R /home/user/vcc_exp/data/interim/vip_bridge_synthetic/S1/object.rds /home/user/vcc_exp/data/interim/vip_bridge_synthetic/S1/bridge.tmp.164999"
+	User time (seconds): 0.27
+	System time (seconds): 0.04
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.32
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 114132
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 29930
+	Voluntary context switches: 24
+	Involuntary context switches: 290
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+CGROUP=/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/vip-bridge-synthetic-S1-20261014-111334.scope
+memory.max=104857600 memory.swap.max=0
+memory.peak=104857600 memory.swap.peak=0 memory.current=5865472
+sampled_1s_peak current=4345856 anon=2449408 file=4096 max_proc_rss_kb=15592
+memory.events: low 0 high 0 max 42 oom 1 oom_kill 1 oom_group_kill 0 
+EXIT=137
+```

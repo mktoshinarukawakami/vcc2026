@@ -1,0 +1,14 @@
+{
+  "at_utc": "2026-10-19T07:55:26.594326+00:00",
+  "status": "PASS",
+  "action": "Independent 2050-check review passed; correct superseded authorization inference in new reviewed stage only",
+  "new_stage": "/home/user/vcc/reports/multi_agent_scoreup/round_02_020_sprint/codex_handoff_20261019T051654Z/sealed_stage_20261019T0757_reviewed",
+  "metric_or_gate_changes": 0,
+  "numeric_validation_previous": "/home/user/vcc/reports/multi_agent_scoreup/round_02_020_sprint/codex_handoff_20261019T051654Z/STAGED_COLLECTION_VALIDATION.json",
+  "files": {
+    "SEALED_RESULTS.md": "0076736be14677415009e729825a8b130790bd30cb633e9516460175821b0ce8",
+    "sealed_results.json": "213be112d0a79521c7aceea187d3e41778ae2df892a4509ccf424ffc9ac22346"
+  },
+  "elapsed_s": 0.02140707099897554,
+  "maxrss_kib": 20560
+}

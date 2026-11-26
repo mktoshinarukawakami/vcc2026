@@ -1,0 +1,39 @@
+{
+  "schema": "safe-current-large-artifact-audit-v1",
+  "status": "PASS",
+  "code_SHA": "2745444872fc8f68910bd55a35364b4f925f84bf",
+  "tracked_dirty": "",
+  "checks": [
+    {
+      "path": "/home/user/vcc/data/interim/production_runs/mock_def_full/prediction.h5ad",
+      "expected_SHA256": "e5dbf21fc0c4f2df587f14d7d3d8b27821205d2e67bceb6d621599d2a3cdfe72",
+      "actual_SHA256": "e5dbf21fc0c4f2df587f14d7d3d8b27821205d2e67bceb6d621599d2a3cdfe72",
+      "bytes": 19204731840,
+      "wall_s": 40.67208957299954,
+      "unchanged_size_mtime": true,
+      "PASS": true
+    },
+    {
+      "path": "/home/user/vcc/data/interim/production_runs/validation_leaderboard/production_valcheck_v1/prediction_ABC.h5ad",
+      "expected_SHA256": "14fd66691beb9690cbc4a488edea689bb7ef03f27407138c4b35995cdd0303c7",
+      "actual_SHA256": "14fd66691beb9690cbc4a488edea689bb7ef03f27407138c4b35995cdd0303c7",
+      "bytes": 19204731840,
+      "wall_s": 91.61296245400081,
+      "unchanged_size_mtime": true,
+      "PASS": true
+    },
+    {
+      "path": "/home/user/vcc/data/interim/production_runs/validation_leaderboard/production_valcheck_v1/production_valcheck_v1.vcc",
+      "expected_SHA256": "fd75b979074719ecd2fe75a3483a5e1cb1026823696df2aa75ae812e2f59195c",
+      "actual_SHA256": "fd75b979074719ecd2fe75a3483a5e1cb1026823696df2aa75ae812e2f59195c",
+      "bytes": 3924049920,
+      "wall_s": 5.824767972999325,
+      "unchanged_size_mtime": true,
+      "PASS": true
+    }
+  ],
+  "wall_s": 138.1453355900012,
+  "peak_rss_kib": 34512,
+  "no_production_write": true,
+  "no_training_render_prep_submit": true
+}

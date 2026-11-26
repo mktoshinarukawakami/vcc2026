@@ -1,0 +1,25 @@
+{
+  "driver_sha256": "9b5beec1ea162bd1a795d262e8b26007def253b6066cd187e53215c46fc80810",
+  "source_pins": {
+    "safety_v2/launch_v2.py": "08f231929cfbd78922be42e355833c391b275b40b9f3eddf6f3a830365765e11",
+    "safety_v2/lifecycle_safety.py": "3ef36d1de74cfa1080344f580a83130e0bd397b88b333c5b649cd3b76f2d0e8c",
+    "resume_20261020_01/ide_controlplane_v2.py": "31edaf0c3b54bd9a524dac0a4112d7d738bda75d8bac94ce749b10600fae706e"
+  },
+  "classification_evidence_sha256": "3a7bf400d33ee75057129ce6554111e9172fc83fff153428f60b1af3a8deb313",
+  "classification_events": [],
+  "underlying_returncode": 0,
+  "kind": "prep",
+  "execute_requested": true,
+  "wall_s": 979.410025747,
+  "credential_reads": 0,
+  "submit_count": 0,
+  "upload_count": 0,
+  "safe_mutations": 0,
+  "plan_changes": 0,
+  "scientific_threshold_changes": 0,
+  "watchdog_threshold_changes": 0,
+  "resource_limit_changes": 0,
+  "build_waste_risk": "OPERATOR_ACCEPTED_RISK",
+  "account": "UNKNOWN",
+  "quota": "UNKNOWN"
+}

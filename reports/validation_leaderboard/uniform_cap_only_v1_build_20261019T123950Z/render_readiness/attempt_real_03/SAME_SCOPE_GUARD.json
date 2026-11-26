@@ -1,0 +1,44 @@
+{
+  "status": "PASS_BEFORE_EXEC",
+  "time_utc_epoch": 1792452998.1228957,
+  "unit": "uniform-cap-only-v1-render-20261019t233638-d6c9af64.scope",
+  "render_exec_attempted": true,
+  "self_cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/uniform-cap-only-v1-render-20261019t233638-d6c9af64.scope",
+  "effective": {
+    "memory.max": 24696061952,
+    "memory.swap.max": 8589934592,
+    "memory.high": "max"
+  },
+  "ancestors": [
+    {
+      "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/uniform-cap-only-v1-render-20261019t233638-d6c9af64.scope",
+      "memory.max": "24696061952",
+      "memory.swap.max": "8589934592",
+      "memory.high": "max"
+    },
+    {
+      "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice",
+      "memory.max": "max",
+      "memory.swap.max": "max",
+      "memory.high": "max"
+    },
+    {
+      "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service",
+      "memory.max": "max",
+      "memory.swap.max": "max",
+      "memory.high": "max"
+    },
+    {
+      "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice",
+      "memory.max": "max",
+      "memory.swap.max": "max",
+      "memory.high": "max"
+    },
+    {
+      "cgroup": "/sys/fs/cgroup/user.slice",
+      "memory.max": "max",
+      "memory.swap.max": "max",
+      "memory.high": "max"
+    }
+  ]
+}

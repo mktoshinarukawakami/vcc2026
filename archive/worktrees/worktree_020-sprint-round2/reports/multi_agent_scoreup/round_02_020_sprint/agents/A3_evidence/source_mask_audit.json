@@ -1,0 +1,66 @@
+{
+  "axis_genes": 18533,
+  "resolved_genes": 18102,
+  "unresolved_genes": 431,
+  "resolved_axis_injective": true,
+  "raw_var_masks": {
+    "K562_essential": {
+      "raw_var_gene_count": 8563,
+      "expected_detected": 7795,
+      "actual_detected": 7795,
+      "mask_mismatch_genes": 0
+    },
+    "RPE1": {
+      "raw_var_gene_count": 8749,
+      "expected_detected": 8116,
+      "actual_detected": 8116,
+      "mask_mismatch_genes": 0
+    },
+    "Jurkat": {
+      "raw_var_gene_count": 8882,
+      "expected_detected": 8125,
+      "actual_detected": 8125,
+      "mask_mismatch_genes": 0
+    },
+    "HepG2": {
+      "raw_var_gene_count": 9624,
+      "expected_detected": 8866,
+      "actual_detected": 8866,
+      "mask_mismatch_genes": 0
+    },
+    "K562_gwps": {
+      "raw_var_gene_count": 8248,
+      "expected_detected": 7541,
+      "actual_detected": 7541,
+      "mask_mismatch_genes": 0
+    },
+    "H1": {
+      "partitions": {
+        "train": {
+          "genes": 18080,
+          "detected": 17681
+        },
+        "validation": {
+          "genes": 18080,
+          "detected": 17697
+        },
+        "test": {
+          "genes": 18080,
+          "detected": 17697
+        }
+      },
+      "expected_AND_detected": 17681,
+      "actual_detected": 17681,
+      "mask_mismatch_genes": 0
+    },
+    "Orion": {
+      "gene_metadata_rows": 38606,
+      "all_resolved_18533_axis_genes_in_reference": 18102,
+      "HCT116_HEK293T_expected_detected": 18102,
+      "raw_all_batches_cell_ledger_unavailable": true
+    }
+  },
+  "X_or_counts_read": false,
+  "wall_seconds": 0.2934236526489258,
+  "max_rss_MiB": 190.86328125
+}

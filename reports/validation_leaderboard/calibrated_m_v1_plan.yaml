@@ -1,0 +1,69 @@
+schema: vcc-validation-preregistration-v1
+candidate: calibrated-m-v1
+registered_jst: "2026-10-21 (before render; frozen 0444 with sha256 sidecar)"
+user_decision: "Claude Code chat 2026-10-21: 'please use today's submit chance' then 'submit anyway' after being told the expected information value is low"
+submission_message: "calibrated-m-v1: uniform-cap-only-v1 + valcheck calibrated m only"
+submit_flags: "-m only (never -d); max one entry"
+parent:
+  name: uniform-cap-only-v1
+  entry_id: TvAqqxoBvyIklKNiOp3U
+  overall: 0.14824537985580574
+  raw: {PDS: 0.8179672984020809, MSE: 0.9190988398576483, NMAE: 0.9534545844057286, FID: 0.5045316390000618, REACH: 0.1320910795875101, JAC: 0.030862513974559053}
+  spec_sha256: d88001d219fa7541e0e4c186dbc916e4d2be652e7cb98104ffd30d0f0f1b9a5a
+reference_self_best:
+  name: production-valcheck-v1
+  entry_id: hJ6rKdMfhVja1qIBo3zH
+  overall: 0.14943430570404284
+  composition: "toki315 + uniform cap + calibrated m + stable (keyed) seeds"
+single_variable:
+  field: validation_spec.profile.m_initial
+  parent: {A: 1.54, B: 1.595, C: 1.6607}
+  candidate: {A: 1.535430634510876, B: 1.591029519452897, C: 1.6596656603695497}
+  relative_change: {A: -0.00297, B: -0.00249, C: -0.00060}
+  source: "production-valcheck-v1 calibration_D/E/F.json body.derived_m (D/E/F calibrated on context_A/B/C controls)"
+  caveat: "Transplanted, not re-calibrated: the Safe pipeline's calibration used CPM/PB D files with different file SHAs (e.g. A cpm 30da5ffd... vs this worktree 8a15e73e...); content equivalence is not verified."
+unchanged:
+  worktree: /home/user/vcc/worktrees/uniform-cap-only-v1
+  worktree_head: 5b780a8ce50bda5f1c1053a88082d9d73ce1b00c
+  art_json_sha256: b0722707d8a5d08b45bcbc143a49320061392c71aed2a2adcbe97503344fe23a
+  art_json_byte_identical_to_parent: true
+  spec_diff_vs_parent: "only profile.m_initial (+ resealed spec_sha256)"
+  seed_policy: legacy_toki315_v0 (global_seed 111101)
+  neighbor_policy: uniform_cis_cap_v1
+  config: configs/production.yaml (unchanged)
+candidate_spec:
+  path: /home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/calibrated_m_v1/validation_spec.json
+  spec_sha256: cb259022cd951e68d0a1beb2f975b5e3e9d99508dc746756ac7b764e095e9ca4
+  file_sha256: f33622085efc8d2b56411a59706f43b8a11677d5b49e95062504e88313fa1136
+render:
+  argv: "/home/user/vcc/.venv-ce/bin/python3 scripts/production/render_contexts.py --root <worktree> --spec <candidate_spec> --config <worktree>/configs/production.yaml --artifacts <run_dir>/art.json --run-dir <run_dir> --fixed-m"
+  run_dir: /home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/calibrated_m_v1
+  scope: "systemd-run --user --scope MemoryMax=23G MemorySwapMax=8G OOMPolicy=continue (parent's accepted render envelope)"
+  power: "temporary Windows AC sleep 180 -> 0 during render/prep, restored to 180 and verified afterwards"
+  renderer_gates: "renderer's own B/claim and diffcos gates must pass (exit 0); any gate failure = STOP, no retry"
+prep:
+  route: "vcc prep <prediction.h5ad> -g gene_names.csv --perts pert_counts.csv (dry-run first, then -o)"
+  scope: "systemd-run --user --scope OOMPolicy=continue (uncapped, as the parent's successful prep)"
+  stop_rules: "SwapFree < 4 GiB, or cgroup memory.pressure full avg60 >= 50 for 300 s, or AC offline > 60 s -> stop the scope; no automatic retry"
+  dryrun_gates: "estimated RAM <= 64 GiB, stored entries <= 2.52e9, contexts A/B/C=120000, cells 360000, genes 18533, targets verified"
+checks_before_submit:
+  - renderer exit 0 with gates passed
+  - prediction obs/var identical to parent prediction (row order, target labels, gene axis)
+  - vcc prep dry-run and full prep PASS; .vcc sha recorded
+  - fresh whoami: team Toshi / Fw2nY4ZmIxMozDnzFKPC, can_submit true, blockers empty
+prediction_ranges:
+  Overall: [0.1477, 0.1488]
+  PDS: [0.8172, 0.8186]
+  MSE: [0.9180, 0.9200]
+  NMAE: [0.9525, 0.9545]
+  FID: [0.5035, 0.5055]
+  REACH: [0.1280, 0.1370]
+  JAC: [0.0302, 0.0315]
+expected: "m-only change of <0.3% amplitude; expected |delta Overall vs parent| < 0.0005 (neutral)"
+decision_rules:
+  sanity_veto_if_any: ["Overall < 0.1460", "PDS < 0.812", "MSE > 0.930"]   # indicates a build bug -> investigate, record
+  m_effect: "delta = candidate - parent: >= +0.0005 M_POSITIVE; <= -0.0005 M_NEGATIVE; otherwise M_NEUTRAL"
+  seed_effect_estimate: "production-valcheck-v1 overall - candidate overall (assumes additivity)"
+  new_self_best_requires: "Overall > 0.149434"
+  automatic_final_profile_change: false
+  reach_alone_changes_adoption: false

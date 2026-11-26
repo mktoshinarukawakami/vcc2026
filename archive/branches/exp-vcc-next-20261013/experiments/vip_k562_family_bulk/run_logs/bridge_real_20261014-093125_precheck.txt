@@ -1,0 +1,22 @@
+real bridge run started 2026-10-14T09:31:25+09:00
+synthetic test: PASS (vip_bridge_synthetic_test.json)
+R.version.string: R version 4.5.2 (2025-10-31) 
+Matrix: 1.7.6 
+SeuratObject: 5.4.0 
+.libPaths():
+  /home/user/vcc_exp/.r-lib
+  /usr/local/lib/R/site-library
+  /usr/lib/R/site-library
+  /usr/lib/R/library
+
+input size=3611371127 md5=ac52c41233fc7a5a5c3810e0a075007f sha256=8012b3ac300034bb0ce6b22dfd258b1cc9581699bf93bfe7b0c52a8c4dbd9fe1
+hash check: MATCH (size, MD5, SHA-256)
+free disk on data/interim: 577 GB
+heavy-process check: none
+systemctl --user is-system-running: running
+               total        used        free      shared  buff/cache   available
+Mem:            25Gi       2.3Gi        17Gi       3.6Mi       6.0Gi        23Gi
+Swap:           48Gi       464Mi        47Gi
+scope: unit=vip-bridge-real-filtered-20261014-093125 MemoryMax=22G MemorySwapMax=0 OOMPolicy=continue tmp=/home/user/vcc_exp/data/interim/vip_k562_filtered_bridge.tmp.148095 final=/home/user/vcc_exp/data/interim/vip_k562_filtered_bridge
+launch: 2026-10-14T09:31:44+09:00
+scope exit: 137 at 2026-10-14T09:34:19+09:00

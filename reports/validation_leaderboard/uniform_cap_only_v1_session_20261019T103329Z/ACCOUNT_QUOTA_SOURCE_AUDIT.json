@@ -1,0 +1,69 @@
+{
+  "status": "VERIFIED_INSTALLED_SOURCE_ONLY; LIVE_ACCOUNT_AND_QUOTA_UNKNOWN",
+  "checked_utc": "2026-10-19T10:35:50.022619+00:00",
+  "cli_version": "0.2.0",
+  "channel": "release",
+  "version_evidence": "delegated unauthenticated CLI version/help inspection",
+  "source_sha256": {
+    "/home/user/.local/share/uv/tools/vcc-cli/lib/python3.11/site-packages/vcc/api.py": "4144d36aa05fa604e10c083b72ee336dc51849672cb831588796d282863a07c8",
+    "/home/user/.local/share/uv/tools/vcc-cli/lib/python3.11/site-packages/vcc/cli.py": "83545fcb5a908d544d89cd83b6f0d8a91963d3a467d9448a12174c5707f968b8",
+    "/home/user/.local/share/uv/tools/vcc-cli/lib/python3.11/site-packages/vcc/submit.py": "ab648c3c78fd5f8e09bccf259283810f169edb51b24944aeb8b6f0b5539af3b5"
+  },
+  "findings": [
+    {
+      "source": "api.py:149 get_me",
+      "method": "GET",
+      "path": "/api/cli/me",
+      "scope": "Live team/can_submit/blockers only, not numerical quota or validation-specific permission"
+    },
+    {
+      "source": "api.py:325 get_limits",
+      "method": "GET",
+      "path": "/api/cli/submissions/limits",
+      "documented_response": {
+        "limit_reached": "bool"
+      },
+      "undocumented_fields": "UNKNOWN until human-authorized live observation; do not default missing data"
+    },
+    {
+      "source": "api.py:414 get_submission",
+      "scope": "Known entry only; does not prove no in-flight entry across entire team"
+    },
+    {
+      "source": "cli.py:640 whoami / cli.py:349 _auth_context",
+      "scope": "CLI reads profile state; network fallback may return cached identity; require cached is False. Env-token path avoids identity-cache writes."
+    },
+    {
+      "source": "submit.py:51 IN_PROGRESS_STATES",
+      "in_progress": [
+        "uploading",
+        "launching",
+        "pending",
+        "scoring"
+      ],
+      "scope": "Local resume records are incomplete across operators/machines"
+    },
+    {
+      "source": "api.py:330 create_submission",
+      "scope": "POST creates an entry; must never be used as quota/phase/in-flight probe"
+    }
+  ],
+  "human_must_verify": [
+    "fresh authentication",
+    "expected team Toshi / Fw2nY4ZmIxMozDnzFKPC",
+    "can_submit true",
+    "explicit empty blockers",
+    "current UTC-day usage",
+    "remaining validation quota >=1",
+    "no team entry in flight",
+    "validation A/B/C currently allowed"
+  ],
+  "absent_evidence": "UNKNOWN -> STOP before build; not limit_reached is insufficient to establish all required gates",
+  "authenticated_requests_by_codex": 0,
+  "credential_reads_by_codex": 0,
+  "credential_writes_by_codex": 0,
+  "network_requests": 0,
+  "source_imports_executed": false,
+  "aggregate_agent_elapsed_s": "UNKNOWN",
+  "aggregate_agent_maxrss_kib": "UNKNOWN"
+}

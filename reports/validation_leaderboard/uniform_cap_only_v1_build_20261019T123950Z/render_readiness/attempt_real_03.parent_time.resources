@@ -1,0 +1,23 @@
+	Command being timed: "/usr/bin/python3 -B /home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/resume_20261020_01/execute_candidate.py render --authorization /home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/RESOURCE_AUTHORIZATION.json --attempt-dir /home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/render_readiness/attempt_real_03 --execute"
+	User time (seconds): 7288.10
+	System time (seconds): 590.04
+	Percent of CPU this job got: 376%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 34:54.18
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 18189008
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 14480
+	Minor (reclaiming a frame) page faults: 9997756
+	Voluntary context switches: 58878
+	Involuntary context switches: 845482
+	Swaps: 0
+	File system inputs: 108774816
+	File system outputs: 75062808
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

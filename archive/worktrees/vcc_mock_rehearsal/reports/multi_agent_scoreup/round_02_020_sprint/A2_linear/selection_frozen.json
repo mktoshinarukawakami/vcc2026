@@ -1,0 +1,607 @@
+{
+ "code_sha256": {
+  "a2_sealed.py": "a5999c54266fc19cfa6e98c309043adb3bd8a2ed3dd077adce206cb69ad342aa",
+  "linear_tensor_pb.py": "4b78926acec9c523f419dc2acc589b9b2df32d9823f728da0184861abd2f8966"
+ },
+ "created_utc": "2026-10-19T05:09:58Z",
+ "folds": {
+  "F1": {
+   "inner_tasks": [
+    "F1/HCT116",
+    "F1/HEK293T",
+    "F1/RPE1"
+   ],
+   "per_family": {
+    "mean": {
+     "config_id": "mean-cff0f99505",
+     "family": "mean",
+     "median_inner_centered_cosine": 0.022462384728991276,
+     "median_inner_mse_proxy": 0.9961002135192469,
+     "median_mean_rank": 127.625,
+     "params": {
+      "kappa": 1.0,
+      "kd_gate": -0.5,
+      "lam_shared": 0.01,
+      "mean_mode": "zero"
+     },
+     "params_sha256": "cff0f9950529a3cad0a92b10047fbd4759e074ee7c498c8416c778a6fc2aff3d",
+     "per_task_mean_rank": {
+      "F1/HCT116": 116.375,
+      "F1/HEK293T": 156.625,
+      "F1/RPE1": 127.625
+     }
+    },
+    "ridge_stack": {
+     "config_id": "ridge_stack-670e05297e",
+     "family": "ridge_stack",
+     "median_inner_centered_cosine": 0.022303507640909513,
+     "median_inner_mse_proxy": 0.9958106046451344,
+     "median_mean_rank": 75.625,
+     "params": {
+      "gene_features": [
+       "bias",
+       "expr_tgt",
+       "expr_src",
+       "expr_absdiff"
+      ],
+      "kappa": 0.25,
+      "kd_gate": -0.5,
+      "lam_dev": 1.0,
+      "lam_gene": 10.0,
+      "lam_shared": 0.01,
+      "mean_mode": "avg_fit",
+      "rho": 1.0,
+      "target_features": [
+       "one",
+       "energy",
+       "ncells"
+      ]
+     },
+     "params_sha256": "670e05297ee8ec003511cb38e7486e3a7639af6428c9f92fcbeb1b4cd49f7490",
+     "per_task_mean_rank": {
+      "F1/HCT116": 60.625,
+      "F1/HEK293T": 75.625,
+      "F1/RPE1": 223.625
+     }
+    },
+    "rrr": {
+     "config_id": "rrr-0a6fb4801e",
+     "family": "rrr",
+     "median_inner_centered_cosine": 0.015728697687072232,
+     "median_inner_mse_proxy": 0.99734686327826,
+     "median_mean_rank": 167.25,
+     "params": {
+      "k": 8,
+      "kappa": 1.0,
+      "kd_gate": null,
+      "lam": 0.1,
+      "mean_mode": "avg_fit",
+      "r": 64,
+      "rho": 1.0,
+      "sim_interaction": true
+     },
+     "params_sha256": "0a6fb4801e08acecc17f336bd266b562fd00ba10b36f9a0a9adf48c588ff00e4",
+     "per_task_mean_rank": {
+      "F1/HCT116": 167.25,
+      "F1/HEK293T": 307.75,
+      "F1/RPE1": 116.125
+     }
+    },
+    "tensor": {
+     "config_id": "tensor-5f519ce9fe",
+     "family": "tensor",
+     "median_inner_centered_cosine": 0.05812225140847607,
+     "median_inner_mse_proxy": 0.993607779383463,
+     "median_mean_rank": 1.5,
+     "params": {
+      "context_map": "kernel",
+      "k": 32,
+      "kappa": 1.0,
+      "kd_gate": null,
+      "lam_A": 0.01,
+      "lam_u": 0.01,
+      "mean_mode": "avg_fit",
+      "n_iter": 100,
+      "r": 64,
+      "tau": 20.0
+     },
+     "params_sha256": "5f519ce9fed707240e478ab8bf8459ef573ec4e9594a847d7f829d769e50a778",
+     "per_task_mean_rank": {
+      "F1/HCT116": 1.5,
+      "F1/HEK293T": 1.25,
+      "F1/RPE1": 91.875
+     }
+    }
+   },
+   "winner": {
+    "config_id": "tensor-5f519ce9fe",
+    "family": "tensor",
+    "median_inner_centered_cosine": 0.05812225140847607,
+    "median_inner_mse_proxy": 0.993607779383463,
+    "median_mean_rank": 1.5,
+    "params": {
+     "context_map": "kernel",
+     "k": 32,
+     "kappa": 1.0,
+     "kd_gate": null,
+     "lam_A": 0.01,
+     "lam_u": 0.01,
+     "mean_mode": "avg_fit",
+     "n_iter": 100,
+     "r": 64,
+     "tau": 20.0
+    },
+    "params_sha256": "5f519ce9fed707240e478ab8bf8459ef573ec4e9594a847d7f829d769e50a778",
+    "per_task_mean_rank": {
+     "F1/HCT116": 1.5,
+     "F1/HEK293T": 1.25,
+     "F1/RPE1": 91.875
+    }
+   }
+  },
+  "F2": {
+   "inner_tasks": [
+    "F2/HEK293T",
+    "F2/K562_essential",
+    "F2/RPE1"
+   ],
+   "per_family": {
+    "mean": {
+     "config_id": "mean-ada0cf5d2c",
+     "family": "mean",
+     "median_inner_centered_cosine": 0.17439703825954977,
+     "median_inner_mse_proxy": 0.9583950199636168,
+     "median_mean_rank": 135.875,
+     "params": {
+      "kappa": 1.0,
+      "kd_gate": null,
+      "lam_shared": 0.01,
+      "mean_mode": "zero"
+     },
+     "params_sha256": "ada0cf5d2c114625a414a1f7702ee377950db85c7684b31fd81e0fac6b7d5aa8",
+     "per_task_mean_rank": {
+      "F2/HEK293T": 241.125,
+      "F2/K562_essential": 42.625,
+      "F2/RPE1": 135.875
+     }
+    },
+    "ridge_stack": {
+     "config_id": "ridge_stack-809c6f7f82",
+     "family": "ridge_stack",
+     "median_inner_centered_cosine": 0.1605278310156038,
+     "median_inner_mse_proxy": 0.9518157901807358,
+     "median_mean_rank": 39.75,
+     "params": {
+      "gene_features": [
+       "bias",
+       "expr_tgt",
+       "expr_src",
+       "expr_absdiff",
+       "ctx_sim"
+      ],
+      "kappa": 1.0,
+      "kd_gate": -0.5,
+      "lam_dev": 1.0,
+      "lam_gene": 1000.0,
+      "lam_shared": 0.01,
+      "mean_mode": "avg_fit",
+      "rho": 0.5,
+      "target_features": [
+       "one",
+       "energy",
+       "ncells"
+      ]
+     },
+     "params_sha256": "809c6f7f82fe66c2ec6c6be80b6a0e6e9ce0046d79560a988c11d654f1d2c6a8",
+     "per_task_mean_rank": {
+      "F2/HEK293T": 39.75,
+      "F2/K562_essential": 30.625,
+      "F2/RPE1": 175.625
+     }
+    },
+    "rrr": {
+     "config_id": "rrr-5aa1b6b129",
+     "family": "rrr",
+     "median_inner_centered_cosine": 0.15728406414576862,
+     "median_inner_mse_proxy": 0.9538477045610461,
+     "median_mean_rank": 108.625,
+     "params": {
+      "k": 32,
+      "kappa": 1.0,
+      "kd_gate": -0.5,
+      "lam": 0.1,
+      "mean_mode": "avg_fit",
+      "r": 64,
+      "rho": 1.0,
+      "sim_interaction": false
+     },
+     "params_sha256": "5aa1b6b12960f68067014615bb074d0c128833c02ebd5ddb9dbc99a9c391dabf",
+     "per_task_mean_rank": {
+      "F2/HEK293T": 142.875,
+      "F2/K562_essential": 84.375,
+      "F2/RPE1": 108.625
+     }
+    },
+    "tensor": {
+     "config_id": "tensor-94af6e5f37",
+     "family": "tensor",
+     "median_inner_centered_cosine": 0.18273247071692472,
+     "median_inner_mse_proxy": 0.9499752645424031,
+     "median_mean_rank": 67.125,
+     "params": {
+      "context_map": "kernel",
+      "k": 32,
+      "kappa": 1.0,
+      "kd_gate": -0.5,
+      "lam_A": 0.01,
+      "lam_u": 0.01,
+      "mean_mode": "avg_fit",
+      "n_iter": 100,
+      "r": 256,
+      "tau": 20.0
+     },
+     "params_sha256": "94af6e5f37326b7ac057f701d3c2a2d9b185343fcd85d7bb6b53f8de01b13dce",
+     "per_task_mean_rank": {
+      "F2/HEK293T": 139.125,
+      "F2/K562_essential": 29.25,
+      "F2/RPE1": 67.125
+     }
+    }
+   },
+   "winner": {
+    "config_id": "ridge_stack-809c6f7f82",
+    "family": "ridge_stack",
+    "median_inner_centered_cosine": 0.1605278310156038,
+    "median_inner_mse_proxy": 0.9518157901807358,
+    "median_mean_rank": 39.75,
+    "params": {
+     "gene_features": [
+      "bias",
+      "expr_tgt",
+      "expr_src",
+      "expr_absdiff",
+      "ctx_sim"
+     ],
+     "kappa": 1.0,
+     "kd_gate": -0.5,
+     "lam_dev": 1.0,
+     "lam_gene": 1000.0,
+     "lam_shared": 0.01,
+     "mean_mode": "avg_fit",
+     "rho": 0.5,
+     "target_features": [
+      "one",
+      "energy",
+      "ncells"
+     ]
+    },
+    "params_sha256": "809c6f7f82fe66c2ec6c6be80b6a0e6e9ce0046d79560a988c11d654f1d2c6a8",
+    "per_task_mean_rank": {
+     "F2/HEK293T": 39.75,
+     "F2/K562_essential": 30.625,
+     "F2/RPE1": 175.625
+    }
+   }
+  },
+  "F3": {
+   "inner_tasks": [
+    "F3/HCT116",
+    "F3/K562_essential",
+    "F3/RPE1"
+   ],
+   "per_family": {
+    "mean": {
+     "config_id": "mean-cff0f99505",
+     "family": "mean",
+     "median_inner_centered_cosine": 0.16645867588061414,
+     "median_inner_mse_proxy": 0.9520027928183816,
+     "median_mean_rank": 127.625,
+     "params": {
+      "kappa": 1.0,
+      "kd_gate": -0.5,
+      "lam_shared": 0.01,
+      "mean_mode": "zero"
+     },
+     "params_sha256": "cff0f9950529a3cad0a92b10047fbd4759e074ee7c498c8416c778a6fc2aff3d",
+     "per_task_mean_rank": {
+      "F3/HCT116": 276.5,
+      "F3/K562_essential": 14.0,
+      "F3/RPE1": 127.625
+     }
+    },
+    "ridge_stack": {
+     "config_id": "ridge_stack-5b405298b3",
+     "family": "ridge_stack",
+     "median_inner_centered_cosine": 0.16043597010753918,
+     "median_inner_mse_proxy": 0.9527929836087956,
+     "median_mean_rank": 46.125,
+     "params": {
+      "gene_features": [
+       "bias",
+       "expr_tgt",
+       "expr_src",
+       "expr_absdiff",
+       "ctx_sim"
+      ],
+      "kappa": 0.25,
+      "kd_gate": -0.5,
+      "lam_dev": null,
+      "lam_gene": 10.0,
+      "lam_shared": 0.01,
+      "mean_mode": "avg_fit",
+      "rho": 0.5,
+      "target_features": [
+       "one",
+       "energy",
+       "ncells"
+      ]
+     },
+     "params_sha256": "5b405298b34a86c48ab4ef5356176851c7ef0cee8bec43f68d1e8cef7f3badf7",
+     "per_task_mean_rank": {
+      "F3/HCT116": 46.0,
+      "F3/K562_essential": 46.125,
+      "F3/RPE1": 157.625
+     }
+    },
+    "rrr": {
+     "config_id": "rrr-5aa1b6b129",
+     "family": "rrr",
+     "median_inner_centered_cosine": 0.1517989878242189,
+     "median_inner_mse_proxy": 0.9550630838813596,
+     "median_mean_rank": 111.375,
+     "params": {
+      "k": 32,
+      "kappa": 1.0,
+      "kd_gate": -0.5,
+      "lam": 0.1,
+      "mean_mode": "avg_fit",
+      "r": 64,
+      "rho": 1.0,
+      "sim_interaction": false
+     },
+     "params_sha256": "5aa1b6b12960f68067014615bb074d0c128833c02ebd5ddb9dbc99a9c391dabf",
+     "per_task_mean_rank": {
+      "F3/HCT116": 250.5,
+      "F3/K562_essential": 111.375,
+      "F3/RPE1": 104.125
+     }
+    },
+    "tensor": {
+     "config_id": "tensor-b770e13354",
+     "family": "tensor",
+     "median_inner_centered_cosine": 0.17440960171733305,
+     "median_inner_mse_proxy": 0.959811949755123,
+     "median_mean_rank": 79.875,
+     "params": {
+      "context_map": "linear",
+      "emb_dim": 1,
+      "emb_pen": 10.0,
+      "k": 32,
+      "kappa": 1.0,
+      "kd_gate": null,
+      "lam_A": 0.01,
+      "lam_u": 0.01,
+      "mean_mode": "avg_fit",
+      "n_iter": 100,
+      "r": 256
+     },
+     "params_sha256": "b770e133543909e81e02aeb459f940fbbf579ef26619e17d844ef45a3847ec1e",
+     "per_task_mean_rank": {
+      "F3/HCT116": 307.125,
+      "F3/K562_essential": 50.0,
+      "F3/RPE1": 79.875
+     }
+    }
+   },
+   "winner": {
+    "config_id": "ridge_stack-5b405298b3",
+    "family": "ridge_stack",
+    "median_inner_centered_cosine": 0.16043597010753918,
+    "median_inner_mse_proxy": 0.9527929836087956,
+    "median_mean_rank": 46.125,
+    "params": {
+     "gene_features": [
+      "bias",
+      "expr_tgt",
+      "expr_src",
+      "expr_absdiff",
+      "ctx_sim"
+     ],
+     "kappa": 0.25,
+     "kd_gate": -0.5,
+     "lam_dev": null,
+     "lam_gene": 10.0,
+     "lam_shared": 0.01,
+     "mean_mode": "avg_fit",
+     "rho": 0.5,
+     "target_features": [
+      "one",
+      "energy",
+      "ncells"
+     ]
+    },
+    "params_sha256": "5b405298b34a86c48ab4ef5356176851c7ef0cee8bec43f68d1e8cef7f3badf7",
+    "per_task_mean_rank": {
+     "F3/HCT116": 46.0,
+     "F3/K562_essential": 46.125,
+     "F3/RPE1": 157.625
+    }
+   }
+  },
+  "F4": {
+   "inner_tasks": [
+    "F4/HCT116",
+    "F4/HEK293T",
+    "F4/K562_essential"
+   ],
+   "per_family": {
+    "mean": {
+     "config_id": "mean-cff0f99505",
+     "family": "mean",
+     "median_inner_centered_cosine": 0.023173592801776065,
+     "median_inner_mse_proxy": 0.99884199078846,
+     "median_mean_rank": 100.875,
+     "params": {
+      "kappa": 1.0,
+      "kd_gate": -0.5,
+      "lam_shared": 0.01,
+      "mean_mode": "zero"
+     },
+     "params_sha256": "cff0f9950529a3cad0a92b10047fbd4759e074ee7c498c8416c778a6fc2aff3d",
+     "per_task_mean_rank": {
+      "F4/HCT116": 100.875,
+      "F4/HEK293T": 201.0,
+      "F4/K562_essential": 96.125
+     }
+    },
+    "ridge_stack": {
+     "config_id": "ridge_stack-7fe26d3a8f",
+     "family": "ridge_stack",
+     "median_inner_centered_cosine": 0.022784117229546874,
+     "median_inner_mse_proxy": 0.9985758887166857,
+     "median_mean_rank": 87.5,
+     "params": {
+      "gene_features": [
+       "bias",
+       "expr_tgt",
+       "expr_src",
+       "expr_absdiff",
+       "ctx_sim"
+      ],
+      "kappa": 0.25,
+      "kd_gate": null,
+      "lam_dev": null,
+      "lam_gene": 10.0,
+      "lam_shared": 0.01,
+      "mean_mode": "avg_fit",
+      "rho": 0.5,
+      "target_features": [
+       "one",
+       "energy",
+       "ncells"
+      ]
+     },
+     "params_sha256": "7fe26d3a8fa75c135b787200e25d769c84a99519b0d6159247f8fc916daf6160",
+     "per_task_mean_rank": {
+      "F4/HCT116": 115.625,
+      "F4/HEK293T": 87.5,
+      "F4/K562_essential": 71.625
+     }
+    },
+    "rrr": {
+     "config_id": "rrr-8ba0a03ee9",
+     "family": "rrr",
+     "median_inner_centered_cosine": 0.009665367534217493,
+     "median_inner_mse_proxy": 0.999338503419429,
+     "median_mean_rank": 215.625,
+     "params": {
+      "k": 32,
+      "kappa": 1.0,
+      "kd_gate": null,
+      "lam": 0.001,
+      "mean_mode": "avg_fit",
+      "r": 64,
+      "rho": 1.0,
+      "sim_interaction": false
+     },
+     "params_sha256": "8ba0a03ee9bf6bb6fed2b0499a4b20c6ea6dbc2d2b66176071e0fbafe2b65e25",
+     "per_task_mean_rank": {
+      "F4/HCT116": 215.625,
+      "F4/HEK293T": 274.875,
+      "F4/K562_essential": 179.375
+     }
+    },
+    "tensor": {
+     "config_id": "tensor-6dccb4ce17",
+     "family": "tensor",
+     "median_inner_centered_cosine": 0.04919715422708697,
+     "median_inner_mse_proxy": 0.9977599636550274,
+     "median_mean_rank": 5.75,
+     "params": {
+      "context_map": "kernel",
+      "k": 32,
+      "kappa": 1.0,
+      "kd_gate": -0.5,
+      "lam_A": 0.01,
+      "lam_u": 0.01,
+      "mean_mode": "avg_fit",
+      "n_iter": 100,
+      "r": 64,
+      "tau": 20.0
+     },
+     "params_sha256": "6dccb4ce17c4afa73c3acaa95be0838340b43e1ea3bd960598ce8b31845651d5",
+     "per_task_mean_rank": {
+      "F4/HCT116": 5.75,
+      "F4/HEK293T": 4.75,
+      "F4/K562_essential": 77.75
+     }
+    }
+   },
+   "winner": {
+    "config_id": "tensor-6dccb4ce17",
+    "family": "tensor",
+    "median_inner_centered_cosine": 0.04919715422708697,
+    "median_inner_mse_proxy": 0.9977599636550274,
+    "median_mean_rank": 5.75,
+    "params": {
+     "context_map": "kernel",
+     "k": 32,
+     "kappa": 1.0,
+     "kd_gate": -0.5,
+     "lam_A": 0.01,
+     "lam_u": 0.01,
+     "mean_mode": "avg_fit",
+     "n_iter": 100,
+     "r": 64,
+     "tau": 20.0
+    },
+    "params_sha256": "6dccb4ce17c4afa73c3acaa95be0838340b43e1ea3bd960598ce8b31845651d5",
+    "per_task_mean_rank": {
+     "F4/HCT116": 5.75,
+     "F4/HEK293T": 4.75,
+     "F4/K562_essential": 77.75
+    }
+   }
+  }
+ },
+ "grid": "grid_v1a.json",
+ "grid_sha256": "63758c57d78823c67109f78119240b8ae09131d48dc9e48207edd0fc20ae4576",
+ "inner_max_queries": 1000,
+ "manifest_sha256": "22a4950e50a282fd0e018384212621f3293d69add5606bad3301571e3929ad60",
+ "metric_implementation": "A4 a4sealed.metrics + gate amplitude rule (inner Safe-analog norms)",
+ "metrics": [
+  [
+   "centered_cosine",
+   1
+  ],
+  [
+   "strong_quartile_cosine",
+   1
+  ],
+  [
+   "top100_sign",
+   1
+  ],
+  [
+   "mse_proxy",
+   -1
+  ]
+ ],
+ "n_configs_grid": 332,
+ "rule": "Pre-registered rule: per fold, rank configs on the 4 selection metrics; mean rank per fold;\n    score = median over folds; minimum wins; ties -> lower median MSE metric -> config_id.",
+ "select_rows_sha256": {
+  "F1__HCT116": "7dbbd0152ad7a20100a298969d5e9b1f68fa449b58a3c5a0c13f32fe3681d5b9",
+  "F1__HEK293T": "dbd34d5b1855d7a0429c1d940d8ce914730b88d7c720dd985f39cd77a313428a",
+  "F1__RPE1": "d9ba2411cb3a6d475f8906990fbc2d2ba793eafe5d66f1a6499717db5aefdc13",
+  "F2__HEK293T": "6e2888efed918f5342a466ae58c46e2e4ff1959978a806019d1986b136035a57",
+  "F2__K562_essential": "3d03202d3e048d57f74416ae1feda1941670bbe4fb94f01e5a18311a009344c3",
+  "F2__RPE1": "7b4b3704daaf41f36cbb343815909654a1a0c556b32fb4db00263fa401569f7a",
+  "F3__HCT116": "b79c0d523fa291f4c0a50bdb1b1441c95e222c939dab5a6546f425d921bdd560",
+  "F3__K562_essential": "2b35a66d21b98adc208d045e41a200d2fd3ec5caca39462bfe23858cd0e26a5a",
+  "F3__RPE1": "e4d27b52e745f860a82084e9f50a77db34584ed11ae7bfd67e34aafe02d5534a",
+  "F4__HCT116": "106c3e9ed8b89d497a7e819be6e82fd8d1a9c5518ba03ce647d2d40528e07f6c",
+  "F4__HEK293T": "3e0345de29797d0ac4614d74e48e693596fbf7aec1279a2d63e192b9c70f175c",
+  "F4__K562_essential": "cd5b76844fb8fb794355f22a4ceeff1eb3a1c3d0614cab4ff2482a590de85b5f"
+ },
+ "version": "A2 selection v1 (nested, inner VAL only)"
+}

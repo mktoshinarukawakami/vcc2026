@@ -1,0 +1,41 @@
+{
+  "schema": "sealed-benchmark-status-v1",
+  "status": "BLOCKED_BEFORE_REAL_DATA_EVALUATION",
+  "Safe_reference": "synthetic minimal weighted vote proxy implemented; no production Safe parity",
+  "Safe_heldout_metrics": null,
+  "linear_heldout_metrics": null,
+  "STATE_heldout_metrics": null,
+  "hard_gates": "NOT_EVALUATED",
+  "alpha": null,
+  "selected_model": null,
+  "real_fit_count": 0,
+  "real_evaluation_count": 0,
+  "STATE_smoke": "prior synthetic mechanics record reused; no new STATE run",
+  "sealing": "BLOCKED_DRAFT; accepted=false; frozen=false",
+  "leakage": "UNKNOWN/strict all-input overlap FAIL, not zero",
+  "reason_record": "STOP_RECORD.json",
+  "official_Overall_prediction": null,
+  "unit_test_metrics_do_not_count_as_real_benchmark": true,
+  "sealing_draft": "sealed_split_manifest.json",
+  "accepted_real_split_sha256": null,
+  "synthetic_mechanics": {
+    "scope": "SYNTHETIC_ONLY_NOT_BIOLOGICAL_PERFORMANCE",
+    "status": "PASS",
+    "tests_passed": 39,
+    "wall_s": 2.3026103020001756,
+    "peak_rss_kib": 121052,
+    "resource_caps": "RLIMIT_AS1GiB; RLIMIT_CPU600s; wall600s; BLAS1",
+    "result_path": "reports/multi_agent_scoreup/round_02_020_sprint/implementation_checks/synthetic_tests_attempt_02/result.json",
+    "result_sha256": "fdbe4c97630c44a5a950a9c48c5c20e04d8ab4bfb5efc4a6d70c06fdfab5bebb"
+  },
+  "real_admissibility_receipt": {
+    "path": "reports/multi_agent_scoreup/round_02_020_sprint/implementation_checks/real_metadata_preflight_after_review/admissibility.json",
+    "sha256": "ae37e4158093c2f9f22b2c6a4a8c9cc9855f70222f23ea8e31c174cbb95489dd",
+    "status": "BLOCKED",
+    "response_payloads_decoded": 0,
+    "wall_s": 0.2249814709994098,
+    "peak_rss_kib": 61904
+  },
+  "split_draft_sha256": "cb3e12b706c90764254e1218bc437ce3dd5cbf1dc1879024256bd7cd60117412",
+  "split_draft_TSV_sha256": "3e4d5ac09f57420f133e8f1393db6e0f6b7b6bb987761f6bdff5d1efecdd1976"
+}

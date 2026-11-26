@@ -1,0 +1,649 @@
+{
+ "run_id": "mock_def_full",
+ "root": "/home/user/vcc_mock_rehearsal",
+ "started": "2026-10-15T12:31:07.437582",
+ "spec": "/home/user/vcc_mock_rehearsal/reports/mock_def/normalized_spec.json",
+ "spec_sha256": "5eb3d5b4ce8237317adeb42e000eb686932ca11849e00c51b1bcad3d2db151ab",
+ "config": "/home/user/vcc_mock_rehearsal/configs/production.yaml",
+ "config_sha256": "e62885857a62d2c25a907920b13af3f2875ce188ac0d0a3f04fa2714b039a1e6",
+ "cache_root": "/home/user/vcc_mock_rehearsal/data/interim/production_cache/mock_def_full",
+ "stages": {
+  "preflight": {
+   "started": "2026-10-15T23:45:33.612475",
+   "steps": [],
+   "verdict": "PASS",
+   "heavy_build_ready": true,
+   "blockers": [],
+   "problems": [],
+   "state": "READY_FOR_PREP",
+   "status": "ok",
+   "seconds": 10.5,
+   "maxrss_gib": 0.2807884216308594
+  },
+  "pairs": {
+   "started": "2026-10-15T23:45:44.126007",
+   "steps": [],
+   "reused": 3,
+   "status": "ok",
+   "seconds": 0.1,
+   "maxrss_gib": 0.2807884216308594
+  },
+  "dmat_cpm": {
+   "started": "2026-10-15T23:45:44.253561",
+   "steps": [],
+   "reused": 3,
+   "status": "ok",
+   "seconds": 0.2,
+   "maxrss_gib": 0.2807884216308594
+  },
+  "dmat_pb": {
+   "started": "2026-10-15T23:45:44.499473",
+   "steps": [],
+   "reused": 3,
+   "status": "ok",
+   "seconds": 0.3,
+   "maxrss_gib": 0.2807884216308594
+  },
+  "prom": {
+   "started": "2026-10-15T23:45:44.755411",
+   "steps": [],
+   "reused": 6,
+   "status": "ok",
+   "seconds": 0.5,
+   "maxrss_gib": 0.2807884216308594
+  },
+  "nb50": {
+   "started": "2026-10-15T23:45:45.250096",
+   "steps": [],
+   "reused": 3,
+   "status": "ok",
+   "seconds": 0.4,
+   "maxrss_gib": 0.2807884216308594
+  },
+  "calibrate": {
+   "started": "2026-10-15T23:45:45.634297",
+   "steps": [],
+   "reused": 3,
+   "status": "ok",
+   "seconds": 0.1,
+   "maxrss_gib": 0.2807884216308594
+  },
+  "resolve": {
+   "started": "2026-10-15T23:45:45.761321",
+   "steps": [],
+   "resolved_spec_sha256": "b99746de6238a81ffaf0a19784ebd7c55f46bd13136309c384ef76dcef757141",
+   "written": false,
+   "status": "ok",
+   "seconds": 0.3,
+   "maxrss_gib": 0.2807884216308594
+  },
+  "render": {
+   "started": "2026-10-15T23:45:46.030625",
+   "steps": [
+    {
+     "step": "render",
+     "rc": 0,
+     "seconds": 27.3,
+     "log": "/home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/logs/render.log",
+     "unit": "vcc-mock-def-full-render-234546",
+     "memory_peak_gib": 5.4,
+     "swap_peak_gib": 0.0,
+     "oom": false,
+     "journal": [
+      "Started vcc-mock-def-full-render-234546.scope - [systemd-run] /home/user/vcc/.venv-ce/bin/python3 scripts/production/render_contexts.py --root /home/user/vcc_mock_rehearsal --spec /home/user/vcc_mock_rehearsal/reports/mock_def/normalized_spec.json --config /home/user/vcc_mock_rehearsal/configs/production.yaml --artifacts /home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/render_artifacts.json --run-dir /home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full --phase render --resolved-spec /home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/resolved_submission_spec.json.",
+      "vcc-mock-def-full-render-234546.scope: Consumed 27.006s CPU time over 27.236s wall clock time, 5.4G memory peak."
+     ]
+    }
+   ],
+   "status": "ok",
+   "seconds": 27.7,
+   "maxrss_gib": 0.2807884216308594
+  },
+  "validate": {
+   "started": "2026-10-15T23:46:13.694994",
+   "steps": [],
+   "reused": true,
+   "status": "ok",
+   "seconds": 9.0,
+   "maxrss_gib": 0.2807884216308594
+  },
+  "prep_dry_run": {
+   "started": "2026-10-16T10:59:06.953341",
+   "steps": [
+    {
+     "step": "prep_dry_run",
+     "rc": 0,
+     "seconds": 420.4,
+     "log": "/home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/logs/prep_dry_run.log",
+     "unit": "vcc-mock-def-full-prep-dry-run-105924",
+     "memory_peak_gib": 22.4,
+     "swap_peak_gib": 23.9,
+     "oom": false,
+     "journal": [
+      "Started vcc-mock-def-full-prep-dry-run-105924.scope - [systemd-run] /usr/bin/bash scripts/production/prep_and_submit.sh /home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/prediction.h5ad /home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/mock_only/prediction.vcc /home/user/vcc_mock_rehearsal/reports/mock_def/normalized_spec.json --dry-run.",
+      "vcc-mock-def-full-prep-dry-run-105924.scope: Consumed 3min 25.152s CPU time over 7min 354ms wall clock time, 22.4G memory peak, 23.9G memory swap peak."
+     ]
+    }
+   ],
+   "status": "ok",
+   "seconds": 438.8,
+   "maxrss_gib": 0.11913299560546875
+  },
+  "prep": {
+   "started": "2026-10-16T11:06:33.717164",
+   "steps": [
+    {
+     "step": "prep",
+     "rc": -15,
+     "seconds": 672.3,
+     "log": "/home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/logs/prep.log",
+     "unit": "vcc-mock-def-full-prep-110656",
+     "memory_peak_gib": 23.7,
+     "swap_peak_gib": 26.5,
+     "oom": false,
+     "journal": [
+      "Stopping vcc-mock-def-full-prep-110656.scope - [systemd-run] /usr/bin/bash scripts/production/prep_and_submit.sh /home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/prediction.h5ad /home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/mock_only/prediction.vcc /home/user/vcc_mock_rehearsal/reports/mock_def/normalized_spec.json...",
+      "Stopped vcc-mock-def-full-prep-110656.scope - [systemd-run] /usr/bin/bash scripts/production/prep_and_submit.sh /home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/prediction.h5ad /home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/mock_only/prediction.vcc /home/user/vcc_mock_rehearsal/reports/mock_def/normalized_spec.json.",
+      "vcc-mock-def-full-prep-110656.scope: Consumed 5min 17.631s CPU time over 11min 13.167s wall clock time, 23.7G memory peak, 26.5G memory swap peak."
+     ]
+    }
+   ],
+   "status": "FAILED",
+   "error": "prep exited -15; see /home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/logs/prep.log",
+   "seconds": 696.3,
+   "maxrss_gib": 0.11809539794921875
+  }
+ },
+ "gates": [
+  {
+   "stage": "preflight",
+   "at": "2026-10-15T12:31:18",
+   "state": "READY_FOR_DMAT",
+   "reasons": [
+    "D not built / not verified for D: pairs not built (key unresolved)",
+    "D not built / not verified for E: pairs not built (key unresolved)",
+    "D not built / not verified for F: pairs not built (key unresolved)",
+    "m unresolved (expected before calibration)"
+   ]
+  },
+  {
+   "stage": "end",
+   "at": "2026-10-15T12:31:18",
+   "state": "READY_FOR_DMAT",
+   "reasons": [
+    "D not built / not verified for D: pairs not built (key unresolved)",
+    "D not built / not verified for E: pairs not built (key unresolved)",
+    "D not built / not verified for F: pairs not built (key unresolved)",
+    "m unresolved (expected before calibration)"
+   ]
+  },
+  {
+   "stage": "pairs",
+   "at": "2026-10-15T12:31:20",
+   "state": "READY_FOR_DMAT",
+   "reasons": [
+    "D not built / not verified for D: pairs not built (key unresolved)",
+    "D not built / not verified for E: pairs not built (key unresolved)",
+    "D not built / not verified for F: pairs not built (key unresolved)",
+    "m unresolved (expected before calibration)"
+   ]
+  },
+  {
+   "stage": "end",
+   "at": "2026-10-15T12:31:53",
+   "state": "READY_FOR_DMAT",
+   "reasons": [
+    "D not built / not verified for D: nb50 missing",
+    "D not built / not verified for E: nb50 missing",
+    "D not built / not verified for F: nb50 missing",
+    "m unresolved (expected before calibration)"
+   ]
+  },
+  {
+   "stage": "dmat_cpm",
+   "at": "2026-10-15T12:31:55",
+   "state": "READY_FOR_DMAT",
+   "reasons": [
+    "D not built / not verified for D: nb50 missing",
+    "D not built / not verified for E: nb50 missing",
+    "D not built / not verified for F: nb50 missing",
+    "m unresolved (expected before calibration)"
+   ]
+  },
+  {
+   "stage": "end",
+   "at": "2026-10-15T16:03:51",
+   "state": "READY_FOR_DMAT",
+   "reasons": [
+    "D not built / not verified for D: nb50 missing",
+    "D not built / not verified for E: nb50 missing",
+    "D not built / not verified for F: nb50 missing",
+    "m unresolved (expected before calibration)"
+   ]
+  },
+  {
+   "stage": "pairs",
+   "at": "2026-10-15T17:40:47",
+   "state": "READY_FOR_DMAT",
+   "reasons": [
+    "D not built / not verified for D: nb50 missing",
+    "D not built / not verified for E: nb50 missing",
+    "D not built / not verified for F: nb50 missing",
+    "m unresolved (expected before calibration)"
+   ]
+  },
+  {
+   "stage": "end",
+   "at": "2026-10-15T17:40:47",
+   "state": "READY_FOR_DMAT",
+   "reasons": [
+    "D not built / not verified for D: nb50 missing",
+    "D not built / not verified for E: nb50 missing",
+    "D not built / not verified for F: nb50 missing",
+    "m unresolved (expected before calibration)"
+   ]
+  },
+  {
+   "stage": "dmat_cpm",
+   "at": "2026-10-15T17:40:49",
+   "state": "READY_FOR_DMAT",
+   "reasons": [
+    "D not built / not verified for D: nb50 missing",
+    "D not built / not verified for E: nb50 missing",
+    "D not built / not verified for F: nb50 missing",
+    "m unresolved (expected before calibration)"
+   ]
+  },
+  {
+   "stage": "end",
+   "at": "2026-10-15T17:40:49",
+   "state": "READY_FOR_DMAT",
+   "reasons": [
+    "D not built / not verified for D: nb50 missing",
+    "D not built / not verified for E: nb50 missing",
+    "D not built / not verified for F: nb50 missing",
+    "m unresolved (expected before calibration)"
+   ]
+  },
+  {
+   "stage": "dmat_pb",
+   "at": "2026-10-15T17:40:50",
+   "state": "READY_FOR_DMAT",
+   "reasons": [
+    "D not built / not verified for D: nb50 missing",
+    "D not built / not verified for E: nb50 missing",
+    "D not built / not verified for F: nb50 missing",
+    "m unresolved (expected before calibration)"
+   ]
+  },
+  {
+   "stage": "end",
+   "at": "2026-10-15T22:57:47",
+   "state": "READY_FOR_DMAT",
+   "reasons": [
+    "D not built / not verified for D: nb50 missing",
+    "D not built / not verified for E: nb50 missing",
+    "D not built / not verified for F: nb50 missing",
+    "m unresolved (expected before calibration)"
+   ]
+  },
+  {
+   "stage": "prom",
+   "at": "2026-10-15T22:58:02",
+   "state": "READY_FOR_DMAT",
+   "reasons": [
+    "D not built / not verified for D: nb50 missing",
+    "D not built / not verified for E: nb50 missing",
+    "D not built / not verified for F: nb50 missing",
+    "m unresolved (expected before calibration)"
+   ]
+  },
+  {
+   "stage": "nb50",
+   "at": "2026-10-15T22:58:03",
+   "state": "READY_FOR_DMAT",
+   "reasons": [
+    "D not built / not verified for D: nb50 missing",
+    "D not built / not verified for E: nb50 missing",
+    "D not built / not verified for F: nb50 missing",
+    "m unresolved (expected before calibration)"
+   ]
+  },
+  {
+   "stage": "end",
+   "at": "2026-10-15T22:58:07",
+   "state": "READY_FOR_CALIBRATION",
+   "reasons": [
+    "m unresolved: no calibration artifact for ['D', 'E', 'F']"
+   ]
+  },
+  {
+   "stage": "calibrate",
+   "at": "2026-10-15T22:58:17",
+   "state": "READY_FOR_CALIBRATION",
+   "reasons": [
+    "m unresolved: no calibration artifact for ['D', 'E', 'F']"
+   ]
+  },
+  {
+   "stage": "calibrate",
+   "at": "2026-10-15T22:58:17",
+   "state": "READY_FOR_CALIBRATION",
+   "reasons": [
+    "m unresolved: no calibration artifact for ['D', 'E', 'F']"
+   ]
+  },
+  {
+   "stage": "end",
+   "at": "2026-10-15T23:19:10",
+   "state": "READY_FOR_CALIBRATION",
+   "reasons": [
+    "calibrated; resolved spec not written yet"
+   ]
+  },
+  {
+   "stage": "resolve",
+   "at": "2026-10-15T23:19:21",
+   "state": "READY_FOR_CALIBRATION",
+   "reasons": [
+    "calibrated; resolved spec not written yet"
+   ]
+  },
+  {
+   "stage": "end",
+   "at": "2026-10-15T23:19:21",
+   "state": "READY_FOR_RENDER",
+   "reasons": [
+    "render not complete: prediction not complete"
+   ]
+  },
+  {
+   "stage": "render",
+   "at": "2026-10-15T23:19:24",
+   "state": "READY_FOR_RENDER",
+   "reasons": [
+    "render not complete: prediction not complete"
+   ]
+  },
+  {
+   "stage": "end",
+   "at": "2026-10-15T23:42:40",
+   "state": "READY_FOR_RENDER",
+   "reasons": [
+    "output validation not PASS for this prediction: not run"
+   ]
+  },
+  {
+   "stage": "validate",
+   "at": "2026-10-15T23:42:57",
+   "state": "READY_FOR_RENDER",
+   "reasons": [
+    "output validation not PASS for this prediction: not run"
+   ]
+  },
+  {
+   "stage": "end",
+   "at": "2026-10-15T23:44:45",
+   "state": "READY_FOR_PREP",
+   "reasons": [
+    "prep not done: no artifact"
+   ]
+  },
+  {
+   "stage": "preflight",
+   "at": "2026-10-15T23:45:44",
+   "state": "READY_FOR_PREP",
+   "reasons": [
+    "prep not done: no artifact"
+   ]
+  },
+  {
+   "stage": "pairs",
+   "at": "2026-10-15T23:45:44",
+   "state": "READY_FOR_PREP",
+   "reasons": [
+    "prep not done: no artifact"
+   ]
+  },
+  {
+   "stage": "dmat_cpm",
+   "at": "2026-10-15T23:45:44",
+   "state": "READY_FOR_PREP",
+   "reasons": [
+    "prep not done: no artifact"
+   ]
+  },
+  {
+   "stage": "dmat_pb",
+   "at": "2026-10-15T23:45:44",
+   "state": "READY_FOR_PREP",
+   "reasons": [
+    "prep not done: no artifact"
+   ]
+  },
+  {
+   "stage": "prom",
+   "at": "2026-10-15T23:45:44",
+   "state": "READY_FOR_PREP",
+   "reasons": [
+    "prep not done: no artifact"
+   ]
+  },
+  {
+   "stage": "nb50",
+   "at": "2026-10-15T23:45:45",
+   "state": "READY_FOR_PREP",
+   "reasons": [
+    "prep not done: no artifact"
+   ]
+  },
+  {
+   "stage": "calibrate",
+   "at": "2026-10-15T23:45:45",
+   "state": "READY_FOR_PREP",
+   "reasons": [
+    "prep not done: no artifact"
+   ]
+  },
+  {
+   "stage": "resolve",
+   "at": "2026-10-15T23:45:45",
+   "state": "READY_FOR_PREP",
+   "reasons": [
+    "prep not done: no artifact"
+   ]
+  },
+  {
+   "stage": "render",
+   "at": "2026-10-15T23:45:46",
+   "state": "READY_FOR_PREP",
+   "reasons": [
+    "prep not done: no artifact"
+   ]
+  },
+  {
+   "stage": "validate",
+   "at": "2026-10-15T23:46:13",
+   "state": "READY_FOR_PREP",
+   "reasons": [
+    "prep not done: no artifact"
+   ]
+  },
+  {
+   "stage": "end",
+   "at": "2026-10-15T23:46:22",
+   "state": "READY_FOR_PREP",
+   "reasons": [
+    "prep not done: no artifact"
+   ]
+  },
+  {
+   "stage": "prep_dry_run",
+   "at": "2026-10-16T10:41:00",
+   "state": "READY_FOR_PREP",
+   "reasons": [
+    "prep not done: no artifact"
+   ]
+  },
+  {
+   "stage": "prep_dry_run",
+   "at": "2026-10-16T10:59:09",
+   "state": "READY_FOR_PREP",
+   "reasons": [
+    "prep not done: no artifact"
+   ]
+  },
+  {
+   "stage": "end",
+   "at": "2026-10-16T11:06:26",
+   "state": "READY_FOR_PREP",
+   "reasons": [
+    "prep not done: no artifact"
+   ]
+  },
+  {
+   "stage": "prep",
+   "at": "2026-10-16T11:06:34",
+   "state": "READY_FOR_PREP",
+   "reasons": [
+    "prep not done: no artifact"
+   ]
+  }
+ ],
+ "invocations": [
+  {
+   "at": "2026-10-15T12:31:08",
+   "stages": [
+    "preflight"
+   ]
+  },
+  {
+   "at": "2026-10-15T12:31:20",
+   "stages": [
+    "pairs"
+   ]
+  },
+  {
+   "at": "2026-10-15T12:31:55",
+   "stages": [
+    "dmat_cpm"
+   ]
+  },
+  {
+   "at": "2026-10-15T17:40:47",
+   "stages": [
+    "pairs"
+   ]
+  },
+  {
+   "at": "2026-10-15T17:40:49",
+   "stages": [
+    "dmat_cpm"
+   ]
+  },
+  {
+   "at": "2026-10-15T17:40:50",
+   "stages": [
+    "dmat_pb"
+   ]
+  },
+  {
+   "at": "2026-10-15T22:58:02",
+   "stages": [
+    "prom",
+    "nb50"
+   ]
+  },
+  {
+   "at": "2026-10-15T22:58:16",
+   "stages": [
+    "calibrate"
+   ]
+  },
+  {
+   "at": "2026-10-15T23:19:21",
+   "stages": [
+    "resolve"
+   ]
+  },
+  {
+   "at": "2026-10-15T23:19:24",
+   "stages": [
+    "render"
+   ]
+  },
+  {
+   "at": "2026-10-15T23:42:57",
+   "stages": [
+    "validate"
+   ]
+  },
+  {
+   "at": "2026-10-15T23:45:33",
+   "stages": [
+    "preflight",
+    "pairs",
+    "dmat_cpm",
+    "dmat_pb",
+    "prom",
+    "nb50",
+    "calibrate",
+    "resolve",
+    "render",
+    "validate"
+   ]
+  },
+  {
+   "at": "2026-10-16T10:40:58",
+   "stages": [
+    "prep_dry_run"
+   ]
+  },
+  {
+   "at": "2026-10-16T10:59:06",
+   "stages": [
+    "prep_dry_run"
+   ]
+  },
+  {
+   "at": "2026-10-16T11:06:33",
+   "stages": [
+    "prep"
+   ]
+  }
+ ],
+ "plan_keys": {
+  "D": {
+   "pairs": "7ba62d1e3e7cb58b570dafb685b829e5da7c60970dd62e6a746e9f2bb28a3cc1",
+   "dmat_cpm": "7d3d2e17752a188f94c913f2bc46cb2016ccf6db1c6a31700bd3950412953bc4",
+   "dmat_pb": "68d75c083c982d5f58675429fa9f889c79c4dc7a21f0134449e6effcdc73849c",
+   "prom_cpm": "e4185aba30b30e3bca35258dd0d4d592b81a794e2c2ebeb8bf9a45f91dd8110b",
+   "prom_pb": "b2b590e884a036d6c410cfb7b5df089f34d8e5e35f8c77972638f09d70e87f35",
+   "nb50": "479aa8d37ab8e55b52675ace1e3c819eeb6c515d84a76e08adffe2baf8d5c86b"
+  },
+  "E": {
+   "pairs": "9344394061b0145ac0a62bfcc466bc7c011f7802f72bebf8d0adde26ae5ce1e9",
+   "dmat_cpm": "5362280f2714f96affd4fed55216816415ad240bd526953810ff125c7a43df19",
+   "dmat_pb": "f2df9f362d027008d4cfda2f58f909ae1fb7813c80e180148bfb592db6e1d892",
+   "prom_cpm": "59dbd2aebc41678fa3a7730552bd2efefc5f64551950c3b113ea3860b73f508d",
+   "prom_pb": "e61e1d63d29ab174614258f66f6fc76d529d33a1cbacf43204474e47e064b814",
+   "nb50": "2e890483efc50e7ad2097a85788395923e7f1df647cf1d561fd9fc450aa67b77"
+  },
+  "F": {
+   "pairs": "637519d16bf837b8114e5f69ce5192053e4a5b638133d1bf94a92711bb890a6e",
+   "dmat_cpm": "9c41ffd7db02bf268aa7bb5f41c1de7a98dcbf3f236a4b24e69a796547820c93",
+   "dmat_pb": "fe33b8f9f0207e95a56675ab805353804c524c4c66f475013dec34b9635053b3",
+   "prom_cpm": "186268fa232baace0ef20da483da89845ff180ee8f7c0235f077142799b4a3a7",
+   "prom_pb": "bdf457dc73e080cd1873af18bbc36b5b457da07b3af34cf7afa9d0a54b4b90fa",
+   "nb50": "117c1e1bac1b477a994d17994d21317f7f94c7e0df86fcfc2f6796c3afab2866"
+  }
+ },
+ "preflight": {
+  "verdict": "PASS",
+  "heavy_build_ready": true
+ },
+ "state": "READY_FOR_PREP",
+ "status": "FAILED at prep",
+ "finished": "2026-10-16T11:06:26.185632",
+ "resolved_spec_sha256": "b99746de6238a81ffaf0a19784ebd7c55f46bd13136309c384ef76dcef757141"
+}

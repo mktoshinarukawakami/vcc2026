@@ -1,0 +1,2 @@
+{"entry_id": "3afbD9jMGgmjJYDIL53b", "file_path": "2026/submissions/<redacted-email>/3afbD9jMGgmjJYDIL53b/calibrated_m_v1.vcc", "model_name": "calibrated-m-v1: uniform-cap-only-v1 + valcheck calibrated m only", "is_final": false, "bytes_uploaded": 3923886080, "md5_verified": true, "job_name": "projects/vcc-prod/locations/us-west1/jobs/vcc-metrics-prod-3afbd9jmggmjjydil53b", "prepared_from": null, "final_status": null}
+EXIT=0

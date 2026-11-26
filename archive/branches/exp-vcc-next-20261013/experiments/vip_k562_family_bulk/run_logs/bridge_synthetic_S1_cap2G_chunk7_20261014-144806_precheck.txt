@@ -1,0 +1,4 @@
+synthetic case S1 cap 2G memory_high none started 2026-10-14T14:48:06+09:00
+scope: unit=vip-bridge-synthetic-S1-20261014-144806 MemoryHigh=unset MemoryMax=2G MemorySwapMax=0 OOMPolicy=continue tmp=/home/user/vcc_exp/data/interim/vip_bridge_synthetic/S1/bridge.tmp.171929 final=/home/user/vcc_exp/data/interim/vip_bridge_synthetic/S1/bridge_cap2G_chunk7
+launch: 2026-10-14T14:48:06+09:00
+scope exit: 0 at 2026-10-14T14:48:33+09:00

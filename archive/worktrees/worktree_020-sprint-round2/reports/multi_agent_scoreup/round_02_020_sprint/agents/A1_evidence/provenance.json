@@ -1,0 +1,152 @@
+{
+  "schema": "A1-independent-state-initial-provenance-v1",
+  "audit_at_utc": "2026-10-18T03:57:46.391641+00:00",
+  "evidence_pack_manifest_sha256": "41b51553a9573465ef4068da9a51317566f637f08abe0e3c69ea16b6e01d008b",
+  "evidence_manifest_checked": 42,
+  "evidence_manifest_mismatches": [],
+  "user_handoff_sha256": "aafabd275e5ada18450fbe73a00c21695e2a7aabd91d5a5dce3ee6a371a9485d",
+  "smoke_pairs": [
+    {
+      "inherited": "reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/smoke_artifacts/results/verify.json",
+      "sandbox": "/home/user/vcc_state_sandbox/smoke/logs/verify.json",
+      "sha256": "75185b7f201ec6f5ab499f3b4d31b3a77cbae79d02bfb7e99e76bd6308fb33d0",
+      "sandbox_sha256": "75185b7f201ec6f5ab499f3b4d31b3a77cbae79d02bfb7e99e76bd6308fb33d0",
+      "equal": true
+    },
+    {
+      "inherited": "reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/smoke_artifacts/results/cmp_AB.json",
+      "sandbox": "/home/user/vcc_state_sandbox/smoke/logs/cmp_AB.json",
+      "sha256": "defc968fbe919e38c127730a455b4e0407a4ebb2b9bf336850ee72f220eccf6b",
+      "sandbox_sha256": "defc968fbe919e38c127730a455b4e0407a4ebb2b9bf336850ee72f220eccf6b",
+      "equal": true
+    },
+    {
+      "inherited": "reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/smoke_artifacts/results/cmp_AC.json",
+      "sandbox": "/home/user/vcc_state_sandbox/smoke/logs/cmp_AC.json",
+      "sha256": "e700d8b0839da8320b04c190863f1df8d1bd4dd14500eca2402dc74cf8f7bdc9",
+      "sandbox_sha256": "e700d8b0839da8320b04c190863f1df8d1bd4dd14500eca2402dc74cf8f7bdc9",
+      "equal": true
+    },
+    {
+      "inherited": "reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/smoke_artifacts/results/runA_resolved_config.yaml",
+      "sandbox": "/home/user/vcc_state_sandbox/smoke/runs/runA/config.yaml",
+      "sha256": "ce87d612909d882759437655c9c617fa05cd94462ad2bfbcf5eebb091311d6b9",
+      "sandbox_sha256": "ce87d612909d882759437655c9c617fa05cd94462ad2bfbcf5eebb091311d6b9",
+      "equal": true
+    },
+    {
+      "inherited": "reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/smoke_artifacts/requirements.lock.txt",
+      "sandbox": "/home/user/vcc_state_sandbox/requirements.lock.txt",
+      "sha256": "24ca0ebab19565af2b22f1c44154ae0550c4546b52ea00dccf3956149f28100c",
+      "sandbox_sha256": "24ca0ebab19565af2b22f1c44154ae0550c4546b52ea00dccf3956149f28100c",
+      "equal": true
+    },
+    {
+      "inherited": "reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/smoke_artifacts/requirements_cpu_hashes.lock.txt",
+      "sandbox": "/home/user/vcc_state_sandbox/requirements_cpu_hashes.lock.txt",
+      "sha256": "b5c0c581ac98f371ee6bee592eb301dd64cbf7be702e32855c6c016e60c3b215",
+      "sandbox_sha256": "b5c0c581ac98f371ee6bee592eb301dd64cbf7be702e32855c6c016e60c3b215",
+      "equal": true
+    },
+    {
+      "inherited": "reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/smoke_artifacts/scripts/make_synth.py",
+      "sandbox": "/home/user/vcc_state_sandbox/scripts/make_synth.py",
+      "sha256": "7277299adbab047a5e01c19875176f10d94d77bc33784e09435b08f597cad703",
+      "sandbox_sha256": "7277299adbab047a5e01c19875176f10d94d77bc33784e09435b08f597cad703",
+      "equal": true
+    },
+    {
+      "inherited": "reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/smoke_artifacts/scripts/train_smoke.sh",
+      "sandbox": "/home/user/vcc_state_sandbox/scripts/train_smoke.sh",
+      "sha256": "4f533a5ddfb897804d015b1008306165ca92a7b94c86aea162136a8b1d3b7b20",
+      "sandbox_sha256": "4f533a5ddfb897804d015b1008306165ca92a7b94c86aea162136a8b1d3b7b20",
+      "equal": true
+    }
+  ],
+  "synthetic_raw": {
+    "path": "/home/user/vcc_state_sandbox/smoke/data/raw/synth_raw.h5ad",
+    "bytes": 5173978,
+    "sha256": "e972c3ab4f9bdba5463bb77d18ad48143e984f1b2fb14951c21e1ac17f312b40"
+  },
+  "installed_state_record": {
+    "source_files_checked": 108,
+    "mismatches": [],
+    "scope": "installed RECORD integrity only; not GitHub tag attestation"
+  },
+  "local_source_hashes": [
+    {
+      "path": "reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/smoke_report.json",
+      "sha256": "9a1b0363948f9d4558d7062b13749d7298c9e4dfe1027e6992fe87713688ee8e"
+    },
+    {
+      "path": "reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/gh_commits_main.json",
+      "sha256": "7a6757b45c31d8bea8e403a30e9ccf69a6d29d7bf601213785473cbe88a6a520"
+    },
+    {
+      "path": "reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/gh_tags.json",
+      "sha256": "ece45119dd143b871037bc7ce1dfb8dfc45744d4e360bddfaf15180ce729655d"
+    },
+    {
+      "path": "reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/pypi_arc-state.json",
+      "sha256": "91277ac6bbd230d6ad891ef9539261b3d17f25be03bf137775fb6afb24ca0ebe"
+    },
+    {
+      "path": "reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/pypi_provenance_whl_0.11.1.json",
+      "sha256": "2438fe1b295321869b044d35074ace9572ad71ed0a3c6227134336a67f3002e2"
+    },
+    {
+      "path": "reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/smoke_artifacts/scripts/verify_smoke.py",
+      "sha256": "9ffcc374cc0c6dc2226f640eff6e52c3d92d55a0108749836de172197a95d4b4"
+    },
+    {
+      "path": "reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/smoke_artifacts/results/smoke_time_trainA.txt",
+      "sha256": "39559cbd8e83e0272285061f7168a88deb0bf89494ca843d4692892adb87feb6"
+    },
+    {
+      "path": "reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/smoke_artifacts/results/probe_time_probe_sm.txt",
+      "sha256": "8b234e79f4843e50c9ca025c50844b90b79fab11de2b9aaa989ce772ac1499de"
+    },
+    {
+      "path": "reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/smoke_artifacts/results/probe_time_probe_sm2.txt",
+      "sha256": "ea9968ab299ab4cbaa2e736dbf60d858e6004d67061a2932054c0c318af7e8ad"
+    }
+  ],
+  "prior_pins": {
+    "github_main": "9bbfe78a434a55205e4de834e1ea99f85f7a3add",
+    "github_v0_11_1": "cc22e694f9d16b2a817fc91d115d58650b69c745",
+    "installed_arc_state": "0.11.1",
+    "st_hvg_replogle_hf": "bb6a9562cbbf1fd152df14cc53b4cc7517c77175",
+    "se_600m_hf": "5a9a80f44f7ce32ce57059933ef0d735d7c10ce5"
+  },
+  "current_primary_web": {
+    "repository": "https://github.com/ArcInstitute/state",
+    "commit_history": "https://github.com/ArcInstitute/state/commits/main/",
+    "release": "https://github.com/ArcInstitute/state/releases/tag/v0.11.1",
+    "code_license": "https://raw.githubusercontent.com/ArcInstitute/state/cc22e694f9d16b2a817fc91d115d58650b69c745/LICENSE",
+    "model_license": "https://raw.githubusercontent.com/ArcInstitute/state/main/MODEL_LICENSE.md",
+    "acceptable_use": "https://raw.githubusercontent.com/ArcInstitute/state/main/MODEL_ACCEPTABLE_USE_POLICY.md",
+    "observed_commits_match_prior_pins": true,
+    "live_latest_sha": "UNKNOWN",
+    "reason": "GitHub web cache crawl is earlier than audit date; API unavailable in web; shell DNS resolution failed",
+    "colab_current_content": "login only; inherited notebook inspected as prior source",
+    "hf_current_revision": "UNKNOWN; pinned raw card fetch failed"
+  },
+  "fresh_action_counts": {
+    "training": 0,
+    "full_training": 0,
+    "install": 0,
+    "clone": 0,
+    "weights_download": 0,
+    "dataset_download": 0,
+    "d_build": 0,
+    "render": 0,
+    "prep": 0,
+    "submit": 0,
+    "upload": 0,
+    "git_mutation": 0,
+    "safe_write": 0
+  },
+  "verdict": "HOLD_NEEDS_DATA",
+  "smoke_reuse": "mechanics evidence only; no quality PASS",
+  "report_sha256": "bd3e3dcd0c1c4996d6233bfb61c0b0ea8caa3397418529fab331abf8cdc05a0c"
+}

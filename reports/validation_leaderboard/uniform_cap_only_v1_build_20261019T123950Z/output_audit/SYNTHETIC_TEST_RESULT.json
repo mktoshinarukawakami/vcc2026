@@ -1,0 +1,30 @@
+{
+  "status": "PASS_SYNTHETIC_ONLY",
+  "tests": 32,
+  "unittest_elapsed_s": 0.436,
+  "time_wall_s": 0.65,
+  "maxrss_kib": 58376,
+  "swaps_reported_by_time": 0,
+  "real_output_audit": "NOT_EXECUTED",
+  "render": "NOT_EXECUTED",
+  "prep": "NOT_EXECUTED",
+  "auth": "NOT_EXECUTED",
+  "submit_upload_count": 0,
+  "sources_sha256": {
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/audit_prediction.py": "bf8f9fecf24e39287cf831e75aa618f0ef32d8f9859516c9c5daf407ec7c2008",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/test_audit_prediction.py": "a7936cfeaf2aaf7df45cec985439daf78ebf433cc012410d0f95bfe9b8e68579",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/README.md": "a6113f1fd51ec51422b1f4b73060dda40af15eda9be1d0d6609915c9329e1b17",
+    "/home/user/vcc_item2/reports/final_spec/item1_full_render_compat.json": "8240de43329aad28dd36d8260c0b954612eac7800f9805587d5d1f9d2ab7be20",
+    "/home/user/vcc_item2/reports/final_spec/item1_full_render_block_hashes.tsv": "99d52cda33688e64687fd5ee2a908b65fdbcf6cdf55a237a2f63600f16b35943",
+    "/home/user/vcc_item2/scripts/production/full_render_compat.py": "8d1f0158c81b7635fcaab7582e5b4a5c7759308eb6acafa4fe1063183ff6fe44",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/CANDIDATE_METADATA.json": "e7236bbcb2474df69710520d2e3b79c912a7b85180b23aa0f49c47d1e34f33ff",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/INPUT_HASH_AUDIT.json": "ebe755d5592946b98dec07eef07efeef58be2e11133e830365b08b218254b596",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/coordinate_audit/attempt_01/COORDINATE_AUDIT.json": "6a046fd2c00f79bbfd5b633b92b5295e126e8329ad7274521784ec40576b1c20",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_plan.yaml": "68a2aa03fdda876785e36e3e66ce6c9093ed232c795279f00284e272cfa0f162"
+  },
+  "logs_sha256": {
+    "synthetic_attempt_01.log": "e5e1e024b7211626eaffe8983e99188c5c99b99d7581b1e6415faaa68da838fd",
+    "synthetic_attempt_01.resources": "956b8a3035e8568de56993022059d811f2a05c143e7d53ba640ccd3f0bc05ba9"
+  },
+  "recorded_utc": "2026-10-19T12:56:19.785455+00:00"
+}

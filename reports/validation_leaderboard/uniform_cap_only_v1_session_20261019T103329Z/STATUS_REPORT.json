@@ -1,0 +1,145 @@
+{
+  "candidate": "uniform-cap-only-v1",
+  "status": "STOP_PENDING_HUMAN_FRESH_LOGIN_AND_LIVE_QUOTA",
+  "report_utc": "2026-10-19T10:35:50.022619+00:00",
+  "report_jst": "2026-10-19T19:35:50.022619+09:00",
+  "stopped_before_build": true,
+  "operator_decision": "OPERATOR_DECISION.json",
+  "authorization_already_provided": true,
+  "submission_message": "uniform-cap-only-v1: toki315 + B/C 2-50kb CPM cap only",
+  "reason": "User instruction section 2 requires fresh human login and live quota/validation eligibility before build; not yet VERIFIED.",
+  "human_login_status": "AWAITING_USER_RESPONSE",
+  "items": [
+    {
+      "number": 1,
+      "item": "live account/quota",
+      "result": "UNKNOWN。本人fresh login完了の連絡なし。live whoami、limits、全team in-flight、validation受付可否は未照会。"
+    },
+    {
+      "number": 2,
+      "item": "plan SHA",
+      "result": "NOT_CREATED。正式planはまだ作成・凍結していない。OPERATOR_DECISION.jsonはplanの代用品ではない。"
+    },
+    {
+      "number": 3,
+      "item": "worktree/HEAD",
+      "result": "候補worktree/branchは未作成。参照したmain HEAD=57bc39db7588e47de2be7d1e2d65e8be8e424da6。これは候補HEADではない。"
+    },
+    {
+      "number": 4,
+      "item": "input hashes",
+      "result": "NOT_CHECKED。指定parent semantic SHAは期待値のみ：00cdb4f6bfd497c5ecc1e87c243a71ca9384dfe0fd196aba4d8a91fb4e5d054d。D/PB/axis/targets/coverage/seed/mの照合は未実行。"
+    },
+    {
+      "number": 5,
+      "item": "render preflight",
+      "result": "NOT_EXECUTED。account/quota gateでbuild前STOP。AC/sleep/lid/reboot/disk/effective scopeは未検証。"
+    },
+    {
+      "number": 6,
+      "item": "A equality",
+      "result": "NOT_CHECKED。300/300 byte-identicalの実測証拠なし。"
+    },
+    {
+      "number": 7,
+      "item": "B/C scope audit",
+      "result": "NOT_CHECKED。D変更座標・target集合、cap対象外block差分0は未検証。"
+    },
+    {
+      "number": 8,
+      "item": "render resources",
+      "result": "NOT_EXECUTED。wall time / peak RSS / peak swap / output sizeは未測定。"
+    },
+    {
+      "number": 9,
+      "item": "prediction SHA/semantic SHA",
+      "result": "NOT_CREATED。新しいpredictionはない。"
+    },
+    {
+      "number": 10,
+      "item": "B/claim",
+      "result": "NOT_EVALUATED。m再校正・fallback・B/claim調整は行っていない。"
+    },
+    {
+      "number": 11,
+      "item": "prep dry-run",
+      "result": "NOT_EXECUTED。stored entries / estimated RAMはUNKNOWN。"
+    },
+    {
+      "number": 12,
+      "item": "full prep resources",
+      "result": "NOT_EXECUTED。watchdogやprepのlaunchなし。"
+    },
+    {
+      "number": 13,
+      "item": ".vcc SHA",
+      "result": "NOT_CREATED。新しい.vccはない。"
+    },
+    {
+      "number": 14,
+      "item": "entry ID",
+      "result": "NOT_CREATED。create/upload/submitは行っていない。"
+    },
+    {
+      "number": 15,
+      "item": "Overall/rank",
+      "result": "NOT_EVALUATED。数値なし。"
+    },
+    {
+      "number": 16,
+      "item": "raw/scaled metrics",
+      "result": "NOT_EVALUATED。数値なし。"
+    },
+    {
+      "number": 17,
+      "item": "vs toki315",
+      "result": "NOT_EVALUATED。既存artifactをREADYへ昇格させていない。"
+    },
+    {
+      "number": 18,
+      "item": "vs production-valcheck-v1",
+      "result": "NOT_EVALUATED。Safeを変更していない。本sessionでSafe大容量artifactの再hashは行っていない。"
+    },
+    {
+      "number": 19,
+      "item": "preregistered classification",
+      "result": "NOT_APPLICABLE。結果も凍結planもない。"
+    },
+    {
+      "number": 20,
+      "item": "remaining quota",
+      "result": "UNKNOWN。0とも1以上とも推測しない。"
+    },
+    {
+      "number": 21,
+      "item": "submit/upload count",
+      "result": "0 / 0（本session）。createも0。UTC日全体の使用数はUNKNOWN。"
+    }
+  ],
+  "counts": {
+    "build": 0,
+    "render": 0,
+    "prep_dry_run": 0,
+    "prep": 0,
+    "create_entry": 0,
+    "submit": 0,
+    "upload": 0,
+    "heavy_jobs": 0,
+    "downloads": 0,
+    "commit": 0,
+    "tag": 0,
+    "push": 0,
+    "safe_mutations": 0,
+    "production_code_config_mutations": 0
+  },
+  "tracked_diff_paths": [],
+  "staged_paths": [],
+  "main_head": "57bc39db7588e47de2be7d1e2d65e8be8e424da6",
+  "historical_report_hash_snapshot": {
+    "/home/user/vcc/reports/validation_leaderboard/pb_route_final_closure.md": "aa247cedc8fea5d2ed4188d546bc08899836e90c48b7f0ecb2e34723030bddc6",
+    "/home/user/vcc/reports/validation_leaderboard/today_submission_decision.yaml": "25178663fb4229c608a95defb6a5b481d941361934edaa1d88c5b375e6cd4b49",
+    "/home/user/vcc/reports/validation_leaderboard/today_candidate_inventory.md": "ed7a29da7df3fae82843a10899a0e8e86fc6f6e3a28f373a5694926819d24cf3",
+    "/home/user/vcc/docs/final_login_runbook.md": "429faa2c1d75a176f77d0011df3997dc92033d58ee350e0cd6cd5b66962c58cc"
+  },
+  "note": "Historical records are unchanged by this session; this snapshot does not constitute a pre-session rehash or a new Safe artifact audit."
+}

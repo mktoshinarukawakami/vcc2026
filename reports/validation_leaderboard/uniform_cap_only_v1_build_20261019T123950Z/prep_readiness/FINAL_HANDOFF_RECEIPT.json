@@ -1,0 +1,25 @@
+{
+  "status": "CODE_AND_SYNTHETIC_TESTS_PASS_REAL_INTEGRATION_NOT_OPERATIONAL",
+  "tests": 33,
+  "source_sha256": {
+    "candidate_prep.py": "1fee296ba5fc3824679779d7a3057dc2831b41762e4f35a0f0cfd320f8384df3",
+    "test_candidate_prep.py": "ba76e8f4fd20a5501069ab922a66cd2bf50ac2848de3b7e36377a7acec511d23",
+    "README.md": "75e94cb1cba9d0972912d19a92354047fac23a14199589e58a00a20ce29a02c7",
+    "RESOURCE_MEASUREMENT_LIMITATION.md": "e97dbc7e84188925d4b69c637c7585c48932231bcb85011a9479ddca88bd50d6",
+    "TEST_RESULT.json": "28bb4385706a0a26ab0c565fdeeeb09a545e93c5a8d11bf43888e418ea581507"
+  },
+  "limitations": [
+    "parent must hold shared power restore context around fresh gates and execute",
+    "actual full scope effective max limits not yet measured",
+    "watch resource maxima sampled lowerbounds; finalscopejournal receipt integration remains TODO",
+    "independent vcc audit not part of this wrapper"
+  ],
+  "real_prep": 0,
+  "scope_launches": 0,
+  "power_changes": 0,
+  "auth": 0,
+  "submit": 0,
+  "upload": 0,
+  "safe_changes": 0,
+  "at_utc": "2026-10-19T12:58:12.767131+00:00"
+}

@@ -1,0 +1,4 @@
+candidate	verdict	mechanics_smoke	real_heldout_metrics	hard_gates	feasibility	main_blockers
+state_pb_v1	HOLD_NEEDS_DATA	prior synthetic PASS reused; not biological quality	NOT_EVALUATED	NOT_EVALUATED	CPU full training infeasible; cloud/HPC allocation UNKNOWN	guide/cell evidence; input/checkpoint readiness; use-conditions compatibility
+linear_tensor_pb_v1	HOLD_NEEDS_DATA	new synthetic ridge/guards 39 PASS; no real fit	NOT_EVALUATED	NOT_EVALUATED	small scalar/stack ridge CPU plan; real walltime unmeasured	guide/cell evidence; nested selection; output mask/units; Safe analog fidelity
+state_cpm_direction_v1 / linear_cpm_direction_v1 (conditional)	HOLD_NEEDS_DATA	NOT_IMPLEMENTED	NOT_EVALUATED	NOT_APPLICABLE	starts only after PB/Stage1 gates	PB gates not evaluated; outside current lightweight implementation

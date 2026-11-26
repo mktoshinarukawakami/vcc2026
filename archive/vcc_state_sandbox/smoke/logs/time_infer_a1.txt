@@ -1,0 +1,23 @@
+	Command being timed: ".venv/bin/state tx infer --model-dir smoke/runs/runA --checkpoint smoke/runs/runA/checkpoints/final.ckpt --adata smoke/data/infer/ctC_ctrl_template.h5ad --pert-col target_gene --all-perts --virtual-cells-per-pert 40 --seed 42 --output smoke/infer_out/pred_a1.h5ad"
+	User time (seconds): 7.35
+	System time (seconds): 1.22
+	Percent of CPU this job got: 110%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:07.78
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 770300
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 136889
+	Voluntary context switches: 148
+	Involuntary context switches: 23
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 3696
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

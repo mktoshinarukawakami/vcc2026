@@ -1,0 +1,1 @@
+{"probe": "unlisted_root_attr_and_obs_dataset_final_labels", "observed": "ACCEPTED", "fixture_only": true, "scope": "Existing checks enforce actual scoring context vector ABC and empty auxiliary groups, but ignore additional root attributes and obs datasets."}

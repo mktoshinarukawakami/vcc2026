@@ -1,0 +1,24 @@
+Command exited with non-zero status 1
+	Command being timed: "/usr/bin/python3 -B /home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/audit_execution_v1/run_audit.py --kind output --attempt-dir /home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/audit_execution_v1/attempt_output_01 --execute -- /home/user/vcc/.venv/bin/python -B /home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/audit_prediction.py --render-receipt /home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/render_readiness/attempt_real_03/RENDER_COMPLETION.json --output-dir /home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/attempt_real_01"
+	User time (seconds): 52.57
+	System time (seconds): 126.11
+	Percent of CPU this job got: 96%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:05.19
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 246132
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 103
+	Minor (reclaiming a frame) page faults: 15817190
+	Voluntary context switches: 2212
+	Involuntary context switches: 993
+	Swaps: 0
+	File system inputs: 9009888
+	File system outputs: 112
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1

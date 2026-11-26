@@ -1,0 +1,18 @@
+{
+ "at": "2026-10-16T10:40:37+09:00",
+ "reason": "pre-J check failed at 2026-10-15T23:48:05 (AC idle sleep found at 14400 s, not set by Claude); user said 'please continue' to the recommended option: restore AC idle sleep = never, then run J",
+ "found": {"STANDBYIDLE": {"AC_s": 14400, "DC_s": 180}, "HIBERNATEIDLE": {"AC": "0 (never)", "DC": "0x7fffffff"}, "LIDACTION": {"AC": "0", "DC": "0"}},
+ "set": {"STANDBYIDLE": {"AC_s": "0 (never)", "DC_s": "180 (unchanged)"}},
+ "commands": ["powercfg /setacvalueindex SCHEME_CURRENT SUB_SLEEP STANDBYIDLE 0", "powercfg /setactive SCHEME_CURRENT"],
+ "restore_to_found": ["powercfg /setacvalueindex SCHEME_CURRENT SUB_SLEEP STANDBYIDLE 14400", "powercfg /setactive SCHEME_CURRENT"],
+ "restore_to_original_before_rehearsal": "see host_power.json (AC 300 s, DC 7200 s, lid AC 1)",
+ "events_since_last_record": [
+  {"at": "2026-10-16T03:4x..05:23:50+09:00", "event": "host sleep (wall/monotonic divergence 6102 s; consistent with AC idle 14400 s)"},
+  {"at": "2026-10-16T05:24..05:48:00+09:00", "event": "host sleep (divergence 1445 s)"},
+  {"at": "2026-10-16T05:54:25+09:00", "event": "AC offline"},
+  {"at": "2026-10-16T05:56:16+09:00", "event": "Windows event 1074: StartMenuExperienceHost on behalf of user user initiated power off (Other, unplanned); 05:56:20 Kernel-Power 42 low-power entry; WSL VM ended (previous boot ends 05:56:21); memory_monitor.tsv tail has NUL bytes"},
+  {"at": "2026-10-16T07:46:03+09:00", "event": "Windows resumed; WSL boot 07:46:38; ext4 (sdd) journal recovery complete"},
+  {"at": "2026-10-16T10:4x+09:00", "event": "post-restart integrity check PASS (post_restart_integrity.json); nothing was running during the shutdown (orchestrator had stopped before J at 23:48:05)"}
+ ],
+ "ac_online_now": "1", "battery": "Charging 94%"
+}

@@ -1,0 +1,297 @@
+{
+ "schema": "baseline_artifacts_lock/1",
+ "baseline": "toki315_20261013",
+ "model_name": "とき315号",
+ "baseline_git_sha": "9a6defb657d60e559bb51cff22b539dbdca50754",
+ "baseline_config_sha256": "41e351bb2764045807908d381584fb46e7bbdfa38dad2ff28ee0668cbfd56499",
+ "baseline_config_sha256_definition": "sha256 of json.dumps(baseline.yaml['config'], sort_keys=True, ensure_ascii=False)",
+ "baseline_record_dir": "/home/user/vcc_exp/experiments/baselines/toki315_20261013",
+ "toki315_semantic_sha256": "00cdb4f6bfd497c5ecc1e87c243a71ca9384dfe0fd196aba4d8a91fb4e5d054d",
+ "toki315_prediction": {
+  "path": "/home/user/vcc/data/interim/vcc_submission_v11_topline_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom_dualmoment_pbamp0.2_pbanti0.75_pbvoteagree-punchnorm1.15_mctx-b095-k200/prediction_v11_topline.h5ad",
+  "sha256": "d02e64934c77ca6340ca725ba1d4ef7fe0196b7b3ea730f33ed155503be001b2",
+  "bytes": 19202912128,
+  "created": "2026-10-07T22:19:24+0900",
+  "modified": "2026-10-07T22:20:16+0900"
+ },
+ "validation_spec_sha256": "24913fc71bd6e69d49964325d5080a4b73b9e5b8f478b3a8e3208b0a7dd7fc37",
+ "target_list_sha256": "c9c4c9a69f76afd4507e9a7619fe9925c19ff34e5878c7854493683b23bea5ca",
+ "target_list_sha256_definition": "sha256 of the 300 validation targets in spec order, newline-joined UTF-8 (same list in A, B, C)",
+ "gene_axis_sha256": "e7f9a3f37c34fac61d98d2478eceec0806e2dffd19df49c7b9eb2f258fa42529",
+ "gene_axis_sha256_definition": "sha256 of the 18533 gene names in gene_names.csv order, newline-joined UTF-8",
+ "gene_names_csv": {
+  "path": "/home/user/vcc/data/external/vcc_2026_controls/gene_names.csv",
+  "sha256": "25bfa66715e186bebabce7ac788bbcea47e2bf59ca70be1f8f3a06f2f0e47201",
+  "bytes": 119295,
+  "created": "2026-09-07T18:30:50+0900",
+  "modified": "2026-08-19T18:34:18+0900"
+ },
+ "controls": {
+  "A": {
+   "path": "/home/user/vcc/data/external/vcc_2026_controls/context_A.h5ad",
+   "sha256": "f22e71968487d3da9402769dcd0c73a47851fad4cd7dd25510283c923031fe3e",
+   "bytes": 224973316,
+   "created": "2026-09-07T18:30:49+0900",
+   "modified": "2026-08-19T18:33:22+0900"
+  },
+  "B": {
+   "path": "/home/user/vcc/data/external/vcc_2026_controls/context_B.h5ad",
+   "sha256": "41557555b3febf6db19fd930b4dd7db88941840077bf985d14dfff959c782380",
+   "bytes": 210966111,
+   "created": "2026-09-07T18:30:50+0900",
+   "modified": "2026-08-19T18:33:48+0900"
+  },
+  "C": {
+   "path": "/home/user/vcc/data/external/vcc_2026_controls/context_C.h5ad",
+   "sha256": "e090e7c7cfdd0006f689214ba38ba0cd2669578e89c9bc325b65f0bd940c02e0",
+   "bytes": 226056691,
+   "created": "2026-09-07T18:30:50+0900",
+   "modified": "2026-08-19T18:34:18+0900"
+  }
+ },
+ "source_of_truth_for_validation_parity": "frozen downstream render D (frozen_cpm_render_D + frozen_pb_render_D below). Validation parity is judged on these files only; the raw PB D is not a parity input.",
+ "frozen_cpm_render_D": {
+  "A": {
+   "path": "/home/user/vcc/data/interim/v11_D_final_A_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom_nb50.npy",
+   "sha256": "8a15e73e2b433430b5f8e993c34364c2cfe2d326759c5819a7d7f491161a539e",
+   "bytes": 44479328,
+   "created": "2026-10-05T13:10:33+0900",
+   "modified": "2026-10-05T13:10:33+0900",
+   "neighbor_2_50kb_cap_applied": true
+  },
+  "B": {
+   "path": "/home/user/vcc/data/interim/v11_D_final_B_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom.npy",
+   "sha256": "c0d640e574e1618b9d1ccf0daecfff357c9300913000afa36cded0d2e754cef8",
+   "bytes": 44479328,
+   "created": "2026-09-15T12:19:11+0900",
+   "modified": "2026-09-15T12:19:11+0900",
+   "neighbor_2_50kb_cap_applied": false
+  },
+  "C": {
+   "path": "/home/user/vcc/data/interim/v11_D_final_C_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom.npy",
+   "sha256": "2fd6a74e188f828025046a7ac845f32aee8f2e106df0af5990ae8604f5b3d142",
+   "bytes": 44479328,
+   "created": "2026-09-15T12:19:11+0900",
+   "modified": "2026-09-15T12:19:11+0900",
+   "neighbor_2_50kb_cap_applied": false
+  }
+ },
+ "frozen_pb_render_D": {
+  "A": {
+   "path": "/home/user/vcc/data/interim/v11_D_pb_A_nb50.npy",
+   "sha256": "ef35834d2963f32753e3b514fc0e39a33679c0c179a46aced75816a0b739c70c",
+   "bytes": 44479328,
+   "created": "2026-10-05T13:10:34+0900",
+   "modified": "2026-10-05T13:10:34+0900"
+  },
+  "B": {
+   "path": "/home/user/vcc/data/interim/v11_D_pb_B_nb50.npy",
+   "sha256": "35d1dfe58625fb5ee599083cc527599e72972cc04a62341326a652c7be41128c",
+   "bytes": 44479328,
+   "created": "2026-10-05T13:10:34+0900",
+   "modified": "2026-10-05T13:10:34+0900"
+  },
+  "C": {
+   "path": "/home/user/vcc/data/interim/v11_D_pb_C_nb50.npy",
+   "sha256": "49fa6d78f29b3240f19904d38a7783f1b9269302af0b83505dd844f409ce7e8d",
+   "bytes": 44479328,
+   "created": "2026-10-05T13:10:34+0900",
+   "modified": "2026-10-05T13:10:34+0900"
+  }
+ },
+ "downstream_pb_inputs": {
+  "definition": "pb render D = cap_2_50kb( rescale( anti_share(pb_prom, 0.75), 1.15 x norm(anti_share(cpm_prom, 0.75)) ) )",
+  "pb_prom": {
+   "A": {
+    "path": "/home/user/vcc/data/interim/v11_D_final_A_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc300000_voteagree0.5_prom.npy",
+    "sha256": "75fb6a887f3a9568f17d0836f609b5984544da40431484fc339690c60dc0f8b0",
+    "bytes": 44479328,
+    "created": "2026-10-01T07:35:07+0900",
+    "modified": "2026-10-01T07:35:07+0900"
+   },
+   "B": {
+    "path": "/home/user/vcc/data/interim/v11_D_final_B_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc300000_voteagree0.5_prom.npy",
+    "sha256": "75be62c1c32d48441d209f1f3e0725f0256ceb3b057f572b48954bf950b50795",
+    "bytes": 44479328,
+    "created": "2026-10-01T07:35:07+0900",
+    "modified": "2026-10-01T07:35:07+0900"
+   },
+   "C": {
+    "path": "/home/user/vcc/data/interim/v11_D_final_C_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc300000_voteagree0.5_prom.npy",
+    "sha256": "de8d723477c087dce5d9bc810a9d9fad7af62e9ef7e91427be9f59af0c69b4a9",
+    "bytes": 44479328,
+    "created": "2026-10-01T07:35:07+0900",
+    "modified": "2026-10-01T07:35:08+0900"
+   }
+  },
+  "cpm_prom": {
+   "A": {
+    "path": "/home/user/vcc/data/interim/v11_D_final_A_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom.npy",
+    "sha256": "9a96e167f85f6777efcd9824a16059cf1af17b119b8aee9492c710b1d3622ff4",
+    "bytes": 44479328,
+    "created": "2026-09-15T12:19:11+0900",
+    "modified": "2026-09-15T12:19:11+0900"
+   },
+   "B": {
+    "same_file_as": "frozen_cpm_render_D.B",
+    "path_ref": "/home/user/vcc/data/interim/v11_D_final_B_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom.npy"
+   },
+   "C": {
+    "same_file_as": "frozen_cpm_render_D.C",
+    "path_ref": "/home/user/vcc/data/interim/v11_D_final_C_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom.npy"
+   }
+  },
+  "pairs_2_50kb_gated": {
+   "path": "/home/user/vcc/reports/neighbour_pairs_2_50kb_gated.csv",
+   "sha256": "ebf256ded5b71447d7b90d6375503dca39321a3850ba2542f336e488d94977b9",
+   "bytes": 56240,
+   "created": "2026-10-05T13:10:33+0900",
+   "modified": "2026-10-05T13:10:33+0900"
+  },
+  "promoter_pairs": {
+   "path": "/home/user/vcc/reports/promoter_neighbour_pairs.csv",
+   "sha256": "ca1251746a7be82382309b162cd65ec5abf2304fb777c9f320be1d6b4c1b63e4",
+   "bytes": 10646,
+   "created": "2026-09-09T22:29:52+0900",
+   "modified": "2026-09-15T07:19:24+0900"
+  },
+  "reproduction_check": "pb_final(frozen pb_prom, frozen cpm_prom, gated 2-50kb pairs) == frozen pb render D, byte for byte, all contexts (reports/final_spec/validation_compat.json pb_exact_input_check)"
+ },
+ "raw_pb_D_diagnostic_only": {
+  "files": {
+   "A": {
+    "path": "/home/user/vcc/data/interim/v11_D_final_A_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc300000_voteagree0.5.npy",
+    "sha256": "f1bd3e8320985caa67ec1cf0a3063c304a566a4f556afbef3ee7e9121b099999",
+    "bytes": 44479328,
+    "created": "2026-10-01T07:35:07+0900",
+    "modified": "2026-10-03T16:23:20+0900"
+   },
+   "B": {
+    "path": "/home/user/vcc/data/interim/v11_D_final_B_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc300000_voteagree0.5.npy",
+    "sha256": "ac52f76ef7efebbf5fb5993b9a48eb72f6a45859efff6e840706cfe344728ede",
+    "bytes": 44479328,
+    "created": "2026-10-01T07:35:07+0900",
+    "modified": "2026-10-03T16:23:21+0900"
+   },
+   "C": {
+    "path": "/home/user/vcc/data/interim/v11_D_final_C_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc300000_voteagree0.5.npy",
+    "sha256": "c5450a705d73382afc709ffa3a2c27a1551335d3b8b03a4934f20fa4d83bfbcf",
+    "bytes": 44479328,
+    "created": "2026-10-01T07:35:07+0900",
+    "modified": "2026-10-03T16:23:21+0900"
+   }
+  },
+  "rebuilt_in_place": "2026-10-03 (modified time above; created 2026-10-01). toki315's pb_prom (2026-10-01) was made from the PREVIOUS raw file, which no longer exists",
+  "max_abs_diff_promoter_override_of_current_raw_vs_frozen_pb_prom": {
+   "A": 1.3766765505351941e-14,
+   "B": 3.3306690738754696e-15,
+   "C": 5.828670879282072e-16
+  },
+  "status": "diagnostic only: floating-point drift of a rebuild (~1.4e-14 at most). This is NOT an exact reproduction and must never be reported as one. Never used for validation parity."
+ },
+ "not_used_by_toki315_render": {
+  "cpm_prom_nb50_B_C": {
+   "B": {
+    "path": "/home/user/vcc/data/interim/v11_D_final_B_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom_nb50.npy",
+    "sha256": "73d57992041609a07692ac46e37b51054b08cf4f00159445506a2e95edea6d7a",
+    "bytes": 44479328,
+    "created": "2026-10-05T13:10:34+0900",
+    "modified": "2026-10-05T13:10:34+0900"
+   },
+   "C": {
+    "path": "/home/user/vcc/data/interim/v11_D_final_C_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom_nb50.npy",
+    "sha256": "3328385886ad526b2a267e55218502b20d00b9723f0d7caf4f017b9c45a3ae9a",
+    "bytes": 44479328,
+    "created": "2026-10-05T13:10:34+0900",
+    "modified": "2026-10-05T13:10:34+0900"
+   }
+  },
+  "note": "B/C CPM D with the 2-50kb cap exist (2026-10-05) but toki315 rendered B/C from the uncapped _prom files"
+ },
+ "validation_inputs": {
+  "manifest.json": {
+   "path": "/home/user/vcc/data/external/vcc_2026_controls/manifest.json",
+   "sha256": "2c2b5d425df817ca35e9edf08282d12494ce42913ba824375bf0f98a1cc676f5",
+   "bytes": 715,
+   "created": "2026-09-07T18:30:50+0900",
+   "modified": "2026-08-19T18:34:18+0900"
+  },
+  "pert_counts.csv": {
+   "path": "/home/user/vcc/data/external/vcc_2026_controls/pert_counts.csv",
+   "sha256": "f57edd7b912ebd718efc7ee9d0f334772513e7cc418d133ce525470e373b3276",
+   "bytes": 1906,
+   "created": "2026-09-07T18:30:50+0900",
+   "modified": "2026-08-19T18:34:18+0900"
+  }
+ },
+ "d_builder_sources": {
+  "pseudobulk.parquet": {
+   "path": "/home/user/vcc/data/processed/orion/pseudobulk.parquet",
+   "sha256": "8e90f385d9614f859d395594fb3303a6de145a2329bf03ca3f7beee70d80d8e1",
+   "bytes": 1172106433,
+   "created": "2026-09-08T09:50:34+0900",
+   "modified": "2026-09-15T16:36:53+0900"
+  },
+  "replogle_k562_gwps_bulk_shrinkable.parquet": {
+   "path": "/home/user/vcc/data/interim/replogle_k562_gwps_bulk_shrinkable.parquet",
+   "sha256": "d69afda6f36b1cbe71062b023671887378862a5b02efd6dc6e84b4339ef0daae",
+   "bytes": 395452332,
+   "created": "2026-09-07T18:31:49+0900",
+   "modified": "2026-09-06T15:06:18+0900"
+  },
+  "replogle_k562_gwps_bulk_delta.parquet": {
+   "path": "/home/user/vcc/data/interim/replogle_k562_gwps_bulk_delta.parquet",
+   "sha256": "2dbc8f5906e76b641904ce7c157ba8c7a3abc272949c885b0cc654d31c5787a0",
+   "bytes": 711609640,
+   "created": "2026-09-07T18:30:50+0900",
+   "modified": "2026-08-29T11:29:17+0900"
+  },
+  "replogle_k562_gwps_bulk_ntc_cpm_axis.npy": {
+   "path": "/home/user/vcc/data/interim/replogle_k562_gwps_bulk_ntc_cpm_axis.npy",
+   "sha256": "6e4fb1ed1f1553fd62a8f8583f9acf17df5ef3f0099ed663b18b54c2538f49bd",
+   "bytes": 144944,
+   "created": "2026-09-07T18:31:49+0900",
+   "modified": "2026-09-06T15:06:03+0900"
+  },
+  "pds_topline_weights_official.json": {
+   "path": "/home/user/vcc/reports/pds_topline_weights_official.json",
+   "sha256": "d5576436165c80bcb1a8e6f5375fedc1be0a370eb3767af4c35d0a5052c3436e",
+   "bytes": 1034,
+   "created": "2026-09-08T10:54:52+0900",
+   "modified": "2026-08-30T21:19:50+0900"
+  }
+ },
+ "toki315_submission_vcc": {
+  "path": "/home/user/vcc/data/interim/vcc_submission_v11_topline_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom_dualmoment_pbamp0.2_pbanti0.75_pbvoteagree-punchnorm1.15_mctx-b095-k200/pred_mctx_b095_k200.vcc",
+  "sha256": "b28420c4761b05b34e7912fc6b13292a0ba8e5eb6cfebdd2fdc0fc22235e786c",
+  "bytes": 3923937280,
+  "created": "2026-10-08T00:11:27+0900",
+  "modified": "2026-10-08T00:11:35+0900"
+ },
+ "render_provenance_slotA_prediction": {
+  "path": "/home/user/vcc/data/interim/vcc_submission_v11_topline_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom_dualmoment_pbamp0.2_pbanti0.75_pbvoteagree-punchnorm1.15_slotA-k200-m-perctx/prediction_v11_topline.h5ad",
+  "sha256": "cad3a489a461314a92e1722ae020fbe4cae7cf878873d4503db7d1efac7d82a1",
+  "bytes": 19203721248,
+  "created": "2026-10-05T20:20:49+0900",
+  "modified": "2026-10-05T20:22:18+0900",
+  "note": "Slot A run (start state of toki315 context A rows, see baseline.yaml render_provenance)"
+ },
+ "do_not_modify": "every path in this lock is read-only for all pipelines; the lock itself is never regenerated in place",
+ "baseline_record_reconciliation": {
+  "record_input_files": 25,
+  "locked_from_record": 25,
+  "excluded_from_lock": [],
+  "record_files_neither_locked_nor_excluded": [],
+  "record_hashes_all_equal": true,
+  "unique_locked_files": 31,
+  "locked_not_in_record": [
+   "/home/user/vcc/data/interim/v11_D_final_A_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom.npy",
+   "/home/user/vcc/data/interim/v11_D_final_A_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc300000_voteagree0.5.npy",
+   "/home/user/vcc/data/interim/v11_D_final_B_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom_nb50.npy",
+   "/home/user/vcc/data/interim/v11_D_final_B_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc300000_voteagree0.5.npy",
+   "/home/user/vcc/data/interim/v11_D_final_C_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom_nb50.npy",
+   "/home/user/vcc/data/interim/v11_D_final_C_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc300000_voteagree0.5.npy"
+  ],
+  "locked_not_in_record_reason": "locked in addition to the record: the CPM promoter D of A (pb-side norm reference), the raw PB D (diagnostic only), and the B/C capped CPM D that toki315 did not use"
+ }
+}

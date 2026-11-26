@@ -1,0 +1,96 @@
+{
+ "mode": "real",
+ "verdict": "PASS",
+ "checks": {
+  "exit_0_no_signal": true,
+  "oom_0": true,
+  "oom_kill_0": true,
+  "swap_peak_0": true,
+  "markers_all_in_order": true,
+  "bridge_complete_marker": true,
+  "no_bridge_error": true,
+  "cap_22G_noswap": true,
+  "scope_settings_verified_high21_max22_swap0": true,
+  "object_manifest_parse": true,
+  "matrix_manifests_and_sizes": true,
+  "final_absent_before_rename": true,
+  "atomic_rename": true
+ },
+ "bridge_error": null,
+ "maxrss_gib": 19.863,
+ "memory_peak_gib": 21.002,
+ "events": {
+  "low": 0,
+  "high": 8817,
+  "max": 0,
+  "oom": 0,
+  "oom_kill": 0,
+  "oom_group_kill": 0
+ },
+ "progress": {
+  "RNA__counts/i": {
+   "chunks_done": 85,
+   "n_chunks": 85,
+   "pct": 100.0
+  },
+  "RNA__counts/x": {
+   "chunks_done": 85,
+   "n_chunks": 85,
+   "pct": 100.0
+  },
+  "GDO__counts/i": {
+   "chunks_done": 1,
+   "n_chunks": 1,
+   "pct": 100.0
+  },
+  "GDO__counts/x": {
+   "chunks_done": 1,
+   "n_chunks": 1,
+   "pct": 100.0
+  }
+ }
+}
+audit scope exit: 4 (log /home/user/vcc_exp/experiments/vip_k562_family_bulk/run_logs/bridge_audit_20261014-145947_wrapper.log)
+{
+ "verdict": "INCOMPLETE_AUDIT",
+ "required": {
+  "r_exit_code_zero": true,
+  "no_signal": true,
+  "oom_zero": true,
+  "oom_kill_zero": true,
+  "swap_peak_zero": true,
+  "bridge_complete": true,
+  "scope_settings_verified": true,
+  "atomic_rename_complete": true
+ },
+ "yellow": {
+  "max_events_nonzero": false,
+  "max_rss_gt_green_limit": false,
+  "memory_peak_near_22g": false,
+  "high_events_many": false
+ },
+ "memory": {
+  "max_rss_gib": 19.862762451171875,
+  "memory_peak_gib": 21.002391815185547,
+  "swap_peak": 0,
+  "events": {
+   "low": 0,
+   "high": 8817,
+   "max": 0,
+   "oom": 0,
+   "oom_kill": 0,
+   "oom_group_kill": 0
+  },
+  "memory_high": "22548578304",
+  "memory_max": "23622320128",
+  "swap_max": "0",
+  "at_current_peak_gib": {
+   "anon": 19.69931411743164,
+   "file": 1.2221603393554688,
+   "file_dirty": 0.18360519409179688,
+   "file_writeback": 0.0,
+   "kernel": 0.07330703735351562
+  },
+  "sampled_proc_rss_gib": 19.863101959228516
+ }
+}

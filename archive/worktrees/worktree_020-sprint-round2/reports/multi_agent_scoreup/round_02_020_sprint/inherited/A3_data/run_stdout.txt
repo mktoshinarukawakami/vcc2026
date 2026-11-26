@@ -1,0 +1,22 @@
+[14:48:10] (maxrss 192 MB) axis: 18533 symbols, 18102 resolved to Ensembl, 431 unresolved (always detected=False)
+[14:48:10] (maxrss 214 MB) vcc2025/H1: 300 targets, NTC n_cells=114528, symbol collisions=0
+[14:48:17] (maxrss 494 MB) H1: n_t=300 det=17681 R3 median=-3.7941 (PASS) nanDet=0 inf=0 undetNonNaN=0 -> H1.npz 36 MB
+[14:48:17] (maxrss 494 MB) replogle/K562: 2057 targets, NTC n_cells=10691, symbol collisions=0
+[14:48:18] (maxrss 548 MB) replogle/RPE1: 2390 targets, NTC n_cells=11485, symbol collisions=0
+[14:49:00] (maxrss 1458 MB) K562_essential: n_t=2057 det=7795 R3 median=-2.3692 (PASS) nanDet=0 inf=0 undetNonNaN=0 -> K562_essential.npz 138 MB
+[14:49:39] (maxrss 1458 MB) RPE1: n_t=2390 det=8116 R3 median=-3.1131 (PASS) nanDet=0 inf=0 undetNonNaN=0 -> RPE1.npz 168 MB
+[14:49:40] (maxrss 1458 MB) nadig Jurkat: own var panel 8882 genes -> 8125 on axis
+[14:49:40] (maxrss 1458 MB) nadig HepG2: own var panel 9624 genes -> 8866 on axis
+[14:49:40] (maxrss 1458 MB) nadig/Jurkat: 2393 targets, NTC n_cells=12013, symbol collisions=0
+[14:49:40] (maxrss 1458 MB) nadig/HepG2: 2393 targets, NTC n_cells=4976, symbol collisions=0
+[14:49:42] (maxrss 1458 MB) nadig/Jurkat: own-panel override removes 1803 union-only genes
+[14:50:05] (maxrss 1608 MB) Jurkat: n_t=2393 det=8125 R3 median=-2.6544 (PASS) nanDet=0 inf=0 undetNonNaN=0 -> Jurkat.npz 168 MB
+[14:50:05] (maxrss 1608 MB) nadig/HepG2: own-panel override removes 1062 union-only genes
+[14:50:38] (maxrss 1608 MB) HepG2: n_t=2393 det=8866 R3 median=-2.7958 (PASS) nanDet=0 inf=0 undetNonNaN=0 -> HepG2.npz 181 MB
+[14:50:50] (maxrss 1608 MB) K562_gwps: 9853 targets, 7541 axis genes in source var, collisions=0; n_cells(unfiltered) vs filtered (delta parquet) median 183.0 vs 178.0
+[14:54:26] (maxrss 2575 MB) K562_gwps: n_t=9853 det=7541 R3 median=-2.3728 (PASS) nanDet=0 inf=0 undetNonNaN=0 -> K562_gwps.npz 639 MB
+[14:54:28] (maxrss 2575 MB) orion/HCT116: 18293 targets, NTC n_cells=165777, symbol collisions=0
+[14:54:31] (maxrss 2910 MB) orion/HEK293T: 18311 targets, NTC n_cells=218838, symbol collisions=0
+[15:02:13] (maxrss 4676 MB) HCT116: n_t=18293 det=18102 R3 median=-0.8299 (PASS) nanDet=0 inf=0 undetNonNaN=0 -> HCT116.npz 2166 MB
+[15:05:51] (maxrss 4676 MB) HEK293T: n_t=18311 det=18102 R3 median=-0.5972 (PASS) nanDet=0 inf=0 undetNonNaN=0 -> HEK293T.npz 2250 MB
+[15:05:54] (maxrss 4676 MB) done

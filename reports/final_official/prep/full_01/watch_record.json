@@ -1,0 +1,51 @@
+{
+ "watch": {
+  "started": "2026-10-27T09:03:57+09:00",
+  "stops": [],
+  "observed": [
+   {
+    "at": "2026-10-27T09:05:22+09:00",
+    "code": "SWAP_GT_4GIB",
+    "message": "prep scope swap peak 4.58 GiB (J rule: OBSERVED, not a STOP)"
+   },
+   {
+    "at": "2026-10-27T09:05:52+09:00",
+    "code": "MEMAVAILABLE_LT_1GIB",
+    "message": "MemAvailable 0.74 GiB (OBSERVED only)"
+   }
+  ],
+  "peak_rss_gib": 22.685916900634766,
+  "peak_mem_gib": 22.86654281616211,
+  "peak_swap_scope_gib": 31.84900665283203,
+  "peak_sys_swap_used_gib": 32.5877799987793,
+  "min_swap_free_gib": 15.412220001220703,
+  "min_mem_available_gib": 0.264617919921875,
+  "psi_peak": {
+   "some_avg10": 46.53,
+   "some_avg60": 25.3,
+   "some_avg300": 8.92,
+   "full_avg10": 46.53,
+   "full_avg60": 25.3,
+   "full_avg300": 8.92
+  },
+  "psi_full60_ge50_longest_s": 0.0,
+  "mem_available_lt1_seconds": 420.3692558779999,
+  "scopes_seen": [
+   "vcc-official-final-safe-v1-prep-090416.scope"
+  ],
+  "wrapper_rc": 0,
+  "finished": "2026-10-27T09:24:03+09:00",
+  "elapsed_wall_s": 1205.8,
+  "elapsed_monotonic_s": 1205.8,
+  "journal_oom_lines": [],
+  "journal_clock_jump_lines": [],
+  "cumulative_tree": {
+   "rchar": 124537887162,
+   "wchar": 70327856376,
+   "read_bytes": 283217534976,
+   "write_bytes": 70338351104,
+   "cpu_s": 798.0600000000001
+  },
+  "cgroup_cpu_usage_s": 805.009788
+ }
+}

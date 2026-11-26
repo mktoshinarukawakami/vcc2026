@@ -1,0 +1,18 @@
+{
+  "at_utc": "2026-10-19T08:10:01.288265+00:00",
+  "status": "PASS",
+  "action": "Readiness document consistency review",
+  "checks": {
+    "explicit_draft": true,
+    "no_ready_candidate": true,
+    "quota_unknown": true,
+    "pb_stays_stopped": true,
+    "seed_also_changes_D": true,
+    "no_cheap_cache_adoption": true,
+    "no_gain_claim": true,
+    "resource_boundary": true,
+    "message_missing": true
+  },
+  "new_evaluations": 0,
+  "submits": 0
+}

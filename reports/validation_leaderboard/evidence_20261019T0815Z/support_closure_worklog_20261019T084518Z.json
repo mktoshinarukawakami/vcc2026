@@ -1,0 +1,30 @@
+{
+  "status": "DRAFT_ONLY_COMPLETE",
+  "created_utc": "2026-10-19T08:45:18.653954+00:00",
+  "latest_attachment_read_in_full": "/home/user/.codex/attachments/5e52aab9-59db-4a78-9c61-256c59fab560/Pasted text.txt",
+  "new_files": {
+    "support_pb_closure_facts_20261019T084518Z.json": "/home/user/vcc/reports/validation_leaderboard/evidence_20261019T0815Z/support_pb_closure_facts_20261019T084518Z.json",
+    "support_pb_route_final_closure_20261019T084518Z.md": "/home/user/vcc/reports/validation_leaderboard/evidence_20261019T0815Z/support_pb_route_final_closure_20261019T084518Z.md",
+    "next_candidate_preregistration_support_20261019T084518Z.yaml": "/home/user/vcc/reports/validation_leaderboard/evidence_20261019T0815Z/next_candidate_preregistration_support_20261019T084518Z.yaml"
+  },
+  "yaml_format": "JSON-compatible YAML1.2; parsed/serialized with stdlib only",
+  "facts_source": "existing sealed_results.json; seven persisted FAIL records verified, no metrics recomputed",
+  "commands": [
+    "cat latest Pasted text.txt in full",
+    "python3 stdlib: read stored sealed report, verify seven FAIL/alphaNone, exclusive-create supporting drafts and worklog"
+  ],
+  "forbidden_operations_count": {
+    "api": 0,
+    "token": 0,
+    "data_use": 0,
+    "download": 0,
+    "implementation": 0,
+    "evaluation": 0,
+    "large_hash": 0,
+    "Safe_changes": 0,
+    "frozen_changes": 0,
+    "submit": 0
+  },
+  "elapsed_s": 0.0112312759993074,
+  "max_rss_kib": 19748
+}

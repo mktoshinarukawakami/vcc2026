@@ -1,0 +1,172 @@
+{
+  "schema": "vcc-existing-decide-resources-v1",
+  "created_utc": "2026-10-19T07:53:33.030404+00:00",
+  "scope": "Previously launched coordinator jobs; zero new evaluations by this collector",
+  "runner_log_sha256": "2974b77f242f64941870e1017acb67040bdd467d1b3c25c6666c00d94a0dc06a",
+  "runner_done": true,
+  "runner_all_seven_exit_zero": true,
+  "candidates": {
+    "best": {
+      "elapsed": "23:11.70",
+      "max_rss_kib": 13772792,
+      "exit_status": 0,
+      "all_elapsed_records": [
+        "23:11.70"
+      ],
+      "all_max_rss_records_kib": [
+        13772792
+      ],
+      "all_exit_status_records": [
+        0
+      ],
+      "reported_decide_runtime_s_excluding_context_load": 1349.9,
+      "persisted_verdict": "FAIL",
+      "selected_val_alpha": null,
+      "source_log": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/logs/decide_best.log",
+      "source_log_sha256": "7780aa050f2714444ac9718d45afea488081e005fca622c5f8d88bc03cef0327",
+      "source_decision": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/decide/best.json",
+      "source_decision_sha256": "2ea13b11ec6aeb02611cbfe320913cc15faa8353ba7ada166164dbc20bd716c2",
+      "multiple_time_records": false
+    },
+    "mean_of_other_contexts": {
+      "elapsed": "15:16.06",
+      "max_rss_kib": 13956404,
+      "exit_status": 0,
+      "all_elapsed_records": [
+        "15:16.06"
+      ],
+      "all_max_rss_records_kib": [
+        13956404
+      ],
+      "all_exit_status_records": [
+        0
+      ],
+      "reported_decide_runtime_s_excluding_context_load": 888.9,
+      "persisted_verdict": "FAIL",
+      "selected_val_alpha": 1.0,
+      "source_log": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/logs/decide_mean_of_other_contexts.log",
+      "source_log_sha256": "c45728004bc61367a4483cc68f5d4534f642c13dae8d7963266a01706774d8e6",
+      "source_decision": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/decide/mean_of_other_contexts.json",
+      "source_decision_sha256": "f0f7a20e60a7ebc28c53f98bc84a67220293a2bddbaafe900ad3b5c158b6c0b9",
+      "multiple_time_records": false
+    },
+    "zero": {
+      "elapsed": "14:57.60",
+      "max_rss_kib": 13927444,
+      "exit_status": 0,
+      "all_elapsed_records": [
+        "14:57.60"
+      ],
+      "all_max_rss_records_kib": [
+        13927444
+      ],
+      "all_exit_status_records": [
+        0
+      ],
+      "reported_decide_runtime_s_excluding_context_load": 873.2,
+      "persisted_verdict": "FAIL",
+      "selected_val_alpha": null,
+      "source_log": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/logs/decide_zero.log",
+      "source_log_sha256": "118056a1179801067057a1a71c715be68facf845d3a793c047b1abfd00e6f732",
+      "source_decision": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/decide/zero.json",
+      "source_decision_sha256": "cb17eb909d052e5e5fbb3e6fe42ad8ba52eeebeb375fcfd3345502d28341499f",
+      "multiple_time_records": false
+    },
+    "ridge_stack": {
+      "elapsed": "28:07.94",
+      "max_rss_kib": 13358668,
+      "exit_status": 0,
+      "all_elapsed_records": [
+        "28:07.94"
+      ],
+      "all_max_rss_records_kib": [
+        13358668
+      ],
+      "all_exit_status_records": [
+        0
+      ],
+      "reported_decide_runtime_s_excluding_context_load": 1679.2,
+      "persisted_verdict": "FAIL",
+      "selected_val_alpha": null,
+      "source_log": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/logs/decide_ridge_stack.log",
+      "source_log_sha256": "de5299ef37cb0f80f87521ea585b5bf6fb35d64817a3a7ed58f8dffef8bd0350",
+      "source_decision": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/decide/ridge_stack.json",
+      "source_decision_sha256": "d40454f41a90a1dfea75f081d40199127b324b6095e2746627ec99248a5a717f",
+      "multiple_time_records": false
+    },
+    "tensor": {
+      "elapsed": "24:19.64",
+      "max_rss_kib": 12032692,
+      "exit_status": 0,
+      "all_elapsed_records": [
+        "24:19.64"
+      ],
+      "all_max_rss_records_kib": [
+        12032692
+      ],
+      "all_exit_status_records": [
+        0
+      ],
+      "reported_decide_runtime_s_excluding_context_load": 1392.1,
+      "persisted_verdict": "FAIL",
+      "selected_val_alpha": null,
+      "source_log": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/logs/decide_tensor.log",
+      "source_log_sha256": "71cea3665a7ec8dfd1fe0665f459d07946f05f8f76a8f2d048b5b5d0c91b40bb",
+      "source_decision": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/decide/tensor.json",
+      "source_decision_sha256": "218a0fd16c113f6061f3bdc8773c39dcda7dd5596ec4f202230a80f6c5644839",
+      "multiple_time_records": false
+    },
+    "rrr": {
+      "elapsed": "19:46.22",
+      "max_rss_kib": 13341064,
+      "exit_status": 0,
+      "all_elapsed_records": [
+        "19:46.22"
+      ],
+      "all_max_rss_records_kib": [
+        13341064
+      ],
+      "all_exit_status_records": [
+        0
+      ],
+      "reported_decide_runtime_s_excluding_context_load": 1136.0,
+      "persisted_verdict": "FAIL",
+      "selected_val_alpha": null,
+      "source_log": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/logs/decide_rrr.log",
+      "source_log_sha256": "5895dfc685b320340de628780544411c6b19a8ca03a27f06e511f34fc11b6d1b",
+      "source_decision": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/decide/rrr.json",
+      "source_decision_sha256": "48ca42d073c1f3602f0f2009b71952f21537033fde22b6619de294c69076878f",
+      "multiple_time_records": false
+    },
+    "mean": {
+      "elapsed": "30:19.16",
+      "max_rss_kib": 13490448,
+      "exit_status": 0,
+      "all_elapsed_records": [
+        "30:19.16"
+      ],
+      "all_max_rss_records_kib": [
+        13490448
+      ],
+      "all_exit_status_records": [
+        0
+      ],
+      "reported_decide_runtime_s_excluding_context_load": 1742.5,
+      "persisted_verdict": "FAIL",
+      "selected_val_alpha": 1.0,
+      "source_log": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/logs/decide_mean.log",
+      "source_log_sha256": "f4cbc0c94513e4610b4faf190ef7300974d7111c779aba13a56fd98aa0b42929",
+      "source_decision": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/decide/mean.json",
+      "source_decision_sha256": "446691fda385a7d1d301f80901a3a115680adc0b735dab2911d75d9970cb6fb2",
+      "multiple_time_records": false
+    }
+  },
+  "collector_elapsed_s": 0.01653114600048866,
+  "collector_maxrss_kib": 17572,
+  "notes": [
+    "Reported runtime starts after context loading; time-v elapsed covers the entire command.",
+    "RSS is time-v maximum resident set size, distinct from cgroup memory.peak.",
+    "Missing measurements remain UNKNOWN; no sum-of-peaks or current source-PB hash is inferred.",
+    "Existing successful job observations do not authorize future heavy jobs."
+  ]
+}

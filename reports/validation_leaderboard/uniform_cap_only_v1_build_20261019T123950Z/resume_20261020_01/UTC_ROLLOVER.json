@@ -1,0 +1,14 @@
+{
+  "utc": "2026-10-20T00:15:13.911029+00:00",
+  "utc_day": "2026-10-20",
+  "validation_period_assessment": "ESTIMATE: 2026-10-20 precedes project-scheduled final release2026-10-22; this candidate is ABC validation only. Actual server acceptance UNKNOWN.",
+  "account": "UNKNOWN",
+  "validation_quota": "UNKNOWN",
+  "utc_day_usage": "UNKNOWN",
+  "old_quota_not_carried_forward": true,
+  "operator_accepted_build_waste_risk": true,
+  "candidate_submit_count": 0,
+  "candidate_upload_count": 0,
+  "plan_unchanged": true,
+  "next_submit_gate": "Fresh human ephemeral authentication plus all required identity/quota/inflight/ABC acceptance evidence after artifact audits PASS"
+}

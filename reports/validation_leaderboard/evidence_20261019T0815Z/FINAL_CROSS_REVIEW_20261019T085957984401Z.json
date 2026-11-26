@@ -1,0 +1,89 @@
+{
+  "schema": "vcc-final-four-output-cross-review-v1",
+  "reviewer": "release_prep_docs",
+  "recorded_utc": "2026-10-19T08:59:57.984401+00:00",
+  "recorded_jst": "2026-10-19T17:59:57.984401+09:00",
+  "status": "PASS",
+  "blocking_findings": [],
+  "checks": {
+    "exact_inventory_md_sha_matches_root": true,
+    "exact_inventory_json_sha_matches_root": true,
+    "latest_user_policy_hash_bound": true,
+    "all_counts_match_actual_lists": true,
+    "ready_none_no_stale_promotion": true,
+    "decision_NO_GO_consistent": true,
+    "historical_scope_not_today_quota": true,
+    "submitted_all_entry_ids_no_duplicates_allowed": true,
+    "rejected_seven_all_FAIL_and_closed": true,
+    "best_alpha_none_not_promoted": true,
+    "reference_baselines_not_new_models": true,
+    "STATE_incomplete_NOT_EVALUATED_HOLD": true,
+    "guide_NOT_CHECKED_retained": true,
+    "no_rescue_authorization": true,
+    "seed_render_prep_submit_search_final_use_forbidden": true,
+    "prior_seed_rescue_proposals_superseded": true,
+    "live_account_and_quota_all_UNKNOWN": true,
+    "no_stored_login_use_or_account_API": true,
+    "Toshi_explicitly_historical_not_live": true,
+    "all_execution_counts_zero": true,
+    "Safe_hash_consistent_and_scope_limited": true,
+    "next_A_draft_only_no_numeric_gate": true,
+    "next_B_blocked_C_new_independent_D_post_final": true,
+    "stop_after_report": true
+  },
+  "counts": {
+    "INCOMPLETE": 6,
+    "READY_AND_UNSUBMITTED": 0,
+    "REJECTED": 7,
+    "STALE": 5,
+    "SUBMITTED": 14
+  },
+  "inputs": {
+    "today_candidate_inventory.md": {
+      "path": "/home/user/vcc/reports/validation_leaderboard/today_candidate_inventory.md",
+      "sha256": "ed7a29da7df3fae82843a10899a0e8e86fc6f6e3a28f373a5694926819d24cf3",
+      "bytes": 16385
+    },
+    "today_candidate_inventory.json": {
+      "path": "/home/user/vcc/reports/validation_leaderboard/today_candidate_inventory.json",
+      "sha256": "001a8cb0adeb4ddad8dbcaf11eeec77ed75ff6742e4fd4ef7fb016f8d71a1a95",
+      "bytes": 35864
+    },
+    "pb_route_final_closure.md": {
+      "path": "/home/user/vcc/reports/validation_leaderboard/pb_route_final_closure.md",
+      "sha256": "aa247cedc8fea5d2ed4188d546bc08899836e90c48b7f0ecb2e34723030bddc6",
+      "bytes": 5288
+    },
+    "today_submission_decision.yaml": {
+      "path": "/home/user/vcc/reports/validation_leaderboard/today_submission_decision.yaml",
+      "sha256": "25178663fb4229c608a95defb6a5b481d941361934edaa1d88c5b375e6cd4b49",
+      "bytes": 4561
+    }
+  },
+  "policy_source": {
+    "path": "/home/user/.codex/attachments/5e52aab9-59db-4a78-9c61-256c59fab560/Pasted text.txt",
+    "sha256": "3193dfc999a2f91d8ad6b64eaf91565279394a3d8268a013b28c652e87fda7d8",
+    "read_in_full_before_this_review": true
+  },
+  "input_files_unchanged_during_review": true,
+  "semantic_review": "Read all four final documents in full. Latest user NO_GO, closed PB and seed prohibition are preserved; zero/mean references distinguished from real candidate families and STATE unmeasured. Current account/quota UNKNOWN, historical Toshi separated, no old proposal remains active. No fresh all-large-artifact hash claim and no new numerical research thresholds or heavy-job authorization.",
+  "limits": "Document consistency and declared evidence-scope review. This reviewer did not independently redo root full-vcc hash, raw-status/decide audits, API or model evaluation; root receipts remain the underlying evidence.",
+  "actions": {
+    "existing_files_edited": 0,
+    "new_receipt_files": 1,
+    "production_changes": 0,
+    "safe_changes": 0,
+    "heavy_jobs": 0,
+    "model_evaluations": 0,
+    "api_calls": 0,
+    "credential_files_read": 0,
+    "prep": 0,
+    "submit": 0,
+    "upload": 0
+  },
+  "resource": {
+    "receipt_validation_elapsed_seconds": 0.0008231930005422328,
+    "peak_rss_kib": 18068,
+    "full_human_read_elapsed_seconds": "UNKNOWN; not timestamped before read"
+  }
+}

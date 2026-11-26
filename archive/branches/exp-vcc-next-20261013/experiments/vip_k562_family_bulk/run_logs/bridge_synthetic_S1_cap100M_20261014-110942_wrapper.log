@@ -1,0 +1,30 @@
+Command terminated by signal 9
+	Command being timed: "Rscript --vanilla /home/user/vcc_exp/scripts/vip_rds_bridge_export.R /home/user/vcc_exp/data/interim/vip_bridge_synthetic/S1/object.rds /home/user/vcc_exp/data/interim/vip_bridge_synthetic/S1/bridge.tmp.161218"
+	User time (seconds): 0.26
+	System time (seconds): 0.07
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.33
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 113804
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 29864
+	Voluntary context switches: 25
+	Involuntary context switches: 433
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+CGROUP=/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/vip-bridge-synthetic-S1-20261014-110942.scope
+memory.max=104857600 memory.swap.max=0
+memory.peak=104857600 memory.swap.peak=0 memory.current=6184960
+sampled_1s_peak current=4321280 anon=2412544 file=4096 max_proc_rss_kb=16268
+memory.events: low 0 high 0 max 55 oom 2 oom_kill 1 oom_group_kill 0 
+EXIT=137

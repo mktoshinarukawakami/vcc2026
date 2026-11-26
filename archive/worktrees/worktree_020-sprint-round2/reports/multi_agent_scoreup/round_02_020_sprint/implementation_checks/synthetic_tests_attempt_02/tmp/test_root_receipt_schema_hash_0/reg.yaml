@@ -1,0 +1,13 @@
+contexts:
+  c:
+    allowed_role:
+    - train
+    - eval
+    cell_line: C
+    dataset_id: synthetic
+    output:
+      bytes: 1167
+      npz: /home/user/vcc/worktrees/020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/implementation_checks/synthetic_tests_attempt_02/tmp/test_root_receipt_schema_hash_0/synthetic.npz
+      sha256: 6962efc8cdcd32475b5202dbe136916d8bb6ad42d1c5a2832eed1007e982bffe
+    qc:
+      status: PASS

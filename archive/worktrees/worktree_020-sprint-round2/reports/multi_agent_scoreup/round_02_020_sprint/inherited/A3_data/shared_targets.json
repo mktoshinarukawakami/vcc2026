@@ -1,0 +1,146 @@
+{
+ "X": 20,
+ "per_context": {
+  "K562_essential": {
+   "n_targets": 2057,
+   "n_ge20": 2021,
+   "vcc300_panel_overlap": 0,
+   "vcc300_panel_overlap_ge20": 0
+  },
+  "K562_gwps": {
+   "n_targets": 9853,
+   "n_ge20": 9782,
+   "vcc300_panel_overlap": 271,
+   "vcc300_panel_overlap_ge20": 268
+  },
+  "HCT116": {
+   "n_targets": 18293,
+   "n_ge20": 17768,
+   "vcc300_panel_overlap": 300,
+   "vcc300_panel_overlap_ge20": 290
+  },
+  "HEK293T": {
+   "n_targets": 18311,
+   "n_ge20": 17978,
+   "vcc300_panel_overlap": 300,
+   "vcc300_panel_overlap_ge20": 294
+  },
+  "RPE1": {
+   "n_targets": 2390,
+   "n_ge20": 2201,
+   "vcc300_panel_overlap": 0,
+   "vcc300_panel_overlap_ge20": 0
+  },
+  "Jurkat": {
+   "n_targets": 2393,
+   "n_ge20": 2270,
+   "vcc300_panel_overlap": 0,
+   "vcc300_panel_overlap_ge20": 0
+  },
+  "HepG2": {
+   "n_targets": 2393,
+   "n_ge20": 2160,
+   "vcc300_panel_overlap": 0,
+   "vcc300_panel_overlap_ge20": 0
+  },
+  "H1": {
+   "n_targets": 300,
+   "n_ge20": 300,
+   "vcc300_panel_overlap": 25,
+   "vcc300_panel_overlap_ge20": 25
+  }
+ },
+ "pairwise_all": {
+  "K562_essential&K562_gwps": 2053,
+  "K562_essential&HCT116": 2007,
+  "K562_essential&HEK293T": 2004,
+  "K562_essential&RPE1": 2055,
+  "K562_essential&Jurkat": 2036,
+  "K562_essential&HepG2": 2035,
+  "K562_essential&H1": 81,
+  "K562_gwps&HCT116": 9689,
+  "K562_gwps&HEK293T": 9696,
+  "K562_gwps&RPE1": 2387,
+  "K562_gwps&Jurkat": 2368,
+  "K562_gwps&HepG2": 2365,
+  "K562_gwps&H1": 280,
+  "HCT116&HEK293T": 18285,
+  "HCT116&RPE1": 2330,
+  "HCT116&Jurkat": 2323,
+  "HCT116&HepG2": 2320,
+  "HCT116&H1": 300,
+  "HEK293T&RPE1": 2327,
+  "HEK293T&Jurkat": 2320,
+  "HEK293T&HepG2": 2318,
+  "HEK293T&H1": 300,
+  "RPE1&Jurkat": 2370,
+  "RPE1&HepG2": 2367,
+  "RPE1&H1": 99,
+  "Jurkat&HepG2": 2389,
+  "Jurkat&H1": 99,
+  "HepG2&H1": 99
+ },
+ "pairwise_n_cells_ge20": {
+  "K562_essential&K562_gwps": 2006,
+  "K562_essential&HCT116": 1841,
+  "K562_essential&HEK293T": 1849,
+  "K562_essential&RPE1": 1875,
+  "K562_essential&Jurkat": 1897,
+  "K562_essential&HepG2": 1813,
+  "K562_essential&H1": 78,
+  "K562_gwps&HCT116": 9285,
+  "K562_gwps&HEK293T": 9400,
+  "K562_gwps&RPE1": 2186,
+  "K562_gwps&Jurkat": 2234,
+  "K562_gwps&HepG2": 2127,
+  "K562_gwps&H1": 278,
+  "HCT116&HEK293T": 17699,
+  "HCT116&RPE1": 2026,
+  "HCT116&Jurkat": 2084,
+  "HCT116&HepG2": 1979,
+  "HCT116&H1": 290,
+  "HEK293T&RPE1": 2035,
+  "HEK293T&Jurkat": 2094,
+  "HEK293T&HepG2": 1989,
+  "HEK293T&H1": 293,
+  "RPE1&Jurkat": 2101,
+  "RPE1&HepG2": 2020,
+  "RPE1&H1": 97,
+  "Jurkat&HepG2": 2083,
+  "Jurkat&H1": 96,
+  "HepG2&H1": 84
+ },
+ "multiway": {
+  "K562_essential & HCT116 & HEK293T & RPE1": {
+   "all": 2002,
+   "n_cells_ge20": 1689,
+   "vcc300_panel_in_4way_all": 0
+  },
+  "K562_essential & HCT116 & HEK293T & RPE1 & Jurkat & HepG2": {
+   "all": 1989,
+   "n_cells_ge20": 1520
+  },
+  "K562_gwps & HCT116 & HEK293T & RPE1": {
+   "all": 2326,
+   "n_cells_ge20": 1987,
+   "vcc300_panel_in_4way_all": 0
+  },
+  "K562_gwps & HCT116 & HEK293T & RPE1 & Jurkat & HepG2": {
+   "all": 2311,
+   "n_cells_ge20": 1785
+  },
+  "K562_essential & K562_gwps & HCT116 & HEK293T & RPE1": {
+   "all": 2002
+  },
+  "HCT116 & HEK293T & RPE1 (3-way, no K562)": {
+   "all": 2326,
+   "n_cells_ge20": 1996
+  }
+ },
+ "detected_gene_intersection": {
+  "K562_essential&HCT116&HEK293T&RPE1": 6721,
+  "K562_gwps&HCT116&HEK293T&RPE1": 6596,
+  "all_8_contexts": 6009,
+  "HCT116&HEK293T": 18102
+ }
+}

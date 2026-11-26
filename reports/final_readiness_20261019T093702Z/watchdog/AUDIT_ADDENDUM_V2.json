@@ -1,0 +1,64 @@
+{
+  "schema": "vcc-watchdog-audit-addendum-v2",
+  "recorded_utc": "2026-10-19T09:47:47.807376+00:00",
+  "status": "REGRESSION_FIXED_SYNTHETIC_TESTS_PASS_OPERATIONAL_NOT_DONE",
+  "finding": "Malformed list/dict resource limit was marked INVALID but then included in set(limits), raising TypeError. Original26 tests did not cover this case. No real workload was affected.",
+  "pre_fix_reproduction": "RESOURCE_MALFORMED_LIMIT_REPRO_V1.json",
+  "fix": "Only syntactically valid scalar limit pairs enter the comparison set. Lists/dicts/bools/NaN/Inf retain a structured INVALID conflict, STOP_RESOURCE_POLICY_REVIEW, no launch and no selected/increased cap.",
+  "regression_test": "test_malformed_limits_return_structured_stop_not_hashability_exception covers5 bad types \u00d72 cap fields",
+  "latest_tests": {
+    "recorded_utc": "2026-10-19T09:47:17.655288+00:00",
+    "attempt": 2,
+    "tests_run": 27,
+    "success": true,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "elapsed_s": 0.15853448300185846,
+    "maxrss_kib": 22524,
+    "ruleset_canonical_sha256": "3518cf50636b2d436dc8e9f10bc08bf670d19cc11f5a18c03b0cf1e3e39e2e4f",
+    "ruleset_unchanged": true,
+    "source_hashes": {
+      "resource_policy.py": "1ea674c6b6b3e4327f7ace92868b55a2af0e54a4317d11e8606521c20115425f",
+      "test_watchdog.py": "2129a95d24cc5d981b470e8a0e4a6336ec2eefddc53ac7b57e54fb5bc6b68b23",
+      "watchdog_rules.py": "1ec64931384f34530baa7fac97df009e6411b638cf49f478773451dac88087fa",
+      "RULESET.json": "3ee9eca1226d8d9b79046d9e19a6c7152d5ab0fd5e0f53bef90e9e5e92ac6374",
+      "RESOURCE_POLICY_PENDING_REVIEW.json": "bc715d56c63895997a384779aec0350d673f85a1b73b2bc38e2caacd42b66813"
+    },
+    "prior_test_receipts_preserved": [
+      "TEST_RESULT.json",
+      "TEST_OUTPUT.txt"
+    ],
+    "failure_reproduction_receipt": "RESOURCE_MALFORMED_LIMIT_REPRO_V1.json",
+    "real_monitors_started": 0,
+    "production_processes_started": 0
+  },
+  "prior_artifacts_preserved": {
+    "TEST_RESULT.json": true,
+    "TEST_OUTPUT.txt": true,
+    "RULESET.json": true,
+    "RULESET.sha256": true,
+    "RESOURCE_POLICY_PENDING_REVIEW.json": true,
+    "watchdog_rules.py": true,
+    "RESOURCE_CONSISTENCY_AUDIT.json": true
+  },
+  "ruleset_canonical_sha256": "3518cf50636b2d436dc8e9f10bc08bf670d19cc11f5a18c03b0cf1e3e39e2e4f",
+  "changed_new_readiness_sources_only": [
+    "resource_policy.py",
+    "test_watchdog.py"
+  ],
+  "source_sha256": {
+    "resource_policy.py": "1ea674c6b6b3e4327f7ace92868b55a2af0e54a4317d11e8606521c20115425f",
+    "test_watchdog.py": "2129a95d24cc5d981b470e8a0e4a6336ec2eefddc53ac7b57e54fb5bc6b68b23",
+    "watchdog_rules.py": "1ec64931384f34530baa7fac97df009e6411b638cf49f478773451dac88087fa",
+    "RULESET.json": "3ee9eca1226d8d9b79046d9e19a6c7152d5ab0fd5e0f53bef90e9e5e92ac6374",
+    "RESOURCE_POLICY_PENDING_REVIEW.json": "bc715d56c63895997a384779aec0350d673f85a1b73b2bc38e2caacd42b66813"
+  },
+  "production_safe_changes": 0,
+  "ruleset_threshold_changes": 0,
+  "operational_activation": "NOT_DONE",
+  "real_monitoring_process_launch_power_changes": 0,
+  "heavy_prep_submit_upload": 0,
+  "elapsed_s_addendum": 0.00044756099669029936,
+  "maxrss_kib_addendum": 18876
+}

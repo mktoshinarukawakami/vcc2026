@@ -1,0 +1,84 @@
+{
+ "schema": "uniform_cap_only_v1_score_result/1",
+ "candidate": "uniform-cap-only-v1",
+ "parent": "toki315 (とき315号, 0.14863)",
+ "entry_id": "TvAqqxoBvyIklKNiOp3U",
+ "partition": "val",
+ "panel_id": "vcc2026-val-1",
+ "anchor_version": "vcc2026-valA-r4+vcc2026-valB-r4+vcc2026-valC-r4",
+ "rank": 561,
+ "raw": {
+  "Overall": 0.14824537985580574,
+  "PDS": 0.8179672984020809,
+  "MSE": 0.9190988398576483,
+  "NMAE": 0.9534545844057286,
+  "FID": 0.5045316390000618,
+  "REACH": 0.1320910795875101,
+  "JAC": 0.030862513974559053
+ },
+ "scaled": {
+  "score_pds": 0.7048544936550121,
+  "score_mse": 0.07240051158600462,
+  "score_nmae": 0.07814137796371041,
+  "score_fid": -0.02747653400490337,
+  "score_reach": 0.06003221823416612,
+  "score_jac": 0.0015202117008445298
+ },
+ "parent_raw_from_ledger": {
+  "Overall": 0.14863,
+  "PDS": 0.818,
+  "MSE": 0.9191,
+  "NMAE": 0.9534,
+  "FID": 0.5046,
+  "REACH": 0.1339,
+  "JAC": 0.0309
+ },
+ "delta_vs_parent": {
+  "Overall": -0.00038,
+  "PDS": -3e-05,
+  "MSE": -0.0,
+  "NMAE": 5e-05,
+  "FID": -7e-05,
+  "REACH": -0.00181,
+  "JAC": -4e-05
+ },
+ "prediction_ranges_hit": {
+  "Overall": true,
+  "PDS": true,
+  "MSE": true,
+  "NMAE": true,
+  "FID": true,
+  "REACH": true,
+  "JAC": true
+ },
+ "predicates": {
+  "negative_if_any": {
+   "Overall<0.1475": false,
+   "PDS<0.812": false,
+   "MSE>0.930": false,
+   "FID<0.497": false
+  },
+  "new_self_best": {
+   "Overall>0.149434": false,
+   "PDS>=0.815": true,
+   "MSE<=0.922": true,
+   "FID>=0.500": true
+  },
+  "positive_cap_evidence": {
+   "Overall>=0.1487": false,
+   "PDS>=0.815": true,
+   "MSE<=0.9195": true
+  },
+  "neutral": {
+   "Overall>=0.1475": true,
+   "PDS>=0.812": true,
+   "MSE<=0.927": true
+  }
+ },
+ "classification": "NEUTRAL",
+ "reach_alone_changes_adoption": false,
+ "automatic_safe_or_final_profile_change": false,
+ "plan_sha256": "68a2aa03fdda876785e36e3e66ce6c9093ed232c795279f00284e272cfa0f162",
+ "recorded_utc": "2026-10-20T11:54:00+00:00",
+ "note": "Parent raw values are the 4-decimal ledger figures (reports/submissions_since_1005.md row 5); score confirmed against the user's pasted LB table."
+}

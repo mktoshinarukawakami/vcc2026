@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "scope": "SYNTHETIC_MOCK_ONLY_NOT_OPERATIONAL_VALIDATION",
+  "utc": "2026-10-19T12:58:51.934136+00:00",
+  "returncode": 0,
+  "elapsed_s": 0.06886407900015001,
+  "maxrss_kib": 27992,
+  "test_count": 19,
+  "sources_sha256": {
+    "render_launcher.py": "1b2c3382dd69a17ad2f96e664a25dea355219d35a72bb8daab6270d039db1070",
+    "scope_guard.py": "fb6c72d6c5e6dd5fa60572ccf64438aeaf14978f95f7b6420547226022b78902",
+    "test_render_readiness.py": "7e9998273a624c39e189b655078b455c570f2204c9b9b646a000c1fdbe4b49af"
+  },
+  "real_power_changes": 0,
+  "real_systemd_scopes": 0,
+  "real_render": 0,
+  "real_prep": 0,
+  "auth_or_credential_calls": 0,
+  "network": 0,
+  "production_mutations": 0,
+  "safe_mutations": 0,
+  "operational_status": "NOT_DONE_PENDING_INDEPENDENT_REVIEW_EXPLICIT_RESOURCE_APPROVAL_AND_REAL_PREFLIGHT",
+  "prior_attempt": "TEST_ATTEMPT_01 logs preserved; cleanup regression tests and implementation added afterward"
+}

@@ -1,0 +1,62 @@
+{
+  "schema": "support_aware_artifact_execution_binding/1",
+  "launch_source_manifest_sha256": "6e7a1e8c697969824cc1193dd0ada831a2eb9fbfcb3cc479e15ff27775fd734e",
+  "original_runner_sha256": "509606612144e354339fbfaa247882003a6e8ad60bd8d478df65b9876def3d21",
+  "scope_adaptations": [
+    {
+      "original": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--unit=uniform-cap-only-v1-audit-artifact-20261020t095241-5d6aab14.scope",
+        "-p",
+        "MemoryMax=6G",
+        "-p",
+        "MemorySwapMax=2G",
+        "-p",
+        "OOMPolicy=continue",
+        "--",
+        "/usr/bin/python3",
+        "-B",
+        "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/audit_execution_v1/run_audit.py",
+        "--scope-child",
+        "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/artifact_review/audit_execution/artifact_20261020_03/LAUNCH_CONFIG.json",
+        "--config-sha256",
+        "71698faf07758cd75a9a7cd536f13ada08e65fbe7924cfd4324e994e2faca2cf"
+      ],
+      "actual": [
+        "systemd-run",
+        "--user",
+        "--scope",
+        "--quiet",
+        "--unit=uniform-cap-only-v1-audit-artifact-20261020t095241-5d6aab14.scope",
+        "-p",
+        "MemoryMax=6G",
+        "-p",
+        "MemorySwapMax=2G",
+        "-p",
+        "OOMPolicy=continue",
+        "--",
+        "/usr/bin/python3",
+        "-B",
+        "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/artifact_review/launch_support_artifact.py",
+        "--scope-child",
+        "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/artifact_review/audit_execution/artifact_20261020_03/LAUNCH_CONFIG.json",
+        "--config-sha256",
+        "71698faf07758cd75a9a7cd536f13ada08e65fbe7924cfd4324e994e2faca2cf",
+        "--launch-source-manifest-sha256",
+        "6e7a1e8c697969824cc1193dd0ada831a2eb9fbfcb3cc479e15ff27775fd734e"
+      ]
+    }
+  ],
+  "resource_limit_changes": 0,
+  "watchdog_changes": 0,
+  "credential_reads": 0,
+  "auth_calls": 0,
+  "submit_count": 0,
+  "upload_count": 0,
+  "original_preregistered_verdict": "FAIL",
+  "numerical_interpreter": "/home/user/vcc/.venv-ce/bin/python3",
+  "returncode": 0
+}

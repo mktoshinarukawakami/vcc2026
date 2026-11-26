@@ -1,0 +1,73 @@
+{
+ "started": "2026-10-15T17:24:08+09:00",
+ "steps": {
+  "H1": {
+   "status": "PASS",
+   "at": "2026-10-15T22:58:09+09:00",
+   "swap_peak_gib_resumed": 0.0,
+   "swap_class_resumed": "GREEN",
+   "overall_class": "ACCEPTED_YELLOW (dmat_cpm exception 5.0 GiB)"
+  },
+  "H2": {
+   "rc": 0,
+   "status": "PASS",
+   "seconds": 1267.7,
+   "invocations": [
+    "H2_calibrate",
+    "H2_resolve"
+   ],
+   "memory_peak_gib": 17.3,
+   "swap_peak_gib": 0.000659942626953125,
+   "swap_class": "GREEN"
+  },
+  "H3": {
+   "rc": 0,
+   "status": "PASS",
+   "seconds": 1411.4,
+   "invocations": [
+    "H3_render"
+   ],
+   "memory_peak_gib": 20.1,
+   "swap_peak_gib": 0.17490234375,
+   "swap_class": "GREEN"
+  },
+  "H4": {
+   "rc": 0,
+   "status": "PASS",
+   "seconds": 116.1,
+   "invocations": [
+    "H4_validate"
+   ],
+   "memory_peak_gib": 11.6,
+   "swap_peak_gib": 0.03046875,
+   "swap_class": "GREEN"
+  },
+  "I": {
+   "rc": 0,
+   "status": "PASS",
+   "seconds": 194.3,
+   "invocations": [
+    "I_resume"
+   ],
+   "memory_peak_gib": 5.4,
+   "swap_peak_gib": 0.0,
+   "swap_class": "GREEN"
+  }
+ },
+ "pid": 120834,
+ "pre_j": {
+  "verdict": "FAIL",
+  "checks": {
+   "ac_online": true,
+   "no_reboot_pending": true,
+   "host_sleep_disabled_on_ac": false,
+   "swap_free_ge_45_gib": true,
+   "prep_tmp_free_ge_80_gib": true
+  },
+  "SwapFree_gib": 47.10147476196289,
+  "MemAvailable_gib": 22.859241485595703
+ },
+ "status": "STOPPED_BEFORE_J",
+ "message": "pre-J checks failed: ['host_sleep_disabled_on_ac']",
+ "finished": "2026-10-15T23:48:05+09:00"
+}

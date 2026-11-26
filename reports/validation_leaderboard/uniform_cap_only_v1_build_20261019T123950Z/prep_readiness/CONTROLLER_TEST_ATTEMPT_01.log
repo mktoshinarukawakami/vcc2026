@@ -1,0 +1,23 @@
+test_60s_ac_samples_without_wallclock_wait (test_prep_controller.Tests.test_60s_ac_samples_without_wallclock_wait) ... ok
+test_ac_drop_during60s_refuses_before_prep (test_prep_controller.Tests.test_ac_drop_during60s_refuses_before_prep) ... ok
+test_authorization_hash_mismatch_refused (test_prep_controller.Tests.test_authorization_hash_mismatch_refused) ... ok
+test_cleanup_accepts_verified_collected_unit_without_spurious_stop (test_prep_controller.Tests.test_cleanup_accepts_verified_collected_unit_without_spurious_stop) ... ok
+test_cleanup_missing_config_does_not_query_or_stop (test_prep_controller.Tests.test_cleanup_missing_config_does_not_query_or_stop) ... ok
+test_cleanup_rejects_remaining_processes (test_prep_controller.Tests.test_cleanup_rejects_remaining_processes) ... ok
+test_cleanup_stops_loaded_actual_unit_even_without_driver_object (test_prep_controller.Tests.test_cleanup_stops_loaded_actual_unit_even_without_driver_object) ... ok
+test_cleanup_wrong_unit_refuses_before_any_command (test_prep_controller.Tests.test_cleanup_wrong_unit_refuses_before_any_command) ... ok
+test_executor_failure_lifecycle_cleans_before_power_restore (test_prep_controller.Tests.test_executor_failure_lifecycle_cleans_before_power_restore) ... ok
+test_fresh_preflight_exact45_swap100_disk_passes (test_prep_controller.Tests.test_fresh_preflight_exact45_swap100_disk_passes) ... ok
+test_fresh_preflight_rejects_sleep_lid_reboot_heavy_low_swap_disk (test_prep_controller.Tests.test_fresh_preflight_rejects_sleep_lid_reboot_heavy_low_swap_disk) ... ok
+test_journal_peak_capture_never_defaults_missing_swap_to_zero (test_prep_controller.Tests.test_journal_peak_capture_never_defaults_missing_swap_to_zero) ... ok
+test_journal_receipt_is_separate_exclusive_and_unknown_on_query_error (test_prep_controller.Tests.test_journal_receipt_is_separate_exclusive_and_unknown_on_query_error) ... ok
+test_missing_candidate_permission_never_enters_power_guard (test_prep_controller.Tests.test_missing_candidate_permission_never_enters_power_guard) ... ok
+test_normal_lifecycle_stops_scope_before_exact_power_restore (test_prep_controller.Tests.test_normal_lifecycle_stops_scope_before_exact_power_restore) ... ok
+test_owned_state_unknown_or_inconsistent_not_found_refused (test_prep_controller.Tests.test_owned_state_unknown_or_inconsistent_not_found_refused) ... ok
+test_real_authorization_and_helper_source_are_pinned_without_power_calls (test_prep_controller.Tests.test_real_authorization_and_helper_source_are_pinned_without_power_calls) ... ok
+test_sigterm_exception_lifecycle_cleans_before_power_restore (test_prep_controller.Tests.test_sigterm_exception_lifecycle_cleans_before_power_restore) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.008s
+
+OK

@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "samples": [
+    {
+      "utc": "2026-10-19T13:19:11.772113+00:00",
+      "rss_gt_1gib": []
+    },
+    {
+      "utc": "2026-10-19T13:19:21.773333+00:00",
+      "rss_gt_1gib": []
+    },
+    {
+      "utc": "2026-10-19T13:19:31.774811+00:00",
+      "rss_gt_1gib": []
+    },
+    {
+      "utc": "2026-10-19T13:19:41.775622+00:00",
+      "rss_gt_1gib": []
+    },
+    {
+      "utc": "2026-10-19T13:19:51.776905+00:00",
+      "rss_gt_1gib": []
+    },
+    {
+      "utc": "2026-10-19T13:20:01.778308+00:00",
+      "rss_gt_1gib": []
+    },
+    {
+      "utc": "2026-10-19T13:20:11.779504+00:00",
+      "rss_gt_1gib": []
+    }
+  ],
+  "observation_interval_s": 60,
+  "no_process_killed": true,
+  "no_commandline_environment_or_credentials_read": true
+}

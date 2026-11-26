@@ -1,0 +1,26 @@
+{
+  "status": "PASS_ADMISSION_FRONTEND_ONLY",
+  "utc": "2026-10-20T01:44:45.630591+00:00",
+  "reviewer": "resume_classifier_review",
+  "source_sha256": {
+    "launch_support_prep.py": "97b8be5def3cfc8139f7eae83a21310194617ba1eb394bb116988a40955ecb6e",
+    "test_launch_support_prep.py": "3e89cda7880cb3f3fa86216fbc88f3f0b795145760e7ee21a3e8d7d1fe876312"
+  },
+  "tests_run": 8,
+  "tests_failures": 0,
+  "tests_errors": 0,
+  "unittest_wall_s": 0.006,
+  "maxrss_kib": "UNKNOWN_NOT_MEASURED",
+  "findings": [
+    "Genuine support-awarePASS required; immutableSHA-bound supportreceipt and exceptionfile, originalFAIL, latesthuman directive and7operationalsourcepins verified.",
+    "Original strictFAIL, score_seenfalse and unchangedmodel/prediction flags required; actualshape900blockproof and prediction/plan/meta identity bound.",
+    "Separate append-only admissionbinding written beforeexec; binding explicitly claimsnoactualprepPASS.",
+    "Only exactoriginalcorrecteddriver prep command forwarded; no source/globalpatch, modelchanges, watchdog/resource/power-threshold changes.",
+    "Original candidate_prep willindependently revalidate supportreceipt SHA/status/prediction binding."
+  ],
+  "no_blocking_issue_found": true,
+  "actual_prep_jobs": 0,
+  "power_changes": 0,
+  "credential_reads": 0,
+  "submit_upload_count": 0
+}

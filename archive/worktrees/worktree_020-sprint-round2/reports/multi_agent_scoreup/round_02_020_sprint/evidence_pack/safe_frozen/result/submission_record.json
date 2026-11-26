@@ -1,0 +1,77 @@
+{
+ "candidate": "production-valcheck-v1",
+ "message": "production-valcheck-v1: uniform cap + calibrated m + stable seeds",
+ "vcc": "/home/user/vcc_mock_rehearsal/data/interim/production_runs/validation_leaderboard/production_valcheck_v1/production_valcheck_v1.vcc",
+ "vcc_sha256": "fd75b979074719ecd2fe75a3483a5e1cb1026823696df2aa75ae812e2f59195c",
+ "source_mock_prediction_sha256": "e5dbf21fc0c4f2df587f14d7d3d8b27821205d2e67bceb6d621599d2a3cdfe72",
+ "validation_copy_sha256": "14fd66691beb9690cbc4a488edea689bb7ef03f27407138c4b35995cdd0303c7",
+ "cli_version": "vcc 0.2.0",
+ "precheck": {
+  "at": "2026-10-16T16:49:45+09:00",
+  "checks": {
+   "plan_frozen": true,
+   "prep_validation_pass": true,
+   "team_id": true,
+   "team_name": true,
+   "can_submit": true,
+   "no_blockers": true,
+   "no_entry_in_flight": true,
+   "daily_slot": true,
+   "vcc_sha": true,
+   "contexts_ABC": true,
+   "not_final_def_artifact": true,
+   "vcc_version": true
+  },
+  "limits": {
+   "limit_reached": false,
+   "spent": 0,
+   "limit": 2,
+   "in_flight": 0
+  },
+  "identity": {
+   "team_id": "Fw2nY4ZmIxMozDnzFKPC",
+   "team_name": "Toshi",
+   "can_submit": true,
+   "blockers": [],
+   "approved": true,
+   "identity_verified": true,
+   "status": "active",
+   "error": null
+  },
+  "vcc_sha256": "fd75b979074719ecd2fe75a3483a5e1cb1026823696df2aa75ae812e2f59195c",
+  "cli_version": "vcc 0.2.0"
+ },
+ "command": [
+  "vcc",
+  "submit",
+  "/home/user/vcc_mock_rehearsal/data/interim/production_runs/validation_leaderboard/production_valcheck_v1/production_valcheck_v1.vcc",
+  "-m",
+  "production-valcheck-v1: uniform cap + calibrated m + stable seeds",
+  "--wait"
+ ],
+ "submitted_utc": "2026-10-16T07:49:45+00:00",
+ "submitted_jst": "2026-10-16T16:49:45+09:00",
+ "entry_id": "hJ6rKdMfhVja1qIBo3zH",
+ "status": "published",
+ "entry_saved_at": "2026-10-16T16:49:47+09:00",
+ "submit_rc": 0,
+ "submit_finished": "2026-10-16T17:15:02+09:00",
+ "log_tail": [
+  "  status: scoring",
+  "  status: published",
+  "\u2713 submitted \u2014 entry hJ6rKdMfhVja1qIBo3zH",
+  "  final status: published",
+  "  Rank:                            503",
+  "  Overall:                         0.14943430570404284",
+  "  Perturbation discrimination pds: 0.7055452226407756",
+  "  Expression accuracy mse:         0.07235598204369464",
+  "  DE log-FC accuracy nmae:         0.07811084553141982",
+  "  DE direction fidelity fid:       -0.02638991473111194",
+  "  DE direction reach reach:        0.06542666554000258",
+  "  DE significance overlap jac:     0.0015570331994762172",
+  "  Partition:                       val",
+  "  Panel:                           vcc2026-val-1",
+  "  Anchor set:                      vcc2026-valA-r4+vcc2026-valB-r4+vcc2026-valC-r4"
+ ],
+ "status_saved_at": "2026-10-16T17:15:02+09:00"
+}

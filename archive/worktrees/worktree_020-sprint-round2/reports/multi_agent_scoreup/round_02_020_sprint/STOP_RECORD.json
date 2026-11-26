@@ -1,0 +1,39 @@
+{
+  "schema": "round2-precondition-stop-v1",
+  "UTC": "2026-10-18T04:06:23.811613+00:00",
+  "stage": "sealed-data-admissibility before real fit/evaluation",
+  "expected": "verified license/source provenance; explicit no-guide/no-cell leakage evidence; nested selection independent of outer response truth",
+  "observed": {
+    "PB_NPZ_guide_cell_ledgers": "missing in all8",
+    "strict_all_input_guide_ID_overlap": {
+      "K562_essential_vs_RPE1_pairs": 2171,
+      "HCT116_vs_HEK293T_pairs": 19812
+    },
+    "original_cell_ledger": "Orion full ledger not locally available",
+    "H1_control_reuse": "same38176 control (cell,batch,guide) tuples in3partitions",
+    "Nadig_license": "UNKNOWN",
+    "old_harness_missing_guides": "converted absence to zero, unacceptable",
+    "old_A2_hyperparameter_selection": "uses outer heldout val truth"
+  },
+  "guide_interpretation": "shared library alone is not proof of cell/response leakage; strict inherited all-input rule is preserved and alternative label-only rule not adopted",
+  "affected_sources": [
+    "existing8PB files",
+    "inherited A2/A4 code proposals"
+  ],
+  "relevant_evidence_SHA256": {
+    "reports/multi_agent_scoreup/round_02_020_sprint/agents/A3_evidence/guide_assignment_audit.json": "c78b0700bd6b4091511ace5db2504b99969974f1573831bbf22969624c62820d"
+  },
+  "logs": "agents/A3_evidence and agents/A4_evidence small metadata audits",
+  "not_run": [
+    "real model fit",
+    "real heldout benchmark",
+    "new STATE training",
+    "full D",
+    "render",
+    "prep",
+    "submit/upload"
+  ],
+  "repository_state": "research branch separate; Safe/oldinputs/otherprojects unchanged",
+  "unaffected_work": "six independent reports, cross-review, failclosed metadata/guard implementation and synthetic tests, final documentation",
+  "recommended_next_action": "resolve guide-separation definition and cell/source-specific eligibility evidence before accepting any real sealed manifest"
+}

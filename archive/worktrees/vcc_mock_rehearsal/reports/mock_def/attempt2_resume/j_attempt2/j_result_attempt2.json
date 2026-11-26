@@ -1,0 +1,115 @@
+{
+ "at": "2026-10-16T12:03:35+09:00",
+ "attempt_id": "j-full-prep-attempt2",
+ "state_J": {
+  "status": "FAIL",
+  "at": "2026-10-16T12:03:31+09:00",
+  "reason": "j-full-prep-attempt2: prep rc 2, state READY_FOR_PREP (see /home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/mock_only/prediction.vcc.prep.log)"
+ },
+ "wrapper_rc": 1,
+ "watchdog_stops": [
+  {
+   "at": "2026-10-16T12:03:10+09:00",
+   "code": "G_AC_LOST",
+   "message": "AC offline for 60 s"
+  }
+ ],
+ "observed": [
+  {
+   "at": "2026-10-16T11:53:40+09:00",
+   "code": "SWAP_GT_4GIB",
+   "message": "prep scope swap peak 4.94 GiB (J rule: OBSERVED, not a STOP)"
+  },
+  {
+   "at": "2026-10-16T11:55:10+09:00",
+   "code": "MEMAVAILABLE_LT_1GIB",
+   "message": "MemAvailable 0.98 GiB (OBSERVED only)"
+  }
+ ],
+ "scope_records": [
+  {
+   "step": "prep",
+   "unit": "vcc-mock-def-full-prep-115049",
+   "rc": -15,
+   "seconds": 741.2,
+   "memory_peak_gib": 23.4,
+   "swap_peak_gib": 24.7,
+   "oom": false,
+   "journal": [
+    "Stopping vcc-mock-def-full-prep-115049.scope - [systemd-run] /usr/bin/bash scripts/production/prep_and_submit.sh /home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/prediction.h5ad /home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/mock_only/prediction.vcc /home/user/vcc_mock_rehearsal/reports/mock_def/normalized_spec.json...",
+    "Stopped vcc-mock-def-full-prep-115049.scope - [systemd-run] /usr/bin/bash scripts/production/prep_and_submit.sh /home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/prediction.h5ad /home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/mock_only/prediction.vcc /home/user/vcc_mock_rehearsal/reports/mock_def/normalized_spec.json.",
+    "vcc-mock-def-full-prep-115049.scope: Consumed 7min 4.811s CPU time over 12min 23.025s wall clock time, 23.4G memory peak, 24.7G memory swap peak."
+   ]
+  },
+  {
+   "step": "(outer runner scope)",
+   "unit": "vcc-mockdef-J-prep-attempt2-114910",
+   "rc": 2,
+   "seconds": 853.1,
+   "memory_peak_gib": 0.459375,
+   "swap_peak_gib": 0.01728515625,
+   "oom": false
+  }
+ ],
+ "dry_run_status": "accepted_from_previous_j_attempt",
+ "dry_run": {
+  "log": "/home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/mock_only/prediction.vcc.dry_run.log",
+  "sha256": "658e5c8c7c6fd5e77125ce638399b17798dd556667b72070f0a4a989e719b0aa",
+  "rc": 0,
+  "previous_scope": {
+   "verdict": "PASS",
+   "failed": [],
+   "io_stat_available": false
+  }
+ },
+ "checks": {
+  "wrapper_rc_0": false,
+  "prep_rc_0": false,
+  "no_signal": false,
+  "oom_0": true,
+  "no_watchdog_stop": false,
+  "state_J_PASS": false,
+  "gate_COMPLETE": false,
+  "vcc_exists": false,
+  "vcc_nonzero": false,
+  "sha_file_present": false,
+  "record_present": false,
+  "no_submit_artifact": true
+ },
+ "j_status": "FAIL_LOCAL_RESOURCE_LIMIT",
+ "mock_def_full_rehearsal": "failed_at_J",
+ "local_prep_attempts_exhausted": true,
+ "third_local_attempt_forbidden": true,
+ "memory": {
+  "peak_rss_gib": 23.381515502929688,
+  "peak_cgroup_memory_gib": 23.47966766357422,
+  "peak_cgroup_swap_gib": 24.781387329101562,
+  "peak_system_swap_used_gib": 25.419147491455078,
+  "min_swap_free_gib": 22.580852508544922,
+  "min_mem_available_gib": 0.17694854736328125,
+  "mem_available_lt1_seconds": 375.01547088100006,
+  "psi_peak": {
+   "some_avg10": 30.24,
+   "some_avg60": 14.39,
+   "some_avg300": 5.3,
+   "full_avg10": 30.24,
+   "full_avg60": 14.39,
+   "full_avg300": 5.3
+  },
+  "psi_full_avg60_ge50_longest_s": 0.0,
+  "cgroup_cpu_usage_s": 422.708798,
+  "process_tree": {
+   "rchar": 19231657802,
+   "wchar": 123899,
+   "read_bytes": 45381787648,
+   "write_bytes": 196608,
+   "cpu_s": 422.19
+  }
+ },
+ "elapsed": {
+  "wall_s": 865.1,
+  "monotonic_s": 865.1,
+  "started": "2026-10-16T11:49:10+09:00",
+  "finished": "2026-10-16T12:03:35+09:00"
+ }
+}

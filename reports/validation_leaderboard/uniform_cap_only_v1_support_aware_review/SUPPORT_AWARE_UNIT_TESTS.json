@@ -1,0 +1,170 @@
+{
+  "schema": "uniform_cap_support_aware_unit_proofs/1",
+  "status": "PASS",
+  "synthetic_only": true,
+  "case_count": 4,
+  "seed": 111101,
+  "source": "/home/user/vcc/worktrees/uniform-cap-only-v1/scripts/dual_moment_emitter.py",
+  "source_sha256": "eda3a22ab80e5edb21ca38c6b9d3a1fcf29f5d6773a2bfb7abfca9ee000c7281",
+  "proof_script_sha256": "82f61fad5cb0f3a6b1ee22ac6f16d48bb93edfa4e44895957627e6f8b2758faa",
+  "real_control_D_prediction_reads": 0,
+  "production_source_changes": 0,
+  "auth_calls": 0,
+  "network_requests": 0,
+  "render_or_prep_jobs": 0,
+  "submit_count": 0,
+  "upload_count": 0,
+  "cases": [
+    {
+      "case": 1,
+      "status": "PASS",
+      "name": "zero_support_exact_numerator_denominator_profile_invariance",
+      "numerator_before": [
+        0.3,
+        0.0,
+        0.7
+      ],
+      "numerator_after": [
+        0.3,
+        0.0,
+        0.7
+      ],
+      "denominator_before": 1.0,
+      "denominator_after": 1.0,
+      "profile_before": [
+        0.3,
+        0.0,
+        0.7
+      ],
+      "profile_after": [
+        0.3,
+        0.0,
+        0.7
+      ],
+      "comparison": "exact array/byte equality; no tolerance"
+    },
+    {
+      "case": 2,
+      "status": "PASS",
+      "name": "positive_support_production_desired_profile_changes",
+      "profile_before": [
+        0.3,
+        0.0,
+        0.7
+      ],
+      "profile_after": [
+        0.46153846153846156,
+        0.0,
+        0.5384615384615385
+      ]
+    },
+    {
+      "case": 3,
+      "status": "PASS",
+      "name": "same_seed_production_toy_emitter_zero_support_block_exact",
+      "block_before_sha256": "bb7eac001b1b8efdbd44d8f746f9448cce5b9a7fe593594ab2732ebde2d4c861",
+      "block_after_sha256": "bb7eac001b1b8efdbd44d8f746f9448cce5b9a7fe593594ab2732ebde2d4c861",
+      "shape": [
+        4,
+        3
+      ],
+      "dtype": "int32",
+      "nonnegative_integer": true,
+      "same_seed_and_other_inputs": true,
+      "counts_before": [
+        [
+          12,
+          0,
+          29
+        ],
+        [
+          12,
+          0,
+          29
+        ],
+        [
+          13,
+          0,
+          28
+        ],
+        [
+          12,
+          0,
+          29
+        ]
+      ],
+      "counts_after": [
+        [
+          12,
+          0,
+          29
+        ],
+        [
+          12,
+          0,
+          29
+        ],
+        [
+          13,
+          0,
+          28
+        ],
+        [
+          12,
+          0,
+          29
+        ]
+      ]
+    },
+    {
+      "case": 4,
+      "status": "PASS",
+      "name": "support_positive_toy_emitter_desired_profile_changes",
+      "profile_before": [
+        0.3,
+        0.0,
+        0.7
+      ],
+      "profile_after": [
+        0.46153846153846156,
+        0.0,
+        0.5384615384615385
+      ],
+      "nonnegative_integer": true,
+      "counts_after": [
+        [
+          19,
+          0,
+          22
+        ],
+        [
+          19,
+          0,
+          22
+        ],
+        [
+          19,
+          0,
+          22
+        ],
+        [
+          19,
+          0,
+          22
+        ]
+      ],
+      "block_after_sha256": "9b27a9946a38b2ff947051cba4cbc8a894c527deee4427aa750acc63dae78547"
+    }
+  ],
+  "extracted_function_source_sha256": {
+    "repair_bulk_totals": "9a29978c6c6ecfc8cff1f15950c1bc3639fdb9953e443a9b972ef42cf1bb773c",
+    "dual_moment_counts": "467dad0cd423fab9d6f65e1b4d4902bd5ba7de366b093e8d85dd6b294ec8322f",
+    "desired_profile": "a48fac7879a66f6083136792527a5e0e3691cd3691fd7862ebe123fa4eded538"
+  },
+  "passed": 4,
+  "failed": 0,
+  "conclusion": "Isolated exact-zero support proofs only; no real candidate or support-aware audit verdict is inferred.",
+  "elapsed_s": 0.05186462300025596,
+  "maxrss_kib": 37916,
+  "finished_utc": "2026-10-20T01:41:43.338143+00:00"
+}

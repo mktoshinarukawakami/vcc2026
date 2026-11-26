@@ -1,0 +1,3 @@
+all pinned SHAs verified; exec: /usr/bin/python3 -B /home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/artifact_review/launch_support_artifact.py --launch-source-manifest-sha256 6e7a1e8c697969824cc1193dd0ada831a2eb9fbfcb3cc479e15ff27775fd734e --kind artifact --attempt-dir /home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/artifact_review/audit_execution/artifact_20261020_03 ...
+{"status": "AUDITOR_PROCESS_PASS_PENDING_RESULT_REVIEW", "wall_s": 188.93592066600013, "power_restore_deferred": false}
+EXIT=0

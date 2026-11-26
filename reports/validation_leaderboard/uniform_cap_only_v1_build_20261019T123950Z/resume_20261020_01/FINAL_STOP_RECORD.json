@@ -1,0 +1,53 @@
+{
+  "utc": "2026-10-20T00:24:04.667151+00:00",
+  "status": "STOP_ONE_VARIABLE_OUTPUT_AUDIT_FAIL",
+  "final_report": {
+    "path": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_result.md",
+    "sha256": "6d446920a83451cfb7b8ac8acf1702556b2362c10c9fb42dff2fbbd56c247eef"
+  },
+  "result_json": {
+    "path": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_result.json",
+    "sha256": "43ffbd942f9866a4aeba203e4efa0c8c2af953960219596aa2aa8dc9a623853d"
+  },
+  "independent_stop_review": {
+    "path": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/resume_20261020_01/stop_review/STOP_REVIEW.json",
+    "sha256": "a6d55285e8127cb190d9831094e0609ddc4b55000c835ee1f52501627d31e64e"
+  },
+  "power_snapshot": {
+    "scheme_guid": "381b4222-f694-41f0-9685-ff5bb260df2e",
+    "active_guid": "381b4222-f694-41f0-9685-ff5bb260df2e",
+    "sleep_ac_seconds": 180,
+    "sleep_dc_seconds": 180,
+    "hibernate_ac_seconds": 0,
+    "hibernate_dc_seconds": 2147483647,
+    "lid_ac": 0,
+    "lid_dc": 0
+  },
+  "owned_scope_final_states": [
+    {
+      "unit": "uniform-cap-only-v1-render-20261019t233638-d6c9af64.scope",
+      "state": {
+        "LoadState": "not-found",
+        "ActiveState": "inactive",
+        "ControlGroup": ""
+      },
+      "returncode": 0
+    },
+    {
+      "unit": "uniform-cap-only-v1-audit-output-20261020t001739-9c91c45c.scope",
+      "state": {
+        "LoadState": "not-found",
+        "ActiveState": "inactive",
+        "ControlGroup": ""
+      },
+      "returncode": 0
+    }
+  ],
+  "prep_count": 0,
+  "submit_count": 0,
+  "upload_count": 0,
+  "safe_changes": 0,
+  "post_failure_raw_data_rescans": 0,
+  "gate_changes": 0,
+  "awaiting_human_decision": true
+}

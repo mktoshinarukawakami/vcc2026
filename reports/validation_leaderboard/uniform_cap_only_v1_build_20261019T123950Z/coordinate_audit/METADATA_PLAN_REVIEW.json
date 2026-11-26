@@ -1,0 +1,175 @@
+{
+  "status": "PASS",
+  "claim_label": "VERIFIED",
+  "checked_utc": "2026-10-19T12:51:26.839654+00:00",
+  "scope": "Independent read-only review of metadata preparation script, immutable plan and prepared metadata only. No production render/prep validation.",
+  "plan_path": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_plan.yaml",
+  "plan_sha256": "68a2aa03fdda876785e36e3e66ce6c9093ed232c795279f00284e272cfa0f162",
+  "setup_script_sha256": "888ec453d23cb81620840238c846312cc4256f6b5a87e06fe52cb554d58f461e",
+  "metadata_sha256": "e7236bbcb2474df69710520d2e3b79c912a7b85180b23aa0f49c47d1e34f33ff",
+  "checks": {
+    "plan_sha_read_only": {
+      "pass": true,
+      "detail": {
+        "sha256": "68a2aa03fdda876785e36e3e66ce6c9093ed232c795279f00284e272cfa0f162",
+        "mode": "0o444"
+      }
+    },
+    "metadata_and_evidence_hash_links": {
+      "pass": true,
+      "detail": null
+    },
+    "candidate_parent_single_change": {
+      "pass": true,
+      "detail": null
+    },
+    "spec_and_rows_and_artifact_metadata_sha_fixed": {
+      "pass": true,
+      "detail": null
+    },
+    "fixed_legacy_m_seed_policy": {
+      "pass": true,
+      "detail": null
+    },
+    "source_weights_and_render_parameters_fixed": {
+      "pass": true,
+      "detail": {
+        "source_weights": "3:1:1",
+        "render_config_not_changed": true
+      }
+    },
+    "only_BC_CPM_input_change_and_frozen_downstream_PB": {
+      "pass": true,
+      "detail": {
+        "A": true,
+        "B": true,
+        "C": true
+      }
+    },
+    "context_gene_target_cell_axis_fixed": {
+      "pass": true,
+      "detail": null
+    },
+    "absolute_controls_paths_metadata_only": {
+      "pass": true,
+      "detail": {
+        "spec_sha_changes_with_path": true,
+        "control_bytes_fixed_by_checksum": true,
+        "legacy_seed_derivation_does_not_use_spec_sha": true
+      }
+    },
+    "known_input_leaf_symlinks_only": {
+      "pass": true,
+      "detail": [
+        {
+          "path": "/home/user/vcc/worktrees/uniform-cap-only-v1/data/processed/orion/pseudobulk.parquet",
+          "source": "/home/user/vcc/data/processed/orion/pseudobulk.parquet",
+          "kind": "leaf_symlink_read_only_input",
+          "source_sha256": "8e90f385d9614f859d395594fb3303a6de145a2329bf03ca3f7beee70d80d8e1"
+        },
+        {
+          "path": "/home/user/vcc/worktrees/uniform-cap-only-v1/data/raw/orion/metadata/gene_metadata.parquet",
+          "source": "/home/user/vcc/data/raw/orion/metadata/gene_metadata.parquet",
+          "kind": "leaf_symlink_read_only_input",
+          "source_sha256": "33900a0dbaeafb84601c7c8ba7c6642c440774fc3f49613dab11cf1f2bf0fdbf"
+        }
+      ]
+    },
+    "extra_gene_metadata_caveat_honest": {
+      "pass": true,
+      "detail": {
+        "extra_reference_sha256": "33900a0dbaeafb84601c7c8ba7c6642c440774fc3f49613dab11cf1f2bf0fdbf",
+        "historical_parent_reference_sha256": "UNKNOWN",
+        "upstream_arrays_not_loaded_in_review": true
+      }
+    },
+    "run_dir_new_private_no_symlink_alias": {
+      "pass": true,
+      "detail": {
+        "path": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1",
+        "resolved": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1"
+      }
+    },
+    "private_cache_new_private_no_symlink_alias": {
+      "pass": true,
+      "detail": {
+        "path": "/home/user/vcc/worktrees/uniform-cap-only-v1/private_cache/uniform_cap_only_v1",
+        "resolved": "/home/user/vcc/worktrees/uniform-cap-only-v1/private_cache/uniform_cap_only_v1"
+      }
+    },
+    "private_prep_tmp_new_private_no_symlink_alias": {
+      "pass": true,
+      "detail": {
+        "path": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/prep_tmp",
+        "resolved": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/prep_tmp"
+      }
+    },
+    "metadata_only_setup_no_render_artifact": {
+      "pass": true,
+      "detail": {
+        "run_files": [
+          "art.json",
+          "prep_tmp",
+          "rows.json",
+          "validation_spec.json"
+        ],
+        "no_prediction_or_parts": true
+      }
+    },
+    "setup_script_stores_argv_without_running_it": {
+      "pass": true,
+      "detail": [
+        "subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True)",
+        "subprocess.check_output(['git', 'diff', '--name-only'], cwd=ROOT, text=True)",
+        "subprocess.check_output(['git', 'diff', '--cached', '--name-only'], cwd=ROOT, text=True)"
+      ]
+    },
+    "prediction_ranges_exact_user_values": {
+      "pass": true,
+      "detail": null
+    },
+    "decision_thresholds_exact_user_values": {
+      "pass": true,
+      "detail": null
+    },
+    "changed_targets_bound_to_coordinate_audit": {
+      "pass": true,
+      "detail": null
+    },
+    "one_submit_exact_message_and_fresh_human_auth_boundary": {
+      "pass": true,
+      "detail": null
+    },
+    "tracked_code_clean_head_fixed": {
+      "pass": true,
+      "detail": null
+    },
+    "small_code_source_hashes_still_match": {
+      "pass": true,
+      "detail": null
+    },
+    "frozen_plan_still_same_after_review": {
+      "pass": true,
+      "detail": null
+    }
+  },
+  "failed_checks": [],
+  "limitations": [
+    "gene_metadata historical parent SHA remains UNKNOWN and is honestly disclosed; exact output equality remains mandatory.",
+    "Symlinks are input references; this review does not claim OS-level write protection of their targets.",
+    "Resource policy and host-power preflight are pending separate decisions; this PASS does not authorize heavy launch.",
+    "No upstream Orion reload or large-file rehash was performed in this review."
+  ],
+  "elapsed_s": 0.05084399099996517,
+  "maxrss_kib": 23488,
+  "writes": [
+    "coordinate_audit/METADATA_PLAN_REVIEW.json"
+  ],
+  "heavy_jobs": 0,
+  "render": 0,
+  "prep": 0,
+  "submit_upload": 0,
+  "credential_reads": 0,
+  "network_requests": 0,
+  "safe_mutations": 0
+}

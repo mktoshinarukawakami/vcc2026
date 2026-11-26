@@ -1,0 +1,20 @@
+[2026-10-15T16:58:36+09:00] waiting for AC power (AC1/online=1 for 60 s)
+[2026-10-15T17:40:42+09:00] AC online for 60 s; battery Charging 78%
+[2026-10-15T17:40:42+09:00] host power AC: standby=0x00000000 hibernate=0x00000000 lid=0x00000000
+[2026-10-15T17:40:42+09:00] re-running the read-only audit
+identity PASS []
+cpm_d PASS {'D': [], 'E': [], 'F': []}
+head 2745444872fc8f68910bd55a35364b4f925f84bf cache ['2745444872fc8f68910bd55a35364b4f925f84bf'] ['2745444872fc8f68910bd55a35364b4f925f84bf'] state 2745444872fc8f68910bd55a35364b4f925f84bf
+res_cfg 3dbfc1dc5f5b2ae815a404df5ed541fa365a2829815b93dccf9b996dddc073b2 profile 50b0182724e67224d001fea3333d6024f741ef8dc0c0f83d5f44e37174b819fc cfg e62885857a62d2c25a907920b13af3f2875ce188ac0d0a3f04fa2714b039a1e6 reg 3633f55719ef8d7999dd3d9304e8474cd1c1acafa7595531b5904dcfaac7beef
+D 08054b5b949152f2e046957073398d5e3ecad0b1f31c7b0274f6f2a074f4107b b20ab3deb08a4cf3d6d7da1489a8611d3dc210486eb3a97a627eec2fb8c5a982 [300, 18533] float64 0 0
+E 51b041c12fe264217523bac2fcd86d0d98a51138d6ad7d6334cd3f773998a5cf b20ab3deb08a4cf3d6d7da1489a8611d3dc210486eb3a97a627eec2fb8c5a982 [300, 18533] float64 0 0
+F 459b718a2853cf823db4badbae116c0a565416a4e95399fdb5cbcfdf7b8c441b b20ab3deb08a4cf3d6d7da1489a8611d3dc210486eb3a97a627eec2fb8c5a982 [300, 18533] float64 0 0
+[2026-10-15T17:40:45+09:00] pre-launch audit: identity/cpm_d = PASS PASS
+[2026-10-15T17:40:45+09:00] launching driver --steps H1 (HEAD 2745444872fc8f68910bd55a35364b4f925f84bf)
+[2026-10-15T17:40:45+09:00] driver pid 124742
+[2026-10-15T17:40:51+09:00] dmat_pb build scope running: vcc-mock-def-full-dmat-pb-174050.scope
+pairs status ok reused 3 steps [] started 2026-10-15T17:40:47.587736
+dmat_cpm status ok reused 3 steps [] started 2026-10-15T17:40:49.165427
+dmat_pb status None reused None steps [] started 2026-10-15T17:40:50.533119
+invocations [{'at': '2026-10-15T17:40:47', 'stages': ['pairs']}, {'at': '2026-10-15T17:40:49', 'stages': ['dmat_cpm']}, {'at': '2026-10-15T17:40:50', 'stages': ['dmat_pb']}]
+[2026-10-15T17:40:51+09:00] launcher done

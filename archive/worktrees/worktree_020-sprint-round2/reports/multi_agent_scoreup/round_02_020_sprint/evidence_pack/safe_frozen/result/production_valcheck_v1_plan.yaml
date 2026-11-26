@@ -1,0 +1,48 @@
+# Pre-registration for production-valcheck-v1 (user decision 2026-10-16). Fixed BEFORE any leaderboard result is seen.
+candidate: production-valcheck-v1
+submission_message: "production-valcheck-v1: uniform cap + calibrated m + stable seeds"
+purpose:
+  - final production profile validation sanity check
+  - comparison with toki315 and the self-best
+  - behaviour of the whole production system (uniform cap, per-context m calibration, stable seeds)
+not_a_single_variable_ablation: true
+causal_attribution_of_individual_changes: forbidden
+submissions_allowed: 1
+prediction:
+  source: mock D/E/F rehearsal prediction (reports/mock_def), context labels relabelled D->A, E->B, F->C on a separate copy
+  expected_prediction_sha256: e5dbf21fc0c4f2df587f14d7d3d8b27821205d2e67bceb6d621599d2a3cdfe72
+  expected_prediction_semantic_sha256: 13d1a6ae88c2383952d3de452eea6e5ec519bf5ca347baa96cbf201ac25a793b
+  expected_resolved_spec_sha256: b99746de6238a81ffaf0a19784ebd7c55f46bd13136309c384ef76dcef757141
+  provenance: {D: validation A control, E: validation B control, F: validation C control}
+baseline:
+  model: toki315
+  overall: 0.14863
+  pds: 0.8180
+  mse: 0.9191
+  nmae: 0.9534
+  fid: 0.5046
+  reach: 0.1339
+  jac: 0.0309
+self_best_reference:
+  model: キムライプ
+  overall: 0.148704
+prediction_range:
+  overall: [0.1460, 0.1510]
+  pds: [0.814, 0.821]
+  mse: [0.914, 0.929]
+  nmae: [0.950, 0.957]
+  fid: [0.499, 0.508]
+  reach: [0.116, 0.152]
+  jac: [0.029, 0.032]
+decision:
+  strong_pass: {overall_ge: 0.1510, pds_ge: 0.815, mse_le: 0.919}
+  self_best: {overall_gt: 0.14870}
+  production_sanity_pass: {overall_ge: 0.1470, pds_ge: 0.812, mse_le: 0.930, fid_ge: 0.498}
+  hard_fail_if_any: {overall_lt: 0.1450, pds_lt: 0.810, mse_gt: 0.935, fid_lt: 0.495}
+after_result:
+  strong_pass_or_self_best: keep the production profile; no further validation tuning
+  production_sanity_pass: final profile sanity PASS; do not change the model for small differences
+  hard_fail: do not change the final profile automatically; propose a uniform-cap-only diagnostic candidate; wait for the human
+  intermediate: analyse per metric (PDS/MSE vs REACH); no automatic resubmission
+second_submission: forbidden without a new human decision
+fixed_at: "2026-10-16T15:56:49+09:00"

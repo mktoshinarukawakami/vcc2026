@@ -1,0 +1,19 @@
+# Track A A2 static audit — 2026-10-19
+
+VERIFIED: `best` is **RUNNING**, per root host inspection at 14:17:48 JST (scope `run-p47114-i47780.scope`, Python PID 47114, runner PID 47108). No interruption or stopped-candidate cause is established. Next allowed live check: **14:32:48 JST** or later. This agent did no polling after the 14:17:45 metadata snapshot and no host process check.
+
+VERIFIED snapshot: `decide.log` contains only `[14:10:19] start decide best`; `decide_best.log` is empty; no `work/decide/*.json` exists. The code persists a candidate JSON only after all VAL+TEST processing finishes. Thus metrics, alpha and gates are UNKNOWN pending completion; no synthetic result or inner-selection score is substituted for sealed TEST.
+
+VERIFIED SHA: split `22a4950e50a282fd0e018384212621f3293d69add5606bad3301571e3929ad60` (0444); selection `ed3536db9c8de8e082757c8e59edb1a511027826be467d86b1eb2b3f089b3de4` (0644). Mode was observed only; nothing was chmod'ed. All 12 frozen inner output hashes and both frozen source code hashes match. Each inner file has 333 rows: 332 grid configurations plus Safe reference.
+
+VERIFIED documented grid amendment: DESIGN §10 and grid note say A3 recommended a KD quality filter for training labels because HEK293T R3 was weak. `grid_v1a` is `grid_v1 × kd_gate ∈ {null,-0.5}`, 332 configs, using nested inner VAL selection; features remain ungated. Mtimes show split 07:46:07 JST, grid 07:57:40, smoke-ridge close 08:21:53. The claim that no earlier real-data metric existed is **UNVERIFIED historical absence**, although the written account and visible timestamps are consistent. Grid SHA is `63758c57d78823c67109f78119240b8ae09131d48dc9e48207edd0fc20ae4576`.
+
+VERIFIED gate code: each statistical gate must pass in 3 of 4 folds separately; joint all-gates fold count is reported but is not the overall decision rule. Integrity gates require all 4 folds. Thresholds versus Safe: centered cosine +0.15; strong quartile +0.20; top-100 sign +0.05; MSE relative reduction 0.20; centered retrieval ≥ −1e−12; PDS-like ≥ −0.01. A measured FAIL must retain the user's PB-route STOP rule. No measured verdict exists yet.
+
+VERIFIED metric semantics: centered cosine/sign center across targets per gene, then take target medians; strong quartile uses ceil(N/4) largest true raw response norms; MSE is a ratio of sums with a single non-negative optimal fold amplitude; centered retrieval and raw PDS-like are mean cosine-distance midrank scores over the same panel, with all evaluation target genes excluded. Baseline differences should use `gates_alpha1_info` for pure zero/mean references; their selected-alpha outputs can contain a Safe blend.
+
+VERIFIED limitations: guide IDs are absent, so report guide leakage **NOT_CHECKED** even if persisted `leakage_zero` is true. `sealed_decision` retains gate rows only, dropping raw NaN counts, detailed axis/leakage audits and own-amplitude diagnostics. True integrity implies nonfinite=0, but broader provenance is not audited. Existing report script writes `SEALED_RESULTS.generated.md` and omits several user requirements; it was not run.
+
+VERIFIED historical execution anomaly: W1–W4 logs all start at 08:24:06 JST, W5 at 08:47:39. Prior selection work was concurrent despite the current serial-only rule. Historical completed task logs report 21:10.48–2:23:27 wall time, max RSS 3,102,956–6,556,664 KiB; smoke max RSS 6,663,436 KiB; recorded exit statuses 0. These are old jobs, not audit executions. Detailed resource records are in the findings JSON.
+
+This audit started no heavy job, restarted nothing, imported no project modules, changed no Safe file, deleted no cache, and submitted nothing. One read attempt failed because `python` was absent (127); it was corrected to stdlib `python3`. Complete command descriptions and limitations are in the new worklog.

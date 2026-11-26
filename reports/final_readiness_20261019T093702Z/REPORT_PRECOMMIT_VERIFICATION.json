@@ -1,0 +1,46 @@
+{
+  "at_utc": "2026-10-19T09:39:51.894575+00:00",
+  "staged_paths": [
+    "reports/validation_leaderboard/evidence_20261019T0815Z/FINAL_CROSS_REVIEW_20261019T085957984401Z.json",
+    "reports/validation_leaderboard/evidence_20261019T0815Z/FINAL_DOCUMENT_VALIDATION.json",
+    "reports/validation_leaderboard/evidence_20261019T0815Z/FINAL_READINESS_AUDIT.json",
+    "reports/validation_leaderboard/evidence_20261019T0815Z/FINAL_READINESS_AUDIT.md",
+    "reports/validation_leaderboard/evidence_20261019T0815Z/FINAL_REPORT_MANIFEST.json",
+    "reports/validation_leaderboard/evidence_20261019T0815Z/QUOTA_CHECK.json",
+    "reports/validation_leaderboard/evidence_20261019T0815Z/SAFE_HASH_AUDIT.json",
+    "reports/validation_leaderboard/evidence_20261019T0815Z/TASK_COMPLETION_RECORD.json",
+    "reports/validation_leaderboard/evidence_20261019T0815Z/USER_POLICY_RECORD.json",
+    "reports/validation_leaderboard/evidence_20261019T0815Z/candidate_inventory_evidence_agent.json",
+    "reports/validation_leaderboard/evidence_20261019T0815Z/candidate_inventory_evidence_agent.md",
+    "reports/validation_leaderboard/evidence_20261019T0815Z/next_candidate_preregistration_support_20261019T084518Z.yaml",
+    "reports/validation_leaderboard/evidence_20261019T0815Z/support_closure_worklog_20261019T084518Z.json",
+    "reports/validation_leaderboard/evidence_20261019T0815Z/support_pb_closure_facts_20261019T084518Z.json",
+    "reports/validation_leaderboard/evidence_20261019T0815Z/support_pb_route_final_closure_20261019T084518Z.md",
+    "reports/validation_leaderboard/pb_route_final_closure.md",
+    "reports/validation_leaderboard/today_candidate_inventory.json",
+    "reports/validation_leaderboard/today_candidate_inventory.md",
+    "reports/validation_leaderboard/today_submission_decision.yaml"
+  ],
+  "staged_sha256_match": true,
+  "standard_diff_cached_check": {
+    "exit_code": 2,
+    "only_findings": [
+      {
+        "path": "reports/validation_leaderboard/pb_route_final_closure.md",
+        "line": 3,
+        "kind": "intentional Markdown two-space hard break"
+      },
+      {
+        "path": "reports/validation_leaderboard/today_candidate_inventory.md",
+        "line": 3,
+        "kind": "intentional Markdown two-space hard break"
+      }
+    ]
+  },
+  "strict_exception_audit": "PASS only exact two existing Markdown hard breaks",
+  "remaining_whitespace_check_command": "git -c core.whitespace=-blank-at-eol diff --cached --check",
+  "remaining_whitespace_check": "PASS",
+  "persistent_git_config_changes": 0,
+  "active_commit_hooks": [],
+  "accepted_report_bytes_modified": 0
+}

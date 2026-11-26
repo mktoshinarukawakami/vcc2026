@@ -1,0 +1,19 @@
+{
+ "k562_missing": 29,
+ "kolf_manifest_covers": 22,
+ "kolf_viewer_covers": 22,
+ "kolf_strong_covers": 2,
+ "not_in_kolf_manifest": [
+  "EPHB2",
+  "PBLD",
+  "PSMB9",
+  "TBC1D19",
+  "TESK2",
+  "TTBK2",
+  "ZC2HC1A"
+ ],
+ "strong_hits": [
+  "CAPRIN2",
+  "TAF4"
+ ]
+}

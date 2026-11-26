@@ -1,0 +1,4 @@
+line,config,seed,name,n_sources,template_weight,conserved_alpha,shrinkage,cons_def,de_wilcoxon_lfc_nmae,expr_mse_unbiased_capped_norm,de_wilcoxon_direction_fidelity_yield_raw,de_wilcoxon_direction_reach_raw,de_wilcoxon_sig_jaccard,pds_cosine,avg_score
+RPE1,rawshrink1,11,rawshrink1,3,1.0,0.0,1.0,abs_sum_n,-0.8522417938218021,0.0,0.3330156079380547,-0.1178428379070716,0.0503958020827444,0.3885179653869806,-0.0330258760535156
+RPE1,rawshrink1,22,rawshrink1,3,1.0,0.0,1.0,abs_sum_n,-0.8263281238865487,0.0,0.3294586073342925,-0.1120193662033175,0.0498657328392153,0.3673606840610268,-0.0319437443092219
+RPE1,rawshrink1,33,rawshrink1,3,1.0,0.0,1.0,abs_sum_n,-0.818155749764607,0.0,0.3310443813627221,-0.0918540753417304,0.0501558339753929,0.3888840083164952,-0.0233209335752878

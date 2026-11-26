@@ -1,0 +1,118 @@
+{
+ "at": "2026-10-16T11:49:10+09:00",
+ "head": "2745444872fc8f68910bd55a35364b4f925f84bf",
+ "tracked_changes": "",
+ "artifacts": {
+  "gate_state": "READY_FOR_PREP",
+  "resolved": {
+   "ok": true,
+   "sha": "b99746de6238a81ffaf0a19784ebd7c55f46bd13136309c384ef76dcef757141",
+   "reason": "verified"
+  },
+  "prediction_sha256": "e5dbf21fc0c4f2df587f14d7d3d8b27821205d2e67bceb6d621599d2a3cdfe72",
+  "concat_sha256": "e5dbf21fc0c4f2df587f14d7d3d8b27821205d2e67bceb6d621599d2a3cdfe72",
+  "semantic_sha256": "13d1a6ae88c2383952d3de452eea6e5ec519bf5ca347baa96cbf201ac25a793b",
+  "validation_semantic_sha256": "13d1a6ae88c2383952d3de452eea6e5ec519bf5ca347baa96cbf201ac25a793b",
+  "validation_prediction_sha256": "e5dbf21fc0c4f2df587f14d7d3d8b27821205d2e67bceb6d621599d2a3cdfe72",
+  "validation_verdict": "PASS",
+  "mapping": {
+   "D": "A",
+   "E": "B",
+   "F": "C"
+  },
+  "mock_only": true,
+  "submit_allowed": false,
+  "spec_sha256": "5eb3d5b4ce8237317adeb42e000eb686932ca11849e00c51b1bcad3d2db151ab"
+ },
+ "mock_metadata": {
+  "mock_only": true,
+  "submission_allowed": false,
+  "source_context_mapping": {
+   "D": "A",
+   "E": "B",
+   "F": "C"
+  },
+  "spec_sha256": "5eb3d5b4ce8237317adeb42e000eb686932ca11849e00c51b1bcad3d2db151ab",
+  "resolved_spec_sha256": "b99746de6238a81ffaf0a19784ebd7c55f46bd13136309c384ef76dcef757141",
+  "prediction_sha256": "e5dbf21fc0c4f2df587f14d7d3d8b27821205d2e67bceb6d621599d2a3cdfe72"
+ },
+ "vcc_version": [
+  "vcc 0.2.0",
+  "Python 3.11.16 (Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43)",
+  "build: release \u00b7 endpoint: https://virtualcellchallenge.org"
+ ],
+ "vcc_tool_files_newer_than_prev_j": [],
+ "vcc_tool_tree_sha256": "55e9a906e34cce2afce6e3b0a0d0d53004294e3d41d48b03be6a3fa2e76171c2",
+ "prep_opts": "CONTEXTS=D,E,F CELLS=400 GENES=18533",
+ "prep_inputs_regenerated_identical": true,
+ "prep_inputs_sha256": {
+  "prep_genes.csv": "25bfa66715e186bebabce7ac788bbcea47e2bf59ca70be1f8f3a06f2f0e47201",
+  "prep_targets.csv": "f57edd7b912ebd718efc7ee9d0f334772513e7cc418d133ce525470e373b3276"
+ },
+ "dry_run_log_sha256": "658e5c8c7c6fd5e77125ce638399b17798dd556667b72070f0a4a989e719b0aa",
+ "dry_run_log_sha256_at_j_stop2": "658e5c8c7c6fd5e77125ce638399b17798dd556667b72070f0a4a989e719b0aa",
+ "dry_run_state": 0,
+ "dry_run_scope": [
+  {
+   "step": "prep_dry_run",
+   "rc": 0,
+   "seconds": 420.4,
+   "log": "/home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/logs/prep_dry_run.log",
+   "unit": "vcc-mock-def-full-prep-dry-run-105924",
+   "memory_peak_gib": 22.4,
+   "swap_peak_gib": 23.9,
+   "oom": false,
+   "journal": [
+    "Started vcc-mock-def-full-prep-dry-run-105924.scope - [systemd-run] /usr/bin/bash scripts/production/prep_and_submit.sh /home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/prediction.h5ad /home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/mock_only/prediction.vcc /home/user/vcc_mock_rehearsal/reports/mock_def/normalized_spec.json --dry-run.",
+    "vcc-mock-def-full-prep-dry-run-105924.scope: Consumed 3min 25.152s CPU time over 7min 354ms wall clock time, 22.4G memory peak, 23.9G memory swap peak."
+   ]
+  }
+ ],
+ "ac_online": true,
+ "host_power_ac": {
+  "STANDBYIDLE": "0x00000000",
+  "HIBERNATEIDLE": "0x00000000",
+  "LIDACTION": "0x00000000"
+ },
+ "reboot_pending": [],
+ "SwapFree_gib": 47.484683990478516,
+ "SwapTotal_gib": 48.0,
+ "MemTotal_gib": 25.437152862548828,
+ "MemAvailable_gib": 23.541614532470703,
+ "heavy_processes": [],
+ "psi_probe": "some avg10=0.00 avg60=0.00 avg300=0.00 total=0\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\nusage_usec 18401\nio.stat=no\n",
+ "stale_outputs": [],
+ "preptmp": {
+  "bytes": 0,
+  "files": 0
+ },
+ "free_space_gib": 501.0634231567383,
+ "checks": {
+  "head": true,
+  "tracked_unchanged": true,
+  "prediction_sha": true,
+  "semantic_sha": true,
+  "output_validation_pass": true,
+  "resolved_spec_sha": true,
+  "gate_ready_for_prep": true,
+  "mapping": true,
+  "mock_only": true,
+  "submission_allowed_false": true,
+  "vcc_version": true,
+  "vcc_tool_unchanged": true,
+  "prep_command_unchanged": true,
+  "dry_run_log_unchanged": true,
+  "dry_run_rc_0": true,
+  "dry_run_targets_verified": true,
+  "no_reboot_pending": true,
+  "ac_online": true,
+  "sleep_on_ac_never": true,
+  "swap_free_ge_45_gib": true,
+  "no_other_heavy_process": true,
+  "cgroup_psi_available": true,
+  "output_path_empty": true,
+  "preptmp_empty": true
+ },
+ "io_stat_available": false,
+ "verdict": "PASS"
+}

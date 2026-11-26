@@ -1,0 +1,16 @@
+{
+  "utc": "2026-10-19T12:54:21.049583+00:00",
+  "status": "STATIC_AUDIT_ONLY_NO_PREP_EXECUTED",
+  "source_sha256": {
+    "cli.py": "83545fcb5a908d544d89cd83b6f0d8a91963d3a467d9448a12174c5707f968b8",
+    "prep.py": "bd99d6972936aadec4d0da403af36917da1f30018ae227a80a6e34072a96cb55",
+    "vccfile.py": "84a3c3e2468df53758e3054edc3b601b5fbb13f73d8748e0693c1caad4773a0b"
+  },
+  "prep_auth_path": "cli group callback stores flags only; prep imports prep module and calls run_prep, not _auth_context or auth.resolve_token. Source read only.",
+  "vcc_structure": "tar with nonempty regular pred.h5ad.zst; current writer also writes meta.json schema1 withnnz/n_obs/n_vars/cli_version",
+  "official_validate_vcc_limit": "Checks only tar member presence/nonempty; does not independently rescan prediction payload. A full independent internal audit remains required.",
+  "packaging_counts": "Require-counts path castsXtofloat32 (defaultencoding32); values<=1e6 can be integer-valued and exact. Official slim resetsobsindex to numericstrings while preserving target/context roworder; compare semanticcounts/axis/layout separately from rawobsindex.",
+  "credentials_read": 0,
+  "authenticated_requests": 0,
+  "prep_count": 0
+}

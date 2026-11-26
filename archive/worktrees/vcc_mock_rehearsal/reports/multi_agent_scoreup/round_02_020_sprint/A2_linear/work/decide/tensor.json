@@ -1,0 +1,1601 @@
+{
+ "a4_code_sha256": {
+  "__init__.py": "64b628be94df4c4533946e54daf5ced2da90e8983a106178bf755d3f1d4ce65d",
+  "common.py": "29800ce6bfcb3646fdd497dabc893fbb64e4f0bb27a8dcf90f1ad8585158e0a3",
+  "data.py": "f7f5820e776f4bfe18c9f8d4ba463cbc6c85356578f69ee8594eb8de71eb428f",
+  "evaluate.py": "7a68651853fda4286be07149ba1726ee38ad49c2bdc3721b846c7f6eb73bb12d",
+  "gates.py": "761d9b18d7aad1f4b1c34b7525a876cf6a13e572747e86622d8116c8f722c44b",
+  "metrics.py": "0b33d66527d28f758c127c75ae2ab27b61cbec674de89448c1394cacf74f474b",
+  "predictors.py": "69f3c68d6cf666fd69a56e884506c55ec57f34926aefe5e79b504ea02d58a74a"
+ },
+ "candidate": "tensor",
+ "code_sha256": {
+  "a2_sealed.py": "a5999c54266fc19cfa6e98c309043adb3bd8a2ed3dd077adce206cb69ad342aa",
+  "linear_tensor_pb.py": "4b78926acec9c523f419dc2acc589b9b2df32d9823f728da0184861abd2f8966"
+ },
+ "fit_identical_val_vs_test": {
+  "F1": true,
+  "F2": true,
+  "F3": true,
+  "F4": true
+ },
+ "fits": [
+  {
+   "config_id": "tensor-5f519ce9fe",
+   "family": "tensor",
+   "fold_id": "F1",
+   "label_fingerprint": "409d94087babada5c310684466c71afd8278dd5e3126bcd2cca325efbf8e2b50",
+   "log": {
+    "contexts": {
+     "H1": {
+      "n_detected_genes_in_set": 7702,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 182,
+      "n_label_rows_kd_gated": 0,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 18228,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 14,
+      "n_rows_loaded": 196,
+      "n_targets_file": 300,
+      "n_undetected_genes_in_set": 93,
+      "source": "ContextData:H1"
+     },
+     "HCT116": {
+      "n_detected_genes_in_set": 7795,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 10896,
+      "n_label_rows_kd_gated": 0,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 0,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 366,
+      "n_rows_loaded": 11262,
+      "n_targets_file": 18293,
+      "n_undetected_genes_in_set": 0,
+      "source": "ContextData:HCT116"
+     },
+     "HEK293T": {
+      "n_detected_genes_in_set": 7795,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 10901,
+      "n_label_rows_kd_gated": 0,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 0,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 364,
+      "n_rows_loaded": 11265,
+      "n_targets_file": 18311,
+      "n_undetected_genes_in_set": 0,
+      "source": "ContextData:HEK293T"
+     },
+     "HepG2": {
+      "n_detected_genes_in_set": 7030,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 1424,
+      "n_label_rows_kd_gated": 0,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 1376235,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 375,
+      "n_rows_loaded": 1799,
+      "n_targets_file": 2393,
+      "n_undetected_genes_in_set": 765,
+      "source": "ContextData:HepG2"
+     },
+     "Jurkat": {
+      "n_detected_genes_in_set": 6967,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 1427,
+      "n_label_rows_kd_gated": 0,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 1491228,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 374,
+      "n_rows_loaded": 1801,
+      "n_targets_file": 2393,
+      "n_undetected_genes_in_set": 828,
+      "source": "ContextData:Jurkat"
+     },
+     "RPE1": {
+      "n_detected_genes_in_set": 6721,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 1424,
+      "n_label_rows_kd_gated": 0,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 1933200,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 376,
+      "n_rows_loaded": 1800,
+      "n_targets_file": 2390,
+      "n_undetected_genes_in_set": 1074,
+      "source": "ContextData:RPE1"
+     }
+    },
+    "control_similarity_to_held": {
+     "H1": 0.41247,
+     "HCT116": 0.678484,
+     "HEK293T": 0.663213,
+     "HepG2": 0.798159,
+     "Jurkat": 0.852477,
+     "RPE1": 0.77171
+    },
+    "fold": "F1",
+    "gene_mask": {
+     "G": 18533,
+     "how": "held-out detected genes (controls)",
+     "n": 7795
+    },
+    "held_out_context": "K562_essential",
+    "kd_gate": null,
+    "label_splits": [
+     "train"
+    ],
+    "n_label_targets": 10940,
+    "n_query_targets": 376,
+    "query_splits": [
+     "query"
+    ],
+    "train_contexts": [
+     "H1",
+     "HCT116",
+     "HEK293T",
+     "HepG2",
+     "Jurkat",
+     "RPE1"
+    ]
+   },
+   "model_fingerprint": "4475280a79c6a6a2d77f154e76a746b24bd26367cea067befa054ae01829a9e5",
+   "model_info": {
+    "final_loss": 4262.657597208703,
+    "n_iter_run": 100,
+    "n_label_targets": 10940,
+    "rows_per_context": {
+     "H1": 182,
+     "HCT116": 10896,
+     "HEK293T": 10901,
+     "HepG2": 1424,
+     "Jurkat": 1427,
+     "RPE1": 1424
+    }
+   },
+   "n_label_pairs_declared": 26254,
+   "n_query": 376,
+   "n_query_without_source": 0,
+   "params_sha256": "5f519ce9fed707240e478ab8bf8459ef573ec4e9594a847d7f829d769e50a778",
+   "runtime_s": 17.3,
+   "split_query_n": 376
+  },
+  {
+   "config_id": "tensor-94af6e5f37",
+   "family": "tensor",
+   "fold_id": "F2",
+   "label_fingerprint": "be9bb47b8e6cddc4789c7e9f554f76035f92c318ddd95751acac34d8c67cab58",
+   "log": {
+    "contexts": {
+     "H1": {
+      "n_detected_genes_in_set": 17681,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 182,
+      "n_label_rows_kd_gated": 1,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 101882,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 60,
+      "n_rows_loaded": 242,
+      "n_targets_file": 300,
+      "n_undetected_genes_in_set": 421,
+      "source": "ContextData:H1"
+     },
+     "HEK293T": {
+      "n_detected_genes_in_set": 18102,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 10901,
+      "n_label_rows_kd_gated": 4635,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 0,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 3448,
+      "n_rows_loaded": 14349,
+      "n_targets_file": 18311,
+      "n_undetected_genes_in_set": 0,
+      "source": "ContextData:HEK293T"
+     },
+     "HepG2": {
+      "n_detected_genes_in_set": 8866,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 1424,
+      "n_label_rows_kd_gated": 32,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 16827992,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 398,
+      "n_rows_loaded": 1822,
+      "n_targets_file": 2393,
+      "n_undetected_genes_in_set": 9236,
+      "source": "ContextData:HepG2"
+     },
+     "Jurkat": {
+      "n_detected_genes_in_set": 8125,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 1427,
+      "n_label_rows_kd_gated": 72,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 18208025,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 398,
+      "n_rows_loaded": 1825,
+      "n_targets_file": 2393,
+      "n_undetected_genes_in_set": 9977,
+      "source": "ContextData:Jurkat"
+     },
+     "K562_essential": {
+      "n_detected_genes_in_set": 7795,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 1233,
+      "n_label_rows_kd_gated": 25,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 16171683,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 336,
+      "n_rows_loaded": 1569,
+      "n_targets_file": 2057,
+      "n_undetected_genes_in_set": 10307,
+      "source": "ContextData:K562_essential"
+     },
+     "K562_gwps": {
+      "n_detected_genes_in_set": 7541,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 5787,
+      "n_label_rows_kd_gated": 221,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 80136868,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 1801,
+      "n_rows_loaded": 7588,
+      "n_targets_file": 9853,
+      "n_undetected_genes_in_set": 10561,
+      "source": "ContextData:K562_gwps"
+     },
+     "RPE1": {
+      "n_detected_genes_in_set": 8116,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 1424,
+      "n_label_rows_kd_gated": 25,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 18184506,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 397,
+      "n_rows_loaded": 1821,
+      "n_targets_file": 2390,
+      "n_undetected_genes_in_set": 9986,
+      "source": "ContextData:RPE1"
+     }
+    },
+    "control_similarity_to_held": {
+     "H1": 0.581956,
+     "HEK293T": 0.736794,
+     "HepG2": 0.564309,
+     "Jurkat": 0.637821,
+     "K562_essential": 0.678484,
+     "K562_gwps": 0.658947,
+     "RPE1": 0.628857
+    },
+    "fold": "F2",
+    "gene_mask": {
+     "G": 18533,
+     "how": "held-out detected genes (controls)",
+     "n": 18102
+    },
+    "held_out_context": "HCT116",
+    "kd_gate": -0.5,
+    "label_splits": [
+     "train"
+    ],
+    "n_label_targets": 10940,
+    "n_query_targets": 3448,
+    "query_splits": [
+     "query"
+    ],
+    "train_contexts": [
+     "H1",
+     "HEK293T",
+     "HepG2",
+     "Jurkat",
+     "K562_essential",
+     "K562_gwps",
+     "RPE1"
+    ]
+   },
+   "model_fingerprint": "2cd74ae4da61cd6b3cb43895af783ad525c884f00a91ff09634a623006846668",
+   "model_info": {
+    "final_loss": 6223.026439330042,
+    "n_iter_run": 100,
+    "n_label_targets": 7458,
+    "rows_per_context": {
+     "H1": 181,
+     "HEK293T": 6266,
+     "HepG2": 1392,
+     "Jurkat": 1355,
+     "K562_essential": 1208,
+     "K562_gwps": 5566,
+     "RPE1": 1399
+    }
+   },
+   "n_label_pairs_declared": 22378,
+   "n_query": 3448,
+   "n_query_without_source": 0,
+   "params_sha256": "94af6e5f37326b7ac057f701d3c2a2d9b185343fcd85d7bb6b53f8de01b13dce",
+   "runtime_s": 58.2,
+   "split_query_n": 3448
+  },
+  {
+   "config_id": "tensor-b770e13354",
+   "family": "tensor",
+   "fold_id": "F3",
+   "label_fingerprint": "472c1aa3a5674c0003092c091e197043d86df3c0a611ba44b35a4fad60fc41b0",
+   "log": {
+    "contexts": {
+     "H1": {
+      "n_detected_genes_in_set": 17681,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 182,
+      "n_label_rows_kd_gated": 0,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 102303,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 61,
+      "n_rows_loaded": 243,
+      "n_targets_file": 300,
+      "n_undetected_genes_in_set": 421,
+      "source": "ContextData:H1"
+     },
+     "HCT116": {
+      "n_detected_genes_in_set": 18102,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 10896,
+      "n_label_rows_kd_gated": 0,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 0,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 3496,
+      "n_rows_loaded": 14392,
+      "n_targets_file": 18293,
+      "n_undetected_genes_in_set": 0,
+      "source": "ContextData:HCT116"
+     },
+     "HepG2": {
+      "n_detected_genes_in_set": 8866,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 1424,
+      "n_label_rows_kd_gated": 0,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 16809520,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 396,
+      "n_rows_loaded": 1820,
+      "n_targets_file": 2393,
+      "n_undetected_genes_in_set": 9236,
+      "source": "ContextData:HepG2"
+     },
+     "Jurkat": {
+      "n_detected_genes_in_set": 8125,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 1427,
+      "n_label_rows_kd_gated": 0,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 18188071,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 396,
+      "n_rows_loaded": 1823,
+      "n_targets_file": 2393,
+      "n_undetected_genes_in_set": 9977,
+      "source": "ContextData:Jurkat"
+     },
+     "K562_essential": {
+      "n_detected_genes_in_set": 7795,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 1233,
+      "n_label_rows_kd_gated": 0,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 16130455,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 332,
+      "n_rows_loaded": 1565,
+      "n_targets_file": 2057,
+      "n_undetected_genes_in_set": 10307,
+      "source": "ContextData:K562_essential"
+     },
+     "K562_gwps": {
+      "n_detected_genes_in_set": 7541,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 5787,
+      "n_label_rows_kd_gated": 0,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 80379771,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 1824,
+      "n_rows_loaded": 7611,
+      "n_targets_file": 9853,
+      "n_undetected_genes_in_set": 10561,
+      "source": "ContextData:K562_gwps"
+     },
+     "RPE1": {
+      "n_detected_genes_in_set": 8116,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 1424,
+      "n_label_rows_kd_gated": 0,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 18164534,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 395,
+      "n_rows_loaded": 1819,
+      "n_targets_file": 2390,
+      "n_undetected_genes_in_set": 9986,
+      "source": "ContextData:RPE1"
+     }
+    },
+    "control_similarity_to_held": {
+     "H1": 0.602718,
+     "HCT116": 0.736794,
+     "HepG2": 0.486498,
+     "Jurkat": 0.599285,
+     "K562_essential": 0.663213,
+     "K562_gwps": 0.64331,
+     "RPE1": 0.554028
+    },
+    "fold": "F3",
+    "gene_mask": {
+     "G": 18533,
+     "how": "held-out detected genes (controls)",
+     "n": 18102
+    },
+    "held_out_context": "HEK293T",
+    "kd_gate": null,
+    "label_splits": [
+     "train"
+    ],
+    "n_label_targets": 10940,
+    "n_query_targets": 3496,
+    "query_splits": [
+     "query"
+    ],
+    "train_contexts": [
+     "H1",
+     "HCT116",
+     "HepG2",
+     "Jurkat",
+     "K562_essential",
+     "K562_gwps",
+     "RPE1"
+    ]
+   },
+   "model_fingerprint": "13db7424f552932fd79f5cffb052f9336756b9bf30bd3543b05e4207befdd258",
+   "model_info": {
+    "final_loss": 14215.956233562607,
+    "n_iter_run": 100,
+    "n_label_targets": 10940,
+    "rows_per_context": {
+     "H1": 182,
+     "HCT116": 10896,
+     "HepG2": 1424,
+     "Jurkat": 1427,
+     "K562_essential": 1233,
+     "K562_gwps": 5787,
+     "RPE1": 1424
+    }
+   },
+   "n_label_pairs_declared": 22373,
+   "n_query": 3496,
+   "n_query_without_source": 0,
+   "params_sha256": "b770e133543909e81e02aeb459f940fbbf579ef26619e17d844ef45a3847ec1e",
+   "runtime_s": 75.6,
+   "split_query_n": 3496
+  },
+  {
+   "config_id": "tensor-6dccb4ce17",
+   "family": "tensor",
+   "fold_id": "F4",
+   "label_fingerprint": "578362abeaa13c591177c4ee581c291cc32f5c52b55d9accc9f66f53cb4622bd",
+   "log": {
+    "contexts": {
+     "H1": {
+      "n_detected_genes_in_set": 8030,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 182,
+      "n_label_rows_kd_gated": 1,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 17114,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 17,
+      "n_rows_loaded": 199,
+      "n_targets_file": 300,
+      "n_undetected_genes_in_set": 86,
+      "source": "ContextData:H1"
+     },
+     "HCT116": {
+      "n_detected_genes_in_set": 8116,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 10896,
+      "n_label_rows_kd_gated": 4319,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 0,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 398,
+      "n_rows_loaded": 11294,
+      "n_targets_file": 18293,
+      "n_undetected_genes_in_set": 0,
+      "source": "ContextData:HCT116"
+     },
+     "HEK293T": {
+      "n_detected_genes_in_set": 8116,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 10901,
+      "n_label_rows_kd_gated": 4635,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 0,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 396,
+      "n_rows_loaded": 11297,
+      "n_targets_file": 18311,
+      "n_undetected_genes_in_set": 0,
+      "source": "ContextData:HEK293T"
+     },
+     "HepG2": {
+      "n_detected_genes_in_set": 7213,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 1424,
+      "n_label_rows_kd_gated": 32,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 1654296,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 408,
+      "n_rows_loaded": 1832,
+      "n_targets_file": 2393,
+      "n_undetected_genes_in_set": 903,
+      "source": "ContextData:HepG2"
+     },
+     "Jurkat": {
+      "n_detected_genes_in_set": 6845,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 1427,
+      "n_label_rows_kd_gated": 72,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 2332285,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 408,
+      "n_rows_loaded": 1835,
+      "n_targets_file": 2393,
+      "n_undetected_genes_in_set": 1271,
+      "source": "ContextData:Jurkat"
+     },
+     "K562_essential": {
+      "n_detected_genes_in_set": 6721,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 1233,
+      "n_label_rows_kd_gated": 25,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 2211075,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 352,
+      "n_rows_loaded": 1585,
+      "n_targets_file": 2057,
+      "n_undetected_genes_in_set": 1395,
+      "source": "ContextData:K562_essential"
+     },
+     "K562_gwps": {
+      "n_detected_genes_in_set": 6596,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 5787,
+      "n_label_rows_kd_gated": 221,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 9416400,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 408,
+      "n_rows_loaded": 6195,
+      "n_targets_file": 9853,
+      "n_undetected_genes_in_set": 1520,
+      "source": "ContextData:K562_gwps"
+     }
+    },
+    "control_similarity_to_held": {
+     "H1": 0.354448,
+     "HCT116": 0.628857,
+     "HEK293T": 0.554028,
+     "HepG2": 0.801143,
+     "Jurkat": 0.790001,
+     "K562_essential": 0.77171,
+     "K562_gwps": 0.779748
+    },
+    "fold": "F4",
+    "gene_mask": {
+     "G": 18533,
+     "how": "held-out detected genes (controls)",
+     "n": 8116
+    },
+    "held_out_context": "RPE1",
+    "kd_gate": -0.5,
+    "label_splits": [
+     "train"
+    ],
+    "n_label_targets": 10940,
+    "n_query_targets": 409,
+    "query_splits": [
+     "query"
+    ],
+    "train_contexts": [
+     "H1",
+     "HCT116",
+     "HEK293T",
+     "HepG2",
+     "Jurkat",
+     "K562_essential",
+     "K562_gwps"
+    ]
+   },
+   "model_fingerprint": "8f6e7ab3ab956744b1a0a1babec7302d1308d7418659c597cf6a595d96cc7ec5",
+   "model_info": {
+    "final_loss": 3468.08552955674,
+    "n_iter_run": 100,
+    "n_label_targets": 8033,
+    "rows_per_context": {
+     "H1": 181,
+     "HCT116": 6577,
+     "HEK293T": 6266,
+     "HepG2": 1392,
+     "Jurkat": 1355,
+     "K562_essential": 1208,
+     "K562_gwps": 5566
+    }
+   },
+   "n_label_pairs_declared": 31850,
+   "n_query": 409,
+   "n_query_without_source": 0,
+   "params_sha256": "6dccb4ce17c4afa73c3acaa95be0838340b43e1ea3bd960598ce8b31845651d5",
+   "runtime_s": 19.6,
+   "split_query_n": 409
+  },
+  {
+   "config_id": "tensor-5f519ce9fe",
+   "family": "tensor",
+   "fold_id": "F1",
+   "label_fingerprint": "409d94087babada5c310684466c71afd8278dd5e3126bcd2cca325efbf8e2b50",
+   "log": {
+    "contexts": {
+     "H1": {
+      "n_detected_genes_in_set": 7702,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 182,
+      "n_label_rows_kd_gated": 0,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 18135,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 13,
+      "n_rows_loaded": 195,
+      "n_targets_file": 300,
+      "n_undetected_genes_in_set": 93,
+      "source": "ContextData:H1"
+     },
+     "HCT116": {
+      "n_detected_genes_in_set": 7795,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 10896,
+      "n_label_rows_kd_gated": 0,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 0,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 407,
+      "n_rows_loaded": 11303,
+      "n_targets_file": 18293,
+      "n_undetected_genes_in_set": 0,
+      "source": "ContextData:HCT116"
+     },
+     "HEK293T": {
+      "n_detected_genes_in_set": 7795,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 10901,
+      "n_label_rows_kd_gated": 0,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 0,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 406,
+      "n_rows_loaded": 11307,
+      "n_targets_file": 18311,
+      "n_undetected_genes_in_set": 0,
+      "source": "ContextData:HEK293T"
+     },
+     "HepG2": {
+      "n_detected_genes_in_set": 7030,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 1424,
+      "n_label_rows_kd_gated": 0,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 1406070,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 414,
+      "n_rows_loaded": 1838,
+      "n_targets_file": 2393,
+      "n_undetected_genes_in_set": 765,
+      "source": "ContextData:HepG2"
+     },
+     "Jurkat": {
+      "n_detected_genes_in_set": 6967,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 1427,
+      "n_label_rows_kd_gated": 0,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 1525176,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 415,
+      "n_rows_loaded": 1842,
+      "n_targets_file": 2393,
+      "n_undetected_genes_in_set": 828,
+      "source": "ContextData:Jurkat"
+     },
+     "RPE1": {
+      "n_detected_genes_in_set": 6721,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 1424,
+      "n_label_rows_kd_gated": 0,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 1983678,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 423,
+      "n_rows_loaded": 1847,
+      "n_targets_file": 2390,
+      "n_undetected_genes_in_set": 1074,
+      "source": "ContextData:RPE1"
+     }
+    },
+    "control_similarity_to_held": {
+     "H1": 0.41247,
+     "HCT116": 0.678484,
+     "HEK293T": 0.663213,
+     "HepG2": 0.798159,
+     "Jurkat": 0.852477,
+     "RPE1": 0.77171
+    },
+    "fold": "F1",
+    "gene_mask": {
+     "G": 18533,
+     "how": "held-out detected genes (controls)",
+     "n": 7795
+    },
+    "held_out_context": "K562_essential",
+    "kd_gate": null,
+    "label_splits": [
+     "train"
+    ],
+    "n_label_targets": 10940,
+    "n_query_targets": 423,
+    "query_splits": [
+     "query"
+    ],
+    "train_contexts": [
+     "H1",
+     "HCT116",
+     "HEK293T",
+     "HepG2",
+     "Jurkat",
+     "RPE1"
+    ]
+   },
+   "model_fingerprint": "4475280a79c6a6a2d77f154e76a746b24bd26367cea067befa054ae01829a9e5",
+   "model_info": {
+    "final_loss": 4262.657597208703,
+    "n_iter_run": 100,
+    "n_label_targets": 10940,
+    "rows_per_context": {
+     "H1": 182,
+     "HCT116": 10896,
+     "HEK293T": 10901,
+     "HepG2": 1424,
+     "Jurkat": 1427,
+     "RPE1": 1424
+    }
+   },
+   "n_label_pairs_declared": 26254,
+   "n_query": 423,
+   "n_query_without_source": 0,
+   "params_sha256": "5f519ce9fed707240e478ab8bf8459ef573ec4e9594a847d7f829d769e50a778",
+   "runtime_s": 18.5,
+   "split_query_n": 423
+  },
+  {
+   "config_id": "tensor-94af6e5f37",
+   "family": "tensor",
+   "fold_id": "F2",
+   "label_fingerprint": "be9bb47b8e6cddc4789c7e9f554f76035f92c318ddd95751acac34d8c67cab58",
+   "log": {
+    "contexts": {
+     "H1": {
+      "n_detected_genes_in_set": 17681,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 182,
+      "n_label_rows_kd_gated": 1,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 99356,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 54,
+      "n_rows_loaded": 236,
+      "n_targets_file": 300,
+      "n_undetected_genes_in_set": 421,
+      "source": "ContextData:H1"
+     },
+     "HEK293T": {
+      "n_detected_genes_in_set": 18102,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 10901,
+      "n_label_rows_kd_gated": 4635,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 0,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 3672,
+      "n_rows_loaded": 14573,
+      "n_targets_file": 18311,
+      "n_undetected_genes_in_set": 0,
+      "source": "ContextData:HEK293T"
+     },
+     "HepG2": {
+      "n_detected_genes_in_set": 8866,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 1424,
+      "n_label_rows_kd_gated": 32,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 17317500,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 451,
+      "n_rows_loaded": 1875,
+      "n_targets_file": 2393,
+      "n_undetected_genes_in_set": 9236,
+      "source": "ContextData:HepG2"
+     },
+     "Jurkat": {
+      "n_detected_genes_in_set": 8125,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 1427,
+      "n_label_rows_kd_gated": 72,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 18746783,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 452,
+      "n_rows_loaded": 1879,
+      "n_targets_file": 2393,
+      "n_undetected_genes_in_set": 9977,
+      "source": "ContextData:Jurkat"
+     },
+     "K562_essential": {
+      "n_detected_genes_in_set": 7795,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 1233,
+      "n_label_rows_kd_gated": 25,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 16676726,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 385,
+      "n_rows_loaded": 1618,
+      "n_targets_file": 2057,
+      "n_undetected_genes_in_set": 10307,
+      "source": "ContextData:K562_essential"
+     },
+     "K562_gwps": {
+      "n_detected_genes_in_set": 7541,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 5787,
+      "n_label_rows_kd_gated": 221,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 81794945,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 1958,
+      "n_rows_loaded": 7745,
+      "n_targets_file": 9853,
+      "n_undetected_genes_in_set": 10561,
+      "source": "ContextData:K562_gwps"
+     },
+     "RPE1": {
+      "n_detected_genes_in_set": 8116,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 1424,
+      "n_label_rows_kd_gated": 25,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 18793652,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 458,
+      "n_rows_loaded": 1882,
+      "n_targets_file": 2390,
+      "n_undetected_genes_in_set": 9986,
+      "source": "ContextData:RPE1"
+     }
+    },
+    "control_similarity_to_held": {
+     "H1": 0.581956,
+     "HEK293T": 0.736794,
+     "HepG2": 0.564309,
+     "Jurkat": 0.637821,
+     "K562_essential": 0.678484,
+     "K562_gwps": 0.658947,
+     "RPE1": 0.628857
+    },
+    "fold": "F2",
+    "gene_mask": {
+     "G": 18533,
+     "how": "held-out detected genes (controls)",
+     "n": 18102
+    },
+    "held_out_context": "HCT116",
+    "kd_gate": -0.5,
+    "label_splits": [
+     "train"
+    ],
+    "n_label_targets": 10940,
+    "n_query_targets": 3672,
+    "query_splits": [
+     "query"
+    ],
+    "train_contexts": [
+     "H1",
+     "HEK293T",
+     "HepG2",
+     "Jurkat",
+     "K562_essential",
+     "K562_gwps",
+     "RPE1"
+    ]
+   },
+   "model_fingerprint": "2cd74ae4da61cd6b3cb43895af783ad525c884f00a91ff09634a623006846668",
+   "model_info": {
+    "final_loss": 6223.026439330042,
+    "n_iter_run": 100,
+    "n_label_targets": 7458,
+    "rows_per_context": {
+     "H1": 181,
+     "HEK293T": 6266,
+     "HepG2": 1392,
+     "Jurkat": 1355,
+     "K562_essential": 1208,
+     "K562_gwps": 5566,
+     "RPE1": 1399
+    }
+   },
+   "n_label_pairs_declared": 22378,
+   "n_query": 3672,
+   "n_query_without_source": 0,
+   "params_sha256": "94af6e5f37326b7ac057f701d3c2a2d9b185343fcd85d7bb6b53f8de01b13dce",
+   "runtime_s": 59.8,
+   "split_query_n": 3672
+  },
+  {
+   "config_id": "tensor-b770e13354",
+   "family": "tensor",
+   "fold_id": "F3",
+   "label_fingerprint": "472c1aa3a5674c0003092c091e197043d86df3c0a611ba44b35a4fad60fc41b0",
+   "log": {
+    "contexts": {
+     "H1": {
+      "n_detected_genes_in_set": 17681,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 182,
+      "n_label_rows_kd_gated": 0,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 99777,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 55,
+      "n_rows_loaded": 237,
+      "n_targets_file": 300,
+      "n_undetected_genes_in_set": 421,
+      "source": "ContextData:H1"
+     },
+     "HCT116": {
+      "n_detected_genes_in_set": 18102,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 10896,
+      "n_label_rows_kd_gated": 0,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 0,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 3722,
+      "n_rows_loaded": 14618,
+      "n_targets_file": 18293,
+      "n_undetected_genes_in_set": 0,
+      "source": "ContextData:HCT116"
+     },
+     "HepG2": {
+      "n_detected_genes_in_set": 8866,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 1424,
+      "n_label_rows_kd_gated": 0,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 17409860,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 461,
+      "n_rows_loaded": 1885,
+      "n_targets_file": 2393,
+      "n_undetected_genes_in_set": 9236,
+      "source": "ContextData:HepG2"
+     },
+     "Jurkat": {
+      "n_detected_genes_in_set": 8125,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 1427,
+      "n_label_rows_kd_gated": 0,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 18846553,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 462,
+      "n_rows_loaded": 1889,
+      "n_targets_file": 2393,
+      "n_undetected_genes_in_set": 9977,
+      "source": "ContextData:Jurkat"
+     },
+     "K562_essential": {
+      "n_detected_genes_in_set": 7795,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 1233,
+      "n_label_rows_kd_gated": 0,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 16748875,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 392,
+      "n_rows_loaded": 1625,
+      "n_targets_file": 2057,
+      "n_undetected_genes_in_set": 10307,
+      "source": "ContextData:K562_essential"
+     },
+     "K562_gwps": {
+      "n_detected_genes_in_set": 7541,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 5787,
+      "n_label_rows_kd_gated": 0,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 82143458,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 1991,
+      "n_rows_loaded": 7778,
+      "n_targets_file": 9853,
+      "n_undetected_genes_in_set": 10561,
+      "source": "ContextData:K562_gwps"
+     },
+     "RPE1": {
+      "n_detected_genes_in_set": 8116,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 1424,
+      "n_label_rows_kd_gated": 0,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 18893512,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 468,
+      "n_rows_loaded": 1892,
+      "n_targets_file": 2390,
+      "n_undetected_genes_in_set": 9986,
+      "source": "ContextData:RPE1"
+     }
+    },
+    "control_similarity_to_held": {
+     "H1": 0.602718,
+     "HCT116": 0.736794,
+     "HepG2": 0.486498,
+     "Jurkat": 0.599285,
+     "K562_essential": 0.663213,
+     "K562_gwps": 0.64331,
+     "RPE1": 0.554028
+    },
+    "fold": "F3",
+    "gene_mask": {
+     "G": 18533,
+     "how": "held-out detected genes (controls)",
+     "n": 18102
+    },
+    "held_out_context": "HEK293T",
+    "kd_gate": null,
+    "label_splits": [
+     "train"
+    ],
+    "n_label_targets": 10940,
+    "n_query_targets": 3722,
+    "query_splits": [
+     "query"
+    ],
+    "train_contexts": [
+     "H1",
+     "HCT116",
+     "HepG2",
+     "Jurkat",
+     "K562_essential",
+     "K562_gwps",
+     "RPE1"
+    ]
+   },
+   "model_fingerprint": "13db7424f552932fd79f5cffb052f9336756b9bf30bd3543b05e4207befdd258",
+   "model_info": {
+    "final_loss": 14215.956233562607,
+    "n_iter_run": 100,
+    "n_label_targets": 10940,
+    "rows_per_context": {
+     "H1": 182,
+     "HCT116": 10896,
+     "HepG2": 1424,
+     "Jurkat": 1427,
+     "K562_essential": 1233,
+     "K562_gwps": 5787,
+     "RPE1": 1424
+    }
+   },
+   "n_label_pairs_declared": 22373,
+   "n_query": 3722,
+   "n_query_without_source": 0,
+   "params_sha256": "b770e133543909e81e02aeb459f940fbbf579ef26619e17d844ef45a3847ec1e",
+   "runtime_s": 66.8,
+   "split_query_n": 3722
+  },
+  {
+   "config_id": "tensor-6dccb4ce17",
+   "family": "tensor",
+   "fold_id": "F4",
+   "label_fingerprint": "578362abeaa13c591177c4ee581c291cc32f5c52b55d9accc9f66f53cb4622bd",
+   "log": {
+    "contexts": {
+     "H1": {
+      "n_detected_genes_in_set": 8030,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 182,
+      "n_label_rows_kd_gated": 1,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 17028,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 16,
+      "n_rows_loaded": 198,
+      "n_targets_file": 300,
+      "n_undetected_genes_in_set": 86,
+      "source": "ContextData:H1"
+     },
+     "HCT116": {
+      "n_detected_genes_in_set": 8116,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 10896,
+      "n_label_rows_kd_gated": 4319,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 0,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 437,
+      "n_rows_loaded": 11333,
+      "n_targets_file": 18293,
+      "n_undetected_genes_in_set": 0,
+      "source": "ContextData:HCT116"
+     },
+     "HEK293T": {
+      "n_detected_genes_in_set": 8116,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 10901,
+      "n_label_rows_kd_gated": 4635,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 0,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 436,
+      "n_rows_loaded": 11337,
+      "n_targets_file": 18311,
+      "n_undetected_genes_in_set": 0,
+      "source": "ContextData:HEK293T"
+     },
+     "HepG2": {
+      "n_detected_genes_in_set": 7213,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 1424,
+      "n_label_rows_kd_gated": 32,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 1686804,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 444,
+      "n_rows_loaded": 1868,
+      "n_targets_file": 2393,
+      "n_undetected_genes_in_set": 903,
+      "source": "ContextData:HepG2"
+     },
+     "Jurkat": {
+      "n_detected_genes_in_set": 6845,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 1427,
+      "n_label_rows_kd_gated": 72,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 2379312,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 445,
+      "n_rows_loaded": 1872,
+      "n_targets_file": 2393,
+      "n_undetected_genes_in_set": 1271,
+      "source": "ContextData:Jurkat"
+     },
+     "K562_essential": {
+      "n_detected_genes_in_set": 6721,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 1233,
+      "n_label_rows_kd_gated": 25,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 2258505,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 386,
+      "n_rows_loaded": 1619,
+      "n_targets_file": 2057,
+      "n_undetected_genes_in_set": 1395,
+      "source": "ContextData:K562_essential"
+     },
+     "K562_gwps": {
+      "n_detected_genes_in_set": 6596,
+      "n_label_dropped_by_cap": 0,
+      "n_label_rows": 5787,
+      "n_label_rows_kd_gated": 221,
+      "n_nonfinite_at_detected": 0,
+      "n_nonfinite_at_undetected": 9481760,
+      "n_nonzero_values_at_undetected_zeroed": 0,
+      "n_query_rows": 451,
+      "n_rows_loaded": 6238,
+      "n_targets_file": 9853,
+      "n_undetected_genes_in_set": 1520,
+      "source": "ContextData:K562_gwps"
+     }
+    },
+    "control_similarity_to_held": {
+     "H1": 0.354448,
+     "HCT116": 0.628857,
+     "HEK293T": 0.554028,
+     "HepG2": 0.801143,
+     "Jurkat": 0.790001,
+     "K562_essential": 0.77171,
+     "K562_gwps": 0.779748
+    },
+    "fold": "F4",
+    "gene_mask": {
+     "G": 18533,
+     "how": "held-out detected genes (controls)",
+     "n": 8116
+    },
+    "held_out_context": "RPE1",
+    "kd_gate": -0.5,
+    "label_splits": [
+     "train"
+    ],
+    "n_label_targets": 10940,
+    "n_query_targets": 453,
+    "query_splits": [
+     "query"
+    ],
+    "train_contexts": [
+     "H1",
+     "HCT116",
+     "HEK293T",
+     "HepG2",
+     "Jurkat",
+     "K562_essential",
+     "K562_gwps"
+    ]
+   },
+   "model_fingerprint": "8f6e7ab3ab956744b1a0a1babec7302d1308d7418659c597cf6a595d96cc7ec5",
+   "model_info": {
+    "final_loss": 3468.08552955674,
+    "n_iter_run": 100,
+    "n_label_targets": 8033,
+    "rows_per_context": {
+     "H1": 181,
+     "HCT116": 6577,
+     "HEK293T": 6266,
+     "HepG2": 1392,
+     "Jurkat": 1355,
+     "K562_essential": 1208,
+     "K562_gwps": 5566
+    }
+   },
+   "n_label_pairs_declared": 31850,
+   "n_query": 453,
+   "n_query_without_source": 0,
+   "params_sha256": "6dccb4ce17c4afa73c3acaa95be0838340b43e1ea3bd960598ce8b31845651d5",
+   "runtime_s": 24.1,
+   "split_query_n": 453
+  }
+ ],
+ "manifest_sha256": "22a4950e50a282fd0e018384212621f3293d69add5606bad3301571e3929ad60",
+ "result": {
+  "alpha_selection": {
+   "alpha": null,
+   "reason": "no eligible alpha",
+   "table": [
+    {
+     "alpha": 0.25,
+     "eligible": false,
+     "integrity": true,
+     "median_d_centered_cosine": 0.06864713483911236,
+     "median_d_pds_like": -0.024124611614269764,
+     "median_d_strong_quartile": 0.10068084005795755,
+     "median_mse_rel_reduction": 0.0227704185320139,
+     "pds_guard_ok": false
+    },
+    {
+     "alpha": 0.5,
+     "eligible": false,
+     "integrity": true,
+     "median_d_centered_cosine": 0.07045814227367583,
+     "median_d_pds_like": -0.041776895862635666,
+     "median_d_strong_quartile": 0.09822788499352324,
+     "median_mse_rel_reduction": 0.018936558448056837,
+     "pds_guard_ok": false
+    },
+    {
+     "alpha": 0.75,
+     "eligible": false,
+     "integrity": true,
+     "median_d_centered_cosine": 0.06723913000938267,
+     "median_d_pds_like": -0.05068532115435298,
+     "median_d_strong_quartile": 0.08379075657144068,
+     "median_mse_rel_reduction": 0.016637840056461257,
+     "pds_guard_ok": false
+    },
+    {
+     "alpha": 1.0,
+     "eligible": false,
+     "integrity": true,
+     "median_d_centered_cosine": 0.06386218735468703,
+     "median_d_pds_like": -0.05578930673396887,
+     "median_d_strong_quartile": 0.07996977341830185,
+     "median_mse_rel_reduction": 0.015408617363820574,
+     "pds_guard_ok": false
+    }
+   ]
+  },
+  "gates_alpha1_info": {
+   "gates": {
+    "axis_mask_exact": {
+     "folds_passed": 4,
+     "pass": true,
+     "required": 4
+    },
+    "centered_cosine": {
+     "folds_passed": 1,
+     "pass": false,
+     "required": 3,
+     "threshold": 0.15
+    },
+    "leakage_zero": {
+     "folds_passed": 4,
+     "pass": true,
+     "required": 4
+    },
+    "mse_proxy": {
+     "folds_passed": 0,
+     "pass": false,
+     "required": 3,
+     "threshold": 0.2
+    },
+    "nonfinite_zero": {
+     "folds_passed": 4,
+     "pass": true,
+     "required": 4
+    },
+    "pds_like": {
+     "folds_passed": 1,
+     "pass": false,
+     "required": 3,
+     "threshold": -0.01
+    },
+    "same_target_retrieval": {
+     "folds_passed": 0,
+     "pass": false,
+     "required": 3,
+     "threshold": -1e-12
+    },
+    "strong_quartile_cosine": {
+     "folds_passed": 1,
+     "pass": false,
+     "required": 3,
+     "threshold": 0.2
+    },
+    "top100_sign": {
+     "folds_passed": 2,
+     "pass": false,
+     "required": 3,
+     "threshold": 0.05
+    }
+   },
+   "joint_folds_all_statistical": 0,
+   "per_fold": {
+    "F1": {
+     "all_statistical_pass": false,
+     "axis_mask_exact": {
+      "pass": true
+     },
+     "centered_cosine": {
+      "cand": 0.17359234870336235,
+      "delta": 0.11288687771554776,
+      "pass": false,
+      "safe": 0.060705470987814585
+     },
+     "leakage_zero": {
+      "pass": true
+     },
+     "mse_proxy": {
+      "cand": 0.9512635068655019,
+      "delta": 0.034230816404055356,
+      "pass": false,
+      "safe": 0.9849801826597611
+     },
+     "nonfinite_zero": {
+      "pass": true
+     },
+     "pds_like": {
+      "cand": 0.7822818280618018,
+      "delta": -0.005254725331361398,
+      "pass": true,
+      "safe": 0.7875365533931632
+     },
+     "same_target_retrieval": {
+      "cand": 0.7929481361971026,
+      "delta": -0.002005534827961064,
+      "pass": false,
+      "safe": 0.7949536710250636
+     },
+     "strong_quartile_cosine": {
+      "cand": 0.3295562637189037,
+      "delta": 0.14644974278838288,
+      "pass": false,
+      "safe": 0.1831065209305208
+     },
+     "top100_sign": {
+      "cand": 0.69,
+      "delta": 0.07999999999999996,
+      "pass": true,
+      "safe": 0.61
+     }
+    },
+    "F2": {
+     "all_statistical_pass": false,
+     "axis_mask_exact": {
+      "pass": true
+     },
+     "centered_cosine": {
+      "cand": 0.017527558756332953,
+      "delta": 0.007328496880611086,
+      "pass": false,
+      "safe": 0.010199061875721867
+     },
+     "leakage_zero": {
+      "pass": true
+     },
+     "mse_proxy": {
+      "cand": 0.9989706691499725,
+      "delta": 0.00012383304549062343,
+      "pass": false,
+      "safe": 0.9990943900510251
+     },
+     "nonfinite_zero": {
+      "pass": true
+     },
+     "pds_like": {
+      "cand": 0.5382389736668904,
+      "delta": -0.07023643774529087,
+      "pass": false,
+      "safe": 0.6084754114121813
+     },
+     "same_target_retrieval": {
+      "cand": 0.5245641069466923,
+      "delta": -0.08543000874189677,
+      "pass": false,
+      "safe": 0.6099941156885891
+     },
+     "strong_quartile_cosine": {
+      "cand": 0.018254756311772424,
+      "delta": 0.00508206316862032,
+      "pass": false,
+      "safe": 0.013172693143152104
+     },
+     "top100_sign": {
+      "cand": 0.51,
+      "delta": 0.0,
+      "pass": false,
+      "safe": 0.51
+     }
+    },
+    "F3": {
+     "all_statistical_pass": false,
+     "axis_mask_exact": {
+      "pass": true
+     },
+     "centered_cosine": {
+      "cand": 0.02293500862562063,
+      "delta": 0.013832196596641975,
+      "pass": false,
+      "safe": 0.009102812028978656
+     },
+     "leakage_zero": {
+      "pass": true
+     },
+     "mse_proxy": {
+      "cand": 0.9992058896785564,
+      "delta": 7.482160013553807e-05,
+      "pass": false,
+      "safe": 0.9992806574563318
+     },
+     "nonfinite_zero": {
+      "pass": true
+     },
+     "pds_like": {
+      "cand": 0.5365359568771922,
+      "delta": -0.05332637956348363,
+      "pass": false,
+      "safe": 0.5898623364406759
+     },
+     "same_target_retrieval": {
+      "cand": 0.5305289077011965,
+      "delta": -0.05280737398049129,
+      "pass": false,
+      "safe": 0.5833362816816878
+     },
+     "strong_quartile_cosine": {
+      "cand": 0.01928104194893812,
+      "delta": 0.008262652000921779,
+      "pass": false,
+      "safe": 0.011018389948016342
+     },
+     "top100_sign": {
+      "cand": 0.52,
+      "delta": 0.010000000000000009,
+      "pass": false,
+      "safe": 0.51
+     }
+    },
+    "F4": {
+     "all_statistical_pass": false,
+     "axis_mask_exact": {
+      "pass": true
+     },
+     "centered_cosine": {
+      "cand": 0.23051421245794482,
+      "delta": 0.1597911471875228,
+      "pass": true,
+      "safe": 0.070723065270422
+     },
+     "leakage_zero": {
+      "pass": true
+     },
+     "mse_proxy": {
+      "cand": 0.9023060150858456,
+      "delta": 0.0886649989946727,
+      "pass": false,
+      "safe": 0.99009257198558
+     },
+     "nonfinite_zero": {
+      "pass": true
+     },
+     "pds_like": {
+      "cand": 0.7348063060423138,
+      "delta": -0.11066342378245331,
+      "pass": false,
+      "safe": 0.8454697298247671
+     },
+     "same_target_retrieval": {
+      "cand": 0.7650178749340679,
+      "delta": -0.06745589872824242,
+      "pass": false,
+      "safe": 0.8324737736623103
+     },
+     "strong_quartile_cosine": {
+      "cand": 0.38200690363844936,
+      "delta": 0.27413688443897144,
+      "pass": true,
+      "safe": 0.10787001919947793
+     },
+     "top100_sign": {
+      "cand": 0.77,
+      "delta": 0.18000000000000005,
+      "pass": true,
+      "safe": 0.59
+     }
+    }
+   },
+   "required_folds": 3,
+   "verdict": "FAIL"
+  },
+  "gates_at_selected_alpha": {
+   "reason": "no alpha",
+   "verdict": "FAIL"
+  },
+  "verdict": "FAIL"
+ },
+ "runtime_s": 1392.1
+}

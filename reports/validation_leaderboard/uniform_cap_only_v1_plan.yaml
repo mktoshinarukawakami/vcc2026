@@ -1,0 +1,300 @@
+schema: uniform_cap_only_v1_preregistration/1
+candidate: uniform-cap-only-v1
+created_utc: '2026-10-19T12:49:19.296965+00:00'
+created_jst: '2026-10-19T21:49:19.296965+09:00'
+parent: toki315_20261013
+parent_expected_semantic_sha256: 00cdb4f6bfd497c5ecc1e87c243a71ca9384dfe0fd196aba4d8a91fb4e5d054d
+parent_prediction_sha256: d02e64934c77ca6340ca725ba1d4ef7fe0196b7b3ea730f33ed155503be001b2
+single_changed_variable: apply existing 2-50kb CPM cap to B and C
+purpose:
+- isolate the effect of the existing 2-50kb CPM neighbor cap
+- separate the simultaneous changes in production-valcheck-v1
+- obtain evidence for final use of uniform_cis_cap_v1
+not_a_020_candidate: true
+pb_route_reopening: false
+seed_search: false
+unchanged_variables:
+- PB D (frozen downstream, not raw)
+- promoter <2 kb rule
+- cap values
+- cap target pairs
+- Orion sign gate
+- weaker-than-cap condition
+- source weights 3:1:1
+- donor SVD
+- anti_share
+- control covariance
+- pseudocount shrinkage
+- z-ramp
+- clip
+- target norm
+- emitter
+- collapse k=200
+- target list and order
+- gene axis and order
+- cell order
+- m
+- seed policy
+fixed_m:
+  A: 1.54
+  B: 1.595
+  C: 1.6607
+m_mode: fixed_explicit_validation_only
+seed_policy: legacy_toki315_v0
+global_seed: 111101
+prohibited:
+- m recalibration
+- production derived m
+- B/claim adjustment
+- fallback/default m
+- production stable seed
+- seed change/sweep
+- new cap values
+- pair selection changes
+- target exceptions
+- second validation submission
+- final submission
+- KOLF/STATE integration
+- Safe mutations
+- old prediction/.vcc reuse as candidate
+- hardlinks
+- cache metadata rewriting
+contexts:
+- A
+- B
+- C
+targets_per_context: 300
+cells_per_target: 400
+genes: 18533
+cells: 360000
+blocks: 900
+input_metadata_path: /home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/CANDIDATE_METADATA.json
+input_metadata_sha256: e7236bbcb2474df69710520d2e3b79c912a7b85180b23aa0f49c47d1e34f33ff
+baseline_lock_sha256: 948448d88aa3b7672a1698ba9a37bd995b7aae3bd78afff9b40642f1b92ea0fc
+input_hash_audit:
+  path: /home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/INPUT_HASH_AUDIT.json
+  sha256: ebe755d5592946b98dec07eef07efeef58be2e11133e830365b08b218254b596
+  status: PASS
+  objects: 31
+coordinate_audit:
+  path: /home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/coordinate_audit/attempt_01/COORDINATE_AUDIT.json
+  sha256: 6a046fd2c00f79bbfd5b633b92b5295e126e8329ad7274521784ec40576b1c20
+  status: PASS
+input_cpm:
+  A:
+    path: /home/user/vcc/data/interim/v11_D_final_A_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom_nb50.npy
+    sha256: 8a15e73e2b433430b5f8e993c34364c2cfe2d326759c5819a7d7f491161a539e
+  B:
+    path: /home/user/vcc/data/interim/v11_D_final_B_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom_nb50.npy
+    sha256: 73d57992041609a07692ac46e37b51054b08cf4f00159445506a2e95edea6d7a
+  C:
+    path: /home/user/vcc/data/interim/v11_D_final_C_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom_nb50.npy
+    sha256: 3328385886ad526b2a267e55218502b20d00b9723f0d7caf4f017b9c45a3ae9a
+input_pb:
+  A:
+    path: /home/user/vcc/data/interim/v11_D_pb_A_nb50.npy
+    sha256: ef35834d2963f32753e3b514fc0e39a33679c0c179a46aced75816a0b739c70c
+  B:
+    path: /home/user/vcc/data/interim/v11_D_pb_B_nb50.npy
+    sha256: 35d1dfe58625fb5ee599083cc527599e72972cc04a62341326a652c7be41128c
+  C:
+    path: /home/user/vcc/data/interim/v11_D_pb_C_nb50.npy
+    sha256: 49fa6d78f29b3240f19904d38a7783f1b9269302af0b83505dd844f409ce7e8d
+target_list_sha256: c9c4c9a69f76afd4507e9a7619fe9925c19ff34e5878c7854493683b23bea5ca
+gene_axis_sha256: e7f9a3f37c34fac61d98d2478eceec0806e2dffd19df49c7b9eb2f258fa42529
+source_coverage_sha256: dc4872e99d9ad488b40d6ec1b0f4c31058b074f7e694bf4d4da3588cb0510b3d
+legacy_seed_map_file_sha256: 42e029b827f82782ed00b60d04575d9a4b4c9b86ffb951eb726aa9d722ad9ced
+legacy_seed_rows_canonical_json_sha256: f6aefbe871452be5a9ea516c2c9107317f20202f997f9f69bcb30578889bf7d9
+input_reference_caveat: gene_metadata.parquet is additionally SHA-pinned here; it is not covered by the 31-object
+  legacy lock. Historical parent hash for this extra reference is UNKNOWN; exact output equality gates remain mandatory.
+expected_changed_targets:
+  A:
+    count: 0
+    sorted_newline_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  B:
+    count: 91
+    sorted_newline_sha256: 650cc608cda1bbf32519cda33b141b993ba551b467f45d727e9fa8cf0160488b
+  C:
+    count: 94
+    sorted_newline_sha256: 04730fa3df422bca81f46134f3ceddc0e6129f61c9b7110e541cb9f76d7b4f80
+prediction_ranges:
+  Overall:
+  - 0.1475
+  - 0.1498
+  PDS:
+  - 0.8165
+  - 0.82
+  MSE:
+  - 0.916
+  - 0.924
+  NMAE:
+  - 0.951
+  - 0.956
+  FID:
+  - 0.501
+  - 0.507
+  REACH:
+  - 0.125
+  - 0.145
+  JAC:
+  - 0.029
+  - 0.032
+decision_rules:
+  new_self_best:
+  - Overall > 0.149434
+  - PDS >= 0.815
+  - MSE <= 0.922
+  - FID >= 0.500
+  positive_cap_evidence:
+  - Overall >= 0.1487
+  - PDS >= 0.815
+  - MSE <= 0.9195
+  neutral:
+  - Overall >= 0.1475
+  - PDS >= 0.812
+  - MSE <= 0.927
+  negative_if_any:
+  - Overall < 0.1475
+  - PDS < 0.812
+  - MSE > 0.930
+  - FID < 0.497
+classification_reporting: Record all predicate matches. negative_if_any is a veto; otherwise report strongest matching
+  class in the listed order. A gap or missing metric remains UNCLASSIFIED_WAIT_HUMAN, never relaxed.
+reach_alone_changes_adoption: false
+automatic_safe_or_final_profile_change: false
+worktree: /home/user/vcc/worktrees/uniform-cap-only-v1
+branch: validation/uniform-cap-only-v1
+worktree_head: 5b780a8ce50bda5f1c1053a88082d9d73ce1b00c
+run_dir: /home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1
+private_cache: /home/user/vcc/worktrees/uniform-cap-only-v1/private_cache/uniform_cap_only_v1
+prep_tmp: /home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/prep_tmp
+spec_sha256: d88001d219fa7541e0e4c186dbc916e4d2be652e7cb98104ffd30d0f0f1b9a5a
+spec_file_sha256: 561d8babede4e7ca4393c8b89a1ab5835b50be75eb74f7da6420bdbca5072486
+render_argv:
+- /home/user/vcc/.venv-ce/bin/python3
+- /home/user/vcc/worktrees/uniform-cap-only-v1/scripts/production/render_contexts.py
+- --root
+- /home/user/vcc/worktrees/uniform-cap-only-v1
+- --spec
+- /home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/validation_spec.json
+- --config
+- /home/user/vcc/worktrees/uniform-cap-only-v1/configs/production.yaml
+- --artifacts
+- /home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/art.json
+- --run-dir
+- /home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1
+- --fixed-m
+resource_gate:
+  status_at_registration: PENDING_RESOURCE_POLICY_REVIEW_AND_POWER_PREFLIGHT
+  historical_accepted_render:
+    memory_max: 23G
+    memory_swap_max: 8G
+    oom_policy: continue
+  historical_accepted_prep:
+    memory_max: uncapped separate scope
+    memory_swap_max: uncapped separate scope
+    oom_policy: continue
+  generic_AGENTS_envelope:
+    memory_max: 6G
+    memory_swap_max: 2G
+  rule: Do not select or increase limits automatically. User-specific accepted-envelope decision and effective actual
+    scope verification are required before heavy launch. Do not replace known accepted envelope with unknown6G2G
+    prototype.
+  light_scope_probe: 23G/8G effective limits observed without render/prep; not an approval or an actual render resource
+    measurement.
+  sleep_ac_required: never
+  lid_close_required: do nothing
+  ac_required: online
+  reboot_pending_required: false
+  other_heavy_jobs_allowed: 0
+  historical_watchdog_source_sha256: 3fb2b3f738227b9bf08f50ec1061c94170a1b9d12f16f0e8ea84cfb3619522a5
+  watchdog_rule: Keep successful corrected watchdog thresholds unchanged; candidate-only path bindings, never write
+    into Safe.
+  prep_dry_run_stop_if:
+    estimated_ram_gib_gt: 64
+    stored_entries_gt: 2520000000
+  prep_prestart_swap_free_gib_ge: 45
+mandatory_output_audit:
+- 900 unique blocks and exact360000x18533 shape
+- int raw nonnegative counts; NaN/Inf0; max counts/cell<=1000000
+- A300/300 byte-identical
+- B/C non-cap targets byte-identical
+- changed block target set equals D changed-target set exactly
+- target/gene/cell order fixed
+- seed map unchanged
+- PB inputs and contribution fixed
+- full semantic SHA and fileSHA and900blockSHA
+- context/target totalUMI and B/claim
+- prep dry-run PASS then full prep PASS with unchanged watchdog
+- independent.vcc validation PASS; COMPLETE and SHA sidecar exact
+- validation ABC only; mock_only=false; submission_allowed=true; no finalDEF metadata
+auth_gate:
+  build_requires_auth: false
+  build_requires_known_quota: false
+  current_account: UNKNOWN
+  current_quota: UNKNOWN
+  live_validation_allowed: UNKNOWN
+  period_assessment: 'ESTIMATE: user project schedule places2026-10-19 before final data release2026-10-22; validation
+    intendedABC; actual server acceptance UNKNOWN.'
+  build_waste_risk: 'OPERATOR_ACCEPTED_RISK: built artifact may be unsubmitable due to unavailable authentication/quota/validation
+    acceptance.'
+  success_artifact_status: READY_FOR_HUMAN_AUTH_AND_SUBMIT
+  stop_status_before_submit: STOP_PENDING_HUMAN_EPHEMERAL_AUTH
+  auth_or_quota_unavailable_status: BUILT_NOT_SUBMITTED_AUTH_OR_QUOTA_UNAVAILABLE
+  credential_rules:
+  - hidden input by human only
+  - ephemeral VCC_TOKEN per command
+  - no persistent login
+  - no credential/token reads by Codex
+  - no token sharing in chat/log/files
+  - no saved/revoked credential use
+  - no test submission
+  presubmit_required:
+  - fresh expected teamToshi and team_id Fw2nY4ZmIxMozDnzFKPC
+  - can_submit true
+  - blockers explicit empty
+  - no team entry in flight
+  - remaining validation quota>=1
+  - validationABC accepted
+  - candidate.vcc SHA and immutableplan SHA fixed
+  - submit count0 for candidate
+submission:
+  max_count: 1
+  message: 'uniform-cap-only-v1: toki315 + B/C 2-50kb CPM cap only'
+  message_flag: -m only
+  interrupted_upload: resume sameentry only; never create a secondentry
+  automatic_second_candidate: false
+stop_on:
+- baseline/D/PB/axis/m/seed mismatch
+- output scope auditFAIL
+- unknown or unapproved resourcepolicy
+- power preflightFAIL
+- prep resourcegate exceeded
+- watchdogSTOP
+- artifact auditFAIL
+- unrelated tracked change
+- second candidate needed
+result_record:
+- entryID
+- UTC/JSTtimestamp
+- rank
+- panel
+- anchors
+- Overall
+- raw and scaledmetrics
+- predictionSHA
+- vccSHA
+- planSHA
+- worktreeHEAD
+- inputD/PB SHA
+- resources
+- comparisonvsparentandSafe
+- allpreregisteredmatches
+- remainingquota
+- submit/uploadcount
+safe_status: production-valcheck-v1 frozen; no writes permitted
+pb_route: closed_rejected_by_preregistered_gates
+seed_only_candidate: prohibited
+render_started_at_registration: false
+prep_started_at_registration: false
+submit_count_at_registration: 0

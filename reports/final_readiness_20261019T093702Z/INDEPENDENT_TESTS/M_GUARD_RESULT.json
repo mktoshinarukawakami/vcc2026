@@ -1,0 +1,27 @@
+{
+  "name": "m_guard",
+  "at_utc": "2026-10-19T09:51:36.265243+00:00",
+  "command": [
+    "python3",
+    "-B",
+    "-m",
+    "unittest",
+    "-v",
+    "test_m_guard"
+  ],
+  "cwd": "/home/user/vcc/reports/final_readiness_20261019T093702Z/m_guard",
+  "status": "PASS",
+  "exit_code": 0,
+  "tests_run": 29,
+  "wall_s": 0.11548767700151075,
+  "time_elapsed_s": 0.07,
+  "maxrss_kib": 23548,
+  "source_sha256": {
+    "m_guard.py": "ca2dab7509c46ad82be253f5b054f7f1da85b283f72251891acc65f74017a8ad",
+    "test_m_guard.py": "fb23cb15e6f5826c1b3bbab438909dd6d08c54c3cc4da35903d08c5ea60a50d0"
+  },
+  "source_unchanged": true,
+  "log": "/home/user/vcc/reports/final_readiness_20261019T093702Z/INDEPENDENT_TESTS/m_guard.log",
+  "resources": "/home/user/vcc/reports/final_readiness_20261019T093702Z/INDEPENDENT_TESTS/m_guard.resources",
+  "live_guard_activation": false
+}

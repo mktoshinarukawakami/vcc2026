@@ -1,0 +1,16 @@
+Commits unique to exp/vcc-next-20261013 (not in 94b1b61 or master 57bc39d):
+
+694c011 2026-10-14 VIP final: closed_rejected_reproducibility (hard vetoes: split-half 0.011, VIP-GWPS 0.016, strong-Q 0.017; top-100 borderline; retrieval PASS not used)
+2a84e60 2026-10-14 VIP pseudobulk real run: conservation audit PASS, KD 100% negative; pre-registered GWPS comparison FAIL (centered cos 0.016, strong-Q 0.017, top-100 sign 0.530, split-half 0.011; retrieval p 0.001 PASS) -> closed_rejected
+228d0c5 2026-10-14 VIP pseudobulk: user decisions applied (rounded feature gate, continuous-alternation split, GWPS comparator); preflight PASS; synthetic 24/24; evaluation definitions pre-registered before aggregation
+dfdb520 2026-10-14 VIP pseudobulk design + metadata-only preflight: bridge hashes 36/36, expected counts 7/7, sample-control gate PASS, Replogle GWPS shared 108, I/O PASS, synthetic 21/21; STOP on feature yield 0.9498; split-half rule imbalance found
+ee97e7c 2026-10-14 VIP bridge run 2 GREEN_PASS: export complete (max RSS 19.863 GiB, memory.peak 21.002, max/oom/kill 0, swap 0), audit PASS (nCount/nFeature 326247/326247), status bridge_exported_pending_audit_review
+ebc2a22 2026-10-14 VIP bridge run 2 prep (option b): run-2-only MemoryHigh=21G + in-scope settings check, approval amended, synthetic 6/6 byte-identical, MemoryHigh stress PASS, classification rules pre-registered
+811dde7 2026-10-14 VIP bridge exception retry prep: run-1 partial tmp inventoried+deleted, exporter gc fix, synthetic 6/6 + gc stress PASS, approval file (unconsumed); run 2 NOT started: cgroup-peak<22G gate unreachable due to page cache
+616f178 2026-10-14 VIP bridge real run FAIL (OOM at 22G during RNA i.bin export; root cause: uncollected per-chunk garbage, verified synthetically); status blocked_local_memory
+250777b 2026-10-14 VIP bridge exporter (slot-only R export + atomic finalize + memmap audit), plan.yaml statuses, synthetic test PASS 6/6; real run not yet executed
+af2b7f3 2026-10-14 VIP filtered RDS: R env (4.5.2, Matrix 1.7.6, SeuratObject 5.4.0), capped-stage harness, D1 load-only FAIL (readRDS VmHWM 19.47 GiB > 18 GiB, OOM at 20 GiB cap); D2 not run
+a87cbd1 2026-10-13 cd4_bulk_w05 closed_rejected: matched veto FAIL (parent reproduced; Jurkat dPDS -0.0116, RPE1 +0.0034); fetch/prep records, CD4 registry hashes
+1de86a2 2026-10-13 CD4 pseudobulk axis audit (18,129 genes, 98.03% unique map), CD4 registered (MIT, VCP card), VIP manifest + light-export audits, CD4 fetch/prep/veto scripts
+223857d 2026-10-13 cd4_bulk_w05: status conditional_preflight, gates redefined; questions to organizers (final entry selection)
+ef8ca55 2026-10-13 Fix baseline toki315_20261013 (semantic/config/input hashes, seeds, B/claim); cd4_bulk_w05 plan + lightweight diagnostics (stopped before heavy build)

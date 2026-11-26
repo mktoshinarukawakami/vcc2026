@@ -1,0 +1,70 @@
+{
+  "checked_utc": "2026-10-19T12:47:32.171222+00:00",
+  "status": "PASS",
+  "executed": [
+    "read-only frozen metadata and source audit",
+    "single bounded mmap coordinate audit after root checksum completed"
+  ],
+  "read_sources": [
+    "/home/user/vcc/AGENTS.md",
+    "/home/user/vcc/CODEX_HANDOVER_2026-10-19.md",
+    "/home/user/vcc/CLAUDE.md",
+    "/home/user/.codex/attachments/848c8119-11b5-446e-9bae-cedd112b0efc/Pasted text.txt",
+    "/home/user/vcc_item2/baselines/toki315/baseline_artifacts.lock.json",
+    "/home/user/vcc_item2/src/vcc2026/production/neighbors.py",
+    "/home/user/vcc_item2/scripts/production/item2_neighbor_cap_diff.py",
+    "/home/user/vcc_exp/experiments/baselines/toki315_20261013/baseline.yaml"
+  ],
+  "attempts": 1,
+  "audit_elapsed_s": 0.5709399820000272,
+  "invocation_elapsed_s": 1.5370590210000001,
+  "maxrss_kib": 293152,
+  "credentials_read": 0,
+  "network_requests": 0,
+  "render": 0,
+  "prep": 0,
+  "submit": 0,
+  "upload": 0,
+  "production_mutations": 0,
+  "safe_mutations": 0,
+  "output_manifest": {
+    "COORDINATE_AUDIT.md": {
+      "bytes": 3795,
+      "sha256": "02aff375072e4480c4e31802effad2eebb30bfd17c8d2988bcc86bad01d610b0"
+    },
+    "attempt_01/CHANGED_COORDINATES_A.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "attempt_01/CHANGED_COORDINATES_B.json": {
+      "bytes": 25447,
+      "sha256": "194c01c1a064ba98e904dd0b618bb4082de2e13217d718608d6066bcdd3f769f"
+    },
+    "attempt_01/CHANGED_COORDINATES_C.json": {
+      "bytes": 25480,
+      "sha256": "8d4596a014e57081342249894b58f8614c495fe060c84669a4b40ffe3fc0fde9"
+    },
+    "attempt_01/COORDINATE_AUDIT.json": {
+      "bytes": 15598,
+      "sha256": "6a046fd2c00f79bbfd5b633b92b5295e126e8329ad7274521784ec40576b1c20"
+    },
+    "attempt_01.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "attempt_01.stdout.log": {
+      "bytes": 91,
+      "sha256": "e86aa2e24f7843d579f625c604d4fb38d5cd173d31ce8b6fcd7c88f2b0765444"
+    },
+    "audit_coordinates.py": {
+      "bytes": 17878,
+      "sha256": "80817d5f55b28a9fb98aa7adb5ddf0e701ea6820c1b25d05a770ff6e8d3988bc"
+    }
+  },
+  "notes": [
+    "All writes confined to newly created coordinate_audit directory.",
+    "A old Item2 134 changes are relative to uncapped promoter D, candidate parent-relative changes are zero.",
+    "PB SHA verification delegated to bound root INPUT_HASH_AUDIT.json; PB arrays not loaded.",
+    "No tests of production rendering or prepared submission artifact were performed."
+  ]
+}

@@ -1,0 +1,4 @@
+synthetic case T1 cap 2G started 2026-10-14T11:09:50+09:00
+scope: unit=vip-bridge-synthetic-T1-20261014-110950 MemoryMax=2G MemorySwapMax=0 OOMPolicy=continue tmp=/home/user/vcc_exp/data/interim/vip_bridge_synthetic/T1/bridge.tmp.161346 final=/home/user/vcc_exp/data/interim/vip_bridge_synthetic/T1/bridge_cap2G_stress
+launch: 2026-10-14T11:09:50+09:00
+scope exit: 0 at 2026-10-14T11:10:21+09:00

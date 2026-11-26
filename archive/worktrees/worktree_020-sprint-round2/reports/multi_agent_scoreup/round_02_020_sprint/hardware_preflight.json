@@ -1,0 +1,21 @@
+{
+  "schema": "round2-hardware-preflight-v1",
+  "UTC": "2026-10-18T03:56:56.816283+00:00",
+  "visible_memory_bytes": {
+    "MemTotal": 27312947200,
+    "MemAvailable": 24475062272,
+    "SwapTotal": 51539607552,
+    "SwapFree": 51539378176
+  },
+  "disk_free_bytes": 471851704320,
+  "nvidia_smi_path": null,
+  "nvcc_path": null,
+  "gpu_runtime_status": "UNVERIFIED: sandbox exposes no NVIDIA tooling or device; prior hardware report records Intel integrated graphics and no CUDA",
+  "host_heavy_processes": "User attestation: no heavy processing running; PID namespace does not expose host processes",
+  "existing_STATE_environment": "/home/user/vcc_state_sandbox/.venv (read-only, CPU build recorded)",
+  "research_environment": "/home/user/vcc/worktrees/020-sprint-round2/.venv",
+  "full_training_allowed": false,
+  "cloud_HPC_allocation": "UNKNOWN: report only, no allocation requested",
+  "system_environment_changes": 0,
+  "downloads_this_turn": 0
+}

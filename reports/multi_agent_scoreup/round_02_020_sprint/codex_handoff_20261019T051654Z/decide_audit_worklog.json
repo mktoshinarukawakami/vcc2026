@@ -1,0 +1,60 @@
+{
+  "commands": [
+    {
+      "description": "Read required instructions",
+      "command": "cat AGENTS.md CODEX_HANDOVER_2026-10-19.md CLAUDE.md",
+      "exit": 0
+    },
+    {
+      "description": "List only A2/A4 file names",
+      "command": "rg --files A2_linear A4_sealed | sort",
+      "exit": 0
+    },
+    {
+      "description": "Read original decide snapshot + runner",
+      "command": "cat A2_linear/work/logs/decide.log A2_linear/work/logs/decide_best.log A2_linear/work/run_decide.sh",
+      "exit": 0
+    },
+    {
+      "description": "Search A2 static evidence",
+      "command": "rg -n grid/gate/metric/decide references in A2 code, docs, grids",
+      "exit": 0
+    },
+    {
+      "description": "Read static evaluator/model/gate/metrics/report/protocol and leakage implementation",
+      "command": "cat/sed/rg A2_linear/a2_sealed.py a2_report.py DESIGN.md grid_v1a.json work/run_worker.sh and A4_sealed/a4sealed/{gates,metrics,evaluate,common,data}.py PROTOCOL.md",
+      "exit": 0
+    },
+    {
+      "description": "First stdlib metadata attempt failed before reading or writing",
+      "command": "python - <<PY [stdlib metadata snapshot] PY",
+      "exit": 127,
+      "failure": "python: command not found; corrected to python3"
+    },
+    {
+      "description": "Bounded historical user journal read",
+      "command": "journalctl --user --since '2026-10-19 05:00:00 UTC' --until '2026-10-19 05:30:00 UTC' --no-pager -o short-iso --lines 120",
+      "exit": 0,
+      "evidence": "scope started best at 14:10:19 JST"
+    },
+    {
+      "description": "Corrected stdlib metadata/hash and select-row snapshot",
+      "command": "python3 [stdlib json/pathlib/hashlib/resource snapshot; no project imports]",
+      "exit": 0,
+      "recorded_utc": "2026-10-19T05:17:45.941717+00:00",
+      "max_rss_kib": 17060
+    },
+    {
+      "description": "Read historical non-decide logs; verify frozen rows/code hashes",
+      "command": "python3 [stdlib parse work/logs excluding decide; verify 12 select JSONL files and two source code SHA hashes]",
+      "exit": 0
+    },
+    {
+      "description": "Write new findings/log under main report directory only",
+      "command": "python3 [this script; exclusive creation, no Safe writes]",
+      "exit": "pending"
+    }
+  ],
+  "timestamp_utc": "2026-10-19T05:18:43.206861+00:00",
+  "memory_note": "No imports outside stdlib; snapshot max RSS 17,060 KiB. Final writer max RSS recorded in findings. Historical heavy RSS is per old logs, not audit."
+}

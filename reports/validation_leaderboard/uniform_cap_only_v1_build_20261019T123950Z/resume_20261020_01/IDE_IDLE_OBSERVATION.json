@@ -1,0 +1,31 @@
+{
+  "status": "OBSERVED",
+  "utc": "2026-10-19T23:33:15Z",
+  "before": {
+    "pid": 601,
+    "ppid": 483,
+    "exe": "/home/user/.vscode-server/bin/6d62b1d5dace93a33b3a6d3eca1317bd5e15bcb1/node",
+    "uid": 1000,
+    "start_ticks": 700,
+    "cpu_ticks": 8058,
+    "read_bytes": 393072640,
+    "write_bytes": 262144,
+    "monotonic": 312.891270977
+  },
+  "after": {
+    "pid": 601,
+    "ppid": 483,
+    "exe": "/home/user/.vscode-server/bin/6d62b1d5dace93a33b3a6d3eca1317bd5e15bcb1/node",
+    "uid": 1000,
+    "start_ticks": 700,
+    "cpu_ticks": 8523,
+    "read_bytes": 393072640,
+    "write_bytes": 274432,
+    "monotonic": 342.89161375
+  },
+  "cpu_core_fraction": 0.15499822902640142,
+  "read_bytes_delta": 0,
+  "write_bytes_delta": 12288,
+  "credential_or_cmdline_reads": 0,
+  "control_plane_relation": "same exact VSCode node executable; parent483 is common ancestor of own VSCode node1229 and Codex1256"
+}

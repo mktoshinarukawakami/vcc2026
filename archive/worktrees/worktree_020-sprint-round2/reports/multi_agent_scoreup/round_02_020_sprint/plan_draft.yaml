@@ -1,0 +1,84 @@
+schema: round2-lightweight-preregistration-draft-v1
+status: BLOCKED_BEFORE_REAL_DATA_FIT
+safe_code_sha: 2745444872fc8f68910bd55a35364b4f925f84bf
+research_branch: research/020-sprint-round2
+scope:
+  real_data_fit: requires_full_provenance_and_leakage_PASS
+  synthetic_guard_tests: allowed
+  existing_STATE_smoke: reuse_as_mechanics_evidence_only
+  full_training: false
+  full_D_build: false
+  full_render: false
+  prep: false
+  submission: false
+  Safe_changes: false
+candidates:
+  state_pb_v1: synthetic_mechanics_only_real_quality_NOT_EVALUATED
+  linear_tensor_pb_v1: simplest_ridge_first_nested_training_only
+  conditional_CPM_direction: NOT_IMPLEMENTED
+folds:
+  F1: K562_essential_exclude_all_K562
+  F2: HCT116_exclude_all_HCT116
+  F3: HEK293T_exclude_all_HEK293T
+  F4: RPE1_if_all_eligibility_proofs_PASS
+split:
+  version: sha256_target_symbol_unsalted_v1
+  test: u_less_than_0.20
+  val: u_from_0.20_to_0.40
+  train: u_at_least_0.40
+  seed_search: false
+  provenance_missing: UNKNOWN_blocks_real_fit
+  inherited_guide_definition: all_input_vs_heldout_guide_ID_disjoint
+  alternate_label_only_guide_definition: PROPOSAL_NOT_ADOPTED
+selection:
+  outer_response_truth_used_for_hyperparameters: false
+  pooled_outer_inner_results_used_for_own_outer_recipe: false
+  alpha_candidates:
+  - 0.25
+  - 0.5
+  - 0.75
+  - 1.0
+  leaderboard_used: false
+hard_gates:
+  centered_cosine_delta_min: 0.15
+  strong_quartile_cosine_delta_min: 0.2
+  top100_sign_delta_min: 0.05
+  MSE_relative_reduction_min: 0.2
+  same_target_retrieval_delta_min: 0.0
+  PDS_like_delta_min: -0.01
+  NaN_Inf: 0
+  leakage: 0
+  integrity_required_all_folds: true
+  threshold_change_after_results: false
+  minimum_gate_passing_folds_4fold: 3
+  minimum_gate_passing_folds_3fold: 3
+STATE_vs_linear:
+  STATE_MSE_advantage_min: 0.1
+  STATE_centered_cosine_advantage_min: 0.05
+  STATE_all_hard_gates: true
+  Red_Team_critical: 0
+result_exposure:
+  real_metrics_seen_this_continuation: false
+  split_not_frozen_as_accepted_until_provenance_PASS: true
+protocol_questions:
+  joint_fold_gate:
+    status: CONSERVATIVE_PROPOSAL_NOT_ADOPTED_AS_PRIOR_APPROVAL
+    minimum_joint_passing_folds_4fold: 3
+    minimum_joint_passing_folds_3fold: 3
+  MSE_convention:
+    inherited_proxy: scale-optimal single-fold scalar diagnostic/proxy; never return
+      scalar to model/deployment
+    new_unit_inner_fixed_scale: report separate diagnostic; no silent primary substitution
+  strict_guide_policy: unchanged all-input guide-disjoint; label-only alternative
+    NOT_ADOPTED
+synthetic_grid:
+  families:
+  - scalar_ridge
+  - two_coefficient_stack
+  lambda:
+  - 0.001
+  - 0.01
+  - 0.1
+  configs: 6
+  real_usage: BLOCKED until provenance and protocol release
+  default_primary_MSE_changes: none

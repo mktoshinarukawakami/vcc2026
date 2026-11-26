@@ -1,0 +1,176 @@
+{
+ "run_id": "mock_def_full",
+ "root": "/home/user/vcc_mock_rehearsal",
+ "started": "2026-10-15T12:31:07.437582",
+ "spec": "/home/user/vcc_mock_rehearsal/reports/mock_def/normalized_spec.json",
+ "spec_sha256": "5eb3d5b4ce8237317adeb42e000eb686932ca11849e00c51b1bcad3d2db151ab",
+ "config": "/home/user/vcc_mock_rehearsal/configs/production.yaml",
+ "config_sha256": "e62885857a62d2c25a907920b13af3f2875ce188ac0d0a3f04fa2714b039a1e6",
+ "cache_root": "/home/user/vcc_mock_rehearsal/data/interim/production_cache/mock_def_full",
+ "stages": {
+  "preflight": {
+   "started": "2026-10-15T12:31:08.847318",
+   "steps": [],
+   "verdict": "PASS",
+   "heavy_build_ready": true,
+   "blockers": [],
+   "problems": [],
+   "state": "READY_FOR_DMAT",
+   "status": "ok",
+   "seconds": 9.4,
+   "maxrss_gib": 0.27227020263671875
+  },
+  "pairs": {
+   "started": "2026-10-15T12:31:20.830064",
+   "steps": [],
+   "reused": 0,
+   "status": "ok",
+   "seconds": 32.8,
+   "maxrss_gib": 13.392147064208984
+  },
+  "dmat_cpm": {
+   "started": "2026-10-15T12:31:55.121384",
+   "steps": [
+    {
+     "step": "dmat_cpm",
+     "rc": 0,
+     "seconds": 12712.0,
+     "log": "/home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/logs/dmat_cpm.log",
+     "unit": "vcc-mock-def-full-dmat-cpm-123155",
+     "memory_peak_gib": 18.2,
+     "swap_peak_gib": 5.0,
+     "oom": false,
+     "journal": [
+      "Started vcc-mock-def-full-dmat-cpm-123155.scope - [systemd-run] /home/user/vcc/.venv/bin/python scripts/build_vcc_submission_v11_topline.py.",
+      "vcc-mock-def-full-dmat-cpm-123155.scope: Consumed 2h 2min 51.177s CPU time over 1h 55min 9.146s wall clock time, 18.2G memory peak, 5G memory swap peak."
+     ]
+    }
+   ],
+   "reused": 0,
+   "status": "ok",
+   "seconds": 12716.0,
+   "maxrss_gib": 0.122802734375
+  }
+ },
+ "gates": [
+  {
+   "stage": "preflight",
+   "at": "2026-10-15T12:31:18",
+   "state": "READY_FOR_DMAT",
+   "reasons": [
+    "D not built / not verified for D: pairs not built (key unresolved)",
+    "D not built / not verified for E: pairs not built (key unresolved)",
+    "D not built / not verified for F: pairs not built (key unresolved)",
+    "m unresolved (expected before calibration)"
+   ]
+  },
+  {
+   "stage": "end",
+   "at": "2026-10-15T12:31:18",
+   "state": "READY_FOR_DMAT",
+   "reasons": [
+    "D not built / not verified for D: pairs not built (key unresolved)",
+    "D not built / not verified for E: pairs not built (key unresolved)",
+    "D not built / not verified for F: pairs not built (key unresolved)",
+    "m unresolved (expected before calibration)"
+   ]
+  },
+  {
+   "stage": "pairs",
+   "at": "2026-10-15T12:31:20",
+   "state": "READY_FOR_DMAT",
+   "reasons": [
+    "D not built / not verified for D: pairs not built (key unresolved)",
+    "D not built / not verified for E: pairs not built (key unresolved)",
+    "D not built / not verified for F: pairs not built (key unresolved)",
+    "m unresolved (expected before calibration)"
+   ]
+  },
+  {
+   "stage": "end",
+   "at": "2026-10-15T12:31:53",
+   "state": "READY_FOR_DMAT",
+   "reasons": [
+    "D not built / not verified for D: nb50 missing",
+    "D not built / not verified for E: nb50 missing",
+    "D not built / not verified for F: nb50 missing",
+    "m unresolved (expected before calibration)"
+   ]
+  },
+  {
+   "stage": "dmat_cpm",
+   "at": "2026-10-15T12:31:55",
+   "state": "READY_FOR_DMAT",
+   "reasons": [
+    "D not built / not verified for D: nb50 missing",
+    "D not built / not verified for E: nb50 missing",
+    "D not built / not verified for F: nb50 missing",
+    "m unresolved (expected before calibration)"
+   ]
+  },
+  {
+   "stage": "end",
+   "at": "2026-10-15T16:03:51",
+   "state": "READY_FOR_DMAT",
+   "reasons": [
+    "D not built / not verified for D: nb50 missing",
+    "D not built / not verified for E: nb50 missing",
+    "D not built / not verified for F: nb50 missing",
+    "m unresolved (expected before calibration)"
+   ]
+  }
+ ],
+ "invocations": [
+  {
+   "at": "2026-10-15T12:31:08",
+   "stages": [
+    "preflight"
+   ]
+  },
+  {
+   "at": "2026-10-15T12:31:20",
+   "stages": [
+    "pairs"
+   ]
+  },
+  {
+   "at": "2026-10-15T12:31:55",
+   "stages": [
+    "dmat_cpm"
+   ]
+  }
+ ],
+ "plan_keys": {
+  "D": {
+   "pairs": "7ba62d1e3e7cb58b570dafb685b829e5da7c60970dd62e6a746e9f2bb28a3cc1",
+   "dmat_cpm": "7d3d2e17752a188f94c913f2bc46cb2016ccf6db1c6a31700bd3950412953bc4",
+   "dmat_pb": "68d75c083c982d5f58675429fa9f889c79c4dc7a21f0134449e6effcdc73849c",
+   "prom_cpm": "e4185aba30b30e3bca35258dd0d4d592b81a794e2c2ebeb8bf9a45f91dd8110b",
+   "prom_pb": "b2b590e884a036d6c410cfb7b5df089f34d8e5e35f8c77972638f09d70e87f35",
+   "nb50": "479aa8d37ab8e55b52675ace1e3c819eeb6c515d84a76e08adffe2baf8d5c86b"
+  },
+  "E": {
+   "pairs": "9344394061b0145ac0a62bfcc466bc7c011f7802f72bebf8d0adde26ae5ce1e9",
+   "dmat_cpm": "5362280f2714f96affd4fed55216816415ad240bd526953810ff125c7a43df19",
+   "dmat_pb": "f2df9f362d027008d4cfda2f58f909ae1fb7813c80e180148bfb592db6e1d892",
+   "prom_cpm": "59dbd2aebc41678fa3a7730552bd2efefc5f64551950c3b113ea3860b73f508d",
+   "prom_pb": "e61e1d63d29ab174614258f66f6fc76d529d33a1cbacf43204474e47e064b814",
+   "nb50": "2e890483efc50e7ad2097a85788395923e7f1df647cf1d561fd9fc450aa67b77"
+  },
+  "F": {
+   "pairs": "637519d16bf837b8114e5f69ce5192053e4a5b638133d1bf94a92711bb890a6e",
+   "dmat_cpm": "9c41ffd7db02bf268aa7bb5f41c1de7a98dcbf3f236a4b24e69a796547820c93",
+   "dmat_pb": "fe33b8f9f0207e95a56675ab805353804c524c4c66f475013dec34b9635053b3",
+   "prom_cpm": "186268fa232baace0ef20da483da89845ff180ee8f7c0235f077142799b4a3a7",
+   "prom_pb": "bdf457dc73e080cd1873af18bbc36b5b457da07b3af34cf7afa9d0a54b4b90fa",
+   "nb50": "117c1e1bac1b477a994d17994d21317f7f94c7e0df86fcfc2f6796c3afab2866"
+  }
+ },
+ "preflight": {
+  "verdict": "PASS",
+  "heavy_build_ready": true
+ },
+ "state": "READY_FOR_DMAT",
+ "status": "ok",
+ "finished": "2026-10-15T16:03:51.120613"
+}

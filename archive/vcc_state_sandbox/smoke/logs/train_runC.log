@@ -1,0 +1,94 @@
+Seed set to 7
+is_log1p mode is ENABLED. Detected uns/log1p metadata (example: /home/user/vcc_state_sandbox/smoke/data/processed/synth.h5ad).
+Processing datasets:   0%|          | 0/1 [00:00<?, ?it/s]Processing synth:   0%|          | 0/1 [00:00<?, ?it/s]   Processing synth: 100%|██████████| 1/1 [00:00<00:00, 252.90it/s, 1570 train, 230 val, 750 test]                                                                                               GPU available: False, used: False
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+num_workers: 0
+batch size: None
+StateTransitionPerturbationModel(
+  (loss_fn): SamplesLoss()
+  (pert_encoder): Sequential(
+    (0): Linear(in_features=16, out_features=64, bias=True)
+    (1): GELU(approximate='none')
+    (2): Dropout(p=0.1, inplace=False)
+    (3): Linear(in_features=64, out_features=64, bias=True)
+    (4): GELU(approximate='none')
+    (5): Dropout(p=0.1, inplace=False)
+    (6): Linear(in_features=64, out_features=64, bias=True)
+    (7): GELU(approximate='none')
+    (8): Dropout(p=0.1, inplace=False)
+    (9): Linear(in_features=64, out_features=64, bias=True)
+  )
+  (basal_encoder): Linear(in_features=400, out_features=64, bias=True)
+  (transformer_backbone): LlamaBidirectionalModel(
+    (embed_tokens): Embedding(32000, 64, padding_idx=0)
+    (layers): ModuleList(
+      (0-1): 2 x LlamaDecoderLayer(
+        (self_attn): LlamaAttention(
+          (q_proj): Linear(in_features=64, out_features=64, bias=False)
+          (k_proj): Linear(in_features=64, out_features=64, bias=False)
+          (v_proj): Linear(in_features=64, out_features=64, bias=False)
+          (o_proj): Linear(in_features=64, out_features=64, bias=False)
+        )
+        (mlp): LlamaMLP(
+          (gate_proj): Linear(in_features=64, out_features=128, bias=False)
+          (up_proj): Linear(in_features=64, out_features=128, bias=False)
+          (down_proj): Linear(in_features=128, out_features=64, bias=False)
+          (act_fn): SiLUActivation()
+        )
+        (input_layernorm): LlamaRMSNorm((64,), eps=1e-06)
+        (post_attention_layernorm): LlamaRMSNorm((64,), eps=1e-06)
+      )
+    )
+    (norm): LlamaRMSNorm((64,), eps=1e-06)
+    (rotary_emb): NoRoPE()
+  )
+  (project_out): Sequential(
+    (0): Linear(in_features=64, out_features=64, bias=True)
+    (1): GELU(approximate='none')
+    (2): Dropout(p=0.1, inplace=False)
+    (3): Linear(in_features=64, out_features=64, bias=True)
+    (4): GELU(approximate='none')
+    (5): Dropout(p=0.1, inplace=False)
+    (6): Linear(in_features=64, out_features=64, bias=True)
+    (7): GELU(approximate='none')
+    (8): Dropout(p=0.1, inplace=False)
+    (9): Linear(in_features=64, out_features=400, bias=True)
+  )
+  (final_down_then_up): Sequential(
+    (0): Linear(in_features=400, out_features=50, bias=True)
+    (1): GELU(approximate='none')
+    (2): Linear(in_features=50, out_features=400, bias=True)
+  )
+  (relu): ReLU()
+)
+Model created. Estimated params size: 0.01 GB
+Building trainer with kwargs: {'accelerator': 'cpu', 'devices': 1, 'strategy': 'auto', 'max_steps': 300, 'check_val_every_n_epoch': None, 'val_check_interval': 100, 'logger': [<state.tx.utils.RobustCSVLogger object at 0x7129b3b8b8d0>], 'plugins': [], 'callbacks': [<lightning.pytorch.callbacks.model_checkpoint.ModelCheckpoint object at 0x7129b3b8b150>, <state.tx.callbacks.batch_speed_monitor.BatchSpeedMonitorCallback object at 0x7129b3b77990>, <state.tx.callbacks.GradNormCallback object at 0x7129b3e7c750>, <state.tx.callbacks.cumulative_flops.CumulativeFLOPSCallback object at 0x7129b1221210>], 'gradient_clip_val': 10, 'accumulate_grad_batches': 1, 'use_distributed_sampler': False}
+Trainer built successfully
+Model device: cpu
+CUDA memory allocated: 0.00 GB
+CUDA memory reserved: 0.00 GB
+About to call trainer.fit() with checkpoint_path=None
+┏━━━┳━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┳━━━━━━━┓
+┃   ┃ Name                 ┃ Type                    ┃ Params ┃ Mode  ┃ FLOPs ┃
+┡━━━╇━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━╇━━━━━━━┩
+│ 0 │ loss_fn              │ SamplesLoss             │      0 │ train │     0 │
+│ 1 │ pert_encoder         │ Sequential              │ 13.6 K │ train │     0 │
+│ 2 │ basal_encoder        │ Linear                  │ 25.7 K │ train │     0 │
+│ 3 │ transformer_backbone │ LlamaBidirectionalModel │  2.1 M │ train │     0 │
+│ 4 │ project_out          │ Sequential              │ 38.5 K │ train │     0 │
+│ 5 │ final_down_then_up   │ Sequential              │ 40.5 K │ train │     0 │
+│ 6 │ relu                 │ ReLU                    │      0 │ train │     0 │
+└───┴──────────────────────┴─────────────────────────┴────────┴───────┴───────┘
+Trainable params: 200 K                                                         
+Non-trainable params: 2.0 M                                                     
+Total params: 2.2 M                                                             
+Total estimated model params size (MB): 8.994                                   
+Modules in train mode: 60                                                       
+Modules in eval mode: 0                                                         
+Total FLOPs: 0                                                                  
+`Trainer.fit` stopped: `max_steps=300` reached.
+Epoch 10/-2 ━━━━━━━━━━━━━━━━━━━━━ 10/10 0:00:00 • 0:00:00 37.70it/s v_num: 0.000
+`weights_only` was not set, defaulting to `False`.
+trainer.fit() completed
+Training completed, saving final checkpoint...

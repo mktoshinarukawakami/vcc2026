@@ -1,0 +1,4 @@
+# 2026-10-16T11:06:30+09:00 argv: ['systemd-run', '--user', '--scope', '--quiet', '--unit=vcc-mockdef-J-prep-110630', '-p', 'OOMPolicy=continue', '-p', 'MemoryMax=23G', '-p', 'MemorySwapMax=8G', '--', '/home/user/vcc/.venv/bin/python', 'scripts/production/run_pipeline.py', '--root', '/home/user/vcc_mock_rehearsal', '--spec', '/home/user/vcc_mock_rehearsal/reports/mock_def/normalized_spec.json', '--config', '/home/user/vcc_mock_rehearsal/configs/production.yaml', '--run-id', 'mock_def_full', '--cache-root', 'data/interim/production_cache/mock_def_full', '--scoped', '--stages', 'prep']
+== stage prep
+STAGE FAILED: prep: prep exited -15; see /home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/logs/prep.log
+manifest: /home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/manifest.json

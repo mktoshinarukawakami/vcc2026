@@ -1,0 +1,32 @@
+test_even_consistent_synthetic_plan_does_not_authorize_launch (test_watchdog.ResourceTests.test_even_consistent_synthetic_plan_does_not_authorize_launch) ... ok
+test_malformed_limits_return_structured_stop_not_hashability_exception (test_watchdog.ResourceTests.test_malformed_limits_return_structured_stop_not_hashability_exception) ... ok
+test_old_safe_envelope_blocks_without_auto_raising_caps (test_watchdog.ResourceTests.test_old_safe_envelope_blocks_without_auto_raising_caps) ... ok
+test_unknown_scope_disk_or_stage_cannot_pass (test_watchdog.ResourceTests.test_unknown_scope_disk_or_stage_cannot_pass) ... ok
+test_yaml_launcher_doc_scope_divergence_and_wrong_hash_block (test_watchdog.ResourceTests.test_yaml_launcher_doc_scope_divergence_and_wrong_hash_block) ... ok
+test_ac_threshold_is_strict_and_resets (test_watchdog.WatchdogTests.test_ac_threshold_is_strict_and_resets) ... ok
+test_any_cpu_io_or_filesystem_progress_prevents_stall (test_watchdog.WatchdogTests.test_any_cpu_io_or_filesystem_progress_prevents_stall) ... ok
+test_clock_jump_and_journal (test_watchdog.WatchdogTests.test_clock_jump_and_journal) ... ok
+test_completion_requires_exit_zero_COMPLETE_and_agreeing_hashes (test_watchdog.WatchdogTests.test_completion_requires_exit_zero_COMPLETE_and_agreeing_hashes) ... ok
+test_every_completion_assertion_is_required (test_watchdog.WatchdogTests.test_every_completion_assertion_is_required) ... ok
+test_every_prestart_categorical_gate_can_block (test_watchdog.WatchdogTests.test_every_prestart_categorical_gate_can_block) ... ok
+test_failed_or_unexited_runtime_cannot_claim_complete (test_watchdog.WatchdogTests.test_failed_or_unexited_runtime_cannot_claim_complete) ... ok
+test_input_snapshots_and_rules_are_never_modified (test_watchdog.WatchdogTests.test_input_snapshots_and_rules_are_never_modified) ... ok
+test_missing_nan_bool_numeric_data_does_not_become_healthy (test_watchdog.WatchdogTests.test_missing_nan_bool_numeric_data_does_not_become_healthy) ... ok
+test_missing_prestart_evidence_blocks (test_watchdog.WatchdogTests.test_missing_prestart_evidence_blocks) ... ok
+test_monitor_gap_threshold (test_watchdog.WatchdogTests.test_monitor_gap_threshold) ... ok
+test_oom_and_nonzero_or_signal_exit_stop (test_watchdog.WatchdogTests.test_oom_and_nonzero_or_signal_exit_stop) ... ok
+test_prestart_exact_swap_and_disk_boundary (test_watchdog.WatchdogTests.test_prestart_exact_swap_and_disk_boundary) ... ok
+test_psi_exact_streak_boundary_and_reset (test_watchdog.WatchdogTests.test_psi_exact_streak_boundary_and_reset) ... ok
+test_psi_unavailable_scope_and_no_scope_fail_closed (test_watchdog.WatchdogTests.test_psi_unavailable_scope_and_no_scope_fail_closed) ... ok
+test_real_no_progress_conjunction_and_exact_growth_boundary (test_watchdog.WatchdogTests.test_real_no_progress_conjunction_and_exact_growth_boundary) ... ok
+test_rules_tampering_or_unknown_mode_refused (test_watchdog.WatchdogTests.test_rules_tampering_or_unknown_mode_refused) ... ok
+test_runtime_reboot_sleep_low_mem_and_scope_swap_are_observed (test_watchdog.WatchdogTests.test_runtime_reboot_sleep_low_mem_and_scope_swap_are_observed) ... ok
+test_same_rules_hash_and_results_for_mock_and_production (test_watchdog.WatchdogTests.test_same_rules_hash_and_results_for_mock_and_production) ... ok
+test_stops_latch_and_no_continuation_after_exit (test_watchdog.WatchdogTests.test_stops_latch_and_no_continuation_after_exit) ... ok
+test_swap_free_threshold_and_ninety_percent (test_watchdog.WatchdogTests.test_swap_free_threshold_and_ninety_percent) ... ok
+test_swap_must_still_grow_in_last_five_minutes (test_watchdog.WatchdogTests.test_swap_must_still_grow_in_last_five_minutes) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.154s
+
+OK

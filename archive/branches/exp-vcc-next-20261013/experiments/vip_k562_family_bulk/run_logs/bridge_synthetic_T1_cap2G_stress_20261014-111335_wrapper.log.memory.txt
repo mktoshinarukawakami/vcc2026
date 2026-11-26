@@ -1,0 +1,404 @@
+# VIP bridge export (synthetic) memory record
+
+verdict: PASS
+tmp dir: /home/user/vcc_exp/data/interim/vip_bridge_synthetic/T1/bridge.tmp.165090
+final dir: /home/user/vcc_exp/data/interim/vip_bridge_synthetic/T1/bridge_cap2G_stress
+
+/usr/bin/time max RSS: 258360 kB = 0.246 GiB
+sampled largest process RSS: 257456 kB = 0.246 GiB
+elapsed (wall): 0:29.88
+major / minor page faults: 0 / 65507
+exit: 0  signal: None  bridge_error: None
+cgroup memory.max 2147483648  memory.swap.max 0
+cgroup memory.peak 0.248 GiB (anon + page cache)  memory.swap.peak 0
+sampled 1 s peaks: memory.current 0.245 GiB, anon 0.231 GiB, page cache 0.009 GiB
+memory.current after exit: 0.017 GiB
+memory.events: {'low': 0, 'high': 0, 'max': 0, 'oom': 0, 'oom_kill': 0, 'oom_group_kill': 0}
+
+export progress (last CHUNK line per vector): {"RNA__counts/i": {"chunks_done": 156, "n_chunks": 156, "pct": 100.0}, "RNA__counts/x": {"chunks_done": 156, "n_chunks": 156, "pct": 100.0}}
+
+## step markers (VmRSS / VmHWM in GiB)
+- READ_START 2026-10-14T11:13:37 VmRSS 0.245 VmHWM 0.245
+- READ_COMPLETE 2026-10-14T11:13:37 VmRSS 0.246 VmHWM 0.246
+- DIRECT_SLOT_DISCOVERY_COMPLETE 2026-10-14T11:13:37 VmRSS 0.246 VmHWM 0.246
+- METADATA_EXPORT_COMPLETE 2026-10-14T11:13:37 VmRSS 0.246 VmHWM 0.246
+- RNA_COUNTS_EXPORT_START 2026-10-14T11:13:37 VmRSS 0.246 VmHWM 0.246
+- RNA_COUNTS_EXPORT_COMPLETE 2026-10-14T11:14:05 VmRSS 0.246 VmHWM 0.246
+- GUIDE_EXPORT_COMPLETE 2026-10-14T11:14:05 VmRSS 0.246 VmHWM 0.246
+- MANIFEST_COMPLETE 2026-10-14T11:14:05 VmRSS 0.246 VmHWM 0.246
+- BRIDGE_COMPLETE 2026-10-14T11:14:05 VmRSS 0.246 VmHWM 0.246
+
+## checks
+- exit_0_no_signal: PASS
+- oom_0: PASS
+- oom_kill_0: PASS
+- swap_peak_0: PASS
+- markers_all_in_order: PASS
+- bridge_complete_marker: PASS
+- no_bridge_error: PASS
+- object_manifest_parse: PASS
+- matrix_manifests_and_sizes: PASS
+- final_absent_before_rename: PASS
+- atomic_rename: PASS
+
+## pre-run checks
+synthetic case T1 cap 2G started 2026-10-14T11:13:35+09:00
+scope: unit=vip-bridge-synthetic-T1-20261014-111335 MemoryMax=2G MemorySwapMax=0 OOMPolicy=continue tmp=/home/user/vcc_exp/data/interim/vip_bridge_synthetic/T1/bridge.tmp.165090 final=/home/user/vcc_exp/data/interim/vip_bridge_synthetic/T1/bridge_cap2G_stress
+launch: 2026-10-14T11:13:35+09:00
+scope exit: 0 at 2026-10-14T11:14:05+09:00
+
+## raw wrapper log
+```
+STEP READ_START 2026-10-14T11:13:37 VmRSS_GiB=0.245 VmHWM_GiB=0.245
+STEP READ_COMPLETE 2026-10-14T11:13:37 VmRSS_GiB=0.246 VmHWM_GiB=0.246
+STEP DIRECT_SLOT_DISCOVERY_COMPLETE 2026-10-14T11:13:37 VmRSS_GiB=0.246 VmHWM_GiB=0.246
+STEP METADATA_EXPORT_COMPLETE 2026-10-14T11:13:37 VmRSS_GiB=0.246 VmHWM_GiB=0.246
+STEP RNA_COUNTS_EXPORT_START 2026-10-14T11:13:37 VmRSS_GiB=0.246 VmHWM_GiB=0.246
+CHUNK vector=RNA__counts/i k=1/156 pct=0.64 rss_gib=0.2460 cg_current_gib=0.2353 elapsed_s=0.09
+CHUNK vector=RNA__counts/i k=2/156 pct=1.29 rss_gib=0.2460 cg_current_gib=0.2353 elapsed_s=0.19
+CHUNK vector=RNA__counts/i k=3/156 pct=1.93 rss_gib=0.2460 cg_current_gib=0.2353 elapsed_s=0.28
+CHUNK vector=RNA__counts/i k=4/156 pct=2.57 rss_gib=0.2460 cg_current_gib=0.2353 elapsed_s=0.36
+CHUNK vector=RNA__counts/i k=5/156 pct=3.22 rss_gib=0.2460 cg_current_gib=0.2353 elapsed_s=0.45
+CHUNK vector=RNA__counts/i k=6/156 pct=3.86 rss_gib=0.2460 cg_current_gib=0.2353 elapsed_s=0.54
+CHUNK vector=RNA__counts/i k=7/156 pct=4.50 rss_gib=0.2460 cg_current_gib=0.2353 elapsed_s=0.63
+CHUNK vector=RNA__counts/i k=8/156 pct=5.14 rss_gib=0.2460 cg_current_gib=0.2383 elapsed_s=0.72
+CHUNK vector=RNA__counts/i k=9/156 pct=5.79 rss_gib=0.2460 cg_current_gib=0.2357 elapsed_s=0.81
+CHUNK vector=RNA__counts/i k=10/156 pct=6.43 rss_gib=0.2460 cg_current_gib=0.2357 elapsed_s=0.90
+CHUNK vector=RNA__counts/i k=11/156 pct=7.07 rss_gib=0.2460 cg_current_gib=0.2357 elapsed_s=0.99
+CHUNK vector=RNA__counts/i k=12/156 pct=7.72 rss_gib=0.2460 cg_current_gib=0.2359 elapsed_s=1.08
+CHUNK vector=RNA__counts/i k=13/156 pct=8.36 rss_gib=0.2460 cg_current_gib=0.2359 elapsed_s=1.17
+CHUNK vector=RNA__counts/i k=14/156 pct=9.00 rss_gib=0.2460 cg_current_gib=0.2359 elapsed_s=1.26
+CHUNK vector=RNA__counts/i k=15/156 pct=9.65 rss_gib=0.2460 cg_current_gib=0.2359 elapsed_s=1.36
+CHUNK vector=RNA__counts/i k=16/156 pct=10.29 rss_gib=0.2460 cg_current_gib=0.2359 elapsed_s=1.45
+CHUNK vector=RNA__counts/i k=17/156 pct=10.93 rss_gib=0.2460 cg_current_gib=0.2359 elapsed_s=1.55
+CHUNK vector=RNA__counts/i k=18/156 pct=11.57 rss_gib=0.2460 cg_current_gib=0.2359 elapsed_s=1.64
+CHUNK vector=RNA__counts/i k=19/156 pct=12.22 rss_gib=0.2460 cg_current_gib=0.2359 elapsed_s=1.73
+CHUNK vector=RNA__counts/i k=20/156 pct=12.86 rss_gib=0.2460 cg_current_gib=0.2357 elapsed_s=1.82
+CHUNK vector=RNA__counts/i k=21/156 pct=13.50 rss_gib=0.2460 cg_current_gib=0.2356 elapsed_s=1.91
+CHUNK vector=RNA__counts/i k=22/156 pct=14.15 rss_gib=0.2460 cg_current_gib=0.2356 elapsed_s=2.00
+CHUNK vector=RNA__counts/i k=23/156 pct=14.79 rss_gib=0.2460 cg_current_gib=0.2356 elapsed_s=2.10
+CHUNK vector=RNA__counts/i k=24/156 pct=15.43 rss_gib=0.2460 cg_current_gib=0.2356 elapsed_s=2.19
+CHUNK vector=RNA__counts/i k=25/156 pct=16.08 rss_gib=0.2460 cg_current_gib=0.2356 elapsed_s=2.28
+CHUNK vector=RNA__counts/i k=26/156 pct=16.72 rss_gib=0.2460 cg_current_gib=0.2358 elapsed_s=2.36
+CHUNK vector=RNA__counts/i k=27/156 pct=17.36 rss_gib=0.2460 cg_current_gib=0.2358 elapsed_s=2.45
+CHUNK vector=RNA__counts/i k=28/156 pct=18.01 rss_gib=0.2460 cg_current_gib=0.2358 elapsed_s=2.54
+CHUNK vector=RNA__counts/i k=29/156 pct=18.65 rss_gib=0.2460 cg_current_gib=0.2358 elapsed_s=2.63
+CHUNK vector=RNA__counts/i k=30/156 pct=19.29 rss_gib=0.2460 cg_current_gib=0.2358 elapsed_s=2.71
+CHUNK vector=RNA__counts/i k=31/156 pct=19.93 rss_gib=0.2460 cg_current_gib=0.2358 elapsed_s=2.80
+CHUNK vector=RNA__counts/i k=32/156 pct=20.58 rss_gib=0.2460 cg_current_gib=0.2355 elapsed_s=2.90
+CHUNK vector=RNA__counts/i k=33/156 pct=21.22 rss_gib=0.2460 cg_current_gib=0.2353 elapsed_s=3.00
+CHUNK vector=RNA__counts/i k=34/156 pct=21.86 rss_gib=0.2460 cg_current_gib=0.2353 elapsed_s=3.10
+CHUNK vector=RNA__counts/i k=35/156 pct=22.51 rss_gib=0.2460 cg_current_gib=0.2353 elapsed_s=3.20
+CHUNK vector=RNA__counts/i k=36/156 pct=23.15 rss_gib=0.2460 cg_current_gib=0.2353 elapsed_s=3.29
+CHUNK vector=RNA__counts/i k=37/156 pct=23.79 rss_gib=0.2460 cg_current_gib=0.2353 elapsed_s=3.38
+CHUNK vector=RNA__counts/i k=38/156 pct=24.44 rss_gib=0.2460 cg_current_gib=0.2353 elapsed_s=3.46
+CHUNK vector=RNA__counts/i k=39/156 pct=25.08 rss_gib=0.2460 cg_current_gib=0.2355 elapsed_s=3.57
+CHUNK vector=RNA__counts/i k=40/156 pct=25.72 rss_gib=0.2460 cg_current_gib=0.2355 elapsed_s=3.66
+CHUNK vector=RNA__counts/i k=41/156 pct=26.36 rss_gib=0.2460 cg_current_gib=0.2355 elapsed_s=3.75
+CHUNK vector=RNA__counts/i k=42/156 pct=27.01 rss_gib=0.2460 cg_current_gib=0.2362 elapsed_s=3.85
+CHUNK vector=RNA__counts/i k=43/156 pct=27.65 rss_gib=0.2460 cg_current_gib=0.2360 elapsed_s=3.94
+CHUNK vector=RNA__counts/i k=44/156 pct=28.29 rss_gib=0.2460 cg_current_gib=0.2360 elapsed_s=4.03
+CHUNK vector=RNA__counts/i k=45/156 pct=28.94 rss_gib=0.2460 cg_current_gib=0.2360 elapsed_s=4.12
+CHUNK vector=RNA__counts/i k=46/156 pct=29.58 rss_gib=0.2460 cg_current_gib=0.2360 elapsed_s=4.21
+CHUNK vector=RNA__counts/i k=47/156 pct=30.22 rss_gib=0.2460 cg_current_gib=0.2360 elapsed_s=4.31
+CHUNK vector=RNA__counts/i k=48/156 pct=30.87 rss_gib=0.2460 cg_current_gib=0.2360 elapsed_s=4.40
+CHUNK vector=RNA__counts/i k=49/156 pct=31.51 rss_gib=0.2460 cg_current_gib=0.2360 elapsed_s=4.49
+CHUNK vector=RNA__counts/i k=50/156 pct=32.15 rss_gib=0.2460 cg_current_gib=0.2360 elapsed_s=4.58
+CHUNK vector=RNA__counts/i k=51/156 pct=32.79 rss_gib=0.2460 cg_current_gib=0.2360 elapsed_s=4.67
+CHUNK vector=RNA__counts/i k=52/156 pct=33.44 rss_gib=0.2460 cg_current_gib=0.2362 elapsed_s=4.77
+CHUNK vector=RNA__counts/i k=53/156 pct=34.08 rss_gib=0.2460 cg_current_gib=0.2360 elapsed_s=4.87
+CHUNK vector=RNA__counts/i k=54/156 pct=34.72 rss_gib=0.2460 cg_current_gib=0.2360 elapsed_s=4.97
+CHUNK vector=RNA__counts/i k=55/156 pct=35.37 rss_gib=0.2460 cg_current_gib=0.2360 elapsed_s=5.06
+CHUNK vector=RNA__counts/i k=56/156 pct=36.01 rss_gib=0.2460 cg_current_gib=0.2360 elapsed_s=5.15
+CHUNK vector=RNA__counts/i k=57/156 pct=36.65 rss_gib=0.2460 cg_current_gib=0.2360 elapsed_s=5.23
+CHUNK vector=RNA__counts/i k=58/156 pct=37.30 rss_gib=0.2460 cg_current_gib=0.2360 elapsed_s=5.32
+CHUNK vector=RNA__counts/i k=59/156 pct=37.94 rss_gib=0.2460 cg_current_gib=0.2360 elapsed_s=5.42
+CHUNK vector=RNA__counts/i k=60/156 pct=38.58 rss_gib=0.2460 cg_current_gib=0.2360 elapsed_s=5.51
+CHUNK vector=RNA__counts/i k=61/156 pct=39.23 rss_gib=0.2460 cg_current_gib=0.2360 elapsed_s=5.60
+CHUNK vector=RNA__counts/i k=62/156 pct=39.87 rss_gib=0.2460 cg_current_gib=0.2360 elapsed_s=5.69
+CHUNK vector=RNA__counts/i k=63/156 pct=40.51 rss_gib=0.2460 cg_current_gib=0.2360 elapsed_s=5.78
+CHUNK vector=RNA__counts/i k=64/156 pct=41.15 rss_gib=0.2460 cg_current_gib=0.2377 elapsed_s=5.88
+CHUNK vector=RNA__counts/i k=65/156 pct=41.80 rss_gib=0.2460 cg_current_gib=0.2362 elapsed_s=5.97
+CHUNK vector=RNA__counts/i k=66/156 pct=42.44 rss_gib=0.2460 cg_current_gib=0.2362 elapsed_s=6.06
+CHUNK vector=RNA__counts/i k=67/156 pct=43.08 rss_gib=0.2460 cg_current_gib=0.2362 elapsed_s=6.16
+CHUNK vector=RNA__counts/i k=68/156 pct=43.73 rss_gib=0.2460 cg_current_gib=0.2362 elapsed_s=6.25
+CHUNK vector=RNA__counts/i k=69/156 pct=44.37 rss_gib=0.2460 cg_current_gib=0.2362 elapsed_s=6.35
+CHUNK vector=RNA__counts/i k=70/156 pct=45.01 rss_gib=0.2460 cg_current_gib=0.2362 elapsed_s=6.44
+CHUNK vector=RNA__counts/i k=71/156 pct=45.66 rss_gib=0.2460 cg_current_gib=0.2362 elapsed_s=6.53
+CHUNK vector=RNA__counts/i k=72/156 pct=46.30 rss_gib=0.2460 cg_current_gib=0.2362 elapsed_s=6.62
+CHUNK vector=RNA__counts/i k=73/156 pct=46.94 rss_gib=0.2460 cg_current_gib=0.2362 elapsed_s=6.71
+CHUNK vector=RNA__counts/i k=74/156 pct=47.58 rss_gib=0.2460 cg_current_gib=0.2362 elapsed_s=6.80
+CHUNK vector=RNA__counts/i k=75/156 pct=48.23 rss_gib=0.2460 cg_current_gib=0.2392 elapsed_s=6.90
+CHUNK vector=RNA__counts/i k=76/156 pct=48.87 rss_gib=0.2460 cg_current_gib=0.2367 elapsed_s=6.99
+CHUNK vector=RNA__counts/i k=77/156 pct=49.51 rss_gib=0.2460 cg_current_gib=0.2367 elapsed_s=7.08
+CHUNK vector=RNA__counts/i k=78/156 pct=50.16 rss_gib=0.2460 cg_current_gib=0.2370 elapsed_s=7.17
+CHUNK vector=RNA__counts/i k=79/156 pct=50.80 rss_gib=0.2460 cg_current_gib=0.2370 elapsed_s=7.26
+CHUNK vector=RNA__counts/i k=80/156 pct=51.44 rss_gib=0.2460 cg_current_gib=0.2370 elapsed_s=7.36
+CHUNK vector=RNA__counts/i k=81/156 pct=52.09 rss_gib=0.2460 cg_current_gib=0.2368 elapsed_s=7.46
+CHUNK vector=RNA__counts/i k=82/156 pct=52.73 rss_gib=0.2460 cg_current_gib=0.2368 elapsed_s=7.55
+CHUNK vector=RNA__counts/i k=83/156 pct=53.37 rss_gib=0.2460 cg_current_gib=0.2368 elapsed_s=7.64
+CHUNK vector=RNA__counts/i k=84/156 pct=54.02 rss_gib=0.2460 cg_current_gib=0.2368 elapsed_s=7.74
+CHUNK vector=RNA__counts/i k=85/156 pct=54.66 rss_gib=0.2460 cg_current_gib=0.2368 elapsed_s=7.83
+CHUNK vector=RNA__counts/i k=86/156 pct=55.30 rss_gib=0.2460 cg_current_gib=0.2390 elapsed_s=7.92
+CHUNK vector=RNA__counts/i k=87/156 pct=55.94 rss_gib=0.2460 cg_current_gib=0.2375 elapsed_s=8.02
+CHUNK vector=RNA__counts/i k=88/156 pct=56.59 rss_gib=0.2460 cg_current_gib=0.2375 elapsed_s=8.12
+CHUNK vector=RNA__counts/i k=89/156 pct=57.23 rss_gib=0.2460 cg_current_gib=0.2373 elapsed_s=8.21
+CHUNK vector=RNA__counts/i k=90/156 pct=57.87 rss_gib=0.2460 cg_current_gib=0.2371 elapsed_s=8.30
+CHUNK vector=RNA__counts/i k=91/156 pct=58.52 rss_gib=0.2460 cg_current_gib=0.2370 elapsed_s=8.40
+CHUNK vector=RNA__counts/i k=92/156 pct=59.16 rss_gib=0.2460 cg_current_gib=0.2373 elapsed_s=8.49
+CHUNK vector=RNA__counts/i k=93/156 pct=59.80 rss_gib=0.2460 cg_current_gib=0.2373 elapsed_s=8.58
+CHUNK vector=RNA__counts/i k=94/156 pct=60.45 rss_gib=0.2460 cg_current_gib=0.2373 elapsed_s=8.67
+CHUNK vector=RNA__counts/i k=95/156 pct=61.09 rss_gib=0.2460 cg_current_gib=0.2373 elapsed_s=8.76
+CHUNK vector=RNA__counts/i k=96/156 pct=61.73 rss_gib=0.2460 cg_current_gib=0.2373 elapsed_s=8.85
+CHUNK vector=RNA__counts/i k=97/156 pct=62.37 rss_gib=0.2460 cg_current_gib=0.2411 elapsed_s=8.94
+CHUNK vector=RNA__counts/i k=98/156 pct=63.02 rss_gib=0.2460 cg_current_gib=0.2369 elapsed_s=9.03
+CHUNK vector=RNA__counts/i k=99/156 pct=63.66 rss_gib=0.2460 cg_current_gib=0.2369 elapsed_s=9.12
+CHUNK vector=RNA__counts/i k=100/156 pct=64.30 rss_gib=0.2460 cg_current_gib=0.2368 elapsed_s=9.21
+CHUNK vector=RNA__counts/i k=101/156 pct=64.95 rss_gib=0.2460 cg_current_gib=0.2368 elapsed_s=9.31
+CHUNK vector=RNA__counts/i k=102/156 pct=65.59 rss_gib=0.2460 cg_current_gib=0.2368 elapsed_s=9.40
+CHUNK vector=RNA__counts/i k=103/156 pct=66.23 rss_gib=0.2460 cg_current_gib=0.2368 elapsed_s=9.50
+CHUNK vector=RNA__counts/i k=104/156 pct=66.88 rss_gib=0.2460 cg_current_gib=0.2368 elapsed_s=9.59
+CHUNK vector=RNA__counts/i k=105/156 pct=67.52 rss_gib=0.2460 cg_current_gib=0.2368 elapsed_s=9.68
+CHUNK vector=RNA__counts/i k=106/156 pct=68.16 rss_gib=0.2460 cg_current_gib=0.2370 elapsed_s=9.77
+CHUNK vector=RNA__counts/i k=107/156 pct=68.80 rss_gib=0.2460 cg_current_gib=0.2370 elapsed_s=9.86
+CHUNK vector=RNA__counts/i k=108/156 pct=69.45 rss_gib=0.2460 cg_current_gib=0.2364 elapsed_s=9.95
+CHUNK vector=RNA__counts/i k=109/156 pct=70.09 rss_gib=0.2460 cg_current_gib=0.2375 elapsed_s=10.04
+CHUNK vector=RNA__counts/i k=110/156 pct=70.73 rss_gib=0.2460 cg_current_gib=0.2375 elapsed_s=10.13
+CHUNK vector=RNA__counts/i k=111/156 pct=71.38 rss_gib=0.2460 cg_current_gib=0.2375 elapsed_s=10.21
+CHUNK vector=RNA__counts/i k=112/156 pct=72.02 rss_gib=0.2460 cg_current_gib=0.2375 elapsed_s=10.30
+CHUNK vector=RNA__counts/i k=113/156 pct=72.66 rss_gib=0.2460 cg_current_gib=0.2375 elapsed_s=10.39
+CHUNK vector=RNA__counts/i k=114/156 pct=73.31 rss_gib=0.2460 cg_current_gib=0.2375 elapsed_s=10.48
+CHUNK vector=RNA__counts/i k=115/156 pct=73.95 rss_gib=0.2460 cg_current_gib=0.2375 elapsed_s=10.57
+CHUNK vector=RNA__counts/i k=116/156 pct=74.59 rss_gib=0.2460 cg_current_gib=0.2375 elapsed_s=10.65
+CHUNK vector=RNA__counts/i k=117/156 pct=75.24 rss_gib=0.2460 cg_current_gib=0.2375 elapsed_s=10.74
+CHUNK vector=RNA__counts/i k=118/156 pct=75.88 rss_gib=0.2460 cg_current_gib=0.2375 elapsed_s=10.83
+CHUNK vector=RNA__counts/i k=119/156 pct=76.52 rss_gib=0.2460 cg_current_gib=0.2378 elapsed_s=10.92
+CHUNK vector=RNA__counts/i k=120/156 pct=77.16 rss_gib=0.2460 cg_current_gib=0.2388 elapsed_s=11.02
+CHUNK vector=RNA__counts/i k=121/156 pct=77.81 rss_gib=0.2460 cg_current_gib=0.2383 elapsed_s=11.11
+CHUNK vector=RNA__counts/i k=122/156 pct=78.45 rss_gib=0.2460 cg_current_gib=0.2383 elapsed_s=11.20
+CHUNK vector=RNA__counts/i k=123/156 pct=79.09 rss_gib=0.2460 cg_current_gib=0.2383 elapsed_s=11.29
+CHUNK vector=RNA__counts/i k=124/156 pct=79.74 rss_gib=0.2460 cg_current_gib=0.2383 elapsed_s=11.38
+CHUNK vector=RNA__counts/i k=125/156 pct=80.38 rss_gib=0.2460 cg_current_gib=0.2383 elapsed_s=11.47
+CHUNK vector=RNA__counts/i k=126/156 pct=81.02 rss_gib=0.2460 cg_current_gib=0.2383 elapsed_s=11.56
+CHUNK vector=RNA__counts/i k=127/156 pct=81.67 rss_gib=0.2460 cg_current_gib=0.2383 elapsed_s=11.65
+CHUNK vector=RNA__counts/i k=128/156 pct=82.31 rss_gib=0.2460 cg_current_gib=0.2383 elapsed_s=11.73
+CHUNK vector=RNA__counts/i k=129/156 pct=82.95 rss_gib=0.2460 cg_current_gib=0.2383 elapsed_s=11.83
+CHUNK vector=RNA__counts/i k=130/156 pct=83.59 rss_gib=0.2460 cg_current_gib=0.2382 elapsed_s=11.92
+CHUNK vector=RNA__counts/i k=131/156 pct=84.24 rss_gib=0.2460 cg_current_gib=0.2382 elapsed_s=12.01
+CHUNK vector=RNA__counts/i k=132/156 pct=84.88 rss_gib=0.2460 cg_current_gib=0.2383 elapsed_s=12.10
+CHUNK vector=RNA__counts/i k=133/156 pct=85.52 rss_gib=0.2460 cg_current_gib=0.2382 elapsed_s=12.19
+CHUNK vector=RNA__counts/i k=134/156 pct=86.17 rss_gib=0.2460 cg_current_gib=0.2382 elapsed_s=12.28
+CHUNK vector=RNA__counts/i k=135/156 pct=86.81 rss_gib=0.2460 cg_current_gib=0.2382 elapsed_s=12.36
+CHUNK vector=RNA__counts/i k=136/156 pct=87.45 rss_gib=0.2460 cg_current_gib=0.2382 elapsed_s=12.45
+CHUNK vector=RNA__counts/i k=137/156 pct=88.10 rss_gib=0.2460 cg_current_gib=0.2382 elapsed_s=12.54
+CHUNK vector=RNA__counts/i k=138/156 pct=88.74 rss_gib=0.2460 cg_current_gib=0.2382 elapsed_s=12.63
+CHUNK vector=RNA__counts/i k=139/156 pct=89.38 rss_gib=0.2460 cg_current_gib=0.2382 elapsed_s=12.71
+CHUNK vector=RNA__counts/i k=140/156 pct=90.03 rss_gib=0.2460 cg_current_gib=0.2382 elapsed_s=12.80
+CHUNK vector=RNA__counts/i k=141/156 pct=90.67 rss_gib=0.2460 cg_current_gib=0.2382 elapsed_s=12.88
+CHUNK vector=RNA__counts/i k=142/156 pct=91.31 rss_gib=0.2460 cg_current_gib=0.2382 elapsed_s=12.97
+CHUNK vector=RNA__counts/i k=143/156 pct=91.95 rss_gib=0.2460 cg_current_gib=0.2394 elapsed_s=13.06
+CHUNK vector=RNA__counts/i k=144/156 pct=92.60 rss_gib=0.2460 cg_current_gib=0.2386 elapsed_s=13.16
+CHUNK vector=RNA__counts/i k=145/156 pct=93.24 rss_gib=0.2460 cg_current_gib=0.2384 elapsed_s=13.25
+CHUNK vector=RNA__counts/i k=146/156 pct=93.88 rss_gib=0.2460 cg_current_gib=0.2386 elapsed_s=13.33
+CHUNK vector=RNA__counts/i k=147/156 pct=94.53 rss_gib=0.2460 cg_current_gib=0.2386 elapsed_s=13.42
+CHUNK vector=RNA__counts/i k=148/156 pct=95.17 rss_gib=0.2460 cg_current_gib=0.2386 elapsed_s=13.51
+CHUNK vector=RNA__counts/i k=149/156 pct=95.81 rss_gib=0.2460 cg_current_gib=0.2385 elapsed_s=13.61
+CHUNK vector=RNA__counts/i k=150/156 pct=96.46 rss_gib=0.2460 cg_current_gib=0.2384 elapsed_s=13.70
+CHUNK vector=RNA__counts/i k=151/156 pct=97.10 rss_gib=0.2460 cg_current_gib=0.2384 elapsed_s=13.79
+CHUNK vector=RNA__counts/i k=152/156 pct=97.74 rss_gib=0.2460 cg_current_gib=0.2384 elapsed_s=13.88
+CHUNK vector=RNA__counts/i k=153/156 pct=98.38 rss_gib=0.2460 cg_current_gib=0.2384 elapsed_s=13.97
+CHUNK vector=RNA__counts/i k=154/156 pct=99.03 rss_gib=0.2460 cg_current_gib=0.2375 elapsed_s=14.06
+CHUNK vector=RNA__counts/i k=155/156 pct=99.67 rss_gib=0.2460 cg_current_gib=0.2389 elapsed_s=14.16
+CHUNK vector=RNA__counts/i k=156/156 pct=100.00 rss_gib=0.2460 cg_current_gib=0.2389 elapsed_s=14.24
+CHUNK_LOOP_END vector=RNA__counts/i chunks=156 chunk_object_exists=FALSE
+CHUNK vector=RNA__counts/x k=1/156 pct=0.64 rss_gib=0.2460 cg_current_gib=0.2389 elapsed_s=0.09
+CHUNK vector=RNA__counts/x k=2/156 pct=1.29 rss_gib=0.2460 cg_current_gib=0.2392 elapsed_s=0.18
+CHUNK vector=RNA__counts/x k=3/156 pct=1.93 rss_gib=0.2460 cg_current_gib=0.2392 elapsed_s=0.26
+CHUNK vector=RNA__counts/x k=4/156 pct=2.57 rss_gib=0.2460 cg_current_gib=0.2392 elapsed_s=0.35
+CHUNK vector=RNA__counts/x k=5/156 pct=3.22 rss_gib=0.2460 cg_current_gib=0.2392 elapsed_s=0.43
+CHUNK vector=RNA__counts/x k=6/156 pct=3.86 rss_gib=0.2460 cg_current_gib=0.2392 elapsed_s=0.52
+CHUNK vector=RNA__counts/x k=7/156 pct=4.50 rss_gib=0.2460 cg_current_gib=0.2392 elapsed_s=0.60
+CHUNK vector=RNA__counts/x k=8/156 pct=5.14 rss_gib=0.2460 cg_current_gib=0.2392 elapsed_s=0.69
+CHUNK vector=RNA__counts/x k=9/156 pct=5.79 rss_gib=0.2460 cg_current_gib=0.2415 elapsed_s=0.78
+CHUNK vector=RNA__counts/x k=10/156 pct=6.43 rss_gib=0.2460 cg_current_gib=0.2390 elapsed_s=0.87
+CHUNK vector=RNA__counts/x k=11/156 pct=7.07 rss_gib=0.2460 cg_current_gib=0.2390 elapsed_s=0.96
+CHUNK vector=RNA__counts/x k=12/156 pct=7.72 rss_gib=0.2460 cg_current_gib=0.2390 elapsed_s=1.04
+CHUNK vector=RNA__counts/x k=13/156 pct=8.36 rss_gib=0.2460 cg_current_gib=0.2390 elapsed_s=1.13
+CHUNK vector=RNA__counts/x k=14/156 pct=9.00 rss_gib=0.2460 cg_current_gib=0.2390 elapsed_s=1.22
+CHUNK vector=RNA__counts/x k=15/156 pct=9.65 rss_gib=0.2460 cg_current_gib=0.2392 elapsed_s=1.31
+CHUNK vector=RNA__counts/x k=16/156 pct=10.29 rss_gib=0.2460 cg_current_gib=0.2392 elapsed_s=1.40
+CHUNK vector=RNA__counts/x k=17/156 pct=10.93 rss_gib=0.2460 cg_current_gib=0.2392 elapsed_s=1.48
+CHUNK vector=RNA__counts/x k=18/156 pct=11.57 rss_gib=0.2460 cg_current_gib=0.2392 elapsed_s=1.57
+CHUNK vector=RNA__counts/x k=19/156 pct=12.22 rss_gib=0.2460 cg_current_gib=0.2392 elapsed_s=1.66
+CHUNK vector=RNA__counts/x k=20/156 pct=12.86 rss_gib=0.2460 cg_current_gib=0.2392 elapsed_s=1.75
+CHUNK vector=RNA__counts/x k=21/156 pct=13.50 rss_gib=0.2460 cg_current_gib=0.2392 elapsed_s=1.84
+CHUNK vector=RNA__counts/x k=22/156 pct=14.15 rss_gib=0.2460 cg_current_gib=0.2392 elapsed_s=1.93
+CHUNK vector=RNA__counts/x k=23/156 pct=14.79 rss_gib=0.2460 cg_current_gib=0.2392 elapsed_s=2.01
+CHUNK vector=RNA__counts/x k=24/156 pct=15.43 rss_gib=0.2460 cg_current_gib=0.2392 elapsed_s=2.10
+CHUNK vector=RNA__counts/x k=25/156 pct=16.08 rss_gib=0.2460 cg_current_gib=0.2392 elapsed_s=2.19
+CHUNK vector=RNA__counts/x k=26/156 pct=16.72 rss_gib=0.2460 cg_current_gib=0.2392 elapsed_s=2.28
+CHUNK vector=RNA__counts/x k=27/156 pct=17.36 rss_gib=0.2460 cg_current_gib=0.2392 elapsed_s=2.36
+CHUNK vector=RNA__counts/x k=28/156 pct=18.01 rss_gib=0.2460 cg_current_gib=0.2395 elapsed_s=2.45
+CHUNK vector=RNA__counts/x k=29/156 pct=18.65 rss_gib=0.2460 cg_current_gib=0.2393 elapsed_s=2.54
+CHUNK vector=RNA__counts/x k=30/156 pct=19.29 rss_gib=0.2460 cg_current_gib=0.2393 elapsed_s=2.63
+CHUNK vector=RNA__counts/x k=31/156 pct=19.93 rss_gib=0.2460 cg_current_gib=0.2393 elapsed_s=2.72
+CHUNK vector=RNA__counts/x k=32/156 pct=20.58 rss_gib=0.2460 cg_current_gib=0.2393 elapsed_s=2.80
+CHUNK vector=RNA__counts/x k=33/156 pct=21.22 rss_gib=0.2460 cg_current_gib=0.2399 elapsed_s=2.89
+CHUNK vector=RNA__counts/x k=34/156 pct=21.86 rss_gib=0.2460 cg_current_gib=0.2401 elapsed_s=2.98
+CHUNK vector=RNA__counts/x k=35/156 pct=22.51 rss_gib=0.2460 cg_current_gib=0.2401 elapsed_s=3.07
+CHUNK vector=RNA__counts/x k=36/156 pct=23.15 rss_gib=0.2460 cg_current_gib=0.2401 elapsed_s=3.16
+CHUNK vector=RNA__counts/x k=37/156 pct=23.79 rss_gib=0.2460 cg_current_gib=0.2401 elapsed_s=3.24
+CHUNK vector=RNA__counts/x k=38/156 pct=24.44 rss_gib=0.2460 cg_current_gib=0.2401 elapsed_s=3.33
+CHUNK vector=RNA__counts/x k=39/156 pct=25.08 rss_gib=0.2460 cg_current_gib=0.2401 elapsed_s=3.41
+CHUNK vector=RNA__counts/x k=40/156 pct=25.72 rss_gib=0.2460 cg_current_gib=0.2401 elapsed_s=3.50
+CHUNK vector=RNA__counts/x k=41/156 pct=26.36 rss_gib=0.2460 cg_current_gib=0.2404 elapsed_s=3.59
+CHUNK vector=RNA__counts/x k=42/156 pct=27.01 rss_gib=0.2460 cg_current_gib=0.2404 elapsed_s=3.68
+CHUNK vector=RNA__counts/x k=43/156 pct=27.65 rss_gib=0.2460 cg_current_gib=0.2404 elapsed_s=3.76
+CHUNK vector=RNA__counts/x k=44/156 pct=28.29 rss_gib=0.2460 cg_current_gib=0.2397 elapsed_s=3.85
+CHUNK vector=RNA__counts/x k=45/156 pct=28.94 rss_gib=0.2460 cg_current_gib=0.2401 elapsed_s=3.94
+CHUNK vector=RNA__counts/x k=46/156 pct=29.58 rss_gib=0.2460 cg_current_gib=0.2401 elapsed_s=4.03
+CHUNK vector=RNA__counts/x k=47/156 pct=30.22 rss_gib=0.2460 cg_current_gib=0.2401 elapsed_s=4.11
+CHUNK vector=RNA__counts/x k=48/156 pct=30.87 rss_gib=0.2460 cg_current_gib=0.2403 elapsed_s=4.20
+CHUNK vector=RNA__counts/x k=49/156 pct=31.51 rss_gib=0.2460 cg_current_gib=0.2403 elapsed_s=4.29
+CHUNK vector=RNA__counts/x k=50/156 pct=32.15 rss_gib=0.2460 cg_current_gib=0.2403 elapsed_s=4.38
+CHUNK vector=RNA__counts/x k=51/156 pct=32.79 rss_gib=0.2460 cg_current_gib=0.2403 elapsed_s=4.46
+CHUNK vector=RNA__counts/x k=52/156 pct=33.44 rss_gib=0.2460 cg_current_gib=0.2403 elapsed_s=4.55
+CHUNK vector=RNA__counts/x k=53/156 pct=34.08 rss_gib=0.2460 cg_current_gib=0.2402 elapsed_s=4.64
+CHUNK vector=RNA__counts/x k=54/156 pct=34.72 rss_gib=0.2460 cg_current_gib=0.2405 elapsed_s=4.73
+CHUNK vector=RNA__counts/x k=55/156 pct=35.37 rss_gib=0.2460 cg_current_gib=0.2405 elapsed_s=4.81
+CHUNK vector=RNA__counts/x k=56/156 pct=36.01 rss_gib=0.2460 cg_current_gib=0.2417 elapsed_s=4.90
+CHUNK vector=RNA__counts/x k=57/156 pct=36.65 rss_gib=0.2460 cg_current_gib=0.2407 elapsed_s=4.99
+CHUNK vector=RNA__counts/x k=58/156 pct=37.30 rss_gib=0.2460 cg_current_gib=0.2407 elapsed_s=5.08
+CHUNK vector=RNA__counts/x k=59/156 pct=37.94 rss_gib=0.2460 cg_current_gib=0.2407 elapsed_s=5.16
+CHUNK vector=RNA__counts/x k=60/156 pct=38.58 rss_gib=0.2460 cg_current_gib=0.2407 elapsed_s=5.25
+CHUNK vector=RNA__counts/x k=61/156 pct=39.23 rss_gib=0.2460 cg_current_gib=0.2410 elapsed_s=5.33
+CHUNK vector=RNA__counts/x k=62/156 pct=39.87 rss_gib=0.2460 cg_current_gib=0.2410 elapsed_s=5.42
+CHUNK vector=RNA__counts/x k=63/156 pct=40.51 rss_gib=0.2460 cg_current_gib=0.2410 elapsed_s=5.51
+CHUNK vector=RNA__counts/x k=64/156 pct=41.15 rss_gib=0.2460 cg_current_gib=0.2410 elapsed_s=5.60
+CHUNK vector=RNA__counts/x k=65/156 pct=41.80 rss_gib=0.2460 cg_current_gib=0.2410 elapsed_s=5.69
+CHUNK vector=RNA__counts/x k=66/156 pct=42.44 rss_gib=0.2460 cg_current_gib=0.2410 elapsed_s=5.77
+CHUNK vector=RNA__counts/x k=67/156 pct=43.08 rss_gib=0.2460 cg_current_gib=0.2412 elapsed_s=5.86
+CHUNK vector=RNA__counts/x k=68/156 pct=43.73 rss_gib=0.2460 cg_current_gib=0.2417 elapsed_s=5.95
+CHUNK vector=RNA__counts/x k=69/156 pct=44.37 rss_gib=0.2460 cg_current_gib=0.2417 elapsed_s=6.04
+CHUNK vector=RNA__counts/x k=70/156 pct=45.01 rss_gib=0.2460 cg_current_gib=0.2417 elapsed_s=6.13
+CHUNK vector=RNA__counts/x k=71/156 pct=45.66 rss_gib=0.2460 cg_current_gib=0.2417 elapsed_s=6.22
+CHUNK vector=RNA__counts/x k=72/156 pct=46.30 rss_gib=0.2460 cg_current_gib=0.2417 elapsed_s=6.31
+CHUNK vector=RNA__counts/x k=73/156 pct=46.94 rss_gib=0.2460 cg_current_gib=0.2417 elapsed_s=6.39
+CHUNK vector=RNA__counts/x k=74/156 pct=47.58 rss_gib=0.2460 cg_current_gib=0.2419 elapsed_s=6.49
+CHUNK vector=RNA__counts/x k=75/156 pct=48.23 rss_gib=0.2460 cg_current_gib=0.2419 elapsed_s=6.58
+CHUNK vector=RNA__counts/x k=76/156 pct=48.87 rss_gib=0.2460 cg_current_gib=0.2419 elapsed_s=6.67
+CHUNK vector=RNA__counts/x k=77/156 pct=49.51 rss_gib=0.2460 cg_current_gib=0.2419 elapsed_s=6.77
+CHUNK vector=RNA__counts/x k=78/156 pct=50.16 rss_gib=0.2460 cg_current_gib=0.2419 elapsed_s=6.87
+CHUNK vector=RNA__counts/x k=79/156 pct=50.80 rss_gib=0.2460 cg_current_gib=0.2429 elapsed_s=6.96
+CHUNK vector=RNA__counts/x k=80/156 pct=51.44 rss_gib=0.2460 cg_current_gib=0.2424 elapsed_s=7.05
+CHUNK vector=RNA__counts/x k=81/156 pct=52.09 rss_gib=0.2460 cg_current_gib=0.2424 elapsed_s=7.14
+CHUNK vector=RNA__counts/x k=82/156 pct=52.73 rss_gib=0.2460 cg_current_gib=0.2424 elapsed_s=7.23
+CHUNK vector=RNA__counts/x k=83/156 pct=53.37 rss_gib=0.2460 cg_current_gib=0.2424 elapsed_s=7.32
+CHUNK vector=RNA__counts/x k=84/156 pct=54.02 rss_gib=0.2460 cg_current_gib=0.2424 elapsed_s=7.42
+CHUNK vector=RNA__counts/x k=85/156 pct=54.66 rss_gib=0.2460 cg_current_gib=0.2424 elapsed_s=7.51
+CHUNK vector=RNA__counts/x k=86/156 pct=55.30 rss_gib=0.2460 cg_current_gib=0.2421 elapsed_s=7.60
+CHUNK vector=RNA__counts/x k=87/156 pct=55.94 rss_gib=0.2460 cg_current_gib=0.2423 elapsed_s=7.70
+CHUNK vector=RNA__counts/x k=88/156 pct=56.59 rss_gib=0.2460 cg_current_gib=0.2423 elapsed_s=7.79
+CHUNK vector=RNA__counts/x k=89/156 pct=57.23 rss_gib=0.2460 cg_current_gib=0.2423 elapsed_s=7.88
+CHUNK vector=RNA__counts/x k=90/156 pct=57.87 rss_gib=0.2460 cg_current_gib=0.2453 elapsed_s=7.97
+CHUNK vector=RNA__counts/x k=91/156 pct=58.52 rss_gib=0.2460 cg_current_gib=0.2418 elapsed_s=8.06
+CHUNK vector=RNA__counts/x k=92/156 pct=59.16 rss_gib=0.2460 cg_current_gib=0.2418 elapsed_s=8.15
+CHUNK vector=RNA__counts/x k=93/156 pct=59.80 rss_gib=0.2460 cg_current_gib=0.2418 elapsed_s=8.24
+CHUNK vector=RNA__counts/x k=94/156 pct=60.45 rss_gib=0.2460 cg_current_gib=0.2421 elapsed_s=8.33
+CHUNK vector=RNA__counts/x k=95/156 pct=61.09 rss_gib=0.2460 cg_current_gib=0.2421 elapsed_s=8.42
+CHUNK vector=RNA__counts/x k=96/156 pct=61.73 rss_gib=0.2460 cg_current_gib=0.2421 elapsed_s=8.51
+CHUNK vector=RNA__counts/x k=97/156 pct=62.37 rss_gib=0.2460 cg_current_gib=0.2421 elapsed_s=8.61
+CHUNK vector=RNA__counts/x k=98/156 pct=63.02 rss_gib=0.2460 cg_current_gib=0.2421 elapsed_s=8.70
+CHUNK vector=RNA__counts/x k=99/156 pct=63.66 rss_gib=0.2460 cg_current_gib=0.2421 elapsed_s=8.78
+CHUNK vector=RNA__counts/x k=100/156 pct=64.30 rss_gib=0.2460 cg_current_gib=0.2423 elapsed_s=8.88
+CHUNK vector=RNA__counts/x k=101/156 pct=64.95 rss_gib=0.2460 cg_current_gib=0.2423 elapsed_s=8.97
+CHUNK vector=RNA__counts/x k=102/156 pct=65.59 rss_gib=0.2460 cg_current_gib=0.2427 elapsed_s=9.06
+CHUNK vector=RNA__counts/x k=103/156 pct=66.23 rss_gib=0.2460 cg_current_gib=0.2427 elapsed_s=9.15
+CHUNK vector=RNA__counts/x k=104/156 pct=66.88 rss_gib=0.2460 cg_current_gib=0.2427 elapsed_s=9.23
+CHUNK vector=RNA__counts/x k=105/156 pct=67.52 rss_gib=0.2460 cg_current_gib=0.2427 elapsed_s=9.32
+CHUNK vector=RNA__counts/x k=106/156 pct=68.16 rss_gib=0.2460 cg_current_gib=0.2429 elapsed_s=9.41
+CHUNK vector=RNA__counts/x k=107/156 pct=68.80 rss_gib=0.2460 cg_current_gib=0.2429 elapsed_s=9.49
+CHUNK vector=RNA__counts/x k=108/156 pct=69.45 rss_gib=0.2460 cg_current_gib=0.2429 elapsed_s=9.59
+CHUNK vector=RNA__counts/x k=109/156 pct=70.09 rss_gib=0.2460 cg_current_gib=0.2429 elapsed_s=9.68
+CHUNK vector=RNA__counts/x k=110/156 pct=70.73 rss_gib=0.2460 cg_current_gib=0.2429 elapsed_s=9.76
+CHUNK vector=RNA__counts/x k=111/156 pct=71.38 rss_gib=0.2460 cg_current_gib=0.2429 elapsed_s=9.85
+CHUNK vector=RNA__counts/x k=112/156 pct=72.02 rss_gib=0.2460 cg_current_gib=0.2426 elapsed_s=9.94
+CHUNK vector=RNA__counts/x k=113/156 pct=72.66 rss_gib=0.2460 cg_current_gib=0.2429 elapsed_s=10.05
+CHUNK vector=RNA__counts/x k=114/156 pct=73.31 rss_gib=0.2460 cg_current_gib=0.2424 elapsed_s=10.14
+CHUNK vector=RNA__counts/x k=115/156 pct=73.95 rss_gib=0.2460 cg_current_gib=0.2424 elapsed_s=10.23
+CHUNK vector=RNA__counts/x k=116/156 pct=74.59 rss_gib=0.2460 cg_current_gib=0.2424 elapsed_s=10.32
+CHUNK vector=RNA__counts/x k=117/156 pct=75.24 rss_gib=0.2460 cg_current_gib=0.2424 elapsed_s=10.41
+CHUNK vector=RNA__counts/x k=118/156 pct=75.88 rss_gib=0.2460 cg_current_gib=0.2424 elapsed_s=10.50
+CHUNK vector=RNA__counts/x k=119/156 pct=76.52 rss_gib=0.2460 cg_current_gib=0.2424 elapsed_s=10.59
+CHUNK vector=RNA__counts/x k=120/156 pct=77.16 rss_gib=0.2460 cg_current_gib=0.2426 elapsed_s=10.68
+CHUNK vector=RNA__counts/x k=121/156 pct=77.81 rss_gib=0.2460 cg_current_gib=0.2426 elapsed_s=10.77
+CHUNK vector=RNA__counts/x k=122/156 pct=78.45 rss_gib=0.2460 cg_current_gib=0.2426 elapsed_s=10.86
+CHUNK vector=RNA__counts/x k=123/156 pct=79.09 rss_gib=0.2460 cg_current_gib=0.2426 elapsed_s=10.95
+CHUNK vector=RNA__counts/x k=124/156 pct=79.74 rss_gib=0.2460 cg_current_gib=0.2421 elapsed_s=11.04
+CHUNK vector=RNA__counts/x k=125/156 pct=80.38 rss_gib=0.2460 cg_current_gib=0.2428 elapsed_s=11.13
+CHUNK vector=RNA__counts/x k=126/156 pct=81.02 rss_gib=0.2460 cg_current_gib=0.2430 elapsed_s=11.22
+CHUNK vector=RNA__counts/x k=127/156 pct=81.67 rss_gib=0.2460 cg_current_gib=0.2430 elapsed_s=11.31
+CHUNK vector=RNA__counts/x k=128/156 pct=82.31 rss_gib=0.2460 cg_current_gib=0.2430 elapsed_s=11.39
+CHUNK vector=RNA__counts/x k=129/156 pct=82.95 rss_gib=0.2460 cg_current_gib=0.2430 elapsed_s=11.48
+CHUNK vector=RNA__counts/x k=130/156 pct=83.59 rss_gib=0.2460 cg_current_gib=0.2430 elapsed_s=11.58
+CHUNK vector=RNA__counts/x k=131/156 pct=84.24 rss_gib=0.2460 cg_current_gib=0.2430 elapsed_s=11.67
+CHUNK vector=RNA__counts/x k=132/156 pct=84.88 rss_gib=0.2460 cg_current_gib=0.2432 elapsed_s=11.76
+CHUNK vector=RNA__counts/x k=133/156 pct=85.52 rss_gib=0.2460 cg_current_gib=0.2432 elapsed_s=11.85
+CHUNK vector=RNA__counts/x k=134/156 pct=86.17 rss_gib=0.2460 cg_current_gib=0.2432 elapsed_s=11.94
+CHUNK vector=RNA__counts/x k=135/156 pct=86.81 rss_gib=0.2460 cg_current_gib=0.2432 elapsed_s=12.03
+CHUNK vector=RNA__counts/x k=136/156 pct=87.45 rss_gib=0.2460 cg_current_gib=0.2441 elapsed_s=12.12
+CHUNK vector=RNA__counts/x k=137/156 pct=88.10 rss_gib=0.2460 cg_current_gib=0.2438 elapsed_s=12.21
+CHUNK vector=RNA__counts/x k=138/156 pct=88.74 rss_gib=0.2460 cg_current_gib=0.2438 elapsed_s=12.32
+CHUNK vector=RNA__counts/x k=139/156 pct=89.38 rss_gib=0.2460 cg_current_gib=0.2440 elapsed_s=12.43
+CHUNK vector=RNA__counts/x k=140/156 pct=90.03 rss_gib=0.2460 cg_current_gib=0.2440 elapsed_s=12.52
+CHUNK vector=RNA__counts/x k=141/156 pct=90.67 rss_gib=0.2460 cg_current_gib=0.2439 elapsed_s=12.63
+CHUNK vector=RNA__counts/x k=142/156 pct=91.31 rss_gib=0.2460 cg_current_gib=0.2439 elapsed_s=12.72
+CHUNK vector=RNA__counts/x k=143/156 pct=91.95 rss_gib=0.2460 cg_current_gib=0.2439 elapsed_s=12.81
+CHUNK vector=RNA__counts/x k=144/156 pct=92.60 rss_gib=0.2460 cg_current_gib=0.2439 elapsed_s=12.91
+CHUNK vector=RNA__counts/x k=145/156 pct=93.24 rss_gib=0.2460 cg_current_gib=0.2439 elapsed_s=13.00
+CHUNK vector=RNA__counts/x k=146/156 pct=93.88 rss_gib=0.2460 cg_current_gib=0.2472 elapsed_s=13.10
+CHUNK vector=RNA__counts/x k=147/156 pct=94.53 rss_gib=0.2460 cg_current_gib=0.2443 elapsed_s=13.20
+CHUNK vector=RNA__counts/x k=148/156 pct=95.17 rss_gib=0.2460 cg_current_gib=0.2443 elapsed_s=13.29
+CHUNK vector=RNA__counts/x k=149/156 pct=95.81 rss_gib=0.2460 cg_current_gib=0.2443 elapsed_s=13.37
+CHUNK vector=RNA__counts/x k=150/156 pct=96.46 rss_gib=0.2460 cg_current_gib=0.2443 elapsed_s=13.46
+CHUNK vector=RNA__counts/x k=151/156 pct=97.10 rss_gib=0.2460 cg_current_gib=0.2443 elapsed_s=13.54
+CHUNK vector=RNA__counts/x k=152/156 pct=97.74 rss_gib=0.2460 cg_current_gib=0.2445 elapsed_s=13.63
+CHUNK vector=RNA__counts/x k=153/156 pct=98.38 rss_gib=0.2460 cg_current_gib=0.2445 elapsed_s=13.73
+CHUNK vector=RNA__counts/x k=154/156 pct=99.03 rss_gib=0.2460 cg_current_gib=0.2445 elapsed_s=13.82
+CHUNK vector=RNA__counts/x k=155/156 pct=99.67 rss_gib=0.2460 cg_current_gib=0.2444 elapsed_s=13.91
+CHUNK vector=RNA__counts/x k=156/156 pct=100.00 rss_gib=0.2460 cg_current_gib=0.2444 elapsed_s=14.00
+CHUNK_LOOP_END vector=RNA__counts/x chunks=156 chunk_object_exists=FALSE
+STEP RNA_COUNTS_EXPORT_COMPLETE 2026-10-14T11:14:05 VmRSS_GiB=0.246 VmHWM_GiB=0.246
+STEP GUIDE_EXPORT_COMPLETE 2026-10-14T11:14:05 VmRSS_GiB=0.246 VmHWM_GiB=0.246
+STEP MANIFEST_COMPLETE 2026-10-14T11:14:05 VmRSS_GiB=0.246 VmHWM_GiB=0.246
+STEP BRIDGE_COMPLETE 2026-10-14T11:14:05 VmRSS_GiB=0.246 VmHWM_GiB=0.246
+	Command being timed: "Rscript --vanilla /home/user/vcc_exp/scripts/vip_rds_bridge_export.R /home/user/vcc_exp/data/interim/vip_bridge_synthetic/T1/object.rds /home/user/vcc_exp/data/interim/vip_bridge_synthetic/T1/bridge.tmp.165090"
+	User time (seconds): 29.65
+	System time (seconds): 0.20
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:29.88
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 258360
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 65507
+	Voluntary context switches: 42
+	Involuntary context switches: 155
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 19088
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+CGROUP=/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/vip-bridge-synthetic-T1-20261014-111335.scope
+memory.max=2147483648 memory.swap.max=0
+memory.peak=266383360 memory.swap.peak=0 memory.current=18632704
+sampled_1s_peak current=262627328 anon=247517184 file=9781248 max_proc_rss_kb=257456
+memory.events: low 0 high 0 max 0 oom 0 oom_kill 0 oom_group_kill 0 
+EXIT=0
+```

@@ -1,0 +1,59 @@
+{
+  "utc": "2026-10-19T23:37:04.660928+00:00",
+  "status": "RENDER_RUNNING",
+  "same_scope_guard": {
+    "status": "PASS_BEFORE_EXEC",
+    "time_utc_epoch": 1792452998.1228957,
+    "unit": "uniform-cap-only-v1-render-20261019t233638-d6c9af64.scope",
+    "render_exec_attempted": true,
+    "self_cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/uniform-cap-only-v1-render-20261019t233638-d6c9af64.scope",
+    "effective": {
+      "memory.max": 24696061952,
+      "memory.swap.max": 8589934592,
+      "memory.high": "max"
+    },
+    "ancestors": [
+      {
+        "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/uniform-cap-only-v1-render-20261019t233638-d6c9af64.scope",
+        "memory.max": "24696061952",
+        "memory.swap.max": "8589934592",
+        "memory.high": "max"
+      },
+      {
+        "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice",
+        "memory.max": "max",
+        "memory.swap.max": "max",
+        "memory.high": "max"
+      },
+      {
+        "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service",
+        "memory.max": "max",
+        "memory.swap.max": "max",
+        "memory.high": "max"
+      },
+      {
+        "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice",
+        "memory.max": "max",
+        "memory.swap.max": "max",
+        "memory.high": "max"
+      },
+      {
+        "cgroup": "/sys/fs/cgroup/user.slice",
+        "memory.max": "max",
+        "memory.swap.max": "max",
+        "memory.high": "max"
+      }
+    ]
+  },
+  "guard_sha256": "a527ee0fe3f578f2997885e7373e2ce367674dbab2695af59648148025b8344f",
+  "plan_sha256": "68a2aa03fdda876785e36e3e66ce6c9093ed232c795279f00284e272cfa0f162",
+  "driver_sha256": "c6449f3287f5439b3ef1bf767aa8f77eafcd5cf620074b792d047d7eb5b6edc0",
+  "scope": "uniform-cap-only-v1-render-20261019t233638-d6c9af64.scope",
+  "temp_power": "AC180->0 verified; restore180 after verified owned-scope empty",
+  "auth": "NOT_PERFORMED",
+  "account": "UNKNOWN",
+  "quota": "UNKNOWN",
+  "submit_count": 0,
+  "upload_count": 0,
+  "safe_changes": 0
+}

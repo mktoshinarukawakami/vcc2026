@@ -1,0 +1,26 @@
+[2026-10-15T17:40:46+09:00] step H1
+[2026-10-15T22:58:09+09:00] step H1 PASS
+
+# [2026-10-15T22:58:15+09:00] orchestrator: driver --steps H2
+[2026-10-15T22:58:15+09:00] step H2
+[2026-10-15T23:19:22+09:00] step H2 PASS
+
+# [2026-10-15T23:19:22+09:00] orchestrator: driver --steps H3
+[2026-10-15T23:19:23+09:00] step H3
+[2026-10-15T23:42:53+09:00] step H3 PASS
+
+# [2026-10-15T23:42:54+09:00] orchestrator: driver --steps H4
+[2026-10-15T23:42:55+09:00] step H4
+[2026-10-15T23:44:50+09:00] step H4 PASS
+
+# [2026-10-15T23:44:50+09:00] orchestrator: driver --steps I
+[2026-10-15T23:44:50+09:00] step I
+[2026-10-15T23:48:04+09:00] step I PASS
+
+# [2026-10-16T10:40:43+09:00] orchestrator: driver --steps J
+[2026-10-16T10:40:44+09:00] step J
+STOP at J: prep dry-run rc -15 (see /home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/mock_only/prediction.vcc.dry_run.log); full prep not attempted
+
+# [2026-10-16T10:59:03+09:00] orchestrator: driver --steps J
+[2026-10-16T10:59:04+09:00] step J
+STOP at J: prep rc 2, state READY_FOR_PREP (see /home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/mock_only/prediction.vcc.prep.log)

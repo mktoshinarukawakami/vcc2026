@@ -1,0 +1,2 @@
+line,seed,ratio_median,ratio_mean,expr_mse_unbiased,expr_mse_unbiased_capped,expr_mse_unbiased_capped_norm,de_wilcoxon_lfc_nmae
+RPE1,11,1.8818686157518492,1.8781896925976156,0.0267902007779536,0.0304223182966484,2.886130305958249,1.096180804235517

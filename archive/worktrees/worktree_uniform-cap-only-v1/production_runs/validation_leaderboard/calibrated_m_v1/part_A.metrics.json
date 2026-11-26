@@ -1,0 +1,41 @@
+{
+ "final": {
+  "m": 1.535430634510876,
+  "n_targets": 300,
+  "collapse_pb_max_diff": 0.0,
+  "negative_counts": 0,
+  "reuse": "{'n_ctrl': 18400, 'total_draws': 480000, 'cells_used_gt1x': 18400, 'max_reuse': 47}",
+  "render_seconds": 397.5,
+  "B": 0.22131455037711747,
+  "claim": 0.23376170981941075,
+  "c_ctrl": 14.440240021244403,
+  "b_over_claim": 0.9467527874778587,
+  "diffcos_median": 0.9999905120941445,
+  "diffcos_p10": 0.999976340580397,
+  "diffcos_min": 0.9994839497743895,
+  "diffcos_n_low": 0,
+  "seconds": 454.0
+ },
+ "history": [
+  {
+   "m": 1.535430634510876,
+   "n_targets": 300,
+   "collapse_pb_max_diff": 0.0,
+   "negative_counts": 0,
+   "reuse": "{'n_ctrl': 18400, 'total_draws': 480000, 'cells_used_gt1x': 18400, 'max_reuse': 47}",
+   "render_seconds": 397.5,
+   "B": 0.22131455037711747,
+   "claim": 0.23376170981941075,
+   "c_ctrl": 14.440240021244403,
+   "b_over_claim": 0.9467527874778587,
+   "diffcos_median": 0.9999905120941445,
+   "diffcos_p10": 0.999976340580397,
+   "diffcos_min": 0.9994839497743895,
+   "diffcos_n_low": 0,
+   "seconds": 454.0,
+   "phase": "final"
+  }
+ ],
+ "m_mode": "fixed_explicit_validation_only",
+ "calibration_artifact_sha256": null
+}

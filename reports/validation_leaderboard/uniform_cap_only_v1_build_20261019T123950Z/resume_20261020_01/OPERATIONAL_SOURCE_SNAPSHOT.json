@@ -1,0 +1,13 @@
+{
+  "status": "FROZEN_SOURCE_SNAPSHOT",
+  "sources": {
+    "safety_v2/launch_v2.py": "f6b30a28720f8a648e9d681f39501f0fa7ff2608ec1020b8776ae79248a77226",
+    "safety_v2/lifecycle_safety.py": "3ef36d1de74cfa1080344f580a83130e0bd397b88b333c5b649cd3b76f2d0e8c",
+    "resume_20261020_01/ide_controlplane_v2.py": "31edaf0c3b54bd9a524dac0a4112d7d738bda75d8bac94ce749b10600fae706e",
+    "resume_20261020_01/execute_candidate.py": "c6449f3287f5439b3ef1bf767aa8f77eafcd5cf620074b792d047d7eb5b6edc0"
+  },
+  "root_independent_safety_tests": 25,
+  "root_independent_classifier_tests": 29,
+  "science_changes": 0,
+  "watchdog_threshold_changes": 0
+}

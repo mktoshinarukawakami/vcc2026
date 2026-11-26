@@ -1,0 +1,1352 @@
+[
+  {
+    "context": "C",
+    "target": "AKIRIN1",
+    "row_idx": 5,
+    "gene_idx": 11892,
+    "gene": "NDUFS5",
+    "before": -0.04047951183210744,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "ANKRD52",
+    "row_idx": 8,
+    "gene_idx": 7547,
+    "gene": "SLC39A5",
+    "before": 7.803590496589673e-05,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "ANKRD52",
+    "row_idx": 8,
+    "gene_idx": 7553,
+    "gene": "NABP2",
+    "before": -0.060035590667411126,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "ANKZF1",
+    "row_idx": 9,
+    "gene_idx": 5741,
+    "gene": "TUBA4A",
+    "before": -0.09026312895453219,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "ANKZF1",
+    "row_idx": 9,
+    "gene_idx": 9837,
+    "gene": "ZFAND2B",
+    "before": 0.07328452409411874,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "ANKZF1",
+    "row_idx": 9,
+    "gene_idx": 10593,
+    "gene": "GLB1L",
+    "before": 0.0005225682652052589,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "API5",
+    "row_idx": 12,
+    "gene_idx": 686,
+    "gene": "TTC17",
+    "before": 0.09059232527273785,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "BCKDK",
+    "row_idx": 15,
+    "gene_idx": 8986,
+    "gene": "PRSS53",
+    "before": 0.0005664049224800645,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "BCKDK",
+    "row_idx": 15,
+    "gene_idx": 11591,
+    "gene": "ZNF646",
+    "before": 0.0033793186005610636,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "BCL6",
+    "row_idx": 16,
+    "gene_idx": 16270,
+    "gene": "RTP2",
+    "before": 3.693863726189345e-05,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "BRPF1",
+    "row_idx": 19,
+    "gene_idx": 6572,
+    "gene": "CAMK1",
+    "before": -0.034595937111387406,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "CHD3",
+    "row_idx": 27,
+    "gene_idx": 12189,
+    "gene": "TRAPPC1",
+    "before": -0.052339421715211255,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "COIL",
+    "row_idx": 31,
+    "gene_idx": 4967,
+    "gene": "TRIM25",
+    "before": -0.07202669764523102,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "COIL",
+    "row_idx": 31,
+    "gene_idx": 4968,
+    "gene": "SCPEP1",
+    "before": -0.07939200107675477,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "COQ10B",
+    "row_idx": 33,
+    "gene_idx": 4303,
+    "gene": "SF3B1",
+    "before": -0.039808446211513034,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "COQ10B",
+    "row_idx": 33,
+    "gene_idx": 4308,
+    "gene": "HSPE1",
+    "before": 0.015483268126124978,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "CYTH2",
+    "row_idx": 35,
+    "gene_idx": 14259,
+    "gene": "KCNJ14",
+    "before": -0.041834326601549975,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "DBN1",
+    "row_idx": 37,
+    "gene_idx": 8471,
+    "gene": "DOK3",
+    "before": -0.04116858277541291,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "DBN1",
+    "row_idx": 37,
+    "gene_idx": 14431,
+    "gene": "DDX41",
+    "before": -0.07808174993937124,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "DHRS1",
+    "row_idx": 43,
+    "gene_idx": 5924,
+    "gene": "RIPK3",
+    "before": 0.0,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "DLAT",
+    "row_idx": 45,
+    "gene_idx": 8969,
+    "gene": "NKAPD1",
+    "before": 0.045459547631361424,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "DNTTIP1",
+    "row_idx": 47,
+    "gene_idx": 2462,
+    "gene": "TNNC2",
+    "before": -0.00033980872678924894,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "DNTTIP1",
+    "row_idx": 47,
+    "gene_idx": 13170,
+    "gene": "UBE2C",
+    "before": -0.0623218162043875,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "DRG2",
+    "row_idx": 48,
+    "gene_idx": 12614,
+    "gene": "ATPAF2",
+    "before": -0.03183999696729934,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "DVL3",
+    "row_idx": 50,
+    "gene_idx": 10170,
+    "gene": "AP2M1",
+    "before": -0.04159215661899699,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "E2F1",
+    "row_idx": 51,
+    "gene_idx": 6160,
+    "gene": "ZNF341",
+    "before": -0.06540752791712641,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "E2F1",
+    "row_idx": 51,
+    "gene_idx": 14307,
+    "gene": "ACTL10",
+    "before": -0.06114964280994949,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "E2F4",
+    "row_idx": 52,
+    "gene_idx": 7740,
+    "gene": "NOL3",
+    "before": -0.0422049916620991,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "E2F4",
+    "row_idx": 52,
+    "gene_idx": 11901,
+    "gene": "TMEM208",
+    "before": 0.009986001205345823,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "EEF1A2",
+    "row_idx": 54,
+    "gene_idx": 1242,
+    "gene": "KCNQ2",
+    "before": -0.012270982773479273,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "EEF1A2",
+    "row_idx": 54,
+    "gene_idx": 5466,
+    "gene": "SRMS",
+    "before": -0.06399730335446605,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "EEF1A2",
+    "row_idx": 54,
+    "gene_idx": 5472,
+    "gene": "PPDPF",
+    "before": -0.012473081773572153,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "ELK1",
+    "row_idx": 55,
+    "gene_idx": 5640,
+    "gene": "UXT",
+    "before": 0.02348854200634615,
+    "after": -0.22,
+    "cap": -0.22
+  },
+  {
+    "context": "C",
+    "target": "FHL3",
+    "row_idx": 62,
+    "gene_idx": 14479,
+    "gene": "UTP11",
+    "before": -0.15318249310629553,
+    "after": -0.22,
+    "cap": -0.22
+  },
+  {
+    "context": "C",
+    "target": "FXYD5",
+    "row_idx": 66,
+    "gene_idx": 1782,
+    "gene": "FXYD3",
+    "before": -0.011797467104786187,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "GMEB2",
+    "row_idx": 71,
+    "gene_idx": 16020,
+    "gene": "STMN3",
+    "before": -0.10231722518965565,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "GMEB2",
+    "row_idx": 71,
+    "gene_idx": 18030,
+    "gene": "RTEL1",
+    "before": -0.036838245961185845,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "GRAMD1A",
+    "row_idx": 73,
+    "gene_idx": 14047,
+    "gene": "ZNF792",
+    "before": -0.09920826468586381,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "HSP90AB1",
+    "row_idx": 83,
+    "gene_idx": 3970,
+    "gene": "SLC29A1",
+    "before": -0.032388008134274095,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "HSP90AB1",
+    "row_idx": 83,
+    "gene_idx": 8484,
+    "gene": "NFKBIE",
+    "before": 0.0017447641483752119,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "HSP90AB1",
+    "row_idx": 83,
+    "gene_idx": 13678,
+    "gene": "TMEM151B",
+    "before": 3.0199369632304375e-05,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "HSP90AB1",
+    "row_idx": 83,
+    "gene_idx": 18099,
+    "gene": "MYMX",
+    "before": 4.464142893937525e-05,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "IFI27L2",
+    "row_idx": 84,
+    "gene_idx": 1794,
+    "gene": "DDX24",
+    "before": -0.037551582696533144,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "KHSRP",
+    "row_idx": 91,
+    "gene_idx": 5483,
+    "gene": "PSPN",
+    "before": -0.001543297289799412,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "KMT2A",
+    "row_idx": 94,
+    "gene_idx": 11569,
+    "gene": "ATP5MG",
+    "before": 0.0021750591530103167,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "LENG1",
+    "row_idx": 96,
+    "gene_idx": 1706,
+    "gene": "CNOT3",
+    "before": -0.08193106726284144,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "LENG1",
+    "row_idx": 96,
+    "gene_idx": 3049,
+    "gene": "PRPF31",
+    "before": -0.08044175384310516,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "LENG1",
+    "row_idx": 96,
+    "gene_idx": 5465,
+    "gene": "MBOAT7",
+    "before": -0.09132617996892434,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "LPCAT3",
+    "row_idx": 99,
+    "gene_idx": 17194,
+    "gene": "PHB2",
+    "before": 0.019321951827872486,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "MAPK12",
+    "row_idx": 102,
+    "gene_idx": 5774,
+    "gene": "TUBGCP6",
+    "before": -0.09514408837729542,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "MLKL",
+    "row_idx": 109,
+    "gene_idx": 11840,
+    "gene": "RFWD3",
+    "before": -0.09313950901060596,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "MYD88",
+    "row_idx": 117,
+    "gene_idx": 12813,
+    "gene": "OXSR1",
+    "before": -0.034154670698646035,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "MYPOP",
+    "row_idx": 118,
+    "gene_idx": 5504,
+    "gene": "SYMPK",
+    "before": -0.08653898389562524,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "MYPOP",
+    "row_idx": 118,
+    "gene_idx": 12316,
+    "gene": "FOXA3",
+    "before": -0.08161839987430845,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "NABP2",
+    "row_idx": 120,
+    "gene_idx": 7556,
+    "gene": "SMARCC2",
+    "before": -0.0458773503271639,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "NFE2L1",
+    "row_idx": 123,
+    "gene_idx": 86,
+    "gene": "COPZ2",
+    "before": 0.04644529770144611,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "NICN1",
+    "row_idx": 125,
+    "gene_idx": 984,
+    "gene": "RHOA",
+    "before": -0.0454327904733441,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "NT5DC1",
+    "row_idx": 128,
+    "gene_idx": 3832,
+    "gene": "FRK",
+    "before": 0.00024034350459945972,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "PARP3",
+    "row_idx": 132,
+    "gene_idx": 4188,
+    "gene": "ABHD14B",
+    "before": -0.11757123939330602,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "PATL1",
+    "row_idx": 133,
+    "gene_idx": 11482,
+    "gene": "STX3",
+    "before": -0.022178482333995848,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "PCGF1",
+    "row_idx": 135,
+    "gene_idx": 4264,
+    "gene": "TLX2",
+    "before": -0.1994088070639882,
+    "after": -0.22,
+    "cap": -0.22
+  },
+  {
+    "context": "C",
+    "target": "PCGF1",
+    "row_idx": 135,
+    "gene_idx": 4266,
+    "gene": "AUP1",
+    "before": -0.10720892085206735,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "PCGF1",
+    "row_idx": 135,
+    "gene_idx": 8197,
+    "gene": "DQX1",
+    "before": 0.1513134448991911,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "PCGF1",
+    "row_idx": 135,
+    "gene_idx": 13862,
+    "gene": "LBX2",
+    "before": -0.1279153683044096,
+    "after": -0.22,
+    "cap": -0.22
+  },
+  {
+    "context": "C",
+    "target": "PGLS",
+    "row_idx": 141,
+    "gene_idx": 6017,
+    "gene": "SLC27A1",
+    "before": -0.05899765970207492,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "PHF23",
+    "row_idx": 144,
+    "gene_idx": 69,
+    "gene": "DVL2",
+    "before": 0.11846991795498107,
+    "after": -0.22,
+    "cap": -0.22
+  },
+  {
+    "context": "C",
+    "target": "PHF23",
+    "row_idx": 144,
+    "gene_idx": 13301,
+    "gene": "CTDNEP1",
+    "before": -0.05981061833890922,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "PI4KB",
+    "row_idx": 146,
+    "gene_idx": 8078,
+    "gene": "SELENBP1",
+    "before": -0.019561654827169924,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "PIM2",
+    "row_idx": 147,
+    "gene_idx": 1007,
+    "gene": "OTUD5",
+    "before": 0.10384478629854574,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "PIM2",
+    "row_idx": 147,
+    "gene_idx": 2547,
+    "gene": "SLC35A2",
+    "before": -0.007843432191663635,
+    "after": -0.22,
+    "cap": -0.22
+  },
+  {
+    "context": "C",
+    "target": "PIM2",
+    "row_idx": 147,
+    "gene_idx": 5643,
+    "gene": "TIMM17B",
+    "before": 0.08080295271306417,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "PINK1",
+    "row_idx": 149,
+    "gene_idx": 9871,
+    "gene": "CDA",
+    "before": -0.11374870243638441,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "PNP",
+    "row_idx": 153,
+    "gene_idx": 1898,
+    "gene": "OSGEP",
+    "before": -0.036024599467760016,
+    "after": -0.22,
+    "cap": -0.22
+  },
+  {
+    "context": "C",
+    "target": "PNP",
+    "row_idx": 153,
+    "gene_idx": 5941,
+    "gene": "TEP1",
+    "before": -0.03157803939755224,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "POLD4",
+    "row_idx": 154,
+    "gene_idx": 12753,
+    "gene": "RAD9A",
+    "before": -0.009387454522975989,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "PRKACA",
+    "row_idx": 161,
+    "gene_idx": 2931,
+    "gene": "ASF1B",
+    "before": 0.08848180275556344,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "PRNP",
+    "row_idx": 165,
+    "gene_idx": 12596,
+    "gene": "PRND",
+    "before": -0.06676990850392922,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "PSKH1",
+    "row_idx": 166,
+    "gene_idx": 2637,
+    "gene": "NUTF2",
+    "before": -0.03440462343144736,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "PSMB9",
+    "row_idx": 167,
+    "gene_idx": 16586,
+    "gene": "TAP2",
+    "before": -0.09421441274767553,
+    "after": -0.22,
+    "cap": -0.22
+  },
+  {
+    "context": "C",
+    "target": "PTMS",
+    "row_idx": 168,
+    "gene_idx": 3793,
+    "gene": "COPS7A",
+    "before": -0.07420416388664561,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "PTOV1",
+    "row_idx": 169,
+    "gene_idx": 2915,
+    "gene": "TBC1D17",
+    "before": -0.026806053087177987,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "PYCR1",
+    "row_idx": 170,
+    "gene_idx": 12115,
+    "gene": "ASPSCR1",
+    "before": -0.041268594860067113,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "PYCR1",
+    "row_idx": 170,
+    "gene_idx": 15256,
+    "gene": "SIRT7",
+    "before": -0.06670799825807741,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "RAB11FIP5",
+    "row_idx": 172,
+    "gene_idx": 17147,
+    "gene": "NOTO",
+    "before": 3.983514561109357e-05,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "RABEP2",
+    "row_idx": 174,
+    "gene_idx": 13473,
+    "gene": "NFATC2IP",
+    "before": 0.010508882685015203,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "RC3H2",
+    "row_idx": 179,
+    "gene_idx": 15013,
+    "gene": "ZBTB6",
+    "before": -0.05912138558119383,
+    "after": -0.22,
+    "cap": -0.22
+  },
+  {
+    "context": "C",
+    "target": "RNF10",
+    "row_idx": 182,
+    "gene_idx": 3826,
+    "gene": "SRSF9",
+    "before": 0.00043252410685035576,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "SAP30L",
+    "row_idx": 187,
+    "gene_idx": 4012,
+    "gene": "HAND1",
+    "before": -0.04670266634515482,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "SLC39A1",
+    "row_idx": 195,
+    "gene_idx": 8106,
+    "gene": "JTB",
+    "before": -0.046102348665529945,
+    "after": -0.22,
+    "cap": -0.22
+  },
+  {
+    "context": "C",
+    "target": "SLC39A1",
+    "row_idx": 195,
+    "gene_idx": 8107,
+    "gene": "RAB13",
+    "before": -0.03140531671641127,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "SMARCC2",
+    "row_idx": 199,
+    "gene_idx": 14177,
+    "gene": "RNF41",
+    "before": -0.08947785274136354,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "SMARCC2",
+    "row_idx": 199,
+    "gene_idx": 15773,
+    "gene": "MYL6B",
+    "before": 0.002122120790296727,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "SNN",
+    "row_idx": 202,
+    "gene_idx": 15582,
+    "gene": "LITAF",
+    "before": -0.10546879021076984,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "SPATA20",
+    "row_idx": 206,
+    "gene_idx": 643,
+    "gene": "EPN3",
+    "before": 0.01044632593189612,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "SUPT7L",
+    "row_idx": 212,
+    "gene_idx": 13434,
+    "gene": "CCDC121",
+    "before": -0.001255835090291295,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "SUPT7L",
+    "row_idx": 212,
+    "gene_idx": 16282,
+    "gene": "GPN1",
+    "before": -0.06263999167100129,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "SYVN1",
+    "row_idx": 213,
+    "gene_idx": 341,
+    "gene": "CAPN1",
+    "before": 0.008332328262289614,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "SYVN1",
+    "row_idx": 213,
+    "gene_idx": 8903,
+    "gene": "TM7SF2",
+    "before": 0.06671712733537082,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "TAF15",
+    "row_idx": 214,
+    "gene_idx": 18212,
+    "gene": "C17orf50",
+    "before": 1.516938265863981e-05,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "TARBP2",
+    "row_idx": 216,
+    "gene_idx": 15936,
+    "gene": "PCBP2",
+    "before": 0.0056660436686748455,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "TBC1D13",
+    "row_idx": 217,
+    "gene_idx": 10077,
+    "gene": "ZER1",
+    "before": -0.04928920037261062,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "TBC1D13",
+    "row_idx": 217,
+    "gene_idx": 16441,
+    "gene": "SPOUT1",
+    "before": 0.010326714346233286,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "TESK2",
+    "row_idx": 222,
+    "gene_idx": 6401,
+    "gene": "MMACHC",
+    "before": 0.000141678722123679,
+    "after": -0.22,
+    "cap": -0.22
+  },
+  {
+    "context": "C",
+    "target": "THAP7",
+    "row_idx": 226,
+    "gene_idx": 2072,
+    "gene": "LZTR1",
+    "before": -0.07063625384306385,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "THAP7",
+    "row_idx": 226,
+    "gene_idx": 2078,
+    "gene": "SLC7A4",
+    "before": 0.0,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "TIMM17B",
+    "row_idx": 227,
+    "gene_idx": 2545,
+    "gene": "PIM2",
+    "before": 0.1429056425023735,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "TIMM17B",
+    "row_idx": 227,
+    "gene_idx": 2547,
+    "gene": "SLC35A2",
+    "before": -0.0007337095965500144,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "TMCO6",
+    "row_idx": 229,
+    "gene_idx": 4874,
+    "gene": "WDR55",
+    "before": -0.09215678461431324,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "TMCO6",
+    "row_idx": 229,
+    "gene_idx": 6224,
+    "gene": "NDUFA2",
+    "before": -0.20583688094282396,
+    "after": -0.22,
+    "cap": -0.22
+  },
+  {
+    "context": "C",
+    "target": "TMCO6",
+    "row_idx": 229,
+    "gene_idx": 17989,
+    "gene": "DND1",
+    "before": 0.0002164722796977285,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "TMED3",
+    "row_idx": 230,
+    "gene_idx": 17555,
+    "gene": "ANKRD34C",
+    "before": -0.040007428481297784,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "TMEM147",
+    "row_idx": 232,
+    "gene_idx": 18454,
+    "gene": "PMIS2",
+    "before": -0.021632776560307976,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "TMEM41B",
+    "row_idx": 235,
+    "gene_idx": 14584,
+    "gene": "DENND5A",
+    "before": -0.07128657277917247,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "TMEM79",
+    "row_idx": 236,
+    "gene_idx": 16335,
+    "gene": "GLMP",
+    "before": 0.009526507295551732,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "TMF1",
+    "row_idx": 237,
+    "gene_idx": 8290,
+    "gene": "UBA3",
+    "before": 0.045532403173649864,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "TMF1",
+    "row_idx": 237,
+    "gene_idx": 10547,
+    "gene": "EOGT",
+    "before": -0.012022131281288546,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "TRIB3",
+    "row_idx": 239,
+    "gene_idx": 5523,
+    "gene": "RBCK1",
+    "before": 0.03704353695009521,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "TWF2",
+    "row_idx": 245,
+    "gene_idx": 10785,
+    "gene": "WDR82",
+    "before": -0.08923443937614176,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "TWF2",
+    "row_idx": 245,
+    "gene_idx": 17627,
+    "gene": "TLR9",
+    "before": -0.00017498024428103657,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "UPF3B",
+    "row_idx": 248,
+    "gene_idx": 5439,
+    "gene": "NDUFA1",
+    "before": -0.07986290256417423,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "ZDHHC4",
+    "row_idx": 261,
+    "gene_idx": 17197,
+    "gene": "GRID2IP",
+    "before": 0.0012050186267581046,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "ZHX3",
+    "row_idx": 263,
+    "gene_idx": 6407,
+    "gene": "LPIN3",
+    "before": 0.0005723407117701353,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "ZNF174",
+    "row_idx": 268,
+    "gene_idx": 5087,
+    "gene": "NAA60",
+    "before": 0.2407766246807366,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "ZNF174",
+    "row_idx": 268,
+    "gene_idx": 11787,
+    "gene": "OR2C1",
+    "before": -0.06583452050668333,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "ZNF251",
+    "row_idx": 272,
+    "gene_idx": 15994,
+    "gene": "ZNF517",
+    "before": -0.01596879829317493,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "ZNF32",
+    "row_idx": 275,
+    "gene_idx": 16232,
+    "gene": "ZNF485",
+    "before": -0.05468998755595317,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "ZNF324",
+    "row_idx": 276,
+    "gene_idx": 17831,
+    "gene": "ZNF324B",
+    "before": -0.001106154320804584,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "ZNF397",
+    "row_idx": 277,
+    "gene_idx": 15140,
+    "gene": "ZSCAN30",
+    "before": -0.072426479576821,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "ZNF444",
+    "row_idx": 279,
+    "gene_idx": 16028,
+    "gene": "GALP",
+    "before": -0.05989679924067103,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "ZNF530",
+    "row_idx": 285,
+    "gene_idx": 1559,
+    "gene": "ZNF416",
+    "before": 0.041694368698757936,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "ZNF530",
+    "row_idx": 285,
+    "gene_idx": 12547,
+    "gene": "ZIK1",
+    "before": 6.721008740702875e-05,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "ZNF628",
+    "row_idx": 288,
+    "gene_idx": 1846,
+    "gene": "NAT14",
+    "before": 0.007899827732152335,
+    "after": -0.22,
+    "cap": -0.22
+  },
+  {
+    "context": "C",
+    "target": "ZNF628",
+    "row_idx": 288,
+    "gene_idx": 18443,
+    "gene": "C19orf85",
+    "before": -5.4225250808405325e-05,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "ZNF670",
+    "row_idx": 290,
+    "gene_idx": 15419,
+    "gene": "ZNF669",
+    "before": 0.024132986788188898,
+    "after": -0.12,
+    "cap": -0.12
+  },
+  {
+    "context": "C",
+    "target": "ZNF786",
+    "row_idx": 297,
+    "gene_idx": 16751,
+    "gene": "ZNF425",
+    "before": -0.04284979941004488,
+    "after": -0.12,
+    "cap": -0.12
+  }
+]

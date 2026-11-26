@@ -1,0 +1,10 @@
+contexts:
+  c:
+    allowed_role:
+    - train
+    - eval
+    cell_line: C
+    dataset_id: synthetic
+    output: ambiguous
+    qc:
+      status: PASS

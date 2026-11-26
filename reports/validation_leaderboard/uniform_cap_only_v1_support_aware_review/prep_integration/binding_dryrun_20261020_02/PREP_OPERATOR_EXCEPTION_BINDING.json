@@ -1,0 +1,70 @@
+{
+  "schema": "uniform_cap_support_aware_prep_binding/1",
+  "status": "EXCEPTION_ADMISSION_VERIFIED_BEFORE_DRIVER",
+  "mode": "dryrun",
+  "execute_requested": true,
+  "candidate": "uniform-cap-only-v1",
+  "support_audit": {
+    "path": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/SUPPORT_AWARE_AUDIT.json",
+    "sha256": "9f3ffb9e56d8845fe7d97be7356b9acf3244a68315c48a2fd86858513cd6fe14"
+  },
+  "operator_exception": {
+    "path": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/OPERATOR_EXCEPTION_RECORD.yaml",
+    "sha256": "5776c8e85b62d74464d2d81424a86776b78da00e1c99e98dbe14a281b2ab5de9"
+  },
+  "original_failure": {
+    "path": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/attempt_real_01/OUTPUT_AUDIT.json",
+    "sha256": "005bed007f1b57775e82bbbae92d85bb83156719bb329e662a84566ea91e025e"
+  },
+  "frontend_sha256": "ac1b6949b3fd77357ec9138f504f24e465bd49b7a88b7466c0912fc7f59a6b60",
+  "original_driver_sha256": "9b5beec1ea162bd1a795d262e8b26007def253b6066cd187e53215c46fc80810",
+  "source_pins": {
+    "resume_20261020_01/execute_candidate.py": "9b5beec1ea162bd1a795d262e8b26007def253b6066cd187e53215c46fc80810",
+    "safety_v2/launch_v2.py": "08f231929cfbd78922be42e355833c391b275b40b9f3eddf6f3a830365765e11",
+    "safety_v2/lifecycle_safety.py": "3ef36d1de74cfa1080344f580a83130e0bd397b88b333c5b649cd3b76f2d0e8c",
+    "resume_20261020_01/ide_controlplane_v2.py": "31edaf0c3b54bd9a524dac0a4112d7d738bda75d8bac94ce749b10600fae706e",
+    "prep_readiness/candidate_prep.py": "1fee296ba5fc3824679779d7a3057dc2831b41762e4f35a0f0cfd320f8384df3",
+    "prep_readiness/prep_controller.py": "aa4715fea9fa9fe7d1db1966908869914d06f00ebda472c33dabb6908eb579a4",
+    "render_readiness/render_launcher.py": "e86b39584bb55f6c8e11b7aeb5e4f0d27b4df596bdca8130121ada2df1617003"
+  },
+  "source_attachment_sha256": "d2a51aee400a0b2306f8d1716fb7f5a28435afd52b55b5cbbd39a5e4986f21c0",
+  "prediction_sha256": "bfa81530c616ed3b1f33d9d07ffc3d1c4c8c8c3d0687e13942b9558d854522a8",
+  "plan_sha256": "68a2aa03fdda876785e36e3e66ce6c9093ed232c795279f00284e272cfa0f162",
+  "original_preregistered_verdict": "FAIL",
+  "support_aware_review": "PASS",
+  "post_hoc_rule_correction": true,
+  "score_seen": false,
+  "model_or_prediction_changed": false,
+  "controller_attempt_dir": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/prep_readiness/support_aware_dryrun_20261020_02",
+  "approved_driver_argv": [
+    "/usr/bin/python3",
+    "-B",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/resume_20261020_01/execute_candidate.py",
+    "prep",
+    "--mode",
+    "dryrun",
+    "--prediction",
+    "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/prediction.h5ad",
+    "--prediction-sha256",
+    "bfa81530c616ed3b1f33d9d07ffc3d1c4c8c8c3d0687e13942b9558d854522a8",
+    "--render-audit",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/render_readiness/attempt_real_03/RENDER_COMPLETION.json",
+    "--render-audit-sha256",
+    "14f256257f0cdc7c7d31adfa91c6d6a1fa4b846978f4594c31c60a673bc1c59a",
+    "--one-variable-audit",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/SUPPORT_AWARE_AUDIT.json",
+    "--one-variable-audit-sha256",
+    "9f3ffb9e56d8845fe7d97be7356b9acf3244a68315c48a2fd86858513cd6fe14",
+    "--input-audit",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/INPUT_HASH_AUDIT.json",
+    "--input-audit-sha256",
+    "ebe755d5592946b98dec07eef07efeef58be2e11133e830365b08b218254b596",
+    "--attempt-dir",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/prep_readiness/support_aware_dryrun_20261020_02",
+    "--execute"
+  ],
+  "prep_envelope": "prior-approved uncapped memory/swap; same exact successful validation watchdog",
+  "prep_execution_result": "PENDING_SEPARATE_ACTUAL_CONTROLLER_RESULT",
+  "submit_count": 0,
+  "upload_count": 0
+}

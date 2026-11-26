@@ -1,0 +1,169 @@
+{
+  "draft_id": "next-independent-candidate-evidence-plan-draft",
+  "document_kind": "preregistration_draft_only",
+  "status": "HOLD_NOT_PREREGISTERED",
+  "created_utc": "2026-10-19T08:45:18.653954+00:00",
+  "created_jst": "2026-10-19T17:45:18.653954+09:00",
+  "policy_source": "/home/user/.codex/attachments/5e52aab9-59db-4a78-9c61-256c59fab560/Pasted text.txt",
+  "safe": {
+    "name": "production-valcheck-v1",
+    "overall_historical": 0.149434,
+    "git_expected": "2745444872fc8f68910bd55a35364b4f925f84bf",
+    "change_allowed": false,
+    "hash_reverification_this_subtask": "NOT_PERFORMED"
+  },
+  "closed_pb_route": {
+    "status": "closed_rejected_by_preregistered_gates",
+    "reopen_now": false,
+    "verified_invalidating_bug": false,
+    "verified_new_independent_evidence_and_hypothesis": false,
+    "old_gates_or_alpha_or_subsets_modified": false
+  },
+  "current_allowed_scope": [
+    "documentation only",
+    "lightweight read-only review of existing evidence"
+  ],
+  "current_forbidden_actions": [
+    "new data use",
+    "download",
+    "implementation",
+    "model evaluation",
+    "full D build",
+    "render",
+    "prep",
+    "submit/upload",
+    "seed-only validation",
+    "PB rescue",
+    "Safe/frozen modification"
+  ],
+  "numeric_threshold_policy": {
+    "invent_thresholds": false,
+    "thresholds_frozen": false,
+    "unknown_fields": "Remain UNKNOWN/HOLD until human review and new preregistration before applicable evaluation; do not infer thresholds from old FAIL or leaderboard."
+  },
+  "track_A": {
+    "category": "new perturbation source",
+    "status": "HOLD_EVIDENCE_GATES_UNSPECIFIED",
+    "candidate_id": "UNKNOWN",
+    "source_identity": "UNKNOWN",
+    "scientific_hypothesis": "UNKNOWN; must be different from the closed PB candidate and backed by genuinely new independent evidence",
+    "preregistered_one_variable": "UNKNOWN; declare the exact source addition and all mechanically derived integration effects before evaluation",
+    "source_data_use_authorized": false,
+    "evidence_gates": {
+      "provenance": {
+        "required_result": "PASS",
+        "current_result": "NOT_EVALUATED",
+        "required_evidence": [
+          "source identity/publication/accession and content checksum record",
+          "licence/use eligibility and applicable competition rules resolved",
+          "cell line/assay/batch/guide/target lineage and duplicates documented",
+          "R1 real-file inspection and dataset notes before any adapter"
+        ],
+        "numeric_threshold": null,
+        "unknowns_status": "HOLD"
+      },
+      "true_control": {
+        "required_result": "PASS",
+        "current_result": "NOT_EVALUATED",
+        "required_evidence": [
+          "actual appropriate negative controls with provenance and matching context/batch/assay documented",
+          "control reuse and control/perturbed partition lineage explicit",
+          "R3 KD and NTC sanity evidence from actual data; no silent replacement or inferred control"
+        ],
+        "acceptance_definition": "UNKNOWN",
+        "numeric_threshold": null,
+        "unknowns_status": "HOLD"
+      },
+      "internal_split_half": {
+        "required_result": "PASS",
+        "current_result": "NOT_EVALUATED",
+        "required_evidence": [
+          "predeclared independent partition units and leakage definition",
+          "response direction and reliability agreement across independent halves using real controls",
+          "all exclusions/missing axes/masks reported"
+        ],
+        "split_unit": "UNKNOWN",
+        "split_manifest": "NOT_CREATED",
+        "metrics": "UNKNOWN; preregister before evaluation",
+        "numeric_thresholds": null,
+        "unknowns_status": "HOLD"
+      },
+      "cross_screen_direction": {
+        "required_result": "PASS",
+        "current_result": "NOT_EVALUATED",
+        "required_evidence": [
+          "genuinely independent screen/replicate identity and lineage",
+          "predeclared harmonized gene/target axis, control, masks and held-out separation",
+          "new independent direction signal and failure analysis; no VCC hidden truth or leaderboard fitting"
+        ],
+        "independent_screen": "UNKNOWN",
+        "metrics_and_aggregation": "UNKNOWN; preregister before evaluation",
+        "numeric_thresholds": null,
+        "unknowns_status": "HOLD"
+      }
+    },
+    "advance_rule": "All four evidence gates must have independently audited PASS plus a genuinely new scientific hypothesis and a newly approved/frozen preregistration; no automatic implementation or submission."
+  },
+  "track_B": {
+    "category": "reliability-weighted integration",
+    "status": "BLOCKED_UNTIL_TRACK_A_SOURCE_PASSES_RELIABILITY_GATES",
+    "implementation_allowed": false,
+    "leaderboard_weight_fitting_allowed": false,
+    "weights": "UNKNOWN",
+    "release_rule": "No B work beyond documentation until A source reliability passes; any later integration needs its own preregistered one-variable plan."
+  },
+  "track_C": {
+    "category": "cell-level / CPM direction candidate",
+    "status": "HOLD_REQUIRES_NEW_INDEPENDENT_EVIDENCE",
+    "hypothesis": "UNKNOWN; genuinely different from rejected PB rescue and past hard DEG cap mechanisms",
+    "requirements": [
+      "independent sign gate PASS",
+      "independent retrieval gate PASS",
+      "PDS/MSE preservation evidence",
+      "new independent scientific basis distinct from prior hard DEG caps"
+    ],
+    "metrics_definitions": "UNKNOWN; preregister before new evaluation",
+    "numeric_thresholds": null,
+    "implementation_allowed": false,
+    "old_PB_stage2_gate_bypass_allowed": false
+  },
+  "track_D": {
+    "category": "context-conditioned gain",
+    "status": "POST_FINAL_ONLY",
+    "pre_final_implementation_or_submission_allowed": false
+  },
+  "registration_requirements_before_future_execution": {
+    "candidate_identity_and_source": "UNKNOWN",
+    "new_hypothesis_and_independence_evidence": "UNKNOWN",
+    "complete_one_variable_change_and_fixed_controls": "UNKNOWN",
+    "numeric_prediction_and_uncertainty": "UNKNOWN; do not fabricate a range",
+    "decision_rule_and_thresholds": "UNKNOWN",
+    "split_axis_mask_leakage_definitions": "UNKNOWN",
+    "seed": "UNKNOWN; explicit deterministic seed required, no seed search",
+    "new_isolated_worktree_cache_outputs": "NOT_CREATED",
+    "human_data_licence_disk_resource_approvals": "NOT_GRANTED_BY_THIS_DRAFT",
+    "plan_yaml": "NOT_CREATED_OR_FROZEN",
+    "plan_sha256": "UNKNOWN",
+    "independent_auditor": "UNKNOWN",
+    "freeze_after_review_before_results": true
+  },
+  "current_decision": {
+    "today": "NO_GO",
+    "ready_and_unsubmitted": 0,
+    "unused_slot_is_acceptable": true,
+    "submit_count_this_subtask": 0,
+    "upload_count_this_subtask": 0
+  },
+  "prohibited_rescues": [
+    "threshold relaxation",
+    "metric definition change",
+    "alpha change",
+    "different seed",
+    "target subset change",
+    "strong-target-only",
+    "top-gene-only",
+    "low-weight blend",
+    "leaderboard retuning",
+    "renaming and resubmitting the same candidate"
+  ]
+}

@@ -1,0 +1,332 @@
+{
+ "at": "2026-10-22T17:28:02+09:00",
+ "head": "94b1b61cf380237d57a5d6806793ae15c4047c41",
+ "spec_sha256": "c78f9ee58f4c5b97c33de918dfde85196b968f41dfabd0c3b68ed9c22ccfc279",
+ "spec_path": "reports/final_official/safe_build/normalized_spec.json",
+ "release_dir": "data/external/vcc_2026_controls_final",
+ "controls": {
+  "D": {
+   "control_file": "data/external/vcc_2026_controls_final/context_D.h5ad",
+   "spec_sha256": "97dfff32570748677fef6ee732955f71af5e7596a3747a11aac36903206a0d13",
+   "file_sha256": "97dfff32570748677fef6ee732955f71af5e7596a3747a11aac36903206a0d13"
+  },
+  "E": {
+   "control_file": "data/external/vcc_2026_controls_final/context_E.h5ad",
+   "spec_sha256": "1942a0b6e00331da4503a9f67101a002564675bc775c2b8534a9628941436e93",
+   "file_sha256": "1942a0b6e00331da4503a9f67101a002564675bc775c2b8534a9628941436e93"
+  },
+  "F": {
+   "control_file": "data/external/vcc_2026_controls_final/context_F.h5ad",
+   "spec_sha256": "5d835a036045fdf3849b5c3f8633282498aba75038ef77c999e596815a2ee38c",
+   "file_sha256": "5d835a036045fdf3849b5c3f8633282498aba75038ef77c999e596815a2ee38c"
+  }
+ },
+ "control_integrity": {
+  "D": {
+   "n_obs": 18400,
+   "n_vars": 18533,
+   "n_ntc_ids": 46,
+   "sampled_rows": 2000,
+   "sampled_median_umi": 20083.0
+  },
+  "E": {
+   "n_obs": 18400,
+   "n_vars": 18533,
+   "n_ntc_ids": 46,
+   "sampled_rows": 2000,
+   "sampled_median_umi": 20184.0
+  },
+  "F": {
+   "n_obs": 18400,
+   "n_vars": 18533,
+   "n_ntc_ids": 46,
+   "sampled_rows": 2000,
+   "sampled_median_umi": 20010.0
+  }
+ },
+ "source_input_hashes": {
+  "data/external/vcc_2026_controls_final/context_D.h5ad": "97dfff32570748677fef6ee732955f71af5e7596a3747a11aac36903206a0d13",
+  "data/external/vcc_2026_controls_final/context_E.h5ad": "1942a0b6e00331da4503a9f67101a002564675bc775c2b8534a9628941436e93",
+  "data/external/vcc_2026_controls_final/context_F.h5ad": "5d835a036045fdf3849b5c3f8633282498aba75038ef77c999e596815a2ee38c",
+  "data/external/vcc_2026_controls_final/gene_names.csv": "25bfa66715e186bebabce7ac788bbcea47e2bf59ca70be1f8f3a06f2f0e47201",
+  "data/external/vcc_2026_controls_final/manifest.json": "7fd5a2ea490c40b6d156dd189db2c8cbddedabab13dec1c27b69089a04b34e28",
+  "data/external/vcc_2026_controls_final/pert_counts.csv": "6a472047d58ddb2a59b2345f962dabaf4120276c381a5e97ec19ea03f640b118",
+  "data/external/vcc_2026_controls_final/vcc_2026_controls_final.zip": "d625f47f56a6b582d009f88ed5ca9473de0a19260c36cdf0a71c6bb67a59b2e9"
+ },
+ "source_registry_sha256": "3633f55719ef8d7999dd3d9304e8474cd1c1acafa7595531b5904dcfaac7beef",
+ "source_registry_files": [
+  "configs/datasets.yaml",
+  "configs/canonical_genes.yaml",
+  "data/processed/orion/pseudobulk.parquet",
+  "data/interim/replogle_k562_gwps_bulk_shrinkable.parquet",
+  "data/interim/replogle_k562_gwps_bulk_delta.parquet",
+  "data/interim/replogle_k562_gwps_bulk_ntc_cpm_axis.npy",
+  "reports/pds_topline_weights_official.json",
+  "data/external/ensembl_gtf/Homo_sapiens.GRCh38.110.gtf.gz"
+ ],
+ "registry_vs_lock": {
+  "data/processed/orion/pseudobulk.parquet": true,
+  "data/interim/replogle_k562_gwps_bulk_shrinkable.parquet": true,
+  "data/interim/replogle_k562_gwps_bulk_delta.parquet": true,
+  "data/interim/replogle_k562_gwps_bulk_ntc_cpm_axis.npy": true
+ },
+ "structural_problems": [],
+ "estimates": {
+  "basis": "rehearsal1 2026-10-12 (production pipeline clean run), linear in total context-targets",
+  "basis_contexts": 3,
+  "basis_targets_per_context": 300,
+  "seconds": {
+   "pairs": 120,
+   "dmat_cpm": 9596,
+   "dmat_pb": 11075,
+   "prom": 60,
+   "nb50": 120,
+   "render": 3680
+  },
+  "peak_ram_gib": {
+   "dmat": 20.0,
+   "render": 20.0,
+   "prep": 61.0
+  },
+  "disk_gib_per_context": {
+   "dmat": 0.25,
+   "render": 1.4
+  }
+ },
+ "resource_caps": {
+  "launcher": "systemd-run --user --scope",
+  "memory_high": "none",
+  "oom_policy": "continue",
+  "stages": {
+   "dmat": {
+    "memory_max": "23G",
+    "memory_swap_max": "8G"
+   },
+   "render": {
+    "memory_max": "23G",
+    "memory_swap_max": "8G"
+   },
+   "prep": {
+    "memory_max": "none",
+    "memory_swap_max": "none"
+   }
+  }
+ },
+ "free_disk_gib": 486.1,
+ "disk_needed_gib": 132.24,
+ "other_heavy_processes": [],
+ "baseline_lock_check": "31 locked files; changed or missing: none",
+ "validation_target_overlap": 129,
+ "checks": {
+  "contexts_expected": true,
+  "context_count": true,
+  "targets_expected_each": true,
+  "same_official_target_set_all_contexts": true,
+  "cells_expected_each": true,
+  "genes_expected": true,
+  "no_structural_problems": true,
+  "no_duplicate_contexts": true,
+  "no_duplicate_targets": true,
+  "no_duplicate_genes": true,
+  "gene_axis_equal_validation": true,
+  "no_validation_context_ids": true,
+  "no_validation_control_carryover": true,
+  "control_hashes_match": true,
+  "partition_test": true,
+  "source_registry_matches_lock": true,
+  "neighbor_policy_uniform": true,
+  "legacy_not_used": true,
+  "no_explicit_m": true,
+  "peak_ram_within_cap": true,
+  "disk_sufficient": true,
+  "no_other_heavy_process": true,
+  "frozen_inputs_unchanged": true
+ },
+ "pipeline_preflight_rc": 0,
+ "state": "READY_FOR_DMAT",
+ "gate_reasons": [
+  "D not built / not verified for D: pairs not built (key unresolved)",
+  "D not built / not verified for E: pairs not built (key unresolved)",
+  "D not built / not verified for F: pairs not built (key unresolved)",
+  "m unresolved (expected before calibration)"
+ ],
+ "pipeline_preflight": {
+  "spec_sha256": "c78f9ee58f4c5b97c33de918dfde85196b968f41dfabd0c3b68ed9c22ccfc279",
+  "adapter": {
+   "name": "official_final_adapter",
+   "version": "1",
+   "source": "data/external/vcc_2026_controls_final",
+   "panel_id": "vcc2026-test-1",
+   "partition": "test",
+   "season": "2026"
+  },
+  "profile": {
+   "seed_policy": "keyed_v1",
+   "global_seed": 111101,
+   "neighbor_policy": "uniform_cis_cap_v1",
+   "m_initial": {},
+   "compat_baseline": null
+  },
+  "problems": [],
+  "warnings": [],
+  "blockers": [],
+  "neighbor_policy": "uniform_cis_cap_v1",
+  "m_mode": "calibrate_b_claim",
+  "contexts": [
+   "D",
+   "E",
+   "F"
+  ],
+  "n_genes": 18533,
+  "output_cells": {
+   "canonical": 400,
+   "noncanonical_count": 0,
+   "noncanonical": [],
+   "per_context": {
+    "D": {
+     "400": 300
+    },
+    "E": {
+     "400": 300
+    },
+    "F": {
+     "400": 300
+    }
+   }
+  },
+  "requires_model_review": false,
+  "controls": [
+   {
+    "context": "D",
+    "control_file": "data/external/vcc_2026_controls_final/context_D.h5ad",
+    "exists": true,
+    "sha256_ok": true,
+    "n_control_cells": 18400,
+    "var_matches_gene_axis": true
+   },
+   {
+    "context": "E",
+    "control_file": "data/external/vcc_2026_controls_final/context_E.h5ad",
+    "exists": true,
+    "sha256_ok": true,
+    "n_control_cells": 18400,
+    "var_matches_gene_axis": true
+   },
+   {
+    "context": "F",
+    "control_file": "data/external/vcc_2026_controls_final/context_F.h5ad",
+    "exists": true,
+    "sha256_ok": true,
+    "n_control_cells": 18400,
+    "var_matches_gene_axis": true
+   }
+  ],
+  "mapping": {
+   "D": {
+    "ok": 300
+   },
+   "E": {
+    "ok": 300
+   },
+   "F": {
+    "ok": 300
+   }
+  },
+  "source_coverage": {
+   "D": {
+    "K562_gwps": 277,
+    "HCT116": 298,
+    "HEK293T": 298,
+    "zero_sources": 1,
+    "n": 300
+   },
+   "E": {
+    "K562_gwps": 277,
+    "HCT116": 298,
+    "HEK293T": 298,
+    "zero_sources": 1,
+    "n": 300
+   },
+   "F": {
+    "K562_gwps": 277,
+    "HCT116": 298,
+    "HEK293T": 298,
+    "zero_sources": 1,
+    "n": 300
+   }
+  },
+  "gene_mapping": {
+   "n": 18533,
+   "on_active_axis": 18102,
+   "no_unique_ensembl": 431
+  },
+  "neighbor_pairs": {
+   "D": {
+    "promoter_le2kb": 70,
+    "pairs_2_10kb": 72,
+    "pairs_10_50kb": 470
+   },
+   "E": {
+    "promoter_le2kb": 70,
+    "pairs_2_10kb": 72,
+    "pairs_10_50kb": 470
+   },
+   "F": {
+    "promoter_le2kb": 70,
+    "pairs_2_10kb": 72,
+    "pairs_10_50kb": 470
+   }
+  },
+  "cache": {
+   "missing": 15
+  },
+  "source_registry_sha256": "3633f55719ef8d7999dd3d9304e8474cd1c1acafa7595531b5904dcfaac7beef",
+  "estimates": {
+   "total_targets": 900,
+   "runtime_seconds": {
+    "pairs": 120,
+    "dmat_cpm": 9596,
+    "dmat_pb": 11075,
+    "prom": 60,
+    "nb50": 120,
+    "render": 3680
+   },
+   "runtime_hours_total": 6.85,
+   "peak_ram_gib": {
+    "dmat": 20.0,
+    "render": 20.0,
+    "prep": 61.0
+   },
+   "disk_gib": 4.95,
+   "free_disk_gib": 486.1,
+   "basis": "rehearsal1 2026-10-12 (production pipeline clean run), linear in total context-targets"
+  },
+  "model_calibration": {
+   "canonical_output_cells": 400,
+   "gene_axis_matches_calibrated": true,
+   "seed_policy": "keyed_v1",
+   "neighbor_policy": "uniform_cis_cap_v1",
+   "cpm_cap_applies": {
+    "D": true,
+    "E": true,
+    "F": true
+   },
+   "m_initial_given": {
+    "D": false,
+    "E": false,
+    "F": false
+   },
+   "m_mode": "calibrate_b_claim",
+   "m_policy": {
+    "mode": "calibrate_b_claim",
+    "target_ratio": 0.95,
+    "accepted_min": 0.94,
+    "accepted_max": 0.96,
+    "calibration_m": 1.0,
+    "m_cap": 1.7
+   }
+  },
+  "verdict": "PASS",
+  "heavy_build_ready": true
+ }
+}

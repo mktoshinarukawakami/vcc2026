@@ -1,0 +1,78 @@
+diff --git a/scripts/vip_rds_bridge_export.R b/scripts/vip_rds_bridge_export.R
+index 6f7f137..f551590 100644
+--- a/scripts/vip_rds_bridge_export.R
++++ b/scripts/vip_rds_bridge_export.R
+@@ -13,7 +13,8 @@
+ # assay's feature/cell LogMap for that layer; only their counts are checked against Dim), matrix_manifest.json.
+ # RNA: counts / counts.* layers only (no data / scale.data). Other assays (guide capture): sparse counts
+ # layers only; dense layers are skipped and recorded. Any other matrix class -> report and stop (no conversion).
+-# x / i are written in chunks of 2e7 entries with an integer while-loop (no full-length copy, no big seq_len).
++# x / i are written in chunks of 2e7 entries with an integer while-loop (no full-length copy, no big seq_len);
++# each chunk copy is rm()-ed and gc() runs after every writeBin and after every vector (fix for the run 1 OOM).
+ #
+ # Everything goes to <out_tmp_dir>; the stage script renames it to the final directory only after its checks.
+ # Step markers go to stderr (flushed): READ_START, READ_COMPLETE, DIRECT_SLOT_DISCOVERY_COMPLETE,
+@@ -64,17 +65,39 @@ to_json <- function(x, ind = 0) {   # small lists only
+ }
+ fsz <- function(p) as.numeric(file.size(p))
+ 
+-write_chunked <- function(vec_owner, slotname, path, size) {
+-  # writes slot(vec_owner, slotname) in chunks of CH entries; the slot vector itself is never copied whole
++CG_CURRENT <- local({  # this process's cgroup memory.current (the capped scope); NA outside a cgroup v2 scope
++  l <- grep("^0::", readLines("/proc/self/cgroup"), value = TRUE)
++  if (length(l)) file.path("/sys/fs/cgroup", sub("^0::/?", "", l[1]), "memory.current") else NA_character_
++})
++cg_current_gib <- function() if (!is.na(CG_CURRENT) && file.exists(CG_CURRENT)) as.numeric(readLines(CG_CURRENT)) / 2^30 else NA_real_
++
++write_chunked <- function(vec_owner, slotname, path, size, label) {
++  # writes slot(vec_owner, slotname) in chunks of CH entries; the slot vector itself is never copied whole.
++  # Each chunk copy is removed and collected right after writeBin (run 1 OOM: with a ~19.5 GiB heap R's GC
++  # trigger is far away, so uncollected chunk copies accumulated). One CHUNK progress line per chunk (stderr).
+   n <- length(slot(vec_owner, slotname))
++  nch <- ceiling(n / CH)
+   con <- file(path, "wb")
+-  s <- 1L
++  t0 <- Sys.time()
++  s <- 1L; k <- 0L
+   while (s <= n) {
+     e <- as.integer(min(as.numeric(n), as.numeric(s) + CH - 1))
+-    writeBin(slot(vec_owner, slotname)[s:e], con, size = size, endian = "little")
++    chunk <- slot(vec_owner, slotname)[s:e]
++    writeBin(chunk, con, size = size, endian = "little")
++    rm(chunk)
++    invisible(gc())
++    k <- k + 1L
++    cat(sprintf("CHUNK vector=%s k=%d/%d pct=%.2f rss_gib=%.4f cg_current_gib=%.4f elapsed_s=%.2f\n", label, k, nch,
++                100 * e / n, vm()[["VmRSS"]], cg_current_gib(), as.numeric(difftime(Sys.time(), t0, units = "secs"))),
++        file = stderr())
++    flush(stderr())
+     s <- e + 1L
+   }
+   close(con)
++  cat(sprintf("CHUNK_LOOP_END vector=%s chunks=%d chunk_object_exists=%s\n", label, k, exists("chunk", inherits = FALSE)),
++      file = stderr())
++  flush(stderr())
++  invisible(gc())
+   n
+ }
+ 
+@@ -103,8 +126,9 @@ export_dgc <- function(m, assay, layer, feats, cells, root) {
+   dir.create(dir, recursive = TRUE, showWarnings = FALSE)
+   con <- file(file.path(dir, "dim.bin"), "wb"); writeBin(d, con, size = 4L, endian = "little"); close(con)
+   con <- file(file.path(dir, "p.bin"), "wb"); writeBin(slot(m, "p"), con, size = 4L, endian = "little"); close(con)
+-  write_chunked(m, "i", file.path(dir, "i.bin"), 4L)
+-  write_chunked(m, "x", file.path(dir, "x.bin"), 8L)
++  invisible(gc())
++  write_chunked(m, "i", file.path(dir, "i.bin"), 4L, paste0(assay, "__", layer, "/i"))
++  write_chunked(m, "x", file.path(dir, "x.bin"), 8L, paste0(assay, "__", layer, "/x"))
+   writeLines(feats, file.path(dir, "features.txt"))
+   writeLines(cells, file.path(dir, "cells.txt"))
+   exp_sz <- list(dim.bin = 8, p.bin = 4 * (as.numeric(d[2]) + 1), i.bin = 4 * as.numeric(nnz), x.bin = 8 * as.numeric(nnz))
+@@ -208,6 +232,7 @@ main <- function() {
+   }
+   info$metadata <- list(n_rows = nrow(md), columns = cols, active_ident_levels = levels(idn), files_dir = "metadata")
+   rm(md, idn)
++  invisible(gc())   # small temporary vectors from the column conversions
+   mark("METADATA_EXPORT_COMPLETE")
+ 
+   # ---- RNA raw counts ----

@@ -1,0 +1,43 @@
+{
+  "line": "Jurkat",
+  "weights": {
+    "orion_HCT116": 0.002906970212818513,
+    "orion_HEK293T": 0.011628283193482749,
+    "replogle_K562gwps": 0.14402810250839387,
+    "nadig_HepG2": 0.49165354612320133,
+    "replogle_RPE1": 0.34978309796210355
+  },
+  "learned_weights": {
+    "orion_HCT116": 0.002906970212818513,
+    "orion_HEK293T": 0.011628283193482749,
+    "replogle_K562gwps": 0.14402810250839387,
+    "nadig_HepG2": 0.49165354612320133,
+    "replogle_RPE1": 0.34978309796210355
+  },
+  "cv_pds_learned": 0.7523577283010818,
+  "cv_pds_equal": 0.6883667387954115,
+  "used_learned": true,
+  "per_fold": {
+    "orion_HCT116": {
+      "equal": 0.6190367322054565,
+      "learned": 0.7126581313824112
+    },
+    "orion_HEK293T": {
+      "equal": 0.5653863740283492,
+      "learned": 0.67097241274196
+    },
+    "replogle_K562gwps": {
+      "equal": 0.6970553242117786,
+      "learned": 0.7993753718024985
+    },
+    "nadig_HepG2": {
+      "equal": 0.7925315720714183,
+      "learned": 0.7813906227318915
+    },
+    "replogle_RPE1": {
+      "equal": 0.767823691460055,
+      "learned": 0.7973921028466484
+    }
+  },
+  "note": "pseudobulk-log2FC-space PDS proxy, not cell_eval2 bulk_lognorm; ranks scalars only"
+}

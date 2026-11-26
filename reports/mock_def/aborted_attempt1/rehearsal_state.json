@@ -1,0 +1,100 @@
+{
+ "steps": {
+  "G": {
+   "status": "PASS",
+   "at": "2026-10-15T12:25:15+09:00",
+   "state": "READY_FOR_DMAT",
+   "spec_sha256": "5eb3d5b4ce8237317adeb42e000eb686932ca11849e00c51b1bcad3d2db151ab"
+  },
+  "H1": {
+   "status": "FAIL",
+   "at": "2026-10-15T12:28:09+09:00",
+   "reason": "H1_dmat_cpm rc -15, oom False"
+  }
+ },
+ "resources": [
+  {
+   "label": "G_preflight",
+   "stages": [
+    "preflight"
+   ],
+   "rc": 0,
+   "seconds": 12.8,
+   "unit": "vcc-mockdef-G-preflight-122440",
+   "log": "reports/mock_def/logs/pipeline_G_preflight.log",
+   "command": "/home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_mock_rehearsal --spec /home/user/vcc_mock_rehearsal/reports/mock_def/normalized_spec.json --config /home/user/vcc_mock_rehearsal/configs/production.yaml --run-id mock_def_full --cache-root data/interim/production_cache/mock_def_full --scoped --stages preflight",
+   "memory_peak_gib": null,
+   "swap_peak_gib": 0.0,
+   "oom": false,
+   "journal": [],
+   "steps": [
+    {
+     "stage": "preflight",
+     "started": "2026-10-15T12:24:42.205924",
+     "verdict": "PASS",
+     "heavy_build_ready": true,
+     "blockers": [],
+     "problems": [],
+     "state": "READY_FOR_DMAT",
+     "status": "ok",
+     "seconds": 10.6,
+     "maxrss_gib": 0.2748527526855469,
+     "subprocess_steps": []
+    }
+   ]
+  },
+  {
+   "label": "H1_pairs",
+   "stages": [
+    "pairs"
+   ],
+   "rc": 0,
+   "seconds": 114.5,
+   "unit": "vcc-mockdef-H1-pairs-122525",
+   "log": "reports/mock_def/logs/pipeline_H1_pairs.log",
+   "command": "/home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_mock_rehearsal --spec /home/user/vcc_mock_rehearsal/reports/mock_def/normalized_spec.json --config /home/user/vcc_mock_rehearsal/configs/production.yaml --run-id mock_def_full --cache-root data/interim/production_cache/mock_def_full --scoped --stages pairs",
+   "memory_peak_gib": null,
+   "swap_peak_gib": 0.0,
+   "oom": false,
+   "journal": [],
+   "steps": [
+    {
+     "stage": "pairs",
+     "started": "2026-10-15T12:25:26.600246",
+     "reused": 0,
+     "status": "ok",
+     "seconds": 112.8,
+     "maxrss_gib": 12.401897430419922,
+     "subprocess_steps": []
+    }
+   ]
+  },
+  {
+   "label": "H1_dmat_cpm",
+   "stages": [
+    "dmat_cpm"
+   ],
+   "rc": -15,
+   "seconds": 9.6,
+   "unit": "vcc-mockdef-H1-dmat-cpm-122739",
+   "log": "reports/mock_def/logs/pipeline_H1_dmat_cpm.log",
+   "command": "/home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_mock_rehearsal --spec /home/user/vcc_mock_rehearsal/reports/mock_def/normalized_spec.json --config /home/user/vcc_mock_rehearsal/configs/production.yaml --run-id mock_def_full --cache-root data/interim/production_cache/mock_def_full --scoped --stages dmat_cpm",
+   "memory_peak_gib": null,
+   "swap_peak_gib": 0.0,
+   "oom": false,
+   "journal": [],
+   "steps": [
+    {
+     "stage": "dmat_cpm",
+     "started": "2026-10-15T12:27:42.556559",
+     "subprocess_steps": []
+    }
+   ]
+  }
+ ],
+ "started": "2026-10-15T12:23:24+09:00",
+ "head": "7d14ff0d8e851dbdfdd178805bf72a6eb24e7b35",
+ "finished": "2026-10-15T12:25:15+09:00",
+ "verdict": "FAIL",
+ "first_failing_step": "H1"
+}

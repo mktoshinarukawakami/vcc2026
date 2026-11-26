@@ -1,0 +1,131 @@
+{
+ "started": "2026-10-15T17:24:08+09:00",
+ "steps": {
+  "H1": {
+   "status": "PASS",
+   "at": "2026-10-15T22:58:09+09:00",
+   "swap_peak_gib_resumed": 0.0,
+   "swap_class_resumed": "GREEN",
+   "overall_class": "ACCEPTED_YELLOW (dmat_cpm exception 5.0 GiB)"
+  },
+  "H2": {
+   "rc": 0,
+   "status": "PASS",
+   "seconds": 1267.7,
+   "invocations": [
+    "H2_calibrate",
+    "H2_resolve"
+   ],
+   "memory_peak_gib": 17.3,
+   "swap_peak_gib": 0.000659942626953125,
+   "swap_class": "GREEN"
+  },
+  "H3": {
+   "rc": 0,
+   "status": "PASS",
+   "seconds": 1411.4,
+   "invocations": [
+    "H3_render"
+   ],
+   "memory_peak_gib": 20.1,
+   "swap_peak_gib": 0.17490234375,
+   "swap_class": "GREEN"
+  },
+  "H4": {
+   "rc": 0,
+   "status": "PASS",
+   "seconds": 116.1,
+   "invocations": [
+    "H4_validate"
+   ],
+   "memory_peak_gib": 11.6,
+   "swap_peak_gib": 0.03046875,
+   "swap_class": "GREEN"
+  },
+  "I": {
+   "rc": 0,
+   "status": "PASS",
+   "seconds": 194.3,
+   "invocations": [
+    "I_resume"
+   ],
+   "memory_peak_gib": 5.4,
+   "swap_peak_gib": 0.0,
+   "swap_class": "GREEN"
+  }
+ },
+ "pre_j": {
+  "verdict": "PASS",
+  "checks": {
+   "ac_online": true,
+   "no_reboot_pending": true,
+   "host_sleep_disabled_on_ac": true,
+   "swap_free_ge_45_gib": true,
+   "prep_tmp_free_ge_80_gib": true
+  },
+  "SwapFree_gib": 47.999996185302734,
+  "MemAvailable_gib": 23.570919036865234
+ },
+ "relaunch": {
+  "at": "2026-10-16T10:40:37+09:00",
+  "previous": "orchestrator.run1_stopped_before_j.json"
+ },
+ "pid": 8353,
+ "j_live": {
+  "at": "2026-10-16T10:41:48+09:00",
+  "started": "2026-10-16T10:40:43+09:00",
+  "warnings": [],
+  "peak_rss_gib": 0.0,
+  "peak_cg_mem_gib": 0.0,
+  "peak_cg_swap_gib": 0.0,
+  "peak_sys_swap_used_gib": 3.814697265625e-06,
+  "min_mem_available_gib": 23.338581085205078,
+  "scopes_seen": [],
+  "stopped_units": [
+   "vcc-mockdef-J-prep-dry-run-104044.scope"
+  ],
+  "n_triggers": 1
+ },
+ "j": {
+  "started": "2026-10-16T10:40:43+09:00",
+  "triggers": [
+   {
+    "at": "2026-10-16T10:41:43+09:00",
+    "code": "H_REBOOT_PENDING",
+    "message": "reboot pending: ['HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows\\\\CurrentVersion\\\\WindowsUpdate\\\\Auto Update\\\\RebootRequired']"
+   }
+  ],
+  "warnings": [],
+  "peak_rss_gib": 0.0,
+  "peak_cg_mem_gib": 0.0,
+  "peak_cg_swap_gib": 0.0,
+  "peak_sys_swap_used_gib": 3.814697265625e-06,
+  "min_mem_available_gib": 23.338581085205078,
+  "scopes_seen": [],
+  "stopped_units": [
+   "vcc-mockdef-J-prep-dry-run-104044.scope"
+  ],
+  "driver_rc": 1,
+  "elapsed_wall_s": 70.1,
+  "elapsed_monotonic_s": 70.1,
+  "finished": "2026-10-16T10:41:53+09:00",
+  "journal_oom_lines": [],
+  "journal_clock_jump_lines": []
+ },
+ "j_result": {
+  "verdict": "FAIL",
+  "failed": [
+   "driver_rc_0",
+   "state_J_PASS",
+   "gate_COMPLETE",
+   "no_watchdog_trigger",
+   "scope_rcs_0",
+   "vcc_present",
+   "sha_file_present",
+   "record_present"
+  ]
+ },
+ "status": "STOPPED",
+ "message": "J output validation did not PASS; nothing further runs",
+ "finished": "2026-10-16T10:41:53+09:00"
+}

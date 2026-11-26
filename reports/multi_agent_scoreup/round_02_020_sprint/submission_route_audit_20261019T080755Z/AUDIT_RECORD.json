@@ -1,0 +1,60 @@
+{
+  "status": "READ_ONLY_AUDIT_COMPLETE",
+  "created_utc": "2026-10-19T08:07:55.991352+00:00",
+  "conclusion": "No ready unsubmitted scientifically supported single-variable candidate established within inspected records",
+  "sources_sha256": {
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent/round1/next_experiment_draft.yaml": "344ee38680d827a8dcb294a97bb39238c846537fa4dc8cfa1d7605159be02518",
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent/round1/candidate_scorecard.yaml": "7dd7bc1946c3b05f23da2b518daf08fa440d2979c68505edec48672435aa9d8c",
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent/round1/COORDINATOR_SYNTHESIS.md": "03fecaead4f5868873f2f20e9c3e929f70328dfb81968c3a595c18461e98b0bc",
+    "/home/user/vcc_mock_rehearsal/reports/validation_leaderboard/production_valcheck_v1_plan.yaml": "633e07af51db2f3cef5347120929480553fecebf45c3c154fecb0f4cf2bf3428",
+    "/home/user/vcc_mock_rehearsal/reports/submissions_since_1005.md": "175684eaf3019f2e4a59f66e367bd1197f23a80eb81b71a8416e3b0c2b94b0b4",
+    "/home/user/vcc_mock_rehearsal/reports/self_best_checksums.md": "ca7826868ab5f052fd96734c6c263f6b30cdf473f69efe29778c577feff2b8a6",
+    "/home/user/vcc_mock_rehearsal/reports/paused_h1_calibration.md": "cd0a027efae787791b5ebc56bd5c9b884a544643c823c400e235f60aa86aeb0b",
+    "/home/user/vcc_mock_rehearsal/reports/production_ipf_ablation_check.md": "43720f672995fde5a9e338ea05099fefc288c57a9d824e0b7614a4a2aa17c6a7",
+    "/home/user/vcc_mock_rehearsal/reports/seed_variance_Jurkat.md": "cf966965196021795580ff2eac5dd0907ef0e8c666eab6caac10449b7987c659",
+    "/home/user/vcc_mock_rehearsal/reports/seed_variance_RPE1.md": "770a1ca8bc615d6818f7cabf8943830961e541eb04b80078bbd40ad31d209fc6",
+    "/home/user/vcc_mock_rehearsal/configs/production.yaml": "e62885857a62d2c25a907920b13af3f2875ce188ac0d0a3f04fa2714b039a1e6",
+    "/home/user/vcc_mock_rehearsal/src/vcc2026/production/cache.py": "15d48f207deee721d2bc3710c137cf63a75a4c02e0276aa8b756eea3ae291730",
+    "/home/user/vcc_mock_rehearsal/src/vcc2026/production/seeds.py": "62e7608e0f3a87766154070f3f681cf54e949501f58bf844f866864500f46afa",
+    "/home/user/vcc_mock_rehearsal/scripts/build_vcc_submission_v9_3src_gwps.py": "dbd5c484ce8713a93992c28afcb5c9d6f4f53e5ef0e841088eab7de49a7d8bdc",
+    "/home/user/vcc_mock_rehearsal/scripts/build_vcc_submission_v11_topline.py": "625971de1998b46d263f6d20d87ad5f6e3fe7e8fa9383e7762859a682e65815c"
+  },
+  "commands": [
+    "cat AGENTS.md; previously fully read handover/CLAUDE remain binding",
+    "rg --files reports/docs and targeted round1/validation paths; standard and --no-ignore/--hidden listings",
+    "cat targeted preregistration, round1 scorecard/synthesis/draft and historical pre-submission reports",
+    "stdlib scan selected top-level Markdown for stale unsubmitted/rejection status and headings; targeted ledger ranges",
+    "rg/sed static production config/source loader/seed/cache source; no imports",
+    "python3 exclusive new report directory and record"
+  ],
+  "limitations": [
+    "No VCC API/daily slot check",
+    "No large artifact or NPZ hash recomputation",
+    "No exhaustive other-worktree history/approval reconstruction",
+    "Several broad read outputs were truncated; conclusions rely on targeted re-reads of cited relevant portions"
+  ],
+  "failures": [
+    {
+      "action": "Inspect resolved_submission_spec.json as nested object",
+      "error": "AttributeError because resolved_spec is a string reference; no writes or retries against model data"
+    }
+  ],
+  "actions": {
+    "heavy_jobs": 0,
+    "evaluations": 0,
+    "api_requests": 0,
+    "token_accesses": 0,
+    "safe_changes": 0,
+    "frozen_changes": 0,
+    "submissions": 0
+  },
+  "resource": {
+    "audit_start_clock": "UNKNOWN (not captured at task receipt)",
+    "record_creation_elapsed_s": 0.0009667289996286854,
+    "record_script_max_rss_kib": 17248
+  },
+  "writes": [
+    "/home/user/vcc/reports/multi_agent_scoreup/round_02_020_sprint/submission_route_audit_20261019T080755Z/INDEPENDENT_ROUTE_AUDIT.md",
+    "/home/user/vcc/reports/multi_agent_scoreup/round_02_020_sprint/submission_route_audit_20261019T080755Z/AUDIT_RECORD.json"
+  ]
+}

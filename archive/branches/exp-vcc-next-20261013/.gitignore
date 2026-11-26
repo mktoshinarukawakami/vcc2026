@@ -1,0 +1,26 @@
+# raw / large data — never commit (CLAUDE.md R5)
+*.h5ad
+*.zip
+*.vcc
+data/raw/
+data/interim/
+data/processed/
+data/external/
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+build/
+dist/
+
+# uv
+uv.lock.tmp
+
+# scratch background-job stdout (not a project artifact — see reports/ for durable output)
+logs/
+
+# worktree-local R library (VIP audit; scripts/vip_r_setup.R)
+.r-lib/

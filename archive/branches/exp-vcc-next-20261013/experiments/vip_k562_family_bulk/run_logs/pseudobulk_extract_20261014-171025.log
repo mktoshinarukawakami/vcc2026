@@ -1,0 +1,50 @@
+bridge hashes ok (36 files) 11s
+aggregated 13919 cells into 2237 groups 41s
+{"group_total_eq_ncount_sum": 2237, "n_groups": 2237, "target_eq_sum_of_guides": true, "split_target_A_plus_B_eq_full": true, "split_ntc_A_plus_B_eq_full": true, "targets_plus_ntc_total": 222690400, "selected_cells_ncount_total": 222690400, "selected_total_conserved": true, "official_plus_dropped_eq_source": true, "dropped_feature_count_share_median": 0.025761793024309834, "ctrl_cells_selected": 0, "max_count_value": 23507, "uint64_headroom_ok": true, "unmeasured_official_counts_zero": true, "pass": true}
+deltas computed 47s
+{
+ "n_targets": 124,
+ "kd_measured": 124,
+ "kd_own_gene_delta_median": -0.8526741853785942,
+ "kd_frac_negative": 1.0,
+ "kd_frac_lt_minus0_5": 0.7741935483870968,
+ "guide_balanced_targets": 118,
+ "pooled_vs_guide_balanced_centered_cos_median": 0.8807853077199648,
+ "between_guide_cos_median": -0.007817153036219472,
+ "between_guide_sign_agree_median": 0.42,
+ "spearman_between_guide_cos_vs_min_guide_cells": 0.27993683542648223,
+ "spearman_between_guide_cos_vs_n_cells": -0.23447883838638284,
+ "nan_inf_in_measured_primary": 0,
+ "output_dir": "/home/user/vcc_exp/data/interim/vip_k562_filtered_pseudobulk",
+ "output_bytes": 558587222,
+ "seconds": 48.6
+}
+	Command being timed: "/home/user/vcc/.venv/bin/python scripts/vip_pseudobulk_extract.py"
+	User time (seconds): 105.26
+	System time (seconds): 14.76
+	Percent of CPU this job got: 244%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:49.05
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3134684
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2866
+	Minor (reclaiming a frame) page faults: 825535
+	Voluntary context switches: 4118
+	Involuntary context switches: 16117
+	Swaps: 0
+	File system inputs: 77062272
+	File system outputs: 1091192
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+CGROUP=/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/vip-pb-extract-20261014-171025.scope
+memory.max=4294967296 memory.swap.max=0
+memory.peak=4294967296 memory.swap.peak=0 memory.current=2719502336
+sampled_1s_peak anon=1410494464 file=4200697856
+memory.events: low 0 high 0 max 104301 oom 0 oom_kill 0 oom_group_kill 0 
+EXIT=0

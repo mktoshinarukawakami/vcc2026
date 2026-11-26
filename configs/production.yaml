@@ -1,0 +1,66 @@
+# Production MODEL config for the spec-driven pipeline (2026-10-14, item 1 of the final-spec preflight).
+# Contexts, per-context target lists, output cells per context-target, the gene axis and control files are NOT
+# here: they come from the NormalizedSubmissionSpec an adapter builds (src/vcc2026/production/adapters/).
+# Run: scripts/production/run_pipeline.py --root <worktree> --spec <spec.json> --config configs/production.yaml
+canonical_output_cells: 400   # the per-target cell count every model component is calibrated on (B/claim budget,
+                              # collapse k, emitter, c_ctrl groups); other values stop before rendering
+preflight:                    # expectation checks only (the pipeline itself never loops over these numbers)
+  expected_context_count: 3
+  expected_gene_count: 18533
+calibration:
+  gene_axis_sha256: e7f9a3f37c34fac61d98d2478eceec0806e2dffd19df49c7b9eb2f258fa42529   # list sha of the official 18,533-gene axis
+
+# Stage "dmat": the D-matrix builder (scripts/build_vcc_submission_v11_topline.py, V11_ABLATE_ONLY=1, stage job file).
+dmat:
+  common_env:
+    V11_WEIGHTS: ratio
+    V11_WEIGHTS_RATIO: "3:1:1"
+    V11_NO_STRUCT: "1"
+    V11_SHRINK: "0.6"
+    V11_ZRAMP: "1"
+    V11_LFC_CLIP_MULT: "1.0"
+    RENDERER_CTRLCOV_SOLVER: svds
+    V11_ABLATE_ONLY: "1"
+  cpm_env:                 # CPM side + per-target norm source
+    V11_PSEUDO_COUNT: "100000"
+  pb_env:                  # pseudobulk direction source
+    V11_PSEUDO_COUNT: "300000"
+    V11_VOTE_AGREEMENT_SHRINK: "0.5"
+
+render:
+  k_collapse: 200
+  untested_cpm_below: 5.0
+  pool_k: 4                    # control cells pooled per output cell (render_context POOL_K)
+  pb_amplitude_abs: 0.2        # pb amplitude ratio = pb_amplitude_abs / pb_reference_shrink (= 0.2/0.6 exactly)
+  pb_reference_shrink: 0.6
+  budget_ts: 50000.0           # TS of the B/claim budget and c_ctrl jackknife
+  m_initial_guess_for_mock_only: 1.6   # --first-n compatibility / mock renders ONLY; never a final m (item 2b)
+  m_policy:                    # final adapters: per-context calibration (vcc2026.production.m_policy)
+    mode: calibrate_b_claim
+    target_ratio: 0.95         # m = calibration_m * sqrt(target_ratio / (B/claim at calibration_m))
+    accepted_min: 0.94         # final B/claim outside [accepted_min, accepted_max] -> STOP
+    accepted_max: 0.96
+    calibration_m: 1.0         # amplitude of the calibration render
+    m_cap: 1.7                 # derived m above this -> STOP (no clamping)
+
+output_limits:             # output validation (item 2c), the same caps `vcc prep` enforces
+  max_counts_per_cell: 1000000
+  max_stored_entries: 4750000000   # 4.75e9
+
+gates:                     # any failure stops the pipeline (exit code 2), nothing downstream runs
+  b_over_claim_max: 1.0
+  diffcos_median_min: 0.98
+  diffcos_low: 0.9
+  diffcos_low_max: 10
+
+estimates:                 # measured costs used ONLY for the preflight's linear runtime / disk projection
+  basis: rehearsal1 2026-10-12 (production pipeline clean run), linear in total context-targets
+  basis_contexts: 3
+  basis_targets_per_context: 300
+  seconds: {pairs: 120, dmat_cpm: 9596, dmat_pb: 11075, prom: 60, nb50: 120, render: 3680}
+  peak_ram_gib: {dmat: 20.0, render: 20.0, prep: 61.0}
+  disk_gib_per_context: {dmat: 0.25, render: 1.4}
+
+prep:
+  tmpdir: data/interim/_preptmp   # must be on the large disk, never /tmp (13GB tmpfs)
+  min_free_gb: 80

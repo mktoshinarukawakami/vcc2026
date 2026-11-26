@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "reviewed_utc": "2026-10-19T07:59:09.819047+00:00",
+  "review_scope": "Read-only final review of installed requested reports; no evaluation or project module import",
+  "checks": {
+    "21_ordered_items": true,
+    "best_FAIL_alpha_None_primary_TEST_NOT_APPLICABLE": true,
+    "alpha1_clearly_information_only": true,
+    "all_24_best_and_24_Safe_reported_TEST_values_match_installed_JSON_to_printed_precision": true,
+    "six_statistical_gates_each_required_3_of_4_integrity_each_required_4_of_4": true,
+    "per_fold_flags_and_gate_counts_match_persisted_best_alpha1": true,
+    "MSE_gate_caption_explicit_relative_reduction": true,
+    "guide_provisional_and_NOT_CHECKED": true,
+    "source_worker_identity_UNKNOWN_and_prior_authorization_UNKNOWN": true,
+    "original_PB_current_full_SHA_UNVERIFIED_not_recomputed": true,
+    "old_seriality_violation_inference_explicitly_SUPERSEDED": true,
+    "full_split_selection_grid_SHA_reported": true,
+    "PB_route_STOP_and_STATE_NOT_EVALUATED": true,
+    "installed_two_report_hashes_match_final_verification_record": true,
+    "cache_absent_exact_deleted_sizes_reported": true,
+    "authorized_scope_two_reports_one_disposable_cache_production_changes_zero_submissions_zero": true
+  },
+  "blockers_for_requested_reporting_work": [],
+  "scientific_and_future_execution_limits": "Guide/cell/source eligibility and production blockers remain documented; PASS here is report consistency, not model acceptance or approval for further execution. PB route remains stopped.",
+  "deleted_cache": {
+    "apparent_bytes": 8319883859,
+    "allocated_bytes": 8319922176,
+    "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/_tmp_uncompressed",
+    "basis": "Existing cleanup record; cache absence directly rechecked. Deleted byte totals cannot be independently remeasured after removal."
+  },
+  "sources_sha256": {
+    "/home/user/vcc/reports/multi_agent_scoreup/round_02_020_sprint/ROUND2_TRACK_A_REPORT.md": "5d62b59cf49e4440f730fefea348527ea472a387da1ae7d72267d3a6c7ac5148",
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/SEALED_RESULTS.md": "0076736be14677415009e729825a8b130790bd30cb633e9516460175821b0ce8",
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/sealed_results.json": "213be112d0a79521c7aceea187d3e41778ae2df892a4509ccf424ffc9ac22346",
+    "/home/user/vcc/reports/multi_agent_scoreup/round_02_020_sprint/codex_handoff_20261019T051654Z/CACHE_CLEANUP_RECORD.json": "aaaa6c96e12dc775b243f37178a07afc47a7ee498e62822cb9c6cadfc95c6db7",
+    "/home/user/vcc/reports/multi_agent_scoreup/round_02_020_sprint/codex_handoff_20261019T051654Z/FINAL_VERIFICATION.json": "2313916cf5da0eede05423a2fc39c0c0ba8c32a82bcf8c2d03099b730754107b"
+  },
+  "previous_independent_stage_review": "2050 checks PASS before numeric-preserving editorial correction; raw best/zero/mean embedded equality and SHA matched",
+  "resources": {
+    "final_consistency_script_elapsed_s": 0.014949301999877207,
+    "final_consistency_script_max_rss_kib": 19716,
+    "this_record_script_elapsed_s": 0.0007321550001506694,
+    "this_record_script_max_rss_kib": 17832
+  },
+  "actions": {
+    "safe_changes": 0,
+    "model_evaluations": 0,
+    "heavy_jobs": 0,
+    "submissions": 0,
+    "existing_file_edits": 0
+  }
+}

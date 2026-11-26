@@ -1,0 +1,46 @@
+{
+  "recorded_utc": "2026-10-19T12:44:59.264Z",
+  "scope": "Read-only escalation recovered visibility; no settings changed; no job scope launched",
+  "results": [
+    {
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "386d00",
+        "wall_time_seconds": 0.209562176,
+        "exit_code": 0,
+        "original_token_count": 41,
+        "output": "ActiveState=active\nSlice=-.slice\nControlGroup=/user.slice/user-1000.slice/user@1000.service/app.slice\nMemoryHigh=infinity\nMemoryMax=infinity\nMemorySwapMax=infinity\n"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "9d743b",
+        "wall_time_seconds": 0.3820452,
+        "exit_code": 0,
+        "original_token_count": 149,
+        "output": "�d���ݒ�� GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (�o�����X)\r\n  GUID �G�C���A�X: SCHEME_BALANCED\r\n  �T�u�O���[�v�� GUID: 238c9fa8-0aad-41ed-83f4-97be242c8f20  (�X���[�v)\r\n    GUID �G�C���A�X: SUB_SLEEP\r\n    �d���ݒ�� GUID: 29f6c1db-86da-48c5-9fdb-f2b67b1f44da  (���̎��Ԃ��o�ߌ�X���[�v����)\r\n      GUID �G�C���A�X: STANDBYIDLE\r\n      ���p�\\�Ȑݒ�̍ŏ��l: 0x00000000\r\n      ���p�\\�Ȑݒ�̍ő�l: 0xffffffff\r\n      ���p�\\�Ȑݒ�̑���: 0x00000001\r\n      ���p�\\�Ȑݒ�̒P��: �b\r\n    ���݂� AC �d���ݒ�̃C���f�b�N�X: 0x000000b4\r\n    ���݂� DC �d���ݒ�̃C���f�b�N�X: 0x000000b4\r\n\r\n"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "07a60b",
+        "wall_time_seconds": 0.797756512,
+        "exit_code": 0,
+        "original_token_count": 26,
+        "output": "�d���ݒ�� GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (�o�����X)\r\n  GUID �G�C���A�X: SCHEME_BALANCED\r\n"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "f540c2",
+        "wall_time_seconds": 1.803294977,
+        "exit_code": 0,
+        "original_token_count": 15,
+        "output": "{\"cbc_reboot_pending\":false,\"wu_reboot_required\":false}\r\n"
+      }
+    }
+  ]
+}

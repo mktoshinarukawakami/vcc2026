@@ -1,0 +1,3306 @@
+{
+  "summary": {
+    "guide_rows_across_partitions": 410,
+    "noncontrol_raw_targets": 300,
+    "pb_targets": 300,
+    "raw_targets_not_in_pb_symbols": [
+      "TAZ"
+    ],
+    "pb_symbols_not_in_raw_targets": [
+      "TAFAZZIN"
+    ],
+    "cell_count_mismatch_common_symbols": 0,
+    "identical_control_cell_batch_guide_tuples_all_three": true,
+    "unique_control_cell_batch_guide_tuples": 38176,
+    "guide_count_fields": 410,
+    "counts_expression_read": false,
+    "wall_seconds": 0.29171204566955566,
+    "max_rss_MiB": 121.93359375,
+    "raw_guide_target_mapping_to_pb_covers_all_300": true,
+    "canonical_target_cell_count_mismatches": 0,
+    "canonical_unmapped_raw_targets": [],
+    "raw_TAZ_maps_to": "TAFAZZIN"
+  },
+  "ledger": [
+    {
+      "partition": "train",
+      "target_symbol_raw": "ACAT2",
+      "dual_guide_id": "ACAT2_P1P2_A|ACAT2_P1P2_B",
+      "n_cells": 1765,
+      "target_ensembl": "ENSG00000120437",
+      "target_symbol_pb": "ACAT2"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "ACVR1B",
+      "dual_guide_id": "ACVR1B_P1P2_A|ACVR1B_P1P2_B",
+      "n_cells": 1400,
+      "target_ensembl": "ENSG00000135503",
+      "target_symbol_pb": "ACVR1B"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "AKT2",
+      "dual_guide_id": "AKT2_P1P2_A|AKT2_P1P2_B",
+      "n_cells": 938,
+      "target_ensembl": "ENSG00000105221",
+      "target_symbol_pb": "AKT2"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "ANTXR1",
+      "dual_guide_id": "ANTXR1_P1P2_A|ANTXR1_P1P2_B",
+      "n_cells": 1448,
+      "target_ensembl": "ENSG00000169604",
+      "target_symbol_pb": "ANTXR1"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "ARID1A",
+      "dual_guide_id": "ARID1A_P1P2_A|ARID1A_P1P2_B",
+      "n_cells": 1256,
+      "target_ensembl": "ENSG00000117713",
+      "target_symbol_pb": "ARID1A"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "ATM",
+      "dual_guide_id": "ATM_P1P2_A|ATM_P1P2_B",
+      "n_cells": 455,
+      "target_ensembl": "ENSG00000149311",
+      "target_symbol_pb": "ATM"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "ATP1B1",
+      "dual_guide_id": "ATP1B1_P1P2_A|ATP1B1_P1P2_B",
+      "n_cells": 2121,
+      "target_ensembl": "ENSG00000143153",
+      "target_symbol_pb": "ATP1B1"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "ATP6V0B",
+      "dual_guide_id": "ATP6V0B_P1P2_A|ATP6V0B_P1P2_B",
+      "n_cells": 245,
+      "target_ensembl": "ENSG00000117410",
+      "target_symbol_pb": "ATP6V0B"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "ATP6V0C",
+      "dual_guide_id": "ATP6V0C_P1P2_A|ATP6V0C_P1P2_B",
+      "n_cells": 33,
+      "target_ensembl": "ENSG00000185883",
+      "target_symbol_pb": "ATP6V0C"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "BIRC2",
+      "dual_guide_id": "BIRC2_P1P2_A|BIRC2_P1P2_B",
+      "n_cells": 1116,
+      "target_ensembl": "ENSG00000110330",
+      "target_symbol_pb": "BIRC2"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "BRD9",
+      "dual_guide_id": "BRD9_P1P2_A|BRD9_P1P2_B",
+      "n_cells": 67,
+      "target_ensembl": "ENSG00000028310",
+      "target_symbol_pb": "BRD9"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "C1QBP",
+      "dual_guide_id": "C1QBP_P1P2_A|C1QBP_P1P2_B",
+      "n_cells": 711,
+      "target_ensembl": "ENSG00000108561",
+      "target_symbol_pb": "C1QBP"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "CALM3",
+      "dual_guide_id": "CALM3_ENST00000291295.9_A|CALM3_ENST00000291295.9_B",
+      "n_cells": 681,
+      "target_ensembl": "ENSG00000160014",
+      "target_symbol_pb": "CALM3"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "CAMSAP2",
+      "dual_guide_id": "CAMSAP2_P1P2_A|CAMSAP2_P1P2_B",
+      "n_cells": 1750,
+      "target_ensembl": "ENSG00000118200",
+      "target_symbol_pb": "CAMSAP2"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "CASP2",
+      "dual_guide_id": "CASP2_P1P2_A|CASP2_P1P2_B",
+      "n_cells": 1590,
+      "target_ensembl": "ENSG00000106144",
+      "target_symbol_pb": "CASP2"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "CASP3",
+      "dual_guide_id": "CASP3_P1P2_A|CASP3_P1P2_B",
+      "n_cells": 1037,
+      "target_ensembl": "ENSG00000164305",
+      "target_symbol_pb": "CASP3"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "CAST",
+      "dual_guide_id": "CAST_P1_A|CAST_P1_B",
+      "n_cells": 894,
+      "target_ensembl": "ENSG00000153113",
+      "target_symbol_pb": "CAST"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "CAST",
+      "dual_guide_id": "CAST_P2_A|CAST_P2_B",
+      "n_cells": 1358,
+      "target_ensembl": "ENSG00000153113",
+      "target_symbol_pb": "CAST"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "CDCA2",
+      "dual_guide_id": "CDCA2_P1P2_A|CDCA2_P1P2_B",
+      "n_cells": 1717,
+      "target_ensembl": "ENSG00000184661",
+      "target_symbol_pb": "CDCA2"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "CENPO",
+      "dual_guide_id": "CENPO_P1P2_A|CENPO_P1P2_B",
+      "n_cells": 1193,
+      "target_ensembl": "ENSG00000138092",
+      "target_symbol_pb": "CENPO"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "CHMP3",
+      "dual_guide_id": "CHMP3_P1P2_A|CHMP3_P1P2_B",
+      "n_cells": 1168,
+      "target_ensembl": "ENSG00000115561",
+      "target_symbol_pb": "CHMP3"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "CLDN6",
+      "dual_guide_id": "CLDN6_P1P2_A|CLDN6_P1P2_B",
+      "n_cells": 864,
+      "target_ensembl": "ENSG00000184697",
+      "target_symbol_pb": "CLDN6"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "CLDN7",
+      "dual_guide_id": "CLDN7_P1P2_A|CLDN7_P1P2_B",
+      "n_cells": 1303,
+      "target_ensembl": "ENSG00000181885",
+      "target_symbol_pb": "CLDN7"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "CREG1",
+      "dual_guide_id": "CREG1_P1P2_A|CREG1_P1P2_B",
+      "n_cells": 1703,
+      "target_ensembl": "ENSG00000143162",
+      "target_symbol_pb": "CREG1"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "DAXX",
+      "dual_guide_id": "DAXX_P1_A|DAXX_P1_B",
+      "n_cells": 350,
+      "target_ensembl": "ENSG00000204209",
+      "target_symbol_pb": "DAXX"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "DAXX",
+      "dual_guide_id": "DAXX_P2_A|DAXX_P2_B",
+      "n_cells": 982,
+      "target_ensembl": "ENSG00000204209",
+      "target_symbol_pb": "DAXX"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "DHCR24",
+      "dual_guide_id": "DHCR24_P1P2_A|DHCR24_P1P2_B",
+      "n_cells": 1420,
+      "target_ensembl": "ENSG00000116133",
+      "target_symbol_pb": "DHCR24"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "DHX36",
+      "dual_guide_id": "DHX36_P1P2_A|DHX36_P1P2_B",
+      "n_cells": 1392,
+      "target_ensembl": "ENSG00000174953",
+      "target_symbol_pb": "DHX36"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "DLG5",
+      "dual_guide_id": "DLG5_P1P2_A|DLG5_P1P2_B",
+      "n_cells": 864,
+      "target_ensembl": "ENSG00000151208",
+      "target_symbol_pb": "DLG5"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "DNAJA3",
+      "dual_guide_id": "DNAJA3_P1P2_A|DNAJA3_P1P2_B",
+      "n_cells": 65,
+      "target_ensembl": "ENSG00000103423",
+      "target_symbol_pb": "DNAJA3"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "DNMT1",
+      "dual_guide_id": "DNMT1_P1P2_A|DNMT1_P1P2_B",
+      "n_cells": 893,
+      "target_ensembl": "ENSG00000130816",
+      "target_symbol_pb": "DNMT1"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "DZIP3",
+      "dual_guide_id": "DZIP3_P1P2_A|DZIP3_P1P2_B",
+      "n_cells": 447,
+      "target_ensembl": "ENSG00000198919",
+      "target_symbol_pb": "DZIP3"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "EID2",
+      "dual_guide_id": "EID2_P1P2_A|EID2_P1P2_B",
+      "n_cells": 1167,
+      "target_ensembl": "ENSG00000176396",
+      "target_symbol_pb": "EID2"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "EIF4B",
+      "dual_guide_id": "EIF4B_P1P2_A|EIF4B_P1P2_B",
+      "n_cells": 1585,
+      "target_ensembl": "ENSG00000063046",
+      "target_symbol_pb": "EIF4B"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "EPB41L2",
+      "dual_guide_id": "EPB41L2_P1P2_A|EPB41L2_P1P2_B",
+      "n_cells": 219,
+      "target_ensembl": "ENSG00000079819",
+      "target_symbol_pb": "EPB41L2"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "EPHB4",
+      "dual_guide_id": "EPHB4_P1P2_A|EPHB4_P1P2_B",
+      "n_cells": 241,
+      "target_ensembl": "ENSG00000196411",
+      "target_symbol_pb": "EPHB4"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "ETV4",
+      "dual_guide_id": "ETV4_P1P2_A|ETV4_P1P2_B",
+      "n_cells": 263,
+      "target_ensembl": "ENSG00000175832",
+      "target_symbol_pb": "ETV4"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "EWSR1",
+      "dual_guide_id": "EWSR1_P1P2_A|EWSR1_P1P2_B",
+      "n_cells": 538,
+      "target_ensembl": "ENSG00000182944",
+      "target_symbol_pb": "EWSR1"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "FDPS",
+      "dual_guide_id": "FDPS_P1P2_A|FDPS_P1P2_B",
+      "n_cells": 154,
+      "target_ensembl": "ENSG00000160752",
+      "target_symbol_pb": "FDPS"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "FOXH1",
+      "dual_guide_id": "FOXH1_P1P2_A|FOXH1_P1P2_B",
+      "n_cells": 1967,
+      "target_ensembl": "ENSG00000160973",
+      "target_symbol_pb": "FOXH1"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "GSK3B",
+      "dual_guide_id": "GSK3B_P1P2_A|GSK3B_P1P2_B",
+      "n_cells": 1059,
+      "target_ensembl": "ENSG00000082701",
+      "target_symbol_pb": "GSK3B"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "HAT1",
+      "dual_guide_id": "HAT1_P1P2_A|HAT1_P1P2_B",
+      "n_cells": 1025,
+      "target_ensembl": "ENSG00000128708",
+      "target_symbol_pb": "HAT1"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "HIRA",
+      "dual_guide_id": "HIRA_P1_A|HIRA_P1_B",
+      "n_cells": 2888,
+      "target_ensembl": "ENSG00000100084",
+      "target_symbol_pb": "HIRA"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "HIRA",
+      "dual_guide_id": "HIRA_P2_A|HIRA_P2_B",
+      "n_cells": 519,
+      "target_ensembl": "ENSG00000100084",
+      "target_symbol_pb": "HIRA"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "HMGB2",
+      "dual_guide_id": "HMGB2_P1P2_A|HMGB2_P1P2_B",
+      "n_cells": 1487,
+      "target_ensembl": "ENSG00000164104",
+      "target_symbol_pb": "HMGB2"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "HMGN1",
+      "dual_guide_id": "HMGN1_P1P2_A|HMGN1_P1P2_B",
+      "n_cells": 2004,
+      "target_ensembl": "ENSG00000205581",
+      "target_symbol_pb": "HMGN1"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "HSBP1",
+      "dual_guide_id": "HSBP1_P1P2_A|HSBP1_P1P2_B",
+      "n_cells": 166,
+      "target_ensembl": "ENSG00000230989",
+      "target_symbol_pb": "HSBP1"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "IDE",
+      "dual_guide_id": "IDE_P1P2_A|IDE_P1P2_B",
+      "n_cells": 2248,
+      "target_ensembl": "ENSG00000119912",
+      "target_symbol_pb": "IDE"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "IGF2R",
+      "dual_guide_id": "IGF2R_P1P2_A|IGF2R_P1P2_B",
+      "n_cells": 3109,
+      "target_ensembl": "ENSG00000197081",
+      "target_symbol_pb": "IGF2R"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "IKBKG",
+      "dual_guide_id": "IKBKG_P1P2_A|IKBKG_P1P2_B",
+      "n_cells": 790,
+      "target_ensembl": "ENSG00000269335",
+      "target_symbol_pb": "IKBKG"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "INSIG1",
+      "dual_guide_id": "INSIG1_P1P2_A|INSIG1_P1P2_B",
+      "n_cells": 1363,
+      "target_ensembl": "ENSG00000186480",
+      "target_symbol_pb": "INSIG1"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "IRF3",
+      "dual_guide_id": "IRF3_P1P2_A|IRF3_P1P2_B",
+      "n_cells": 985,
+      "target_ensembl": "ENSG00000126456",
+      "target_symbol_pb": "IRF3"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "KAT2A",
+      "dual_guide_id": "KAT2A_P1P2_A|KAT2A_P1P2_B",
+      "n_cells": 2120,
+      "target_ensembl": "ENSG00000108773",
+      "target_symbol_pb": "KAT2A"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "KDM1A",
+      "dual_guide_id": "KDM1A_P1P2_A|KDM1A_P1P2_B",
+      "n_cells": 352,
+      "target_ensembl": "ENSG00000004487",
+      "target_symbol_pb": "KDM1A"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "KDM2B",
+      "dual_guide_id": "KDM2B_ENST00000377069.4_A|KDM2B_ENST00000377069.4_B",
+      "n_cells": 1148,
+      "target_ensembl": "ENSG00000089094",
+      "target_symbol_pb": "KDM2B"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "KDM2B",
+      "dual_guide_id": "KDM2B_ENST00000377071.4_A|KDM2B_ENST00000377071.4_B",
+      "n_cells": 994,
+      "target_ensembl": "ENSG00000089094",
+      "target_symbol_pb": "KDM2B"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "KDR",
+      "dual_guide_id": "KDR_P1P2_A|KDR_P1P2_B",
+      "n_cells": 2056,
+      "target_ensembl": "ENSG00000128052",
+      "target_symbol_pb": "KDR"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "KIF1B",
+      "dual_guide_id": "KIF1B_P1P2_A|KIF1B_P1P2_B",
+      "n_cells": 2407,
+      "target_ensembl": "ENSG00000054523",
+      "target_symbol_pb": "KIF1B"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "KIF20A",
+      "dual_guide_id": "KIF20A_P1P2_A|KIF20A_P1P2_B",
+      "n_cells": 183,
+      "target_ensembl": "ENSG00000112984",
+      "target_symbol_pb": "KIF20A"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "KLF10",
+      "dual_guide_id": "KLF10_P1_A|KLF10_P1_B",
+      "n_cells": 449,
+      "target_ensembl": "ENSG00000155090",
+      "target_symbol_pb": "KLF10"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "KLF10",
+      "dual_guide_id": "KLF10_P2_A|KLF10_P2_B",
+      "n_cells": 1483,
+      "target_ensembl": "ENSG00000155090",
+      "target_symbol_pb": "KLF10"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "LAD1",
+      "dual_guide_id": "LAD1_P1P2_A|LAD1_P1P2_B",
+      "n_cells": 1361,
+      "target_ensembl": "ENSG00000159166",
+      "target_symbol_pb": "LAD1"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "LRPPRC",
+      "dual_guide_id": "LRPPRC_P1P2_A|LRPPRC_P1P2_B",
+      "n_cells": 1053,
+      "target_ensembl": "ENSG00000138095",
+      "target_symbol_pb": "LRPPRC"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "LZTR1",
+      "dual_guide_id": "LZTR1_P1P2_A|LZTR1_P1P2_B",
+      "n_cells": 1381,
+      "target_ensembl": "ENSG00000099949",
+      "target_symbol_pb": "LZTR1"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "MAP1B",
+      "dual_guide_id": "MAP1B_P1P2_A|MAP1B_P1P2_B",
+      "n_cells": 784,
+      "target_ensembl": "ENSG00000131711",
+      "target_symbol_pb": "MAP1B"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "MAP3K7",
+      "dual_guide_id": "MAP3K7_P1P2_A|MAP3K7_P1P2_B",
+      "n_cells": 2019,
+      "target_ensembl": "ENSG00000135341",
+      "target_symbol_pb": "MAP3K7"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "MAPKAPK2",
+      "dual_guide_id": "MAPKAPK2_P1P2_A|MAPKAPK2_P1P2_B",
+      "n_cells": 2196,
+      "target_ensembl": "ENSG00000162889",
+      "target_symbol_pb": "MAPKAPK2"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "MAST2",
+      "dual_guide_id": "MAST2_P1P2_A|MAST2_P1P2_B",
+      "n_cells": 1029,
+      "target_ensembl": "ENSG00000086015",
+      "target_symbol_pb": "MAST2"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "MAU2",
+      "dual_guide_id": "MAU2_P1P2_A|MAU2_P1P2_B",
+      "n_cells": 1021,
+      "target_ensembl": "ENSG00000129933",
+      "target_symbol_pb": "MAU2"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "MBTPS1",
+      "dual_guide_id": "MBTPS1_P1P2_A|MBTPS1_P1P2_B",
+      "n_cells": 626,
+      "target_ensembl": "ENSG00000140943",
+      "target_symbol_pb": "MBTPS1"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "MED1",
+      "dual_guide_id": "MED1_P1P2_A|MED1_P1P2_B",
+      "n_cells": 407,
+      "target_ensembl": "ENSG00000125686",
+      "target_symbol_pb": "MED1"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "MED12",
+      "dual_guide_id": "MED12_P1P2_A|MED12_P1P2_B",
+      "n_cells": 2766,
+      "target_ensembl": "ENSG00000184634",
+      "target_symbol_pb": "MED12"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "MED13",
+      "dual_guide_id": "MED13_P1P2_A|MED13_P1P2_B",
+      "n_cells": 2787,
+      "target_ensembl": "ENSG00000108510",
+      "target_symbol_pb": "MED13"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "MED13L",
+      "dual_guide_id": "MED13L_P1P2_A|MED13L_P1P2_B",
+      "n_cells": 2469,
+      "target_ensembl": "ENSG00000123066",
+      "target_symbol_pb": "MED13L"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "MED24",
+      "dual_guide_id": "MED24_P1P2_A|MED24_P1P2_B",
+      "n_cells": 455,
+      "target_ensembl": "ENSG00000008838",
+      "target_symbol_pb": "MED24"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "METTL14",
+      "dual_guide_id": "METTL14_P1P2_A|METTL14_P1P2_B",
+      "n_cells": 468,
+      "target_ensembl": "ENSG00000145388",
+      "target_symbol_pb": "METTL14"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "METTL17",
+      "dual_guide_id": "METTL17_P1P2_A|METTL17_P1P2_B",
+      "n_cells": 790,
+      "target_ensembl": "ENSG00000165792",
+      "target_symbol_pb": "METTL17"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "METTL3",
+      "dual_guide_id": "METTL3_P1P2_A|METTL3_P1P2_B",
+      "n_cells": 498,
+      "target_ensembl": "ENSG00000165819",
+      "target_symbol_pb": "METTL3"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "MKI67",
+      "dual_guide_id": "MKI67_P1P2_A|MKI67_P1P2_B",
+      "n_cells": 968,
+      "target_ensembl": "ENSG00000148773",
+      "target_symbol_pb": "MKI67"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "MTA1",
+      "dual_guide_id": "MTA1_P1P2_A|MTA1_P1P2_B",
+      "n_cells": 1434,
+      "target_ensembl": "ENSG00000182979",
+      "target_symbol_pb": "MTA1"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "NCK2",
+      "dual_guide_id": "NCK2_P1P2_A|NCK2_P1P2_B",
+      "n_cells": 2929,
+      "target_ensembl": "ENSG00000071051",
+      "target_symbol_pb": "NCK2"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "NDUFB4",
+      "dual_guide_id": "NDUFB4_P1P2_A|NDUFB4_P1P2_B",
+      "n_cells": 1413,
+      "target_ensembl": "ENSG00000065518",
+      "target_symbol_pb": "NDUFB4"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "NDUFB6",
+      "dual_guide_id": "NDUFB6_P1P2_A|NDUFB6_P1P2_B",
+      "n_cells": 863,
+      "target_ensembl": "ENSG00000165264",
+      "target_symbol_pb": "NDUFB6"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "NISCH",
+      "dual_guide_id": "NISCH_P1P2_A|NISCH_P1P2_B",
+      "n_cells": 2101,
+      "target_ensembl": "ENSG00000010322",
+      "target_symbol_pb": "NISCH"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "NIT1",
+      "dual_guide_id": "NIT1_P1P2_A|NIT1_P1P2_B",
+      "n_cells": 1287,
+      "target_ensembl": "ENSG00000158793",
+      "target_symbol_pb": "NIT1"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "NRAS",
+      "dual_guide_id": "NRAS_P1P2_A|NRAS_P1P2_B",
+      "n_cells": 1172,
+      "target_ensembl": "ENSG00000213281",
+      "target_symbol_pb": "NRAS"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "NREP",
+      "dual_guide_id": "NREP_P1P2_A|NREP_P1P2_B",
+      "n_cells": 352,
+      "target_ensembl": "ENSG00000134986",
+      "target_symbol_pb": "NREP"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "OXA1L",
+      "dual_guide_id": "OXA1L_P1P2_A|OXA1L_P1P2_B",
+      "n_cells": 63,
+      "target_ensembl": "ENSG00000155463",
+      "target_symbol_pb": "OXA1L"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "OXCT1",
+      "dual_guide_id": "OXCT1_P1P2_A|OXCT1_P1P2_B",
+      "n_cells": 740,
+      "target_ensembl": "ENSG00000083720",
+      "target_symbol_pb": "OXCT1"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "PAGR1",
+      "dual_guide_id": "PAGR1_P1P2_A|PAGR1_P1P2_B",
+      "n_cells": 1953,
+      "target_ensembl": "ENSG00000280789",
+      "target_symbol_pb": "PAGR1"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "PBX1",
+      "dual_guide_id": "PBX1_P1P2_A|PBX1_P1P2_B",
+      "n_cells": 2313,
+      "target_ensembl": "ENSG00000185630",
+      "target_symbol_pb": "PBX1"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "PHF10",
+      "dual_guide_id": "PHF10_P1P2_A|PHF10_P1P2_B",
+      "n_cells": 450,
+      "target_ensembl": "ENSG00000130024",
+      "target_symbol_pb": "PHF10"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "PHF14",
+      "dual_guide_id": "PHF14_P1P2_A|PHF14_P1P2_B",
+      "n_cells": 899,
+      "target_ensembl": "ENSG00000106443",
+      "target_symbol_pb": "PHF14"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "PLCB3",
+      "dual_guide_id": "PLCB3_P1P2_A|PLCB3_P1P2_B",
+      "n_cells": 1110,
+      "target_ensembl": "ENSG00000149782",
+      "target_symbol_pb": "PLCB3"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "PMEL",
+      "dual_guide_id": "PMEL_P1P2_A|PMEL_P1P2_B",
+      "n_cells": 356,
+      "target_ensembl": "ENSG00000185664",
+      "target_symbol_pb": "PMEL"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "PMS1",
+      "dual_guide_id": "PMS1_P1P2_A|PMS1_P1P2_B",
+      "n_cells": 1100,
+      "target_ensembl": "ENSG00000064933",
+      "target_symbol_pb": "PMS1"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "POLB",
+      "dual_guide_id": "POLB_P1P2_A|POLB_P1P2_B",
+      "n_cells": 1905,
+      "target_ensembl": "ENSG00000070501",
+      "target_symbol_pb": "POLB"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "PRCP",
+      "dual_guide_id": "PRCP_P1_A|PRCP_P1_B",
+      "n_cells": 3415,
+      "target_ensembl": "ENSG00000137509",
+      "target_symbol_pb": "PRCP"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "PRCP",
+      "dual_guide_id": "PRCP_P2_A|PRCP_P2_B",
+      "n_cells": 916,
+      "target_ensembl": "ENSG00000137509",
+      "target_symbol_pb": "PRCP"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "PRDM14",
+      "dual_guide_id": "PRDM14_P1P2_A|PRDM14_P1P2_B",
+      "n_cells": 359,
+      "target_ensembl": "ENSG00000147596",
+      "target_symbol_pb": "PRDM14"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "PRR12",
+      "dual_guide_id": "PRR12_P1P2_A|PRR12_P1P2_B",
+      "n_cells": 1286,
+      "target_ensembl": "ENSG00000126464",
+      "target_symbol_pb": "PRR12"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "PTPN1",
+      "dual_guide_id": "PTPN1_P1P2_A|PTPN1_P1P2_B",
+      "n_cells": 2195,
+      "target_ensembl": "ENSG00000196396",
+      "target_symbol_pb": "PTPN1"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "RAB3B",
+      "dual_guide_id": "RAB3B_P1P2_A|RAB3B_P1P2_B",
+      "n_cells": 594,
+      "target_ensembl": "ENSG00000169213",
+      "target_symbol_pb": "RAB3B"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "RAF1",
+      "dual_guide_id": "RAF1_P1P2_A|RAF1_P1P2_B",
+      "n_cells": 791,
+      "target_ensembl": "ENSG00000132155",
+      "target_symbol_pb": "RAF1"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "RNF2",
+      "dual_guide_id": "RNF2_P1P2_A|RNF2_P1P2_B",
+      "n_cells": 1844,
+      "target_ensembl": "ENSG00000121481",
+      "target_symbol_pb": "RNF2"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "RNF20",
+      "dual_guide_id": "RNF20_P1P2_A|RNF20_P1P2_B",
+      "n_cells": 47,
+      "target_ensembl": "ENSG00000155827",
+      "target_symbol_pb": "RNF20"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "RRM1",
+      "dual_guide_id": "RRM1_P1P2_A|RRM1_P1P2_B",
+      "n_cells": 638,
+      "target_ensembl": "ENSG00000167325",
+      "target_symbol_pb": "RRM1"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "SAFB",
+      "dual_guide_id": "SAFB_P1P2_A|SAFB_P1P2_B",
+      "n_cells": 827,
+      "target_ensembl": "ENSG00000160633",
+      "target_symbol_pb": "SAFB"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "SALL4",
+      "dual_guide_id": "SALL4_P1P2_A|SALL4_P1P2_B",
+      "n_cells": 180,
+      "target_ensembl": "ENSG00000101115",
+      "target_symbol_pb": "SALL4"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "SDC1",
+      "dual_guide_id": "SDC1_P1P2_A|SDC1_P1P2_B",
+      "n_cells": 215,
+      "target_ensembl": "ENSG00000115884",
+      "target_symbol_pb": "SDC1"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "SEC62",
+      "dual_guide_id": "SEC62_P1P2_A|SEC62_P1P2_B",
+      "n_cells": 286,
+      "target_ensembl": "ENSG00000008952",
+      "target_symbol_pb": "SEC62"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "SHPRH",
+      "dual_guide_id": "SHPRH_P1P2_A|SHPRH_P1P2_B",
+      "n_cells": 241,
+      "target_ensembl": "ENSG00000146414",
+      "target_symbol_pb": "SHPRH"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "SIN3B",
+      "dual_guide_id": "SIN3B_P1P2_A|SIN3B_P1P2_B",
+      "n_cells": 586,
+      "target_ensembl": "ENSG00000127511",
+      "target_symbol_pb": "SIN3B"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "SIX4",
+      "dual_guide_id": "SIX4_P1P2_A|SIX4_P1P2_B",
+      "n_cells": 642,
+      "target_ensembl": "ENSG00000100625",
+      "target_symbol_pb": "SIX4"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "SLC25A3",
+      "dual_guide_id": "SLC25A3_P1P2_A|SLC25A3_P1P2_B",
+      "n_cells": 805,
+      "target_ensembl": "ENSG00000075415",
+      "target_symbol_pb": "SLC25A3"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "SLC39A6",
+      "dual_guide_id": "SLC39A6_P1P2_A|SLC39A6_P1P2_B",
+      "n_cells": 178,
+      "target_ensembl": "ENSG00000141424",
+      "target_symbol_pb": "SLC39A6"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "SMAGP",
+      "dual_guide_id": "SMAGP_P1P2_A|SMAGP_P1P2_B",
+      "n_cells": 788,
+      "target_ensembl": "ENSG00000170545",
+      "target_symbol_pb": "SMAGP"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "SMARCA4",
+      "dual_guide_id": "SMARCA4_P1P2_A|SMARCA4_P1P2_B",
+      "n_cells": 1015,
+      "target_ensembl": "ENSG00000127616",
+      "target_symbol_pb": "SMARCA4"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "SMARCA5",
+      "dual_guide_id": "SMARCA5_P1P2_A|SMARCA5_P1P2_B",
+      "n_cells": 1795,
+      "target_ensembl": "ENSG00000153147",
+      "target_symbol_pb": "SMARCA5"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "SNCA",
+      "dual_guide_id": "SNCA_P1P2_A|SNCA_P1P2_B",
+      "n_cells": 386,
+      "target_ensembl": "ENSG00000145335",
+      "target_symbol_pb": "SNCA"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "SOX2",
+      "dual_guide_id": "SOX2_P1P2_A|SOX2_P1P2_B",
+      "n_cells": 806,
+      "target_ensembl": "ENSG00000181449",
+      "target_symbol_pb": "SOX2"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "SRC",
+      "dual_guide_id": "SRC_P1P2_A|SRC_P1P2_B",
+      "n_cells": 2403,
+      "target_ensembl": "ENSG00000197122",
+      "target_symbol_pb": "SRC"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "SSBP1",
+      "dual_guide_id": "SSBP1_P1P2_A|SSBP1_P1P2_B",
+      "n_cells": 905,
+      "target_ensembl": "ENSG00000106028",
+      "target_symbol_pb": "SSBP1"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "STAG2",
+      "dual_guide_id": "STAG2_P1_A|STAG2_P1_B",
+      "n_cells": 662,
+      "target_ensembl": "ENSG00000101972",
+      "target_symbol_pb": "STAG2"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "STAG2",
+      "dual_guide_id": "STAG2_P2_A|STAG2_P2_B",
+      "n_cells": 911,
+      "target_ensembl": "ENSG00000101972",
+      "target_symbol_pb": "STAG2"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "STAT1",
+      "dual_guide_id": "STAT1_P1P2_A|STAT1_P1P2_B",
+      "n_cells": 2493,
+      "target_ensembl": "ENSG00000115415",
+      "target_symbol_pb": "STAT1"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "STAT6",
+      "dual_guide_id": "STAT6_P1P2_A|STAT6_P1P2_B",
+      "n_cells": 858,
+      "target_ensembl": "ENSG00000166888",
+      "target_symbol_pb": "STAT6"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "STX4",
+      "dual_guide_id": "STX4_P1P2_A|STX4_P1P2_B",
+      "n_cells": 1249,
+      "target_ensembl": "ENSG00000103496",
+      "target_symbol_pb": "STX4"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "SUPT4H1",
+      "dual_guide_id": "SUPT4H1_P1P2_A|SUPT4H1_P1P2_B",
+      "n_cells": 364,
+      "target_ensembl": "ENSG00000213246",
+      "target_symbol_pb": "SUPT4H1"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "SV2A",
+      "dual_guide_id": "SV2A_P1P2_A|SV2A_P1P2_B",
+      "n_cells": 580,
+      "target_ensembl": "ENSG00000159164",
+      "target_symbol_pb": "SV2A"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "TADA1",
+      "dual_guide_id": "TADA1_P1P2_A|TADA1_P1P2_B",
+      "n_cells": 4035,
+      "target_ensembl": "ENSG00000152382",
+      "target_symbol_pb": "TADA1"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "TAF13",
+      "dual_guide_id": "TAF13_P1P2_A|TAF13_P1P2_B",
+      "n_cells": 138,
+      "target_ensembl": "ENSG00000197780",
+      "target_symbol_pb": "TAF13"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "TARBP2",
+      "dual_guide_id": "TARBP2_P1P2_A|TARBP2_P1P2_B",
+      "n_cells": 2032,
+      "target_ensembl": "ENSG00000139546",
+      "target_symbol_pb": "TARBP2"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "TAZ",
+      "dual_guide_id": "TAZ_P1P2_A|TAZ_P1P2_B",
+      "n_cells": 749,
+      "target_ensembl": "ENSG00000102125",
+      "target_symbol_pb": "TAFAZZIN"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "TCF3",
+      "dual_guide_id": "TCF3_P1P2_A|TCF3_P1P2_B",
+      "n_cells": 1343,
+      "target_ensembl": "ENSG00000071564",
+      "target_symbol_pb": "TCF3"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "TET1",
+      "dual_guide_id": "TET1_P1P2_A|TET1_P1P2_B",
+      "n_cells": 2428,
+      "target_ensembl": "ENSG00000138336",
+      "target_symbol_pb": "TET1"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "TFAM",
+      "dual_guide_id": "TFAM_P1P2_A|TFAM_P1P2_B",
+      "n_cells": 1105,
+      "target_ensembl": "ENSG00000108064",
+      "target_symbol_pb": "TFAM"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "TGFBR2",
+      "dual_guide_id": "TGFBR2_P1P2_A|TGFBR2_P1P2_B",
+      "n_cells": 1474,
+      "target_ensembl": "ENSG00000163513",
+      "target_symbol_pb": "TGFBR2"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "TMBIM6",
+      "dual_guide_id": "TMBIM6_P1P2_A|TMBIM6_P1P2_B",
+      "n_cells": 505,
+      "target_ensembl": "ENSG00000139644",
+      "target_symbol_pb": "TMBIM6"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "TMSB10",
+      "dual_guide_id": "TMSB10_P1P2_A|TMSB10_P1P2_B",
+      "n_cells": 872,
+      "target_ensembl": "ENSG00000034510",
+      "target_symbol_pb": "TMSB10"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "TMSB4X",
+      "dual_guide_id": "TMSB4X_P1_A|TMSB4X_P1_B",
+      "n_cells": 2499,
+      "target_ensembl": "ENSG00000205542",
+      "target_symbol_pb": "TMSB4X"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "TMSB4X",
+      "dual_guide_id": "TMSB4X_P2_A|TMSB4X_P2_B",
+      "n_cells": 2261,
+      "target_ensembl": "ENSG00000205542",
+      "target_symbol_pb": "TMSB4X"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "TRAM2",
+      "dual_guide_id": "TRAM2_P1P2_A|TRAM2_P1P2_B",
+      "n_cells": 1756,
+      "target_ensembl": "ENSG00000065308",
+      "target_symbol_pb": "TRAM2"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "TRAPPC6A",
+      "dual_guide_id": "TRAPPC6A_P1P2_A|TRAPPC6A_P1P2_B",
+      "n_cells": 589,
+      "target_ensembl": "ENSG00000007255",
+      "target_symbol_pb": "TRAPPC6A"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "TSC22D4",
+      "dual_guide_id": "TSC22D4_P1P2_A|TSC22D4_P1P2_B",
+      "n_cells": 1970,
+      "target_ensembl": "ENSG00000166925",
+      "target_symbol_pb": "TSC22D4"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "TWF2",
+      "dual_guide_id": "TWF2_P1P2_A|TWF2_P1P2_B",
+      "n_cells": 1008,
+      "target_ensembl": "ENSG00000247596",
+      "target_symbol_pb": "TWF2"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "TXNDC9",
+      "dual_guide_id": "TXNDC9_P1P2_A|TXNDC9_P1P2_B",
+      "n_cells": 514,
+      "target_ensembl": "ENSG00000115514",
+      "target_symbol_pb": "TXNDC9"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "UBE3C",
+      "dual_guide_id": "UBE3C_P1P2_A|UBE3C_P1P2_B",
+      "n_cells": 1590,
+      "target_ensembl": "ENSG00000009335",
+      "target_symbol_pb": "UBE3C"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "UQCRQ",
+      "dual_guide_id": "UQCRQ_P1P2_A|UQCRQ_P1P2_B",
+      "n_cells": 1161,
+      "target_ensembl": "ENSG00000164405",
+      "target_symbol_pb": "UQCRQ"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "USP22",
+      "dual_guide_id": "USP22_P1P2_A|USP22_P1P2_B",
+      "n_cells": 2491,
+      "target_ensembl": "ENSG00000124422",
+      "target_symbol_pb": "USP22"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "WFS1",
+      "dual_guide_id": "WFS1_P1P2_A|WFS1_P1P2_B",
+      "n_cells": 2043,
+      "target_ensembl": "ENSG00000109501",
+      "target_symbol_pb": "WFS1"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "WSB2",
+      "dual_guide_id": "WSB2_P1P2_A|WSB2_P1P2_B",
+      "n_cells": 712,
+      "target_ensembl": "ENSG00000176871",
+      "target_symbol_pb": "WSB2"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "XRCC4",
+      "dual_guide_id": "XRCC4_P1P2_A|XRCC4_P1P2_B",
+      "n_cells": 591,
+      "target_ensembl": "ENSG00000152422",
+      "target_symbol_pb": "XRCC4"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "ZNF286A",
+      "dual_guide_id": "ZNF286A_P1P2_A|ZNF286A_P1P2_B",
+      "n_cells": 1059,
+      "target_ensembl": "ENSG00000187607",
+      "target_symbol_pb": "ZNF286A"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "ZNF426",
+      "dual_guide_id": "ZNF426_P1P2_A|ZNF426_P1P2_B",
+      "n_cells": 1132,
+      "target_ensembl": "ENSG00000130818",
+      "target_symbol_pb": "ZNF426"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "ZNF562",
+      "dual_guide_id": "ZNF562_P1P2_A|ZNF562_P1P2_B",
+      "n_cells": 418,
+      "target_ensembl": "ENSG00000171466",
+      "target_symbol_pb": "ZNF562"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "ZNF593",
+      "dual_guide_id": "ZNF593_P1P2_A|ZNF593_P1P2_B",
+      "n_cells": 797,
+      "target_ensembl": "ENSG00000142684",
+      "target_symbol_pb": "ZNF593"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "ZNF714",
+      "dual_guide_id": "ZNF714_P1P2_A|ZNF714_P1P2_B",
+      "n_cells": 852,
+      "target_ensembl": "ENSG00000160352",
+      "target_symbol_pb": "ZNF714"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00005|non-targeting_01689",
+      "n_cells": 1269,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00006|non-targeting_00706",
+      "n_cells": 1380,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00010|non-targeting_02551",
+      "n_cells": 1096,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00013|non-targeting_01297",
+      "n_cells": 1036,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00014|non-targeting_00031",
+      "n_cells": 788,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00018|non-targeting_00127",
+      "n_cells": 1287,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00020|non-targeting_01323",
+      "n_cells": 1666,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00021|non-targeting_03430",
+      "n_cells": 1405,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00024|non-targeting_03061",
+      "n_cells": 707,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00026|non-targeting_02263",
+      "n_cells": 759,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00027|non-targeting_00143",
+      "n_cells": 2749,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00033|non-targeting_02025",
+      "n_cells": 894,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00035|non-targeting_03439",
+      "n_cells": 829,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00038|non-targeting_00083",
+      "n_cells": 604,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00039|non-targeting_01771",
+      "n_cells": 483,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00047|non-targeting_00882",
+      "n_cells": 962,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00050|non-targeting_03642",
+      "n_cells": 742,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00054|non-targeting_01095",
+      "n_cells": 598,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00057|non-targeting_00277",
+      "n_cells": 2231,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00062|non-targeting_02518",
+      "n_cells": 1058,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00065|non-targeting_02434",
+      "n_cells": 1760,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00068|non-targeting_00473",
+      "n_cells": 689,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00077|non-targeting_01678",
+      "n_cells": 1640,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00089|non-targeting_01490",
+      "n_cells": 1275,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00092|non-targeting_00192",
+      "n_cells": 730,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00095|non-targeting_03143",
+      "n_cells": 2243,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00106|non-targeting_02193",
+      "n_cells": 1247,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00116|non-targeting_02560",
+      "n_cells": 911,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00119|non-targeting_02445",
+      "n_cells": 1558,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00121|non-targeting_00339",
+      "n_cells": 1494,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "train",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00125|non-targeting_02335",
+      "n_cells": 2086,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "ACLY",
+      "dual_guide_id": "ACLY_P1P2_A|ACLY_P1P2_B",
+      "n_cells": 1026,
+      "target_ensembl": "ENSG00000131473",
+      "target_symbol_pb": "ACLY"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "ANXA6",
+      "dual_guide_id": "ANXA6_P1P2_A|ANXA6_P1P2_B",
+      "n_cells": 2496,
+      "target_ensembl": "ENSG00000197043",
+      "target_symbol_pb": "ANXA6"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "ARPC2",
+      "dual_guide_id": "ARPC2_P1_A|ARPC2_P1_B",
+      "n_cells": 491,
+      "target_ensembl": "ENSG00000163466",
+      "target_symbol_pb": "ARPC2"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "ARPC2",
+      "dual_guide_id": "ARPC2_P2_A|ARPC2_P2_B",
+      "n_cells": 489,
+      "target_ensembl": "ENSG00000163466",
+      "target_symbol_pb": "ARPC2"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "CENPB",
+      "dual_guide_id": "CENPB_P1P2_A|CENPB_P1P2_B",
+      "n_cells": 1379,
+      "target_ensembl": "ENSG00000125817",
+      "target_symbol_pb": "CENPB"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "COX4I1",
+      "dual_guide_id": "COX4I1_P1P2_A|COX4I1_P1P2_B",
+      "n_cells": 1058,
+      "target_ensembl": "ENSG00000131143",
+      "target_symbol_pb": "COX4I1"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "COX6C",
+      "dual_guide_id": "COX6C_P1P2_A|COX6C_P1P2_B",
+      "n_cells": 1025,
+      "target_ensembl": "ENSG00000164919",
+      "target_symbol_pb": "COX6C"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "CSK",
+      "dual_guide_id": "CSK_P1P2_A|CSK_P1P2_B",
+      "n_cells": 1572,
+      "target_ensembl": "ENSG00000103653",
+      "target_symbol_pb": "CSK"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "CTSV",
+      "dual_guide_id": "CTSV_P1P2_A|CTSV_P1P2_B",
+      "n_cells": 1989,
+      "target_ensembl": "ENSG00000136943",
+      "target_symbol_pb": "CTSV"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "CXCL12",
+      "dual_guide_id": "CXCL12_P1P2_A|CXCL12_P1P2_B",
+      "n_cells": 1201,
+      "target_ensembl": "ENSG00000107562",
+      "target_symbol_pb": "CXCL12"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "DOT1L",
+      "dual_guide_id": "DOT1L_P1P2_A|DOT1L_P1P2_B",
+      "n_cells": 1484,
+      "target_ensembl": "ENSG00000104885",
+      "target_symbol_pb": "DOT1L"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "DPH2",
+      "dual_guide_id": "DPH2_P1P2_A|DPH2_P1P2_B",
+      "n_cells": 670,
+      "target_ensembl": "ENSG00000132768",
+      "target_symbol_pb": "DPH2"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "EHMT1",
+      "dual_guide_id": "EHMT1_P1P2_A|EHMT1_P1P2_B",
+      "n_cells": 1601,
+      "target_ensembl": "ENSG00000181090",
+      "target_symbol_pb": "EHMT1"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "EIF3H",
+      "dual_guide_id": "EIF3H_P1P2_A|EIF3H_P1P2_B",
+      "n_cells": 323,
+      "target_ensembl": "ENSG00000147677",
+      "target_symbol_pb": "EIF3H"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "FUBP1",
+      "dual_guide_id": "FUBP1_P1P2_A|FUBP1_P1P2_B",
+      "n_cells": 288,
+      "target_ensembl": "ENSG00000162613",
+      "target_symbol_pb": "FUBP1"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "GNG12",
+      "dual_guide_id": "GNG12_P1P2_A|GNG12_P1P2_B",
+      "n_cells": 677,
+      "target_ensembl": "ENSG00000172380",
+      "target_symbol_pb": "GNG12"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "GSTZ1",
+      "dual_guide_id": "GSTZ1_P1P2_A|GSTZ1_P1P2_B",
+      "n_cells": 1077,
+      "target_ensembl": "ENSG00000100577",
+      "target_symbol_pb": "GSTZ1"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "HDAC3",
+      "dual_guide_id": "HDAC3_P1P2_A|HDAC3_P1P2_B",
+      "n_cells": 504,
+      "target_ensembl": "ENSG00000171720",
+      "target_symbol_pb": "HDAC3"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "HDAC8",
+      "dual_guide_id": "HDAC8_P1P2_A|HDAC8_P1P2_B",
+      "n_cells": 1204,
+      "target_ensembl": "ENSG00000147099",
+      "target_symbol_pb": "HDAC8"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "HMGCR",
+      "dual_guide_id": "HMGCR_P1P2_A|HMGCR_P1P2_B",
+      "n_cells": 843,
+      "target_ensembl": "ENSG00000113161",
+      "target_symbol_pb": "HMGCR"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "HMGXB4",
+      "dual_guide_id": "HMGXB4_P1P2_A|HMGXB4_P1P2_B",
+      "n_cells": 1594,
+      "target_ensembl": "ENSG00000100281",
+      "target_symbol_pb": "HMGXB4"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "HTATSF1",
+      "dual_guide_id": "HTATSF1_P1P2_A|HTATSF1_P1P2_B",
+      "n_cells": 892,
+      "target_ensembl": "ENSG00000102241",
+      "target_symbol_pb": "HTATSF1"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "IGF1R",
+      "dual_guide_id": "IGF1R_P1_A|IGF1R_P1_B",
+      "n_cells": 1614,
+      "target_ensembl": "ENSG00000140443",
+      "target_symbol_pb": "IGF1R"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "IGF1R",
+      "dual_guide_id": "IGF1R_P2_A|IGF1R_P2_B",
+      "n_cells": 442,
+      "target_ensembl": "ENSG00000140443",
+      "target_symbol_pb": "IGF1R"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "ITGAV",
+      "dual_guide_id": "ITGAV_P1P2_A|ITGAV_P1P2_B",
+      "n_cells": 2034,
+      "target_ensembl": "ENSG00000138448",
+      "target_symbol_pb": "ITGAV"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "JAZF1",
+      "dual_guide_id": "JAZF1_P1P2_A|JAZF1_P1P2_B",
+      "n_cells": 709,
+      "target_ensembl": "ENSG00000153814",
+      "target_symbol_pb": "JAZF1"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "JMJD8",
+      "dual_guide_id": "JMJD8_P1P2_A|JMJD8_P1P2_B",
+      "n_cells": 767,
+      "target_ensembl": "ENSG00000161999",
+      "target_symbol_pb": "JMJD8"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "KLHDC2",
+      "dual_guide_id": "KLHDC2_P1P2_A|KLHDC2_P1P2_B",
+      "n_cells": 1763,
+      "target_ensembl": "ENSG00000165516",
+      "target_symbol_pb": "KLHDC2"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "KRT18",
+      "dual_guide_id": "KRT18_P1P2_A|KRT18_P1P2_B",
+      "n_cells": 1602,
+      "target_ensembl": "ENSG00000111057",
+      "target_symbol_pb": "KRT18"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "MAT2A",
+      "dual_guide_id": "MAT2A_P1P2_A|MAT2A_P1P2_B",
+      "n_cells": 1428,
+      "target_ensembl": "ENSG00000168906",
+      "target_symbol_pb": "MAT2A"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "MAX",
+      "dual_guide_id": "MAX_P1P2_A|MAX_P1P2_B",
+      "n_cells": 161,
+      "target_ensembl": "ENSG00000125952",
+      "target_symbol_pb": "MAX"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "MGST1",
+      "dual_guide_id": "MGST1_P1P2_A|MGST1_P1P2_B",
+      "n_cells": 2096,
+      "target_ensembl": "ENSG00000008394",
+      "target_symbol_pb": "MGST1"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "MTFR1",
+      "dual_guide_id": "MTFR1_P1P2_A|MTFR1_P1P2_B",
+      "n_cells": 1787,
+      "target_ensembl": "ENSG00000066855",
+      "target_symbol_pb": "MTFR1"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "NFE2L1",
+      "dual_guide_id": "NFE2L1_P1P2_A|NFE2L1_P1P2_B",
+      "n_cells": 926,
+      "target_ensembl": "ENSG00000082641",
+      "target_symbol_pb": "NFE2L1"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "PACSIN3",
+      "dual_guide_id": "PACSIN3_P1P2_A|PACSIN3_P1P2_B",
+      "n_cells": 2101,
+      "target_ensembl": "ENSG00000165912",
+      "target_symbol_pb": "PACSIN3"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "PAXIP1",
+      "dual_guide_id": "PAXIP1_P1P2_A|PAXIP1_P1P2_B",
+      "n_cells": 1644,
+      "target_ensembl": "ENSG00000157212",
+      "target_symbol_pb": "PAXIP1"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "PPP2R3C",
+      "dual_guide_id": "PPP2R3C_P1P2_A|PPP2R3C_P1P2_B",
+      "n_cells": 624,
+      "target_ensembl": "ENSG00000092020",
+      "target_symbol_pb": "PPP2R3C"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "SH3BP4",
+      "dual_guide_id": "SH3BP4_P1P2_A|SH3BP4_P1P2_B",
+      "n_cells": 2925,
+      "target_ensembl": "ENSG00000130147",
+      "target_symbol_pb": "SH3BP4"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "SLIRP",
+      "dual_guide_id": "SLIRP_P1P2_A|SLIRP_P1P2_B",
+      "n_cells": 2000,
+      "target_ensembl": "ENSG00000119705",
+      "target_symbol_pb": "SLIRP"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "SMARCB1",
+      "dual_guide_id": "SMARCB1_P1_A|SMARCB1_P1_B",
+      "n_cells": 1284,
+      "target_ensembl": "ENSG00000099956",
+      "target_symbol_pb": "SMARCB1"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "SMARCB1",
+      "dual_guide_id": "SMARCB1_P2_A|SMARCB1_P2_B",
+      "n_cells": 422,
+      "target_ensembl": "ENSG00000099956",
+      "target_symbol_pb": "SMARCB1"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "SMARCE1",
+      "dual_guide_id": "SMARCE1_P1P2_A|SMARCE1_P1P2_B",
+      "n_cells": 597,
+      "target_ensembl": "ENSG00000073584",
+      "target_symbol_pb": "SMARCE1"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "STRAP",
+      "dual_guide_id": "STRAP_P1P2_A|STRAP_P1P2_B",
+      "n_cells": 644,
+      "target_ensembl": "ENSG00000023734",
+      "target_symbol_pb": "STRAP"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "SUPV3L1",
+      "dual_guide_id": "SUPV3L1_P1P2_A|SUPV3L1_P1P2_B",
+      "n_cells": 339,
+      "target_ensembl": "ENSG00000156502",
+      "target_symbol_pb": "SUPV3L1"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "TCF7L2",
+      "dual_guide_id": "TCF7L2_P1P2_A|TCF7L2_P1P2_B",
+      "n_cells": 484,
+      "target_ensembl": "ENSG00000148737",
+      "target_symbol_pb": "TCF7L2"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "THY1",
+      "dual_guide_id": "THY1_P1P2_A|THY1_P1P2_B",
+      "n_cells": 1104,
+      "target_ensembl": "ENSG00000154096",
+      "target_symbol_pb": "THY1"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "TUSC3",
+      "dual_guide_id": "TUSC3_P1P2_A|TUSC3_P1P2_B",
+      "n_cells": 1287,
+      "target_ensembl": "ENSG00000104723",
+      "target_symbol_pb": "TUSC3"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "UQCRB",
+      "dual_guide_id": "UQCRB_P1P2_A|UQCRB_P1P2_B",
+      "n_cells": 959,
+      "target_ensembl": "ENSG00000156467",
+      "target_symbol_pb": "UQCRB"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "USF2",
+      "dual_guide_id": "USF2_P1P2_A|USF2_P1P2_B",
+      "n_cells": 1207,
+      "target_ensembl": "ENSG00000105698",
+      "target_symbol_pb": "USF2"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "VCL",
+      "dual_guide_id": "VCL_P1P2_A|VCL_P1P2_B",
+      "n_cells": 894,
+      "target_ensembl": "ENSG00000035403",
+      "target_symbol_pb": "VCL"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "WAC",
+      "dual_guide_id": "WAC_P1P2_A|WAC_P1P2_B",
+      "n_cells": 267,
+      "target_ensembl": "ENSG00000095787",
+      "target_symbol_pb": "WAC"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "ZNF581",
+      "dual_guide_id": "ZNF581_P1_A|ZNF581_P1_B",
+      "n_cells": 1393,
+      "target_ensembl": "ENSG00000171425",
+      "target_symbol_pb": "ZNF581"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "ZNF581",
+      "dual_guide_id": "ZNF581_P2_A|ZNF581_P2_B",
+      "n_cells": 1109,
+      "target_ensembl": "ENSG00000171425",
+      "target_symbol_pb": "ZNF581"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "ZNF598",
+      "dual_guide_id": "ZNF598_P1P2_A|ZNF598_P1P2_B",
+      "n_cells": 255,
+      "target_ensembl": "ENSG00000167962",
+      "target_symbol_pb": "ZNF598"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00005|non-targeting_01689",
+      "n_cells": 1269,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00006|non-targeting_00706",
+      "n_cells": 1380,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00010|non-targeting_02551",
+      "n_cells": 1096,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00013|non-targeting_01297",
+      "n_cells": 1036,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00014|non-targeting_00031",
+      "n_cells": 788,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00018|non-targeting_00127",
+      "n_cells": 1287,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00020|non-targeting_01323",
+      "n_cells": 1666,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00021|non-targeting_03430",
+      "n_cells": 1405,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00024|non-targeting_03061",
+      "n_cells": 707,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00026|non-targeting_02263",
+      "n_cells": 759,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00027|non-targeting_00143",
+      "n_cells": 2749,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00033|non-targeting_02025",
+      "n_cells": 894,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00035|non-targeting_03439",
+      "n_cells": 829,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00038|non-targeting_00083",
+      "n_cells": 604,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00039|non-targeting_01771",
+      "n_cells": 483,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00047|non-targeting_00882",
+      "n_cells": 962,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00050|non-targeting_03642",
+      "n_cells": 742,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00054|non-targeting_01095",
+      "n_cells": 598,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00057|non-targeting_00277",
+      "n_cells": 2231,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00062|non-targeting_02518",
+      "n_cells": 1058,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00065|non-targeting_02434",
+      "n_cells": 1760,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00068|non-targeting_00473",
+      "n_cells": 689,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00077|non-targeting_01678",
+      "n_cells": 1640,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00089|non-targeting_01490",
+      "n_cells": 1275,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00092|non-targeting_00192",
+      "n_cells": 730,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00095|non-targeting_03143",
+      "n_cells": 2243,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00106|non-targeting_02193",
+      "n_cells": 1247,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00116|non-targeting_02560",
+      "n_cells": 911,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00119|non-targeting_02445",
+      "n_cells": 1558,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00121|non-targeting_00339",
+      "n_cells": 1494,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "validation",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00125|non-targeting_02335",
+      "n_cells": 2086,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "AASS",
+      "dual_guide_id": "AASS_P1P2_A|AASS_P1P2_B",
+      "n_cells": 1376,
+      "target_ensembl": "ENSG00000008311",
+      "target_symbol_pb": "AASS"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "ACTN1",
+      "dual_guide_id": "ACTN1_P1P2_A|ACTN1_P1P2_B",
+      "n_cells": 1278,
+      "target_ensembl": "ENSG00000072110",
+      "target_symbol_pb": "ACTN1"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "ADNP",
+      "dual_guide_id": "ADNP_P1P2_A|ADNP_P1P2_B",
+      "n_cells": 291,
+      "target_ensembl": "ENSG00000101126",
+      "target_symbol_pb": "ADNP"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "ANKZF1",
+      "dual_guide_id": "ANKZF1_P1P2_A|ANKZF1_P1P2_B",
+      "n_cells": 1063,
+      "target_ensembl": "ENSG00000163516",
+      "target_symbol_pb": "ANKZF1"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "APOE",
+      "dual_guide_id": "APOE_P1P2_A|APOE_P1P2_B",
+      "n_cells": 1798,
+      "target_ensembl": "ENSG00000130203",
+      "target_symbol_pb": "APOE"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "ARID3A",
+      "dual_guide_id": "ARID3A_P1P2_A|ARID3A_P1P2_B",
+      "n_cells": 1447,
+      "target_ensembl": "ENSG00000116017",
+      "target_symbol_pb": "ARID3A"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "ASF1A",
+      "dual_guide_id": "ASF1A_P1P2_A|ASF1A_P1P2_B",
+      "n_cells": 537,
+      "target_ensembl": "ENSG00000111875",
+      "target_symbol_pb": "ASF1A"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "ATF4",
+      "dual_guide_id": "ATF4_P1P2_A|ATF4_P1P2_B",
+      "n_cells": 570,
+      "target_ensembl": "ENSG00000128272",
+      "target_symbol_pb": "ATF4"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "BECN1",
+      "dual_guide_id": "BECN1_P1P2_A|BECN1_P1P2_B",
+      "n_cells": 349,
+      "target_ensembl": "ENSG00000126581",
+      "target_symbol_pb": "BECN1"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "BRPF1",
+      "dual_guide_id": "BRPF1_P1P2_A|BRPF1_P1P2_B",
+      "n_cells": 366,
+      "target_ensembl": "ENSG00000156983",
+      "target_symbol_pb": "BRPF1"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "CD276",
+      "dual_guide_id": "CD276_P1P2_A|CD276_P1P2_B",
+      "n_cells": 1552,
+      "target_ensembl": "ENSG00000103855",
+      "target_symbol_pb": "CD276"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "CDC25B",
+      "dual_guide_id": "CDC25B_P1P2_A|CDC25B_P1P2_B",
+      "n_cells": 913,
+      "target_ensembl": "ENSG00000101224",
+      "target_symbol_pb": "CDC25B"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "CNN3",
+      "dual_guide_id": "CNN3_P1P2_A|CNN3_P1P2_B",
+      "n_cells": 2496,
+      "target_ensembl": "ENSG00000117519",
+      "target_symbol_pb": "CNN3"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "COASY",
+      "dual_guide_id": "COASY_P1P2_A|COASY_P1P2_B",
+      "n_cells": 1937,
+      "target_ensembl": "ENSG00000068120",
+      "target_symbol_pb": "COASY"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "COL6A1",
+      "dual_guide_id": "COL6A1_P1P2_A|COL6A1_P1P2_B",
+      "n_cells": 1744,
+      "target_ensembl": "ENSG00000142156",
+      "target_symbol_pb": "COL6A1"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "CREM",
+      "dual_guide_id": "CREM_ENST00000395895.2_A|CREM_ENST00000395895.2_B",
+      "n_cells": 2247,
+      "target_ensembl": "ENSG00000095794",
+      "target_symbol_pb": "CREM"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "CSNK1E",
+      "dual_guide_id": "CSNK1E_P1P2_A|CSNK1E_P1P2_B",
+      "n_cells": 1139,
+      "target_ensembl": "ENSG00000213923",
+      "target_symbol_pb": "CSNK1E"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "CTBP2",
+      "dual_guide_id": "CTBP2_P1P2_A|CTBP2_P1P2_B",
+      "n_cells": 538,
+      "target_ensembl": "ENSG00000175029",
+      "target_symbol_pb": "CTBP2"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "CTNNB1",
+      "dual_guide_id": "CTNNB1_P1P2_A|CTNNB1_P1P2_B",
+      "n_cells": 1652,
+      "target_ensembl": "ENSG00000168036",
+      "target_symbol_pb": "CTNNB1"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "CYCS",
+      "dual_guide_id": "CYCS_P1P2_A|CYCS_P1P2_B",
+      "n_cells": 770,
+      "target_ensembl": "ENSG00000172115",
+      "target_symbol_pb": "CYCS"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "CYFIP1",
+      "dual_guide_id": "CYFIP1_P1P2_A|CYFIP1_P1P2_B",
+      "n_cells": 2040,
+      "target_ensembl": "ENSG00000273749",
+      "target_symbol_pb": "CYFIP1"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "DCK",
+      "dual_guide_id": "DCK_P1P2_A|DCK_P1P2_B",
+      "n_cells": 1737,
+      "target_ensembl": "ENSG00000156136",
+      "target_symbol_pb": "DCK"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "DHX9",
+      "dual_guide_id": "DHX9_P1P2_A|DHX9_P1P2_B",
+      "n_cells": 273,
+      "target_ensembl": "ENSG00000135829",
+      "target_symbol_pb": "DHX9"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "DPF2",
+      "dual_guide_id": "DPF2_P1_A|DPF2_P1_B",
+      "n_cells": 95,
+      "target_ensembl": "ENSG00000133884",
+      "target_symbol_pb": "DPF2"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "DPF2",
+      "dual_guide_id": "DPF2_P2_A|DPF2_P2_B",
+      "n_cells": 1049,
+      "target_ensembl": "ENSG00000133884",
+      "target_symbol_pb": "DPF2"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "EHMT2",
+      "dual_guide_id": "EHMT2_P1P2_A|EHMT2_P1P2_B",
+      "n_cells": 1499,
+      "target_ensembl": "ENSG00000204371",
+      "target_symbol_pb": "EHMT2"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "ELAC2",
+      "dual_guide_id": "ELAC2_P1P2_A|ELAC2_P1P2_B",
+      "n_cells": 184,
+      "target_ensembl": "ENSG00000006744",
+      "target_symbol_pb": "ELAC2"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "EP300",
+      "dual_guide_id": "EP300_P1P2_A|EP300_P1P2_B",
+      "n_cells": 2217,
+      "target_ensembl": "ENSG00000100393",
+      "target_symbol_pb": "EP300"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "EPHX1",
+      "dual_guide_id": "EPHX1_P1P2_A|EPHX1_P1P2_B",
+      "n_cells": 1042,
+      "target_ensembl": "ENSG00000143819",
+      "target_symbol_pb": "EPHX1"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "FGFR1",
+      "dual_guide_id": "FGFR1_P1P2_A|FGFR1_P1P2_B",
+      "n_cells": 1061,
+      "target_ensembl": "ENSG00000077782",
+      "target_symbol_pb": "FGFR1"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "FIBP",
+      "dual_guide_id": "FIBP_P1P2_A|FIBP_P1P2_B",
+      "n_cells": 2094,
+      "target_ensembl": "ENSG00000172500",
+      "target_symbol_pb": "FIBP"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "GRB10",
+      "dual_guide_id": "GRB10_P1_A|GRB10_P1_B",
+      "n_cells": 1938,
+      "target_ensembl": "ENSG00000106070",
+      "target_symbol_pb": "GRB10"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "GRB10",
+      "dual_guide_id": "GRB10_P2_A|GRB10_P2_B",
+      "n_cells": 2136,
+      "target_ensembl": "ENSG00000106070",
+      "target_symbol_pb": "GRB10"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "GULP1",
+      "dual_guide_id": "GULP1_P1P2_A|GULP1_P1P2_B",
+      "n_cells": 1065,
+      "target_ensembl": "ENSG00000144366",
+      "target_symbol_pb": "GULP1"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "HAX1",
+      "dual_guide_id": "HAX1_P1P2_A|HAX1_P1P2_B",
+      "n_cells": 780,
+      "target_ensembl": "ENSG00000143575",
+      "target_symbol_pb": "HAX1"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "HDGF",
+      "dual_guide_id": "HDGF_P1P2_A|HDGF_P1P2_B",
+      "n_cells": 3271,
+      "target_ensembl": "ENSG00000143321",
+      "target_symbol_pb": "HDGF"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "HMGCS1",
+      "dual_guide_id": "HMGCS1_P1P2_A|HMGCS1_P1P2_B",
+      "n_cells": 910,
+      "target_ensembl": "ENSG00000112972",
+      "target_symbol_pb": "HMGCS1"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "HSP90B1",
+      "dual_guide_id": "HSP90B1_P1P2_A|HSP90B1_P1P2_B",
+      "n_cells": 503,
+      "target_ensembl": "ENSG00000166598",
+      "target_symbol_pb": "HSP90B1"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "INO80B",
+      "dual_guide_id": "INO80B_P1P2_A|INO80B_P1P2_B",
+      "n_cells": 170,
+      "target_ensembl": "ENSG00000115274",
+      "target_symbol_pb": "INO80B"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "JMJD1C",
+      "dual_guide_id": "JMJD1C_P1P2_A|JMJD1C_P1P2_B",
+      "n_cells": 438,
+      "target_ensembl": "ENSG00000171988",
+      "target_symbol_pb": "JMJD1C"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "LAP3",
+      "dual_guide_id": "LAP3_P1P2_A|LAP3_P1P2_B",
+      "n_cells": 703,
+      "target_ensembl": "ENSG00000002549",
+      "target_symbol_pb": "LAP3"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "LBR",
+      "dual_guide_id": "LBR_P1P2_A|LBR_P1P2_B",
+      "n_cells": 930,
+      "target_ensembl": "ENSG00000143815",
+      "target_symbol_pb": "LBR"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "LTBR",
+      "dual_guide_id": "LTBR_P1P2_A|LTBR_P1P2_B",
+      "n_cells": 1206,
+      "target_ensembl": "ENSG00000111321",
+      "target_symbol_pb": "LTBR"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "MED15",
+      "dual_guide_id": "MED15_P1_A|MED15_P1_B",
+      "n_cells": 1459,
+      "target_ensembl": "ENSG00000099917",
+      "target_symbol_pb": "MED15"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "MED15",
+      "dual_guide_id": "MED15_P2_A|MED15_P2_B",
+      "n_cells": 2178,
+      "target_ensembl": "ENSG00000099917",
+      "target_symbol_pb": "MED15"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "MED19",
+      "dual_guide_id": "MED19_P1P2_A|MED19_P1P2_B",
+      "n_cells": 1511,
+      "target_ensembl": "ENSG00000156603",
+      "target_symbol_pb": "MED19"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "MED23",
+      "dual_guide_id": "MED23_P1P2_A|MED23_P1P2_B",
+      "n_cells": 955,
+      "target_ensembl": "ENSG00000112282",
+      "target_symbol_pb": "MED23"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "MED25",
+      "dual_guide_id": "MED25_P1P2_A|MED25_P1P2_B",
+      "n_cells": 2028,
+      "target_ensembl": "ENSG00000104973",
+      "target_symbol_pb": "MED25"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "MFSD10",
+      "dual_guide_id": "MFSD10_P1P2_A|MFSD10_P1P2_B",
+      "n_cells": 2300,
+      "target_ensembl": "ENSG00000109736",
+      "target_symbol_pb": "MFSD10"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "MLLT1",
+      "dual_guide_id": "MLLT1_P1P2_A|MLLT1_P1P2_B",
+      "n_cells": 1629,
+      "target_ensembl": "ENSG00000130382",
+      "target_symbol_pb": "MLLT1"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "MORN2",
+      "dual_guide_id": "MORN2_P1P2_A|MORN2_P1P2_B",
+      "n_cells": 1987,
+      "target_ensembl": "ENSG00000188010",
+      "target_symbol_pb": "MORN2"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "MPC2",
+      "dual_guide_id": "MPC2_P1P2_A|MPC2_P1P2_B",
+      "n_cells": 992,
+      "target_ensembl": "ENSG00000143158",
+      "target_symbol_pb": "MPC2"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "NCAPH2",
+      "dual_guide_id": "NCAPH2_P1P2_A|NCAPH2_P1P2_B",
+      "n_cells": 98,
+      "target_ensembl": "ENSG00000025770",
+      "target_symbol_pb": "NCAPH2"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "NCKAP1",
+      "dual_guide_id": "NCKAP1_P1P2_A|NCKAP1_P1P2_B",
+      "n_cells": 1056,
+      "target_ensembl": "ENSG00000061676",
+      "target_symbol_pb": "NCKAP1"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "NDUFB9",
+      "dual_guide_id": "NDUFB9_P1P2_A|NDUFB9_P1P2_B",
+      "n_cells": 1059,
+      "target_ensembl": "ENSG00000147684",
+      "target_symbol_pb": "NDUFB9"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "NDUFC2",
+      "dual_guide_id": "NDUFC2_P1P2_A|NDUFC2_P1P2_B",
+      "n_cells": 1595,
+      "target_ensembl": "ENSG00000151366",
+      "target_symbol_pb": "NDUFC2"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "NEK2",
+      "dual_guide_id": "NEK2_P1P2_A|NEK2_P1P2_B",
+      "n_cells": 1523,
+      "target_ensembl": "ENSG00000117650",
+      "target_symbol_pb": "NEK2"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "NELFE",
+      "dual_guide_id": "NELFE_P1P2_A|NELFE_P1P2_B",
+      "n_cells": 67,
+      "target_ensembl": "ENSG00000204356",
+      "target_symbol_pb": "NELFE"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "NFATC3",
+      "dual_guide_id": "NFATC3_P1P2_A|NFATC3_P1P2_B",
+      "n_cells": 1050,
+      "target_ensembl": "ENSG00000072736",
+      "target_symbol_pb": "NFATC3"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "NFX1",
+      "dual_guide_id": "NFX1_P1P2_A|NFX1_P1P2_B",
+      "n_cells": 1530,
+      "target_ensembl": "ENSG00000086102",
+      "target_symbol_pb": "NFX1"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "NGRN",
+      "dual_guide_id": "NGRN_P1P2_A|NGRN_P1P2_B",
+      "n_cells": 1548,
+      "target_ensembl": "ENSG00000182768",
+      "target_symbol_pb": "NGRN"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "NSDHL",
+      "dual_guide_id": "NSDHL_P1P2_A|NSDHL_P1P2_B",
+      "n_cells": 374,
+      "target_ensembl": "ENSG00000147383",
+      "target_symbol_pb": "NSDHL"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "NUDT9",
+      "dual_guide_id": "NUDT9_P1P2_A|NUDT9_P1P2_B",
+      "n_cells": 2484,
+      "target_ensembl": "ENSG00000170502",
+      "target_symbol_pb": "NUDT9"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "OAZ1",
+      "dual_guide_id": "OAZ1_P1P2_A|OAZ1_P1P2_B",
+      "n_cells": 813,
+      "target_ensembl": "ENSG00000104904",
+      "target_symbol_pb": "OAZ1"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "OSTC",
+      "dual_guide_id": "OSTC_P1P2_A|OSTC_P1P2_B",
+      "n_cells": 159,
+      "target_ensembl": "ENSG00000198856",
+      "target_symbol_pb": "OSTC"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "PBX3",
+      "dual_guide_id": "PBX3_P1P2_A|PBX3_P1P2_B",
+      "n_cells": 1196,
+      "target_ensembl": "ENSG00000167081",
+      "target_symbol_pb": "PBX3"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "PCCB",
+      "dual_guide_id": "PCCB_P1_A|PCCB_P1_B",
+      "n_cells": 2358,
+      "target_ensembl": "ENSG00000114054",
+      "target_symbol_pb": "PCCB"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "PCCB",
+      "dual_guide_id": "PCCB_P2_A|PCCB_P2_B",
+      "n_cells": 393,
+      "target_ensembl": "ENSG00000114054",
+      "target_symbol_pb": "PCCB"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "PGAM1",
+      "dual_guide_id": "PGAM1_P1P2_A|PGAM1_P1P2_B",
+      "n_cells": 972,
+      "target_ensembl": "ENSG00000171314",
+      "target_symbol_pb": "PGAM1"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "PHF12",
+      "dual_guide_id": "PHF12_P1P2_A|PHF12_P1P2_B",
+      "n_cells": 2069,
+      "target_ensembl": "ENSG00000109118",
+      "target_symbol_pb": "PHF12"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "PIAS1",
+      "dual_guide_id": "PIAS1_P1P2_A|PIAS1_P1P2_B",
+      "n_cells": 1123,
+      "target_ensembl": "ENSG00000033800",
+      "target_symbol_pb": "PIAS1"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "PLAGL2",
+      "dual_guide_id": "PLAGL2_P1P2_A|PLAGL2_P1P2_B",
+      "n_cells": 3642,
+      "target_ensembl": "ENSG00000126003",
+      "target_symbol_pb": "PLAGL2"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "PSME1",
+      "dual_guide_id": "PSME1_P1P2_A|PSME1_P1P2_B",
+      "n_cells": 1065,
+      "target_ensembl": "ENSG00000092010",
+      "target_symbol_pb": "PSME1"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "PSMG1",
+      "dual_guide_id": "PSMG1_P1P2_A|PSMG1_P1P2_B",
+      "n_cells": 139,
+      "target_ensembl": "ENSG00000183527",
+      "target_symbol_pb": "PSMG1"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "RBPJ",
+      "dual_guide_id": "RBPJ_P1P2_A|RBPJ_P1P2_B",
+      "n_cells": 710,
+      "target_ensembl": "ENSG00000168214",
+      "target_symbol_pb": "RBPJ"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "RFX5",
+      "dual_guide_id": "RFX5_P1P2_A|RFX5_P1P2_B",
+      "n_cells": 919,
+      "target_ensembl": "ENSG00000143390",
+      "target_symbol_pb": "RFX5"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "RNF40",
+      "dual_guide_id": "RNF40_P1P2_A|RNF40_P1P2_B",
+      "n_cells": 150,
+      "target_ensembl": "ENSG00000103549",
+      "target_symbol_pb": "RNF40"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "RRM2",
+      "dual_guide_id": "RRM2_P1P2_A|RRM2_P1P2_B",
+      "n_cells": 1881,
+      "target_ensembl": "ENSG00000171848",
+      "target_symbol_pb": "RRM2"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "SAFB2",
+      "dual_guide_id": "SAFB2_P1P2_A|SAFB2_P1P2_B",
+      "n_cells": 2144,
+      "target_ensembl": "ENSG00000130254",
+      "target_symbol_pb": "SAFB2"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "SBDS",
+      "dual_guide_id": "SBDS_P1P2_A|SBDS_P1P2_B",
+      "n_cells": 916,
+      "target_ensembl": "ENSG00000126524",
+      "target_symbol_pb": "SBDS"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "SCCPDH",
+      "dual_guide_id": "SCCPDH_P1P2_A|SCCPDH_P1P2_B",
+      "n_cells": 1300,
+      "target_ensembl": "ENSG00000143653",
+      "target_symbol_pb": "SCCPDH"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "SET",
+      "dual_guide_id": "SET_P1P2_A|SET_P1P2_B",
+      "n_cells": 1225,
+      "target_ensembl": "ENSG00000119335",
+      "target_symbol_pb": "SET"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "SETDB1",
+      "dual_guide_id": "SETDB1_P1P2_A|SETDB1_P1P2_B",
+      "n_cells": 1044,
+      "target_ensembl": "ENSG00000143379",
+      "target_symbol_pb": "SETDB1"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "SLC5A6",
+      "dual_guide_id": "SLC5A6_P1P2_A|SLC5A6_P1P2_B",
+      "n_cells": 677,
+      "target_ensembl": "ENSG00000138074",
+      "target_symbol_pb": "SLC5A6"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "SOX4",
+      "dual_guide_id": "SOX4_P1_A|SOX4_P1_B",
+      "n_cells": 2785,
+      "target_ensembl": "ENSG00000124766",
+      "target_symbol_pb": "SOX4"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "SOX4",
+      "dual_guide_id": "SOX4_P2_A|SOX4_P2_B",
+      "n_cells": 558,
+      "target_ensembl": "ENSG00000124766",
+      "target_symbol_pb": "SOX4"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "STUB1",
+      "dual_guide_id": "STUB1_P1P2_A|STUB1_P1P2_B",
+      "n_cells": 2615,
+      "target_ensembl": "ENSG00000103266",
+      "target_symbol_pb": "STUB1"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "STXBP1",
+      "dual_guide_id": "STXBP1_P1P2_A|STXBP1_P1P2_B",
+      "n_cells": 3751,
+      "target_ensembl": "ENSG00000136854",
+      "target_symbol_pb": "STXBP1"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "TAF11",
+      "dual_guide_id": "TAF11_P1P2_A|TAF11_P1P2_B",
+      "n_cells": 257,
+      "target_ensembl": "ENSG00000064995",
+      "target_symbol_pb": "TAF11"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "THAP11",
+      "dual_guide_id": "THAP11_P1P2_A|THAP11_P1P2_B",
+      "n_cells": 807,
+      "target_ensembl": "ENSG00000168286",
+      "target_symbol_pb": "THAP11"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "TNFRSF12A",
+      "dual_guide_id": "TNFRSF12A_P1P2_A|TNFRSF12A_P1P2_B",
+      "n_cells": 1725,
+      "target_ensembl": "ENSG00000006327",
+      "target_symbol_pb": "TNFRSF12A"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "TOR1A",
+      "dual_guide_id": "TOR1A_P1P2_A|TOR1A_P1P2_B",
+      "n_cells": 1640,
+      "target_ensembl": "ENSG00000136827",
+      "target_symbol_pb": "TOR1A"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "TRAFD1",
+      "dual_guide_id": "TRAFD1_P1P2_A|TRAFD1_P1P2_B",
+      "n_cells": 1627,
+      "target_ensembl": "ENSG00000135148",
+      "target_symbol_pb": "TRAFD1"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "TSFM",
+      "dual_guide_id": "TSFM_P1P2_A|TSFM_P1P2_B",
+      "n_cells": 1364,
+      "target_ensembl": "ENSG00000123297",
+      "target_symbol_pb": "TSFM"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "TSKU",
+      "dual_guide_id": "TSKU_P1P2_A|TSKU_P1P2_B",
+      "n_cells": 886,
+      "target_ensembl": "ENSG00000182704",
+      "target_symbol_pb": "TSKU"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "UGDH",
+      "dual_guide_id": "UGDH_P1P2_A|UGDH_P1P2_B",
+      "n_cells": 1474,
+      "target_ensembl": "ENSG00000109814",
+      "target_symbol_pb": "UGDH"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "UGP2",
+      "dual_guide_id": "UGP2_P1P2_A|UGP2_P1P2_B",
+      "n_cells": 2027,
+      "target_ensembl": "ENSG00000169764",
+      "target_symbol_pb": "UGP2"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "ZBTB39",
+      "dual_guide_id": "ZBTB39_P1P2_A|ZBTB39_P1P2_B",
+      "n_cells": 417,
+      "target_ensembl": "ENSG00000166860",
+      "target_symbol_pb": "ZBTB39"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "ZFP62",
+      "dual_guide_id": "ZFP62_P1P2_A|ZFP62_P1P2_B",
+      "n_cells": 204,
+      "target_ensembl": "ENSG00000196670",
+      "target_symbol_pb": "ZFP62"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "ZNF107",
+      "dual_guide_id": "ZNF107_P1P2_A|ZNF107_P1P2_B",
+      "n_cells": 1527,
+      "target_ensembl": "ENSG00000196247",
+      "target_symbol_pb": "ZNF107"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "ZNF32",
+      "dual_guide_id": "ZNF32_P1P2_A|ZNF32_P1P2_B",
+      "n_cells": 699,
+      "target_ensembl": "ENSG00000169740",
+      "target_symbol_pb": "ZNF32"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "ZNF664",
+      "dual_guide_id": "ZNF664_P1P2_A|ZNF664_P1P2_B",
+      "n_cells": 2318,
+      "target_ensembl": "ENSG00000179195",
+      "target_symbol_pb": "ZNF664"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "ZNF850",
+      "dual_guide_id": "ZNF850_P1P2_A|ZNF850_P1P2_B",
+      "n_cells": 1305,
+      "target_ensembl": "ENSG00000267041",
+      "target_symbol_pb": "ZNF850"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "ZNF92",
+      "dual_guide_id": "ZNF92_P1P2_A|ZNF92_P1P2_B",
+      "n_cells": 886,
+      "target_ensembl": "ENSG00000146757",
+      "target_symbol_pb": "ZNF92"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "ZRSR2",
+      "dual_guide_id": "ZRSR2_P1P2_A|ZRSR2_P1P2_B",
+      "n_cells": 76,
+      "target_ensembl": "ENSG00000169249",
+      "target_symbol_pb": "ZRSR2"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00005|non-targeting_01689",
+      "n_cells": 1269,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00006|non-targeting_00706",
+      "n_cells": 1380,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00010|non-targeting_02551",
+      "n_cells": 1096,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00013|non-targeting_01297",
+      "n_cells": 1036,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00014|non-targeting_00031",
+      "n_cells": 788,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00018|non-targeting_00127",
+      "n_cells": 1287,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00020|non-targeting_01323",
+      "n_cells": 1666,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00021|non-targeting_03430",
+      "n_cells": 1405,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00024|non-targeting_03061",
+      "n_cells": 707,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00026|non-targeting_02263",
+      "n_cells": 759,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00027|non-targeting_00143",
+      "n_cells": 2749,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00033|non-targeting_02025",
+      "n_cells": 894,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00035|non-targeting_03439",
+      "n_cells": 829,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00038|non-targeting_00083",
+      "n_cells": 604,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00039|non-targeting_01771",
+      "n_cells": 483,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00047|non-targeting_00882",
+      "n_cells": 962,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00050|non-targeting_03642",
+      "n_cells": 742,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00054|non-targeting_01095",
+      "n_cells": 598,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00057|non-targeting_00277",
+      "n_cells": 2231,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00062|non-targeting_02518",
+      "n_cells": 1058,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00065|non-targeting_02434",
+      "n_cells": 1760,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00068|non-targeting_00473",
+      "n_cells": 689,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00077|non-targeting_01678",
+      "n_cells": 1640,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00089|non-targeting_01490",
+      "n_cells": 1275,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00092|non-targeting_00192",
+      "n_cells": 730,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00095|non-targeting_03143",
+      "n_cells": 2243,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00106|non-targeting_02193",
+      "n_cells": 1247,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00116|non-targeting_02560",
+      "n_cells": 911,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00119|non-targeting_02445",
+      "n_cells": 1558,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00121|non-targeting_00339",
+      "n_cells": 1494,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    },
+    {
+      "partition": "test",
+      "target_symbol_raw": "non-targeting",
+      "dual_guide_id": "non-targeting_00125|non-targeting_02335",
+      "n_cells": 2086,
+      "target_ensembl": "non-targeting",
+      "target_symbol_pb": "non-targeting"
+    }
+  ]
+}

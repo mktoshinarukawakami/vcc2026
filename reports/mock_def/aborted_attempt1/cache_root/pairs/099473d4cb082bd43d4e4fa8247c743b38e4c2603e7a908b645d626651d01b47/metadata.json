@@ -1,0 +1,40 @@
+{
+ "key": "099473d4cb082bd43d4e4fa8247c743b38e4c2603e7a908b645d626651d01b47",
+ "components": {
+  "stage": "pairs",
+  "spec_sha256": "5eb3d5b4ce8237317adeb42e000eb686932ca11849e00c51b1bcad3d2db151ab",
+  "context_id": "E",
+  "target_list_sha256": "c9c4c9a69f76afd4507e9a7619fe9925c19ff34e5878c7854493683b23bea5ca",
+  "gene_axis_sha256": "e7f9a3f37c34fac61d98d2478eceec0806e2dffd19df49c7b9eb2f258fa42529",
+  "control_sha256": "41557555b3febf6db19fd930b4dd7db88941840077bf985d14dfff959c782380",
+  "source_registry_sha256": "3633f55719ef8d7999dd3d9304e8474cd1c1acafa7595531b5904dcfaac7beef",
+  "model_config_sha256": "70e973d4713311e8f12954870630c150fe576735cfc3a20d8984fee47d7085d1",
+  "neighbor_policy_version": "uniform_cis_cap_v1",
+  "neighbor_table_sha256": "n/a",
+  "git_sha": "7d14ff0d8e851dbdfdd178805bf72a6eb24e7b35",
+  "stage_code_sha256": "0e43da2b7024c99f4e9194a3ab76150b62b98238fbf0349bd53db914d22e3c74",
+  "upstream": []
+ },
+ "files": {
+  "promoter_pairs_gated.csv": {
+   "path": "/home/user/vcc_mock_rehearsal/data/interim/production_cache/mock_def_full/pairs/099473d4cb082bd43d4e4fa8247c743b38e4c2603e7a908b645d626651d01b47/promoter_pairs_gated.csv",
+   "sha256": "a8cf20d45ec963426e45f4ebc8365ca511c8aff637982e217446f2e5135caed4"
+  },
+  "pairs_2_50kb.csv": {
+   "path": "/home/user/vcc_mock_rehearsal/data/interim/production_cache/mock_def_full/pairs/099473d4cb082bd43d4e4fa8247c743b38e4c2603e7a908b645d626651d01b47/pairs_2_50kb.csv",
+   "sha256": "11cf0219a6af657fc3ed7aafd8446e1b41cd115138b97d9f92d90b487345b378"
+  },
+  "pairs_2_50kb_gated.csv": {
+   "path": "/home/user/vcc_mock_rehearsal/data/interim/production_cache/mock_def_full/pairs/099473d4cb082bd43d4e4fa8247c743b38e4c2603e7a908b645d626651d01b47/pairs_2_50kb_gated.csv",
+   "sha256": "eedff1de41e5f48da21300ccd6bb5a4d46e5ab5946c17c9a1006e4dc52ce5482"
+  }
+ },
+ "git_sha_recorded": "7d14ff0d8e851dbdfdd178805bf72a6eb24e7b35",
+ "created": "2026-10-15T12:27:15.026811",
+ "provenance": {
+  "promoter_pairs": 66,
+  "promoter_gate_pass": 47,
+  "pairs_2_50kb": 526,
+  "gated_2_50kb": 227
+ }
+}

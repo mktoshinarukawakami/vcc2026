@@ -1,0 +1,46 @@
+{
+  "status": "REVIEW_FILES_ONLY_NO_REAL_ARTIFACT_AUDIT",
+  "utc": "2026-10-19T23:32:10.459953+00:00",
+  "files": {
+    "README.md": {
+      "bytes": 4895,
+      "sha256": "fc63cc2f07846c5905a73a473fa10c7ba9d2e9ff41a11963114857d2f6543461"
+    },
+    "REVIEW_RECEIPT.json": {
+      "bytes": 5290,
+      "sha256": "ff6d630eaee7fe0ef0709536f5a50490a57ef55ddb72a779ed01870cc969c137"
+    },
+    "SOURCE_MANIFEST_PROPOSAL.json": {
+      "bytes": 2277,
+      "sha256": "9c77f1c5f9098a0a039baddefca5b5f1ef7060a5871cec9efa107d8eb47016f6"
+    },
+    "SOURCE_SNAPSHOT_BEFORE.json": {
+      "bytes": 1602,
+      "sha256": "527dee454235cde2a287305e7ce49626caf3bbc043ad7daf3b234631d726c997"
+    },
+    "WORK_LOG.jsonl": {
+      "bytes": 1239,
+      "sha256": "80e1ea51be49914af4892348766c51b9828cc9bca88add87224216891651b299"
+    },
+    "metadata_probe_01.log": {
+      "bytes": 261,
+      "sha256": "a10e07dbef8cdc7d033f130bd3e9cd11fa1aa9f8a196ae8f4db2142798dbd73c"
+    },
+    "strictness_probe_01.log": {
+      "bytes": 155,
+      "sha256": "9c07346ab9f6705eb5c84c709c222860d804842a68f3bcb08c9e504816ecd9e9"
+    },
+    "synthetic_resume_01.log": {
+      "bytes": 3605,
+      "sha256": "ace504fc80db44ea543382a7ee66c5abea63913a0e57e96721704f672c22c480"
+    },
+    "synthetic_resume_01.resources": {
+      "bytes": 782,
+      "sha256": "38693f01792720a8b9a6eb0f2993881bb3cfadb13cb538cc57a82ae8fcd7c3cb"
+    },
+    "test_audit_vcc.py": {
+      "bytes": 16534,
+      "sha256": "571b42a5d5f35fd60e1b6c437974fc81a77c5aab1c31958d8b142841f488ed54"
+    }
+  }
+}

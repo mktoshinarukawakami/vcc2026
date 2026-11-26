@@ -1,0 +1,82 @@
+# Experiment 1: cd4_bulk_w05 -- written BEFORE any build (2026-10-13). Lightweight diagnostics:
+# experiments/cd4_bulk_w05/lightweight_diag.md. Status: STOPPED before the heavy D build (see diag).
+experiment: cd4_bulk_w05
+status: closed_rejected                # 2026-10-13: matched veto FAIL (Jurkat dPDS -0.01159, RPE1 +0.00344, mean -0.0041); see matched_veto.md
+heavy_build_allowed: false
+render_allowed: false
+prep_allowed: false
+submit_allowed: false
+local_pds_status: fail_matched_weight_0.5  # 9/27 result was weight 1.0 with a non-matched build; RPE1 -0.0256 is strong
+                                       # negative evidence -> a matched weight-0.5 drop ends the experiment at once
+weight_sweep_allowed: false            # weight 0.5 only
+d_change_gate: "delta_ratio = ||D_cd4 - D_parent||_F / ||D_parent||_F over all 300 targets; pass 0.02-0.25 (subset values are reported, not gating)"
+gene_mapping_gate: "denominator = source genes used (pseudobulk axis); >= 95% mapped uniquely to the official axis; official genes not measured are masked, not zero"
+parent:
+  name: toki315_20261013
+  vcc_sha256: b28420c4761b05b34e7912fc6b13292a0ba8e5eb6cfebdd2fdc0fc22235e786c
+  semantic_sha256: see experiments/baselines/toki315_20261013/semantic_hash.json
+  config: experiments/baselines/toki315_20261013/baseline.yaml
+single_change:
+  variable: pb-side vote weight of the CD4+ T source (GSE314342, Rest condition)
+  from: 0
+  to: 0.5            # pb-side vote weights become K562 3 : HCT116 1 : HEK293T 1 : CD4 0.5 (normalised inside combine_vote)
+  scope: same rule for every context (A/B/C); no context- or cell-type exception
+unchanged:
+  - CPM-side D (all three files byte-identical to the parent, incl. B/C without the 2-50kb cap)
+  - CPM-side vote weights (CD4 = 0)
+  - pb-side pseudocount 3e5, vote-agreement shrink 0.5, anti_share 0.75, norm target 1.15 x initial_d_norm
+  - donor SVD-4 (applied to CD4 like every source), ctrl-cov k=20, shrinkage 0.6, z-ramp params, clip rule
+  - promoter override pairs/values, 2-50kb cap pairs/values
+  - render: emitter, cpm amplitude, PB_RATIO, collapse k=200, seeds and RNG layout as the parent
+  - m per context: re-derived by the existing B/claim = 0.95 rule (deterministic retune, not a variable)
+cd4_preprocessing_required_to_match_existing_sources:
+  input: GWCD4i.pseudobulk_merged.h5ad (summed counts per guide x donor x condition x run), Rest, keep_for_DE rows
+  steps: per-target cell-weighted pooling of rows -> CPM (counts / total_counts x 1e6) -> pseudocount shrinkage
+         toward the pooled non-targeting CPM (same function and pc as the other sources) -> log2 ratio ->
+         official-axis remap with detected mask -> then the builder's shared steps (donor SVD-4, vote, ...)
+  NOT allowed: the precomputed DE table (log_fc/lfcSE) -- different estimator, no CPM/total counts
+predictions:      # parent: PDS 0.8180, MSE 0.9191, NMAE 0.9534, FID 0.5046, REACH 0.1339, JAC 0.0309, Overall 0.14863
+  pds:   {range: [0.812, 0.820], point: 0.817, note: "CD4 direction ~orthogonal to ours (centered cos 0.005); harness RPE1 -0.026 at weight 1"}
+  mse:   {range: [0.915, 0.928], point: 0.921, note: "B re-matched; direction-only change of a near-orthogonal source"}
+  nmae:  {range: [0.9524, 0.9544], point: 0.9534, note: "CPM side identical"}
+  fid:   {range: [0.5036, 0.5056], point: 0.5046}
+  reach: {range: [0.119, 0.149], point: 0.134, note: "render rearrangement noise +-0.015"}
+  jac:   {range: [0.0304, 0.0314], point: 0.0309}
+  overall: {range: [0.1478, 0.1494], point: 0.1485}
+adoption_rules:   # fixed by the user, 2026-10-13
+  adopt:            "Overall >= 0.1510 AND PDS >= 0.814 AND MSE <= 0.918 AND FID >= 0.502"
+  final_challenger: "Overall in [0.1495, 0.1510) AND MSE <= 0.900 AND PDS >= 0.812"
+  reject:           "PDS < 0.812 OR MSE > 0.925 OR FID < 0.500"
+lightweight_gates:
+  - qc_pass_and_n_cells_ge_20_vcc_targets_ge_200
+  - official_18533_genes_ge_95pct_uniquely_mapped     # reading needs a decision, see diag
+  - zero_duplicate_symbols_nan_inf
+  - pb_D_change_2_to_25pct_of_parent_norm               # measurable only after the D build (proxy before)
+  - cpm_D_sha256_identical_to_parent
+  - local_pds_ge_parent                                # needs harness renders at weight 0.5
+  - b_over_claim_after_retune_in_0.94_0.96_all_contexts  # post-render
+  - no_broad_degradation_in_source_only_or_loco        # improvement is not an adoption argument
+stop_conditions:
+  - any gate fails
+  - CD4 preprocessing differs from the existing three sources
+  - estimated peak RSS > 22 GB
+  - any parent file modified
+  - more than one config value must change
+data:
+  source: s3://genome-scale-tcell-perturb-seq/marson2025_data/ (Zhu/Dann/Pritchard/Marson, Cell 2026; GEO GSE314342)
+  files: {GWCD4i.pseudobulk_merged.h5ad: 41.5 GB total, selective HTTP range read of panel + NTC Rest rows ~0.83 GB,
+          GWCD4i.DE_stats.h5ad: 15.6 GB, on disk, used for QC flags only}
+  license: "MIT per docs/dataset_notes/marson_cd4t.md; NOT in configs/datasets.yaml; S3 README states none -> must be verified (CLAUDE.md human-judgement item 5)"
+planned_commands:   # none run yet beyond the lightweight diagnostics
+  - fetch: scripts/cd4_pseudobulk_fetch.py (new) -> data/raw/marson_cd4t/pseudobulk_panel_rest.npz (+ sha256)
+  - prep:  scripts/cd4_pseudobulk_prep.py (new; mirrors gwps_bulk_shrinkage_prep.py) -> data/interim/marson_cd4t_pseudobulk_shrinkable.parquet
+  - build: V11_EXTRA_SOURCE=cd4 V11_EXTRA_SOURCE_WEIGHT=0.5 + the parent's pb-side env -> build_vcc_submission_v11_topline.py (opt-in env, default no-op), tag suffix _cd4w05 (new files only)
+  - post:  apply_promoter_override.py (TAG_IN = new tag), pb nb50 step parametrised to the new tag -> v11_D_pb_{ctx}_nb50_cd4w05.npy
+  - render: new script = exprgain_tokis_build.py pattern (parent inputs, new pb D, B/claim 0.95 retune), then semantic_hash.py, vcc prep --dry-run, vcc prep
+estimates:
+  peak_rss_gb: 15     # D builder measured ~13 GB; CD4 adds ~0.1 GB of matrices
+  disk_gb: 25         # 0.9 GB raw subset, ~0.3 GB D matrices, 19 GB h5ad, 4 GB .vcc
+  time: "fetch 0.5-2 h (network), pb D build ~3 h, render ~80 min, prep 15-45 min"
+rollback: >
+  All outputs use new names (tag suffix _cd4w05, new build directory); the parent's files are never written.
+  Rollback = delete the new files / the branch exp/vcc-next-20261013; the parent stays as is.

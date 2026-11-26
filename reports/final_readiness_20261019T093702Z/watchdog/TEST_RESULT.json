@@ -1,0 +1,14 @@
+{
+  "recorded_utc": "2026-10-19T09:42:44.374303+00:00",
+  "command": "python3 -B stdlib unittest test_watchdog (in-memory snapshots only)",
+  "tests_run": 26,
+  "success": true,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "elapsed_s": 0.10449086400330998,
+  "maxrss_kib": 22012,
+  "production_processes_started": 0,
+  "real_monitors_started": 0,
+  "unsafe_orchestrator_imports": 0
+}

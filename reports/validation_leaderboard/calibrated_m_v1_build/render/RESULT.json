@@ -1,0 +1,65 @@
+{
+ "unit": "calm-v1-render-20261021t042054",
+ "command": [
+  "/home/user/vcc/.venv-ce/bin/python3",
+  "/home/user/vcc/worktrees/uniform-cap-only-v1/scripts/production/render_contexts.py",
+  "--root",
+  "/home/user/vcc/worktrees/uniform-cap-only-v1",
+  "--spec",
+  "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/calibrated_m_v1/validation_spec.json",
+  "--config",
+  "/home/user/vcc/worktrees/uniform-cap-only-v1/configs/production.yaml",
+  "--artifacts",
+  "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/calibrated_m_v1/art.json",
+  "--run-dir",
+  "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/calibrated_m_v1",
+  "--fixed-m"
+ ],
+ "scope_command": [
+  "systemd-run",
+  "--user",
+  "--scope",
+  "--quiet",
+  "--unit",
+  "calm-v1-render-20261021t042054",
+  "-p",
+  "OOMPolicy=continue",
+  "-p",
+  "MemoryMax=23G",
+  "-p",
+  "MemorySwapMax=8G",
+  "--",
+  "/home/user/vcc/.venv-ce/bin/python3",
+  "/home/user/vcc/worktrees/uniform-cap-only-v1/scripts/production/render_contexts.py",
+  "--root",
+  "/home/user/vcc/worktrees/uniform-cap-only-v1",
+  "--spec",
+  "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/calibrated_m_v1/validation_spec.json",
+  "--config",
+  "/home/user/vcc/worktrees/uniform-cap-only-v1/configs/production.yaml",
+  "--artifacts",
+  "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/calibrated_m_v1/art.json",
+  "--run-dir",
+  "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/calibrated_m_v1",
+  "--fixed-m"
+ ],
+ "started_utc": "2026-10-21T04:20:54+00:00",
+ "stops": [],
+ "peaks": {
+  "scope_memory_peak": 23621795840,
+  "scope_swap_peak": 0,
+  "min_swap_free": 51539021824,
+  "max_psi_full_avg60": 9.12
+ },
+ "returncode": 0,
+ "wall_s": 1544.551731391999,
+ "finished_utc": "2026-10-21T04:46:39+00:00",
+ "scope_state_after": [
+  "LoadState=not-found",
+  "ActiveState=inactive"
+ ],
+ "journal_consumed": [
+  "calm-v1-render-20261021t042054.scope: Consumed 1h 53min 59.829s CPU time over 25min 37.937s wall clock time, 21.9G memory peak."
+ ],
+ "status": "PASS"
+}

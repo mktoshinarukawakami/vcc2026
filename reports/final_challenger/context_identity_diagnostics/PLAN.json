@@ -1,0 +1,21 @@
+{
+ "schema": "context_identity_diagnostics_plan/1",
+ "frozen_utc": "2026-10-23T07:48:46+00:00",
+ "status": "FROZEN_BEFORE_ANY_METRIC",
+ "definitions": {
+  "path": "/home/user/vcc/reports/final_challenger/context_identity_diagnostics/PLAN_DRAFT.md",
+  "sha256": "4ca975498c8356a7e5e6db9dc2c1e2a0ac5d37287c27a244c3f2483c7b1bebe9"
+ },
+ "user_decisions_20261023": {
+  "verbatim": "1は今は対応不要です。2も3もおすすめのほうでいいです",
+  "backup_operator": "no action now (still a code-level blocker for the formal final submit)",
+  "diagnostic_A": "(a) NOT_EVALUABLE -> FAIL: HEK293T has no DepMap CRISPR gene effect (HEK TE ACH-000049 has none either), so the pre-stated 3/3-fold rule cannot be met; A is not run and cannot be selected",
+  "diagnostic_B": "HEK293T CCLE expression proxy = HEK TE (ACH-000049), recorded as a proxy; all other definitions as in PLAN_DRAFT.md sections 1, 2, 4"
+ },
+ "candidate_status": {
+  "depmap_context_strength_pb_v1": "FAIL (NOT_EVALUABLE, decided before any metric)",
+  "ccle_context_gain_pb_v1": "PENDING (runs only after the Safe artifact freeze)"
+ },
+ "run_gate": "do not run before the Safe final artifact is frozen; no heavy D/render/prep for challengers",
+ "winner_rule": "A cannot win; B is selected only if B passes every pre-stated criterion; otherwise no challenger (Safe only)"
+}

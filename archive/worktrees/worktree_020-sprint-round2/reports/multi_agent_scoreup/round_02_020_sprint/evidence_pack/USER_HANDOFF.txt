@@ -1,0 +1,1148 @@
+VCC 2026プロジェクトの作業をClaude CodeからCodexへ引き継ぎます。
+
+重要な訂正:
+直前に渡されたStage D2、oxygen、TGF-beta、PhysiCellに関する指示は
+別プロジェクトのものです。
+
+以下はすべてVCC 2026では無効です:
+- Stage D1 / D2a / D2b
+- oxygen→TGF coupling
+- q(O)
+- F→M transition
+- PhysiCell
+- BioFVM
+- dynamic hypoxia
+- ECM
+- fibrosis simulation
+
+これらをVCC repositoryへ実装・保存・commitしないでください。
+もし現在のworktreeにこれらの変更が混入している場合は、
+勝手に削除・revertせず、pathとgit statusを報告して停止してください。
+
+今回の対象はVirtual Cell Challenge 2026だけです。
+
+==================================================
+0. Codexの役割
+==================================================
+
+あなたはVCC 2026 repositoryの実装・解析担当です。
+
+主な役割:
+- 既存成果物とgit状態を監査する
+- Claude Codeが完了した作業を再利用する
+- Safe production baselineを変更しない
+- multi-agent Round 2の軽量研究を進める
+- sealed evaluationを実装する
+- STATEとlinear baselineの実行可能性を調査する
+- heavy trainingやsubmission前に人間へ報告する
+
+禁止:
+- Safe baselineの直接変更
+- 過去のaccepted artifactの上書き
+- validation leaderboardを使ったparameter tuning
+- submit / upload
+- final entry作成
+- KOLFのlarge download
+- full STATE training
+- full D rebuild
+- full render
+- prep
+- external dataの無断取得
+- sudo / apt / system-wide package変更
+- push
+- force push
+- amend
+- rebase
+- reset --hard
+
+==================================================
+1. 現在のVCC authoritative state
+==================================================
+
+Safe model:
+
+name:
+production-valcheck-v1
+
+validation entry:
+hJ6rKdMfhVja1qIBo3zH
+
+Overall:
+0.149434
+
+raw metrics:
+- PDS: 0.818242
+- MSE: 0.919140
+- NMAE: 0.953395
+- FID: 0.504858
+- REACH: 0.136674
+- JAC: 0.030873
+
+classification:
+- self_best
+- production_sanity_pass
+- not strong_pass
+
+Safe status:
+frozen
+
+Safe execution code SHA expected:
+2745444872fc8f68910bd55a35364b4f925f84bf
+
+ただし、このSHAはrepositoryのfreeze recordと照合してください。
+freeze recordと異なる場合は、上記を盲目的に使用せず停止してください。
+
+production pipeline status:
+- NormalizedSubmissionSpec導入済み
+- context/target/cell-count入力駆動化済み
+- stable context-target-stage seeds導入済み
+- uniform_cis_cap_v1導入済み
+- context別B/claim calibration導入済み
+- legacy toki315 full-render parity PASS
+- 900/900 context-target block一致
+- mock D/E/F full rehearsal passed_yellow
+- full D build PASS
+- calibration PASS
+- full render PASS
+- deterministic resume PASS
+- prep dry-run PASS
+- full prep PASS
+- mock .vcc independent verification PASS
+- validation A/B/C submission PASS
+- submit/uploadは上記validation 1件以外なし
+
+mock production rehearsal:
+passed_yellow
+
+mock reason for YELLOW:
+resource intensive local prep
+not model or artifact corruption
+
+Safeについて変更禁止:
+- source weights
+- source set
+- emitter
+- collapse k
+- B/claim policy
+- neighbor policy
+- seed policy
+- D/PB artifacts
+- prediction
+- validation result
+- official adapter interface
+- production config
+- cache contents
+
+==================================================
+2. Multi-agent Round 1 state
+==================================================
+
+Round 1は完了済みです。
+
+最初に読むauthoritative files:
+
+1. ROUND1_INDEX.md
+2. COORDINATOR_SYNTHESIS.md
+3. next_experiment_draft.yaml
+4. candidate_scorecard.tsv
+5. council_decision.yaml
+6. council_consensus.md
+7. council_dissent.md
+8. evidence_manifest.json
+9. production_valcheck_v1_result.md
+10. production_valcheck_v1_result.json
+
+Round 1 verdicts:
+
+Candidate A:
+KOLF2.1J
+
+status:
+metadata-only ceiling reached
+
+current allowed action:
+zero-download checks only after official final panel release
+
+heavy download:
+not allowed
+
+model integration:
+not allowed
+
+Candidate B:
+reliability-weighted integration
+
+status:
+HOLD
+
+reason:
+requires a new source that first passes source-internal and cross-screen reliability gates
+
+Candidate C:
+context-conditioned transfer gain
+
+status:
+POST_FINAL_ONLY
+
+Round 1で実行済み:
+- Evidence Pack
+- KOLF metadata audit
+- 6 independent agent analyses
+- 6 cross-reviews
+- Coordinator synthesis
+- scorecard
+- next-experiment draft
+
+Round 1で実行されていない:
+- KOLF data download
+- candidate implementation
+- D build
+- render
+- prep
+- submit
+
+Round 1 outputsを変更・再生成しないでください。
+不足がある場合は、既存reportを上書きせずsupplementを作成してください。
+
+==================================================
+3. 現在の次タスク
+==================================================
+
+最新の承認済み研究方針は:
+
+Round 2:
+Overall 0.20 Sprint
+
+ただし、これはSafeを置き換える作業ではありません。
+
+Safe:
+production-valcheck-v1
+
+Challenger candidates:
+1. state_pb_v1
+2. linear_tensor_pb_v1
+3. conditional CPM direction model
+
+今回の目標:
+- cross-context response direction predictionを改善する
+- 主にMSEを改善する
+- 次にREACH/FIDを改善する
+- validation-specific tuningを避ける
+- D/E/Fへ転移可能な候補だけを残す
+
+0.2はaspirational targetです。
+結果を作るためにgateを緩和しないでください。
+
+==================================================
+4. 最初のhandoff audit
+==================================================
+
+一切変更せず、最初に以下を実行してください。
+
+- pwd
+- git rev-parse --show-toplevel
+- git rev-parse HEAD
+- git branch --show-current
+- git status --short
+- git worktree list
+- git log --oneline --decorate -n 30
+- findでROUND1_INDEX.mdを特定
+- findでCOORDINATOR_SYNTHESIS.mdを特定
+- findでproduction_valcheck_v1_result.jsonを特定
+- findでSafe freeze recordを特定
+- findでmock rehearsal final reportを特定
+- findでRound 2 directoryの有無を確認
+- running heavy processの有無
+- free RAM / swap / disk
+- GPU availability
+
+必ず確認すること:
+
+- 今いるrepositoryがVCC repositoryである
+- PhysiCell repositoryではない
+- Safe code SHA
+- Safe artifact hashes
+- Round 1 outputsの存在
+- uncommitted tracked changes
+- untracked files
+- current worktree ownership
+- Safe worktreeとresearch worktreeの分離
+- Claude CodeがRound 2をすでに開始していないか
+- STATE checkoutやvenvが既に存在しないか
+- linear modelの途中成果物がないか
+
+次の場合は変更せず停止:
+
+- repositoryがVCCではない
+- Safe freeze recordとHEADが矛盾
+- Safe artifact hash不一致
+- Safe worktreeに未説明のtracked変更
+- Round 1 outputsが不足
+- D2/PhysiCell関連fileがVCC worktreeへ混入
+- active heavy processがある
+- current stateを一意に判断できない
+
+Checkpoint 1として以下を報告:
+
+1. repository root
+2. current HEAD
+3. branch
+4. worktree一覧
+5. tracked dirty status
+6. untracked file summary
+7. Safe freeze status
+8. Round 1 status
+9. Round 2 started/not-started
+10. first incomplete approved stage
+11. continuation is safe: yes/no
+12. blockers
+
+blockerがなければ、確認待ちで停止せず次へ進んでください。
+
+==================================================
+5. Worktree policy
+==================================================
+
+Safe worktreeはread-onlyとして扱います。
+
+Safe worktreeで禁止:
+- code edit
+- config edit
+- artifact edit
+- cache write
+- report overwrite
+- package install
+- model training
+
+Round 2用の新しいworktree/branchを使用します。
+
+推奨:
+
+branch:
+research/020-sprint-round2
+
+worktree:
+既存planに記載されたpathを優先
+
+既存Round 2 worktreeがある場合:
+- base SHAを検証
+- duplicate worktreeを作らない
+- existing stateから続行
+
+新規作成する場合:
+- Safe execution SHAまたはfreeze recordで指定されたapproved parentから作成
+- production branchを直接編集しない
+- separate cache
+- separate outputs
+- separate venv/environment
+- no push
+
+Round 2のreportsは次へ保存:
+
+reports/multi_agent_scoreup/round_02_020_sprint/
+
+Safe artifact directoryへ書き込まないでください。
+
+==================================================
+6. Round 2 multi-agent構成
+==================================================
+
+Codexのsubagent機能が利用可能なら以下を独立agentとして実行してください。
+
+利用不能なら、各roleを独立した分析passとして実行し、
+前agentの結論を見せずに初回reportを作成してください。
+
+Roles:
+
+A1:
+STATE Engineer
+
+A2:
+Linear / Tensor Modeler
+
+A3:
+Data Adapter & Provenance
+
+A4:
+Sealed Validation & Statistics
+
+A5:
+Production Integration & Resources
+
+A6:
+Red Team
+
+Coordinator:
+synthesis only
+
+初回analysisでagent同士に結論を共有しないでください。
+
+各agent report:
+
+reports/multi_agent_scoreup/round_02_020_sprint/agents/
+
+- state_engineer.md
+- linear_modeler.md
+- data_adapter.md
+- sealed_validation.md
+- production_integration.md
+- red_team_initial.md
+
+各report必須:
+
+- Evidence Pack hash
+- VERIFIED facts
+- SOURCE_DERIVED facts
+- INFERENCES
+- HYPOTHESES
+- UNKNOWNS
+- proposed method
+- leakage risks
+- resource estimate
+- expected MSE impact
+- expected PDS impact
+- expected REACH/FID impact
+- D/E/F transfer rationale
+- falsification tests
+- hard vetoes
+- verdict
+- confidence
+- what would change the verdict
+
+verdict options:
+- GO_LIGHTWEIGHT
+- HOLD_NEEDS_DATA
+- REJECT
+- POST_FINAL_ONLY
+
+==================================================
+7. Round 2 candidate definitions
+==================================================
+
+Candidate 1:
+
+name:
+state_pb_v1
+
+唯一の変更:
+PB response direction generator
+
+固定:
+- Safe CPM D
+- Safe emitter
+- Safe collapse
+- Safe neighbor policy
+- Safe seed policy
+- Safe source fallback
+- existing B/claim calibration
+- target list
+- gene axis
+
+STATE出力を直接提出用raw countとして使用しないでください。
+
+STATEのcontext-target pseudobulk deltaだけを、
+既存Safe dual-moment pipelineへ入力する設計です。
+
+Candidate 2:
+
+name:
+linear_tensor_pb_v1
+
+目的:
+STATEがsimple modelを本当に上回るか検証するmandatory baseline
+
+候補:
+- ridge regression
+- reduced-rank regression
+- masked tensor factorization
+
+最も単純な方法から開始してください。
+
+Candidate 3:
+
+name:
+state_cpm_direction_v1
+or
+linear_cpm_direction_v1
+
+開始条件:
+PB-only candidateがsealed gatesとStage 1 thresholdを通った場合のみ
+
+今回の軽量Round 2ではCandidate 3を実装しません。
+
+==================================================
+8. Hardware / environment preflight
+==================================================
+
+確認:
+
+- nvidia-smi
+- GPU model
+- GPU VRAM
+- CUDA driver
+- CUDA toolkit
+- WSL GPU passthrough
+- Python version
+- uv
+- conda/mamba/micromamba
+- PyTorch
+- torch.cuda.is_available()
+- system RAM
+- swap
+- disk
+- existing STATE checkout
+- existing model checkpoints
+- existing VCC data adapters
+
+出力:
+
+reports/multi_agent_scoreup/round_02_020_sprint/
+  hardware_preflight.md
+  hardware_preflight.json
+
+禁止:
+- sudo
+- apt install
+- driver update
+- CUDA system update
+- production venv変更
+- system Python変更
+- large checkpoint download
+- large dataset download
+
+GPUがない、またはVRAM不足の場合:
+- STATE full trainingを開始しない
+- linear candidateを先行
+- STATEはcloud/HPC planだけ作成
+
+==================================================
+9. STATE provenance audit
+==================================================
+
+公式Arc Institute STATE repositoryだけを候補にします。
+
+確認:
+
+- official repository URL
+- repository commit SHA
+- license
+- model/checkpoint license
+- acceptable use
+- official VCC example
+- required input schema
+- supported training modes
+- inference interface
+- expected GPU/VRAM
+- expected disk
+- expected training time
+- dependencies
+- known deterministic settings
+
+禁止:
+- unofficial fork
+- unofficial checkpoint
+- random model hub artifact
+- hidden/private challenge truth
+- WAF bypass
+- unauthorized mirror
+- license不明file
+
+公式repository checkoutがない場合:
+小さいgit cloneは許可できますが、以下を守ってください。
+
+- official URLのみ
+- separate external directory
+- commit SHA記録
+- repository size記録
+- no large LFS/checkpoint download
+- no submodule recursion unless required and reviewed
+
+licenseがchallenge利用と両立しない場合:
+STATE candidateをREJECTして停止。
+
+==================================================
+10. STATE smoke test
+==================================================
+
+full trainingは実行しません。
+
+許可:
+- official small example
+- synthetic/minimal AnnData
+- preprocess smoke
+- train 100〜500 steps
+- inference smoke
+- checkpoint save/load smoke
+
+必須確認:
+- install/import
+- input schema
+- context label handling
+- perturbation label handling
+- gene axis handling
+- deterministic seed
+- output delta shape
+- checkpoint load
+- no leakage
+- resource usage
+
+resource記録:
+- wall time
+- CPU
+- GPU memory
+- RAM
+- disk
+- output files
+- projected full training time
+
+停止:
+- smoke >60 min
+- unexpected download >5 GiB
+- output >10 GiB
+- system memory risk
+- production environmentへの依存追加
+- sudo requirement
+- license problem
+- uncontrolled network access
+
+smoke PASSでもfull trainingを開始しないでください。
+
+==================================================
+11. Available training data audit
+==================================================
+
+使用候補:
+
+- Replogle/Nadig K562
+- Orion HCT116
+- Orion HEK293T
+- available RPE1 data
+- available H1 data
+- available Jurkat data
+
+各sourceについて記録:
+
+- provenance
+- license
+- data format
+- target count
+- gene count
+- cell/sample count
+- control definition
+- guide definition
+- raw/pseudobulk
+- source reliability evidence
+- current file hash
+- disk size
+- suitability for train/validation/test
+
+CD4:
+closed_rejected
+
+VIP:
+closed_rejected_reproducibility
+
+これらを自動的に再利用しないでください。
+
+KOLF:
+Round 1 metadata-only track
+Round 2 STATE trainingへ混入しないでください。
+
+hidden validation/final truth:
+使用禁止
+
+==================================================
+12. Sealed split
+==================================================
+
+結果を見る前にsplitを固定します。
+
+必須:
+- entire context/cell-line holdout
+- target-block holdout
+- no guide leakage
+- no held-out perturbation cells in training
+- control cells may be used only for context representation
+- held-out perturbation response truth remains sealed
+
+候補fold:
+
+Fold 1:
+hold out K562
+
+Fold 2:
+hold out HCT116
+
+Fold 3:
+hold out HEK293T
+
+Fold 4:
+hold out RPE1 if suitable data exists
+
+RPE1が利用不能なら:
+- 3-foldとして事前登録
+- 存在しない4th foldを捏造しない
+
+target split:
+stable hashで固定
+
+保存:
+
+reports/multi_agent_scoreup/round_02_020_sprint/
+  sealed_split_manifest.json
+  sealed_split_manifest.tsv
+
+記録:
+- exact source files
+- target membership
+- context membership
+- gene mask
+- excluded targets
+- split seed
+- split hash
+- leakage audit
+
+split決定後、metricsを見るために変更しないでください。
+
+==================================================
+13. Linear baseline
+==================================================
+
+STATEより先、または並行してlinear baselineを実装してください。
+
+最初のmodel:
+ridge / reduced-rankのうち最も単純で安定したもの
+
+入力候補:
+- source target-response PB matrices
+- source control embeddings
+- target identity
+- fixed gene factors
+
+禁止:
+- validation leaderboardを目的関数に使用
+- A/B/C scoreでhyperparameter選択
+- target-specific manual coefficients
+- final target listでfit
+- post-hoc feature selection
+
+hyperparameterは:
+- sealed training folds内
+- nested validation
+- fixed grid
+- gridをplanへ事前記録
+
+出力:
+- held-out context-target PB delta
+- measured gene mask
+- target coverage
+- uncertainty/reliability record
+
+Safe production Dへまだ統合しないでください。
+
+==================================================
+14. Sealed evaluation metrics
+==================================================
+
+Safe、linear、STATEを同じfold、同じmaskで比較します。
+
+必須metrics:
+
+- centered cosine
+- energy-weighted cosine
+- strong-response quartile cosine
+- top-100 sign agreement
+- same-target retrieval
+- PDS-like retrieval
+- pseudobulk MSE proxy
+- target norm correlation
+- target cell-count confounding
+- NaN/Inf
+- measured-gene coverage
+
+Hard gates versus Safe:
+
+held-out centered cosine improvement:
+>= +0.15
+
+strong-response quartile cosine improvement:
+>= +0.20
+
+top-100 sign agreement improvement:
+>= +0.05
+
+pseudobulk MSE proxy:
+>=20% reduction
+
+same-target retrieval:
+not worse than Safe
+
+PDS-like retrieval:
+not worse by more than 0.01
+
+NaN/Inf:
+0
+
+leakage:
+0
+
+改善は少なくとも:
+- 3/4 folds
+または
+- 3-foldの場合は3/3 folds
+
+で要求します。
+
+1 contextだけの改善ではPASSにしないでください。
+
+Hard gateを結果後に緩和しないでください。
+
+==================================================
+15. STATE vs linear selection
+==================================================
+
+STATEをlinearより選ぶ条件:
+
+- STATEが全hard gate PASS
+- median MSE proxyがlinearより10%以上良い
+- centered cosineがlinearより+0.05以上良い
+- resourceが期限内
+- Red Team critical issue 0
+
+満たさない場合:
+linearを優先
+
+両方FAIL:
+PB 0.2 sprintを停止
+
+複雑なmodelであること自体を採用理由にしないでください。
+
+==================================================
+16. Blend policy
+==================================================
+
+候補式:
+
+D_pb_candidate =
+(1 - alpha) * D_pb_safe
++ alpha * D_pb_model
+
+alpha候補:
+
+- 0.25
+- 0.50
+- 0.75
+- 1.00
+
+alphaはleaderboardで選びません。
+
+sealed foldsのみで選びます。
+
+選択criterion:
+- pseudobulk MSE proxy
+- centered cosine
+- strong-response quartile
+- PDS-like retrieval
+
+選択後:
+- alphaをplan.yamlへ固定
+- validation scoreを見て変更しない
+
+今回のlightweight phaseでは、
+alpha評価用PB matricesまで作成してよいですが、
+full production Dやpredictionを作らないでください。
+
+==================================================
+17. Round 2の実行許可範囲
+==================================================
+
+今回、追加承認なしで実行してよい:
+
+- repository/state audit
+- Round 2 agent reports
+- hardware audit
+- STATE license/provenance audit
+- official small STATE smoke
+- sealed split作成
+- linear baseline implementation
+- lightweight pseudobulk benchmark
+- STATE smoke output benchmark
+- resource projection
+- next plan draft
+
+今回、追加承認なしに禁止:
+
+- full STATE training
+- large checkpoint download
+- large external dataset download
+- KOLF download
+- full candidate D build
+- full render
+- prep
+- validation submission
+- final submission
+- production Safe変更
+- official adapter変更
+- source weights変更
+- seed search
+- m tuning
+
+==================================================
+18. Parallel Safe-readiness track
+==================================================
+
+Round 2研究とSafe readinessを混同しないでください。
+
+Safe-readinessで確認するだけのもの:
+
+- backup operator status
+- account/login readiness
+- CLI final-version readiness
+- official_final adapter placeholder status
+- production prep watchdog status
+- m >1.7 STOP path
+- official input preflight tests
+- disk/swap/power runbook
+
+Codexが解決できないもの:
+- backup operatorの本人認証
+- revoked loginのユーザー操作
+- official final data未公開
+- physical AC/power操作
+
+これらはreportだけ更新し、
+勝手にcredentialを作成・共有しないでください。
+
+==================================================
+19. KOLF track
+==================================================
+
+Round 1 decisionを維持します。
+
+現在禁止:
+- KOLF full 189 GB download
+- KOLF viewer download
+- KOLF model integration
+- KOLF weight設定
+
+official final panel公開後のみ許可される候補:
+- zero-download target coverage check
+- K562-gap coverage check
+- control-state/pluripotency check
+
+KOLFの作業をRound 2 STATE sprintへ混ぜないでください。
+
+==================================================
+20. Git policy
+==================================================
+
+Safe worktree:
+read-only
+
+Research worktree:
+local changes allowed
+
+禁止:
+- push
+- amend
+- force
+- rebase
+- reset --hard
+- Safe artifact削除
+- production cache削除
+- previous report上書き
+- git add -A
+- unrelated files stage
+
+最初のhandoff audit完了前:
+commit禁止
+
+audit PASS後:
+research branch内のlocal commitは可能
+
+commit条件:
+- exact path list
+- git diff --cached --check PASS
+- tests PASS
+- no large binary
+- no data file
+- no checkpoint
+- no prediction
+- no Safe artifact
+
+pushは禁止。
+
+==================================================
+21. Stop conditions
+==================================================
+
+以下で直ちに停止・報告してください。
+
+- VCC repositoryを特定できない
+- Safe freeze hash不一致
+- Safe worktree dirty
+- Round 1 authoritative files不足
+- PhysiCell/D2 file混入
+- license不明
+- data provenance不明
+- hidden truth leakage risk
+- split leakage
+- required sudo
+- system package変更が必要
+- unexpected download >5 GiB
+- disk shortage
+- memory cap risk
+- full trainingが必要になる
+- Safe code変更が必要になる
+- hard gateの変更が必要になる
+- leaderboard tuningが必要になる
+- heavy processが既に動いている
+
+STOP report形式:
+
+STOP CONDITION:
+- stage:
+- expected:
+- observed:
+- affected files:
+- relevant hashes:
+- logs:
+- what was not run:
+- repository status:
+- recommended next action:
+
+==================================================
+22. Checkpoint reports
+==================================================
+
+Checkpoint 1:
+handoff audit
+
+報告:
+- repository/worktree
+- Safe status
+- Round 1 status
+- Round 2 existing status
+- dirty files
+- first incomplete stage
+- continuation safety
+
+Checkpoint 2:
+multi-agent independent reports
+
+報告:
+- six verdicts
+- disagreements
+- hard vetoes
+- STATE feasibility
+- linear feasibility
+
+Checkpoint 3:
+hardware/provenance/split
+
+報告:
+- GPU
+- STATE license
+- STATE repo SHA
+- data inventory
+- sealed split SHA
+- leakage audit
+
+Checkpoint 4:
+smoke and lightweight benchmark
+
+報告:
+- STATE smoke
+- linear model
+- Safe benchmark
+- held-out metrics
+- resource usage
+- hard gates
+
+Checkpoint 5:
+Coordinator synthesis
+
+作成:
+- candidate_scorecard.tsv
+- state_vs_linear.md
+- sealed_benchmark.json
+- red_team_final.md
+- round2_decision.yaml
+- next_experiment_draft.yaml
+
+==================================================
+23. Round 2 completion report
+==================================================
+
+報告項目:
+
+1. repository root
+2. research worktree/branch
+3. Safe SHA and freeze status
+4. Round 1 evidence hash
+5. agent mechanism used
+6. six initial verdicts
+7. cross-review summary
+8. GPU/hardware status
+9. STATE repository/license
+10. STATE smoke result
+11. projected full training resource
+12. available datasets
+13. sealed split hash
+14. leakage audit
+15. linear model definition
+16. Safe held-out metrics
+17. linear held-out metrics
+18. STATE smoke/benchmark metrics
+19. hard gate PASS/FAIL
+20. STATE vs linear preliminary winner
+21. alpha analysis
+22. expected path toward Overall 0.175
+23. evidence for/against path to 0.20
+24. blockers
+25. heavy training run count
+26. large download count
+27. D build count
+28. render count
+29. prep count
+30. submit/upload count
+31. Safe production changes
+32. changed files and SHA-256
+33. commits created
+34. recommended next action
+
+==================================================
+24. 最終実行順序
+==================================================
+
+以下の順序を守ってください。
+
+handoff audit
+→ authoritative VCC files確認
+→ Safe freeze確認
+→ Round 2 worktree確認または作成
+→ Evidence Pack作成
+→ six independent agent analyses
+→ cross-review
+→ hardware audit
+→ STATE provenance/license audit
+→ sealed split設計
+→ linear baseline
+→ STATE small smoke
+→ lightweight sealed benchmark
+→ Red Team review
+→ Coordinator synthesis
+→ next experiment draft
+→ report
+
+以下には進まないでください。
+
+- full STATE training
+- full candidate D
+- full render
+- prep
+- submission
+- Safe変更
+
+Round 2 lightweight reportを完成させたら停止し、
+人間の次の承認を待ってください。

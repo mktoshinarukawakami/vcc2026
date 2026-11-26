@@ -1,0 +1,80 @@
+==> STATE: tx infer (virtual experiment)
+Loaded config: smoke/runs/runD/config.yaml
+Control perturbation: non-targeting
+Grouping by cell type column: cell_type
+Loaded batch one-hot map from: smoke/runs/runD/batch_onehot_map.torch
+Loaded cell type one-hot map from: smoke/runs/runD/cell_type_onehot_map.torch
+StateTransitionPerturbationModel(
+  (loss_fn): SamplesLoss()
+  (pert_encoder): Sequential(
+    (0): Linear(in_features=16, out_features=64, bias=True)
+    (1): GELU(approximate='none')
+    (2): Dropout(p=0.1, inplace=False)
+    (3): Linear(in_features=64, out_features=64, bias=True)
+    (4): GELU(approximate='none')
+    (5): Dropout(p=0.1, inplace=False)
+    (6): Linear(in_features=64, out_features=64, bias=True)
+    (7): GELU(approximate='none')
+    (8): Dropout(p=0.1, inplace=False)
+    (9): Linear(in_features=64, out_features=64, bias=True)
+  )
+  (basal_encoder): Linear(in_features=400, out_features=64, bias=True)
+  (transformer_backbone): LlamaBidirectionalModel(
+    (embed_tokens): Embedding(32000, 64, padding_idx=0)
+    (layers): ModuleList(
+      (0-1): 2 x LlamaDecoderLayer(
+        (self_attn): LlamaAttention(
+          (q_proj): Linear(in_features=64, out_features=64, bias=False)
+          (k_proj): Linear(in_features=64, out_features=64, bias=False)
+          (v_proj): Linear(in_features=64, out_features=64, bias=False)
+          (o_proj): Linear(in_features=64, out_features=64, bias=False)
+        )
+        (mlp): LlamaMLP(
+          (gate_proj): Linear(in_features=64, out_features=128, bias=False)
+          (up_proj): Linear(in_features=64, out_features=128, bias=False)
+          (down_proj): Linear(in_features=128, out_features=64, bias=False)
+          (act_fn): SiLUActivation()
+        )
+        (input_layernorm): LlamaRMSNorm((64,), eps=1e-06)
+        (post_attention_layernorm): LlamaRMSNorm((64,), eps=1e-06)
+      )
+    )
+    (norm): LlamaRMSNorm((64,), eps=1e-06)
+    (rotary_emb): NoRoPE()
+  )
+  (project_out): Sequential(
+    (0): Linear(in_features=64, out_features=64, bias=True)
+    (1): GELU(approximate='none')
+    (2): Dropout(p=0.1, inplace=False)
+    (3): Linear(in_features=64, out_features=64, bias=True)
+    (4): GELU(approximate='none')
+    (5): Dropout(p=0.1, inplace=False)
+    (6): Linear(in_features=64, out_features=64, bias=True)
+    (7): GELU(approximate='none')
+    (8): Dropout(p=0.1, inplace=False)
+    (9): Linear(in_features=64, out_features=400, bias=True)
+  )
+  (final_down_then_up): Sequential(
+    (0): Linear(in_features=400, out_features=50, bias=True)
+    (1): GELU(approximate='none')
+    (2): Linear(in_features=50, out_features=400, bias=True)
+  )
+  (relu): ReLU()
+)
+Model device: cpu
+Model cell_set_len (max sequence length): 16
+Model uses batch encoder: False
+Model output space: all
+--all-perts: limiting virtual control template to 40 cells per perturbation (requested 40).
+Added virtual control copies for 15 perturbations (SG0000, SG0001, SG0002, SG0003, SG0004, ...). Total cells: 750.
+Using adata.X as input features: shape (750, 400)
+Cells: total=750, control=150, non-control=600
+Running virtual experiment (homogeneous per-perturbation forward passes; controls included)...
+Group ctC:   0%|          | 0/16 [00:00<?, ?it/s]Group ctC:   0%|          | 0/16 [00:00<?, ?it/s, Pert: SG0000                  ]Group ctC:   0%|          | 0/16 [00:00<?, ?it/s, Pert: SG0001                  ]Group ctC:   0%|          | 0/16 [00:00<?, ?it/s, Pert: SG0002                  ]Group ctC:   0%|          | 0/16 [00:00<?, ?it/s, Pert: SG0003                  ]Group ctC:   0%|          | 0/16 [00:00<?, ?it/s, Pert: SG0004                  ]Group ctC:   0%|          | 0/16 [00:00<?, ?it/s, Pert: SG0005                  ]Group ctC:   0%|          | 0/16 [00:00<?, ?it/s, Pert: SG0006                  ]Group ctC:   0%|          | 0/16 [00:00<?, ?it/s, Pert: SG0007                  ]Group ctC:   0%|          | 0/16 [00:00<?, ?it/s, Pert: SG0008                  ]Group ctC:   0%|          | 0/16 [00:00<?, ?it/s, Pert: SG0009                  ]Group ctC:   0%|          | 0/16 [00:00<?, ?it/s, Pert: SG0010                  ]Group ctC:   0%|          | 0/16 [00:00<?, ?it/s, Pert: SG0011                  ]Group ctC:   0%|          | 0/16 [00:00<?, ?it/s, Pert: SG0012                  ]Group ctC:   0%|          | 0/16 [00:00<?, ?it/s, Pert: SG0013                  ]Group ctC:   0%|          | 0/16 [00:00<?, ?it/s, Pert: SG0014                  ]Group ctC:   0%|          | 0/16 [00:00<?, ?it/s, Pert: non-targeting           ]Group ctC: 100%|██████████| 16/16 [00:00<00:00, 193.48it/s, Pert: non-targeting           ]
+
+=== Inference complete ===
+Input cells:         750
+Controls simulated:  150
+Treated simulated:   600
+Wrote predictions to adata.X
+Saved:               smoke/infer_out/pred_ctC_d1.h5ad

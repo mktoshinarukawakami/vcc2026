@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "returncode": 0,
+  "scope": "SYNTHETIC_ONLY",
+  "command": [
+    "/home/user/vcc/worktrees/020-sprint-round2/.venv/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "--basetemp",
+    "/home/user/vcc/worktrees/020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/implementation_checks/synthetic_tests_attempt_02/tmp",
+    "/home/user/vcc/worktrees/020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/implementation/tests"
+  ],
+  "wall_s": 2.3026103020001756,
+  "child_peak_rss_kib": 121052,
+  "cap_bytes": 1073741824,
+  "limits": "RLIMIT_AS1GiB; RLIMIT_CPU600s; wall600s; BLAS1",
+  "runtime_binding": {
+    "files": {
+      "__init__.py": "d8a2131a2c6bc2ae0964b960ecc27a562cb8605e5f7020192e6ec9c88495ea07",
+      "common.py": "08b8bd34527b3699947f88b31e6910253b6cb6fee5afabad69274b5d7fba085e",
+      "evaluation.py": "0a7bbff64665931c071ac0b825f2a0fc39097e69c859245db8b2e3eaf2049e0d",
+      "guards.py": "0f1ef55f6f6f42d96f12cad3bcc66bfdd854b0bfb5317d12370c26d0087347f3",
+      "metrics.py": "0b33d66527d28f758c127c75ae2ab27b61cbec674de89448c1394cacf74f474b",
+      "preflight.py": "eacef80a1f5e4e0ac0b1c5b08bf38ab5116d9cb99df7a70f05729cf083ae1f65",
+      "run_checks.py": "59738a604c15a42e91756ef30659d87c6a6b52e09b4f7bc7c118cf57c04f1ead",
+      "synthetic.py": "6abf3c6d1b2034586bbfe1279ec75a91509a188e34369c9c618aeb12eb7ccfb2",
+      "PROTOCOL.md": "941def6e45bf6e78cc9f3351ca6dcabb22d06a425c77f303368f8606dc9a4485"
+    },
+    "grid": [
+      [
+        "scalar",
+        0.001
+      ],
+      [
+        "scalar",
+        0.01
+      ],
+      [
+        "scalar",
+        0.1
+      ],
+      [
+        "stack2",
+        0.001
+      ],
+      [
+        "stack2",
+        0.01
+      ],
+      [
+        "stack2",
+        0.1
+      ]
+    ],
+    "alphas": [
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "reference_weights": {
+      "K562": 3.0,
+      "HCT116": 1.0,
+      "HEK293T": 1.0
+    }
+  },
+  "real_fit_count": 0,
+  "real_metric_count": 0,
+  "output_sha256": "1bbe85157f06e82ce22466d83f4517058092983b2fe07799a3238abd018f038a",
+  "output_bytes_before_result": 10925
+}

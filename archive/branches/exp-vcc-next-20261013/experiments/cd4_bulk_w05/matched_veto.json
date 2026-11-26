@@ -1,0 +1,51 @@
+{
+ "parent": {
+  "Jurkat": 0.8471603420904389,
+  "RPE1": 0.9156929924741578
+ },
+ "candidate": {
+  "Jurkat": 0.83557382086342,
+  "RPE1": 0.9191337960115966
+ },
+ "diag": {
+  "Jurkat": {
+   "builder_equivalence_max_abs_diff": 8.096301407078954e-14,
+   "parent_builder_self_rerun_max_abs_diff": 6.550315845288424e-14,
+   "equivalence_tolerance": 1e-10,
+   "D_abs_max": 3.0,
+   "cd4_covered_targets": 110,
+   "k562_uncovered_targets": 4,
+   "k562_uncovered_and_cd4": 0,
+   "pb_delta_ratio_fro": 0.35898452166446926,
+   "rowcos_median": 0.9237121028578497,
+   "rowcos_p10": 0.8752884808879728,
+   "rowcos_median_k562_uncovered": 0.8505010747818526,
+   "hct_hek_ties_decided_by_cd4": 60375,
+   "sign_changes_on_genes_k562_does_not_measure": 35667
+  },
+  "RPE1": {
+   "builder_equivalence_max_abs_diff": 7.618905506490137e-15,
+   "parent_builder_self_rerun_max_abs_diff": 2.192690473634684e-15,
+   "equivalence_tolerance": 1e-10,
+   "D_abs_max": 2.2452626948037997,
+   "cd4_covered_targets": 118,
+   "k562_uncovered_targets": 2,
+   "k562_uncovered_and_cd4": 0,
+   "pb_delta_ratio_fro": 0.48186848522782083,
+   "rowcos_median": 0.8764368660036973,
+   "rowcos_p10": 0.8044713404282334,
+   "rowcos_median_k562_uncovered": 0.8107324480814757,
+   "hct_hek_ties_decided_by_cd4": 71291,
+   "sign_changes_on_genes_k562_does_not_measure": 47103
+  }
+ },
+ "parent_repro_abs_err": {
+  "Jurkat": 3.965790956106385e-05,
+  "RPE1": 7.007525842150919e-06
+ },
+ "delta_pds": {
+  "Jurkat": -0.011586521227018864,
+  "RPE1": 0.003440803537438808
+ },
+ "verdict": "FAIL -> cd4_bulk_w05 closed_rejected"
+}

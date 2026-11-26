@@ -1,0 +1,16 @@
+{
+  "status": "FAIL_DIAGNOSTIC_HELPER_METADATA_ENCODING",
+  "utc": "2026-10-20T01:23:59.899415+00:00",
+  "exit_code": 1,
+  "error_type": "TypeError",
+  "error": "Accessing a group is done with bytes or str, not <class slice>",
+  "cause": "helper assumed control var index was a string dataset; actual index uses categorical group encoding",
+  "matrix_scan_started": false,
+  "original_candidate_status": "STOP_ONE_VARIABLE_OUTPUT_AUDIT_FAIL",
+  "artifacts_modified": 0,
+  "auth_calls": 0,
+  "submit_count": 0,
+  "upload_count": 0,
+  "wall_s_tool": 0.908793927,
+  "maxrss": "UNKNOWN_NOT_SAVED_ON_EXCEPTION"
+}

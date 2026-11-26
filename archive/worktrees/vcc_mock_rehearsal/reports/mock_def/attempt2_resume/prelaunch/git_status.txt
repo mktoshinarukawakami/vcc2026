@@ -1,0 +1,33 @@
+# HEAD 2745444872fc8f68910bd55a35364b4f925f84bf
+# git status --porcelain=v1 --untracked-files=all
+?? data/interim
+?? data/processed
+?? data/raw
+?? reports/mock_def/attempt2_h1_swap_exception.json
+?? reports/mock_def/attempt2_resume/at_stop/SHA256SUMS
+?? reports/mock_def/attempt2_resume/at_stop/journal_system_1225_1610.txt
+?? reports/mock_def/attempt2_resume/at_stop/journal_user_1225_1610.txt
+?? reports/mock_def/attempt2_resume/at_stop/rehearsal_state.json
+?? reports/mock_def/attempt2_resume/at_stop/run_dir/dmat_cpm.log
+?? reports/mock_def/attempt2_resume/at_stop/run_dir/dmat_cpm_job.json
+?? reports/mock_def/attempt2_resume/at_stop/run_dir/dmat_cpm_result.json
+?? reports/mock_def/attempt2_resume/at_stop/run_dir/manifest.json
+?? reports/mock_def/attempt2_resume/attempt2_resume_audit.py
+?? reports/mock_def/attempt2_resume/cpm_d_audit.json
+?? reports/mock_def/attempt2_resume/git_status.txt
+?? reports/mock_def/attempt2_resume/host_power.json
+?? reports/mock_def/attempt2_resume/identity_audit.json
+?? reports/mock_def/attempt2_resume/memory_monitor.py
+?? reports/mock_def/attempt2_resume/memory_monitor.stdout
+?? reports/mock_def/attempt2_resume/memory_monitor.tsv
+?? reports/mock_def/attempt2_resume/orchestrate.py
+?? reports/mock_def/attempt2_resume/orchestrator.json
+?? reports/mock_def/attempt2_resume/orchestrator.log
+?? reports/mock_def/attempt2_resume/orchestrator.stdout
+?? reports/mock_def/attempt2_resume/resume_launcher.log
+?? reports/mock_def/attempt2_resume/resume_launcher.sh
+?? reports/mock_def/attempt2_resume/write_exception_and_transition.py
+?? reports/mock_def/input_preflight.json
+?? reports/mock_def/input_preflight.md
+?? reports/mock_def/normalized_spec.json
+?? reports/mock_def/rehearsal_state.json

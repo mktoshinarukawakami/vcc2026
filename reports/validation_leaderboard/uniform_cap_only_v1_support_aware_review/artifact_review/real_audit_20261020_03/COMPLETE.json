@@ -1,0 +1,12 @@
+{
+  "status": "COMPLETE",
+  "candidate": "uniform-cap-only-v1",
+  "candidate_status": "READY_FOR_HUMAN_AUTH_AND_SUBMIT",
+  "operator_status": "STOP_PENDING_HUMAN_EPHEMERAL_AUTH",
+  "artifact_audit_sha256": "7a4753a41b51848af2ee66ffe0499b0f64f47bae8343a74327432f89f1da21e1",
+  "validation_metadata_sha256": "2711a93ea7bf6db84df20332d22977dbad763a43e06ae0fc6e2eed65d28c4c9c",
+  "vcc_sha256": "a1cf70375c4bb5ffb03a3b7624233b2c7dff217578c33b16e8ecea6ee2e197fb",
+  "plan_sha256": "68a2aa03fdda876785e36e3e66ce6c9093ed232c795279f00284e272cfa0f162",
+  "submit_count": 0,
+  "upload_count": 0
+}

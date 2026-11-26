@@ -1,0 +1,14 @@
+{
+  "kind": "output",
+  "command": [
+    "/home/user/vcc/.venv/bin/python",
+    "-B",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/audit_prediction.py",
+    "--render-receipt",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/render_readiness/attempt_real_03/RENDER_COMPLETION.json",
+    "--output-dir",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/attempt_real_01"
+  ],
+  "unit": "uniform-cap-only-v1-audit-output-20261020t001739-9c91c45c.scope",
+  "launcher_sha256": "509606612144e354339fbfaa247882003a6e8ad60bd8d478df65b9876def3d21"
+}

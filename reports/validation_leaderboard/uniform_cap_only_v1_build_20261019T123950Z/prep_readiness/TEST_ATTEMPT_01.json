@@ -1,0 +1,23 @@
+{
+  "status": "FAIL",
+  "tests": 30,
+  "failures": 1,
+  "errors": 1,
+  "elapsed_wall_s": 0.18,
+  "maxrss_kib": 34168,
+  "failure_details": [
+    {
+      "test": "test_original_watchdog_hash_thresholds_and_function_unchanged",
+      "cause": "compile() inherited wrappers future annotations flag; fixed by dont_inherit=True to preserve original compilation semantics"
+    },
+    {
+      "test": "test_cli_callback_and_prep_run_without_auth_import_or_network",
+      "cause": "test replaced __builtins__ after function creation; function retained old import builtin; fixed test harness to supply guarded importer beforeexec"
+    }
+  ],
+  "actual_prep_jobs": 0,
+  "systemd_scope_launches": 0,
+  "power_changes": 0,
+  "auth_requests": 0,
+  "created_utc": "2026-10-19T12:56:18.415122+00:00"
+}

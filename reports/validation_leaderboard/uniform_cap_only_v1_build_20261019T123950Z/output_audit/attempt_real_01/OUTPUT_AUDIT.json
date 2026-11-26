@@ -1,0 +1,16 @@
+{
+  "status": "FAIL",
+  "eligible_for_prep": false,
+  "failure_type": "AuditStop",
+  "failure": "changed block target set differs from preregistered D changed-target set",
+  "plan_sha256": "68a2aa03fdda876785e36e3e66ce6c9093ed232c795279f00284e272cfa0f162",
+  "submit_count": 0,
+  "upload_count": 0,
+  "checked_utc": "2026-10-20T00:20:40.851065+00:00",
+  "elapsed_s": 177.05914396000026,
+  "maxrss_kib": 246132,
+  "auditor_sha256": "bf8f9fecf24e39287cf831e75aa618f0ef32d8f9859516c9c5daf407ec7c2008",
+  "credentials_read": 0,
+  "auth_calls": 0,
+  "semantic_definition": "6000-row chunks; var UTF8, target TAB context UTF8, CSR int64lens/int32idx/int64data"
+}

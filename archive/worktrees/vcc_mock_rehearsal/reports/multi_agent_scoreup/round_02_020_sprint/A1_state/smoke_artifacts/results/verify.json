@@ -1,0 +1,153 @@
+{
+ "infer": {
+  "shape": [
+   750,
+   400
+  ],
+  "gene_axis_equals_input_order": true,
+  "n_genes_out": 400,
+  "labels": {
+   "SG0000": 40,
+   "SG0001": 40,
+   "SG0002": 40,
+   "SG0003": 40,
+   "SG0004": 40,
+   "SG0005": 40,
+   "SG0006": 40,
+   "SG0007": 40,
+   "SG0008": 40,
+   "SG0009": 40,
+   "SG0010": 40,
+   "SG0011": 40,
+   "SG0012": 40,
+   "SG0013": 40,
+   "SG0014": 40,
+   "non-targeting": 150
+  },
+  "cell_types": [
+   "ctC"
+  ],
+  "all_targets_present": true,
+  "nan_inf": 0,
+  "min_max": [
+   0.0,
+   7.057736396789551
+  ],
+  "same_ckpt_same_seed_bitwise_equal(a1,a2)": true,
+  "same_seed_retrained_bitwise_equal(a1,b1)": true,
+  "diff_seed_max_abs_diff(a1,c1)": 5.760895729064941,
+  "obs_order_equal(a1,b1)": true
+ },
+ "synthetic_truth_sanity_ctC": {
+  "median_cosine_delta": 0.006296293810009956,
+  "median_centered_cosine": -0.006508830934762955,
+  "median_pred_target_gene_delta_log1p": 0.00029098987579345703,
+  "n_targets_pred_kd_negative": 4,
+  "n_targets": 15
+ },
+ "predict": {
+  "shape": [
+   750,
+   400
+  ],
+  "gene_axis_equals_input_order": false,
+  "pred_real_same_axis": true,
+  "cell_types": [
+   "ctC"
+  ],
+  "labels": {
+   "SG0000": 40,
+   "SG0001": 40,
+   "SG0002": 40,
+   "SG0003": 40,
+   "SG0004": 40,
+   "SG0005": 40,
+   "SG0006": 40,
+   "SG0007": 40,
+   "SG0008": 40,
+   "SG0009": 40,
+   "SG0010": 40,
+   "SG0011": 40,
+   "SG0012": 40,
+   "SG0013": 40,
+   "SG0014": 40,
+   "non-targeting": 150
+  },
+  "obs_columns": [
+   "target_gene",
+   "cell_type",
+   "batch_var",
+   "pert_cell_barcode",
+   "ctrl_cell_barcode"
+  ]
+ },
+ "split": {
+  "train": {
+   "n_cells": 1570,
+   "by_celltype_pert_vs_ctrl": {
+    "ctA": {
+     "pert": 520,
+     "ctrl": 150
+    },
+    "ctB": {
+     "pert": 600,
+     "ctrl": 150
+    },
+    "ctC": {
+     "pert": 0,
+     "ctrl": 150
+    }
+   }
+  },
+  "val": {
+   "n_cells": 230,
+   "by_celltype_pert_vs_ctrl": {
+    "ctA": {
+     "pert": 80,
+     "ctrl": 150
+    },
+    "ctB": {
+     "pert": 0,
+     "ctrl": 0
+    },
+    "ctC": {
+     "pert": 0,
+     "ctrl": 0
+    }
+   }
+  },
+  "test": {
+   "n_cells": 750,
+   "by_celltype_pert_vs_ctrl": {
+    "ctA": {
+     "pert": 0,
+     "ctrl": 0
+    },
+    "ctB": {
+     "pert": 0,
+     "ctrl": 0
+    },
+    "ctC": {
+     "pert": 600,
+     "ctrl": 150
+    }
+   }
+  },
+  "leak_heldout_context_perturbed_cells_in_train": 0,
+  "heldout_context_control_cells_in_train": 150,
+  "leak_fewshot_val_perts_ctA_in_train": 0,
+  "val_targets_still_trained_in_other_contexts": 80,
+  "test_index_overlap_train": 150
+ },
+ "reload": {
+  "official_class_load_ok": true,
+  "state_dict_identical_after_reload": true,
+  "resume_global_steps": {
+   "final": 300,
+   "last": 300,
+   "best": 300,
+   "last-v1": 400,
+   "best-v1": 400
+  }
+ }
+}

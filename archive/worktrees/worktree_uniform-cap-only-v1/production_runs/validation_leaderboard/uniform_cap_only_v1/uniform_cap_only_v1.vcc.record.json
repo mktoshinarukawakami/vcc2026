@@ -1,0 +1,25 @@
+{
+  "vcc": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/uniform_cap_only_v1.vcc",
+  "vcc_sha256": "a1cf70375c4bb5ffb03a3b7624233b2c7dff217578c33b16e8ecea6ee2e197fb",
+  "bytes": 3923886080,
+  "prediction_sha256": "bfa81530c616ed3b1f33d9d07ffc3d1c4c8c8c3d0687e13942b9558d854522a8",
+  "plan_sha256": "68a2aa03fdda876785e36e3e66ce6c9093ed232c795279f00284e272cfa0f162",
+  "prep_contexts": "A,B,C",
+  "prep_cells_per_pert": 400,
+  "prep_gene_dim": 18533,
+  "prep_argv": [
+    "/home/user/.local/bin/vcc",
+    "prep",
+    "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/prediction.h5ad",
+    "-g",
+    "/home/user/vcc/data/external/vcc_2026_controls/gene_names.csv",
+    "--perts",
+    "/home/user/vcc/data/external/vcc_2026_controls/pert_counts.csv",
+    "-o",
+    "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/uniform_cap_only_v1.vcc"
+  ],
+  "watchdog_sha256": "3fb2b3f738227b9bf08f50ec1061c94170a1b9d12f16f0e8ea84cfb3619522a5",
+  "independent_artifact_audit": "PENDING",
+  "submit_count": 0,
+  "upload_count": 0
+}

@@ -1,0 +1,27 @@
+{
+ "checked_at": "2026-10-15T10:58:57+09:00",
+ "command": "vcc whoami --json (token from the environment; never written)",
+ "spec_adapter": "mock_final_adapter",
+ "formal_submit": true,
+ "team_id": "Fw2nY4ZmIxMozDnzFKPC",
+ "team_name": "Toshi",
+ "display_name": "Toshi",
+ "approved": true,
+ "identity_verified": true,
+ "status": "active",
+ "can_submit": true,
+ "blockers": [],
+ "pending_team_invites": false,
+ "expected_team_id": "Fw2nY4ZmIxMozDnzFKPC",
+ "backup_operator_status": "unresolved",
+ "backup_operator_deadline": "2026-10-21",
+ "redacted_fields": [
+  "email",
+  "token_source",
+  "name"
+ ],
+ "problems": [
+  "backup operator 'unresolved' (deadline 2026-10-21) -> formal submit blocked"
+ ],
+ "verdict": "STOP"
+}

@@ -1,0 +1,41 @@
+{
+ "final": {
+  "m": 1.591029519452897,
+  "n_targets": 300,
+  "collapse_pb_max_diff": 0.0,
+  "negative_counts": 0,
+  "reuse": "{'n_ctrl': 18400, 'total_draws': 480000, 'cells_used_gt1x': 18400, 'max_reuse': 48}",
+  "render_seconds": 374.6,
+  "B": 0.22468828680476807,
+  "claim": 0.23755127165566842,
+  "c_ctrl": 14.674333887742824,
+  "b_over_claim": 0.945851753344662,
+  "diffcos_median": 0.9999889181605766,
+  "diffcos_p10": 0.9999270435598088,
+  "diffcos_min": 0.9985840323197396,
+  "diffcos_n_low": 0,
+  "seconds": 428.9
+ },
+ "history": [
+  {
+   "m": 1.591029519452897,
+   "n_targets": 300,
+   "collapse_pb_max_diff": 0.0,
+   "negative_counts": 0,
+   "reuse": "{'n_ctrl': 18400, 'total_draws': 480000, 'cells_used_gt1x': 18400, 'max_reuse': 48}",
+   "render_seconds": 374.6,
+   "B": 0.22468828680476807,
+   "claim": 0.23755127165566842,
+   "c_ctrl": 14.674333887742824,
+   "b_over_claim": 0.945851753344662,
+   "diffcos_median": 0.9999889181605766,
+   "diffcos_p10": 0.9999270435598088,
+   "diffcos_min": 0.9985840323197396,
+   "diffcos_n_low": 0,
+   "seconds": 428.9,
+   "phase": "final"
+  }
+ ],
+ "m_mode": "fixed_explicit_validation_only",
+ "calibration_artifact_sha256": null
+}

@@ -1,0 +1,199 @@
+{
+  "schema": "vcc-final-readiness-source-audit-v1",
+  "recorded_utc": "2026-10-19T08:45:45.924412+00:00",
+  "recorded_jst": "2026-10-19T17:45:45.924412+09:00",
+  "audit_scope": "small fixed source/config only; no CLI/API/login/credential files/artifact hashes",
+  "facts": {
+    "today_submission_decision": {
+      "value": "NO_GO",
+      "evidence": "Latest attached user policy",
+      "classification": "VERIFIED_USER_DECISION"
+    },
+    "ready_and_unsubmitted": {
+      "value": 0,
+      "evidence": "Latest attached user policy states none; no new candidate evaluation performed",
+      "classification": "VERIFIED_USER_DECISION"
+    },
+    "pb_status": {
+      "value": "closed_rejected_by_preregistered_gates",
+      "classification": "VERIFIED_USER_DECISION",
+      "reopening": "not authorized; neither bug-invalidated FAIL nor independent-new-evidence hypothesis is VERIFIED"
+    },
+    "seed_validation": {
+      "value": "FORBIDDEN",
+      "classification": "VERIFIED_USER_DECISION",
+      "full_render_prep_submit": "FORBIDDEN"
+    },
+    "backup_operator": {
+      "status": "unresolved",
+      "deadline": "2026-10-21",
+      "classification": "VERIFIED_FIXED_CONFIG",
+      "actual_person_available": "UNKNOWN"
+    },
+    "official_final_adapter": {
+      "status": "PLACEHOLDER",
+      "version": "0-placeholder",
+      "classification": "VERIFIED_FIXED_SOURCE",
+      "real_release_files_inspected": false,
+      "implementation_authorized_now": false
+    },
+    "login": {
+      "historical_handover_status": "stored vcc login revoked (token_revoked)",
+      "historical_status_classification": "UNVERIFIED_RUNTIME_HISTORICAL_SOURCE_RECORD",
+      "current_login": "UNKNOWN",
+      "actual_account_team": "UNKNOWN",
+      "can_submit": "UNKNOWN",
+      "quota": "UNKNOWN",
+      "credential_files_read": false,
+      "login_or_api_invoked": false,
+      "root_owns_cli_presence_help_and_any_quota_check": true
+    },
+    "m_cap": {
+      "value": 1.7,
+      "behavior": "STOP; no clamping",
+      "classification": "VERIFIED_FIXED_SOURCE",
+      "fallback": "UNKNOWN / HUMAN_DECISION_PENDING"
+    },
+    "watchdog": {
+      "normal_prep_wrapper": "corrected watchdog is not integrated in prep_and_submit.sh",
+      "classification": "VERIFIED_FIXED_SOURCE",
+      "final_operational_wrapper": "UNKNOWN / HUMAN_DECISION_PENDING",
+      "old_safe_orchestrator_resume": "FORBIDDEN"
+    },
+    "resources": {
+      "current_user_limit": {
+        "MemoryMax": "6G",
+        "MemorySwapMax": "2G"
+      },
+      "old_prep_config": {
+        "memory_max": "none",
+        "memory_swap_max": "none"
+      },
+      "old_runner_default": {
+        "MemoryMax": "23G",
+        "MemorySwapMax": "8G"
+      },
+      "host_prestart_swap_free_gib": 45.0,
+      "scope_vs_host_swap": "different constraints",
+      "same_old_route_authorized_under_current_limit": false,
+      "new_resource_exception_or_route_decision": "HUMAN_DECISION_PENDING",
+      "success_at_6G_2G": "UNKNOWN"
+    },
+    "disk": {
+      "human_threshold_gb": 200,
+      "historical_data_gb_approx": 400,
+      "historical_usage_classification": "UNVERIFIED_CURRENT; from handover",
+      "current_usage": "UNKNOWN (not traversed)",
+      "additional_data_permission": "HUMAN_DECISION_PENDING"
+    },
+    "organizer_questions": {
+      "score_visibility": "UNKNOWN",
+      "final_entry_selection": "UNKNOWN",
+      "final_phase_limits": "UNKNOWN",
+      "external_data_STATE_compatibility": "UNKNOWN",
+      "questions_sent": false
+    }
+  },
+  "source_checks": {
+    "backup_unresolved": true,
+    "backup_deadline_2026_10_21": true,
+    "official_final_placeholder": true,
+    "m_cap_config_1_7": true,
+    "m_cap_stop_no_clamping": true,
+    "historical_prep_scope_none_none": true
+  },
+  "source_sha256": {
+    "/home/user/.codex/attachments/5e52aab9-59db-4a78-9c61-256c59fab560/Pasted text.txt": {
+      "sha256": "3193dfc999a2f91d8ad6b64eaf91565279394a3d8268a013b28c652e87fda7d8",
+      "bytes": 6496
+    },
+    "/home/user/vcc/AGENTS.md": {
+      "sha256": "902b549393fb744fbb5ea9589cf8c64d76421ccb8475f0a7f29b33efb11bb93d",
+      "bytes": 1434
+    },
+    "/home/user/vcc/CLAUDE.md": {
+      "sha256": "44fdfed41041c795f2faa1bd6c05247e81a3ab11f199811beace0dc23bb5d891",
+      "bytes": 11148
+    },
+    "/home/user/vcc/CODEX_HANDOVER_2026-10-19.md": {
+      "sha256": "528bd0ffa245ddbccce85e7c23dbea45afe123310e10aadf9ffc47647d8db219",
+      "bytes": 23686
+    },
+    "/home/user/vcc_mock_rehearsal/configs/submit_account.yaml": {
+      "sha256": "83b48c71cfce957280ccec2b80774f94ec7dea3ba72a52ccc3dd6fde2e6f4e24",
+      "bytes": 565
+    },
+    "/home/user/vcc_mock_rehearsal/configs/production.yaml": {
+      "sha256": "e62885857a62d2c25a907920b13af3f2875ce188ac0d0a3f04fa2714b039a1e6",
+      "bytes": 3422
+    },
+    "/home/user/vcc_mock_rehearsal/configs/production_resources.yaml": {
+      "sha256": "3dbfc1dc5f5b2ae815a404df5ed541fa365a2829815b93dccf9b996dddc073b2",
+      "bytes": 769
+    },
+    "/home/user/vcc_mock_rehearsal/src/vcc2026/production/adapters/official_final.py": {
+      "sha256": "2de83b92e4cd07f94e2e3a976cae16f0af611dc0c9a81a35b94bb1f9cedda7c3",
+      "bytes": 1678
+    },
+    "/home/user/vcc_mock_rehearsal/src/vcc2026/production/m_policy.py": {
+      "sha256": "7afd45bdb5219ec493bcce0fbb7e1e18921e8be5b3222787566d13f9f618424c",
+      "bytes": 7665
+    },
+    "/home/user/vcc_mock_rehearsal/scripts/production/account_check.py": {
+      "sha256": "2c621e132a082be3157cb367e3fea22f84636da12d69754b4be841045d7c0bdd",
+      "bytes": 4016
+    },
+    "/home/user/vcc_mock_rehearsal/scripts/production/prep_and_submit.sh": {
+      "sha256": "4f089a17f4472372910ce9cb84f6cdf697e69afcab10b9415654e4a3c3b14395",
+      "bytes": 7226
+    },
+    "/home/user/vcc_mock_rehearsal/scripts/production/run_pipeline.py": {
+      "sha256": "2ec6b435ce8fa2e8f03c299f24a4eddda220f4902364cd0a51560f8e8a4109c1",
+      "bytes": 36292
+    },
+    "/home/user/vcc_mock_rehearsal/scripts/production/mock_def_rehearsal.py": {
+      "sha256": "6c48aa0c81ae42a5d83698a27bde67b3a57755c22174055dde04f4584ccc8f2b",
+      "bytes": 22243
+    },
+    "/home/user/vcc_mock_rehearsal/reports/mock_def/attempt2_resume/orchestrate.py": {
+      "sha256": "3fb2b3f738227b9bf08f50ec1061c94170a1b9d12f16f0e8ea84cfb3619522a5",
+      "bytes": 58913
+    },
+    "/home/user/vcc_mock_rehearsal/docs/production_schedule.md": {
+      "sha256": "470aa14b10c59796160d8fcb7a04a77c6dd0684a597005855f9a3ea7d4a9f617",
+      "bytes": 3541
+    }
+  },
+  "small_sources_unchanged_before_after": true,
+  "actions": {
+    "new_files": 2,
+    "existing_files_overwritten": 0,
+    "production_code_changes": 0,
+    "safe_changes": 0,
+    "heavy_jobs": 0,
+    "model_evaluations": 0,
+    "downloads": 0,
+    "builds": 0,
+    "renders": 0,
+    "prep": 0,
+    "submit": 0,
+    "upload": 0,
+    "external_messages": 0,
+    "credential_files_read": 0,
+    "login_or_account_changes": 0,
+    "api_calls": 0
+  },
+  "resource": {
+    "small_source_hash_and_report_phase_started_utc": "2026-10-19T08:45:45.916583+00:00",
+    "elapsed_seconds_before_serialization": 0.008129732999805128,
+    "peak_rss_kib": 17948,
+    "whole_task_elapsed_seconds": "UNKNOWN; initial read phase not timestamped",
+    "initial_read_command_peak_rss": "UNKNOWN"
+  },
+  "outputs": {
+    "markdown": "/home/user/vcc/reports/validation_leaderboard/evidence_20261019T0815Z/FINAL_READINESS_AUDIT.md",
+    "json": "/home/user/vcc/reports/validation_leaderboard/evidence_20261019T0815Z/FINAL_READINESS_AUDIT.json",
+    "markdown_sha256": "0c0d1899b355d4dba11cbd1edf4bfd88491610bc8633c75fbb45bad6dd0f8e00"
+  },
+  "conditional_recommendations": "Maintain NO_GO and PB closure; complete backup/final-format/resource/watchdog/disk decisions before any new execution authorization; do not resume old Safe runbook."
+}

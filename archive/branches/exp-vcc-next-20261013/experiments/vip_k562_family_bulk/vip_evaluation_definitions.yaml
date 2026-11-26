@@ -1,0 +1,47 @@
+# Evaluation definitions for the VIP pseudobulk run -- written and committed BEFORE any real aggregation or comparison
+# (2026-10-14). Thresholds are the pre-registered ones in plan.yaml (replogle_comparison_preregistered); this file
+# only fixes the operational details that plan.yaml leaves open. Nothing here may change after results are seen.
+
+gene_axis: internal pipeline axis (resolve_active_axis, 18102 Ensembl ids); VIP official-axis counts are mapped onto
+  it through vip_feature_axis_design.csv (active_axis_ensembl); VIP-measured genes on it: 18097
+masking: unmeasured entries are set to 0 AFTER validity masking (existing convention, nadig_replicate_check.py /
+  shrink_partial_eval.py); a mask is never filled with observed-looking values before centering
+own_gene: each target's own gene excluded from that target's vector (set invalid)
+transform_both_sides: pb_delta = existing shrink_cpm_toward_control + log2((x+1e-9)/(control+1e-9)), pc 3e5
+  VIP: control = sample-matched NO-TARGET C_t ; GWPS: existing load_gwps_bulk_k562(..., pseudo_count=3e5)
+
+replogle_gwps_comparison:
+  comparison_set: VIP targets with n_cells >= 20 that are GWPS targets (preflight: 108)
+  valid_genes: VIP-measured AND GWPS-measured (GWPS raw-bulk var gene_id on the axis) AND not the target's own gene
+  centering: subtract the across-target mean over the comparison set, each side separately, valid entries (masked = 0)
+  centered_cosine: row cosine of the centered vectors; gate = median over the comparison set >= 0.10
+  strong_quartile: top quartile of the GWPS-side (comparator) delta L2 norm over valid genes (as the existing GWPS
+    replicate check quartiles by the comparator side's norm); gate = median centered cosine in that quartile >= 0.25
+  top100_sign_agreement: per target, the 100 valid genes with the largest |centered GWPS delta|; agreement = fraction
+    with sign(centered VIP) == sign(centered GWPS); gate = median >= 0.55
+  retrieval:
+    gene_axis: valid genes minus EVERY VCC 300 target gene (symbol -> Ensembl, unique mapping)
+    similarity: cosine of centered vectors restricted to that axis; S = VIP (rows) x GWPS (columns)
+    normalized_rank: r_i = #{j != i : S_ij > S_ii} / (n - 1)   (existing shrink_partial_eval definition; 0 best, 0.5 chance)
+    statistic: retrieval_score = 1 - mean_i r_i
+    permutations: 1000 random permutations of the GWPS target labels, numpy default_rng(2026101400)
+    gate: retrieval_score > 99th percentile of the 1000 permuted scores
+    also_reported: top-1 / top-5 / top-10 fractions, permutation p = (1 + #{null >= observed}) / 1001
+  nan_inf_gate: 0 NaN / Inf in the evaluated (masked, centered) matrices of both sides
+
+vip_split_half:
+  rule: continuous alternation (scripts/vip_pseudobulk_design.split_half_assign), five seeds 2026101401..05
+  per_seed_eligibility: total n_cells >= 40 and both halves >= 15 in that seed
+  per_half: own cells' sample weights; control = the same half's NO-TARGET cells per sample (halves share no NTC)
+  genes: VIP-measured internal-axis genes, own target gene excluded
+  centering: per seed and half, subtract the across-target mean over that seed's eligible targets
+  cosine: cos(centered A_t, centered B_t)
+  gate_population: targets eligible in ALL five seeds; per-target score = mean of its five per-seed cosines
+  gates: median per-target score >= 0.20 and fraction of per-target scores > 0 >= 0.70
+  also_reported: per-seed medians over each seed's own eligible set; eligible lists and exclusion reasons per seed
+
+kd_sanity_check (CLAUDE.md R3; reported, not a pre-registered gate of this stage): own-gene delta of each of the
+  124 targets (primary, pc 3e5); median and fraction < 0
+
+verdict: PASS only if every pre-registered condition holds; any FAIL -> vip_k562_family_bulk = closed_rejected
+  (plan.yaml), no consensus / blend / gap-fill / D / render / prep / submit in any case at this stage

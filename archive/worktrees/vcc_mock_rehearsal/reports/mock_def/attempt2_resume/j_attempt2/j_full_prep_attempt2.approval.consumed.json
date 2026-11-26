@@ -1,0 +1,22 @@
+{
+ "attempt_id": "j-full-prep-attempt2",
+ "approved_by": "user decision 2026-10-16 (J full prep may be re-run ONCE with the corrected watchdog)",
+ "recorded_at": "2026-10-16T11:40:06+09:00",
+ "scope": "single local full-prep attempt on this machine; dry-run reuse allowed if the identity audit passes",
+ "previous_stop": "STOP_WATCHDOG_MEMAVAILABLE",
+ "correction": "operator-approved watchdog correction",
+ "reason": "MemAvailable <1 GiB is structurally expected for this swap-backed prep and did not indicate actual thrashing in the observed run",
+ "third_local_attempt_forbidden": true,
+ "forbidden": [
+  "submit",
+  "upload",
+  "swap configuration change",
+  "swappiness change",
+  "drop_caches",
+  "tracked model/config change",
+  "prediction regeneration",
+  "D/render re-run"
+ ],
+ "consumed_at": "2026-10-16T11:49:10+09:00",
+ "consumed_by_pid": 23020
+}

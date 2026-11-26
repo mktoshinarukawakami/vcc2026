@@ -1,0 +1,2 @@
+[2026-10-27T08:54:30+09:00] A2 OBSERVED MEMAVAILABLE_LT_1GIB: MemAvailable 0.93 GiB (OBSERVED only)
+[2026-10-27T09:03:06+09:00] A2: wrapper exited rc 0; stops []

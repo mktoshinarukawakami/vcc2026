@@ -1,0 +1,14 @@
+{
+ "blocks_old": 900,
+ "blocks_new": 900,
+ "equal": 900,
+ "verdict": "PASS",
+ "mapping": {
+  "D": "A",
+  "E": "B",
+  "F": "C"
+ },
+ "definition": "per (context,target) block: row nnz, sorted indices, int64 values (labels not hashed); old = mock D/E/F block_hashes.tsv from H4 output validation, new = re-scan of the relabelled validation copy",
+ "new_file_sha256_expected": "14fd66691beb9690cbc4a488edea689bb7ef03f27407138c4b35995cdd0303c7",
+ "copy_semantic_sha256_with_labels": "d450f598cec9456b08beb052d2d6c7256660285b5fcc346c159fd4208b13707a"
+}

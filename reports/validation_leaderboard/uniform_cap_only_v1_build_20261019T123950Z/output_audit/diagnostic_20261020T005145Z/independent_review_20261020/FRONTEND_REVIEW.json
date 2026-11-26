@@ -1,0 +1,33 @@
+{
+  "status": "PASS_FRONTEND_ONLY_DRIVER_PENDING",
+  "utc": "2026-10-20T00:54:32.519122+00:00",
+  "reviewer": "resume_classifier_review",
+  "source_sha256": {
+    "launch_diagnostic.py": "aeb535dc89f5ffb893b2c150c798fc30f71075e87b742d7562e61b28a0796926",
+    "test_launch_diagnostic.py": "1a7ce601ee2adec51759071ab1b9eeee4e8cdc23b6ab14ea3bf94290d8ae8b8f"
+  },
+  "tests": {
+    "run": 6,
+    "failures": 0,
+    "errors": 0,
+    "unittest_elapsed_seconds": 0.008,
+    "max_rss_kib": "UNKNOWN (not measured on independent invocation)"
+  },
+  "findings": [
+    "Exact path-set manifest self-pins frontend, diagnostic, frozen original runner and dependencies; immutable manifest SHA is forwarded and verified in both parent and actual child before imports.",
+    "Only isolated output auditor mapping/new diagnostic source pin and exact inside-scope Python frontend path are adapted; all frozen source bytes remain unchanged.",
+    "Child source binding records frontend/diagnostic/manifest SHA separately from original runner launcher-config SHA.",
+    "Original6GiB/2GiB effective ancestor checks, owned scope cleanup and temporary power lifecycle are reused without numerical/resource changes.",
+    "Frontend accepts output mode only; arbitrary source prefixes/manifest tampering and foreign childconfig paths fail."
+  ],
+  "no_blocking_issue_found": true,
+  "limitations": [
+    "Final diagnose_blocks.py source and its strict comparator are reviewed separately once ready.",
+    "No actual manifest created or real diagnostic invoked by this reviewer."
+  ],
+  "real_data_scans": 0,
+  "real_job_launches": 0,
+  "real_power_changes": 0,
+  "credential_reads": 0,
+  "submit_upload_count": 0
+}

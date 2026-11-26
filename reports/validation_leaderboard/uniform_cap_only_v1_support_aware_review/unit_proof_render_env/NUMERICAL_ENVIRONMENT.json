@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "interpreter": "/home/user/vcc/.venv-ce/bin/python3",
+  "sys_prefix": "/home/user/vcc/.venv-ce",
+  "numpy_version": "2.4.6",
+  "unit_proof_source": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/unit_proof.py",
+  "result": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/unit_proof_render_env/SUPPORT_AWARE_UNIT_TESTS.json",
+  "real_candidate_execution": false
+}

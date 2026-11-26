@@ -1,0 +1,112 @@
+{
+  "status": "PASS",
+  "claim_label": "VERIFIED",
+  "scope": "Fresh bounded row-byte comparison for8missing context-target pairs; whole D files not rehashed in this supplementary check",
+  "rows": [
+    {
+      "context": "B",
+      "target": "BCL6",
+      "row_index": 16,
+      "all_changed_gene_indices": [
+        16270
+      ],
+      "changed_gene_count": 1,
+      "coordinates_match_saved_audit_exactly": true,
+      "parent_row_sha256": "1de9beb783d33f064b0b793034a91c9bda0871dff321b7199b4e501e559d414b",
+      "candidate_row_sha256": "89fe0831a8b39c8bd0546122a2365631ebe5b20c8396fd120b610bfddb1c2aae"
+    },
+    {
+      "context": "B",
+      "target": "PRNP",
+      "row_index": 165,
+      "all_changed_gene_indices": [
+        12596
+      ],
+      "changed_gene_count": 1,
+      "coordinates_match_saved_audit_exactly": true,
+      "parent_row_sha256": "3de23635972c10e7a399afce836e2f9defc7d4492bcdd31f405eb3e8cd0fe1ed",
+      "candidate_row_sha256": "90786b12abf165ecb2516866d7edc115643f100796015b5efd1bf4f31df47010"
+    },
+    {
+      "context": "B",
+      "target": "SAP30L",
+      "row_index": 187,
+      "all_changed_gene_indices": [
+        4012
+      ],
+      "changed_gene_count": 1,
+      "coordinates_match_saved_audit_exactly": true,
+      "parent_row_sha256": "b0b56b06fb99bf8d1eb97e2a9d4e36601976ec3461d9a88fd9ba01942f1fa997",
+      "candidate_row_sha256": "a555571316e23f91b421f9314eaacc6068c6b483b8c0a92dd3058357b9341889"
+    },
+    {
+      "context": "B",
+      "target": "SPATA20",
+      "row_index": 206,
+      "all_changed_gene_indices": [
+        643
+      ],
+      "changed_gene_count": 1,
+      "coordinates_match_saved_audit_exactly": true,
+      "parent_row_sha256": "7af754187419ac7e9c8c629b3c4b5971fe12cd6faab8256d0b28d847650ef7bb",
+      "candidate_row_sha256": "123087ef67391d137ac3f290618fd73686b2127a06343542e3cccaf172c7a8ea"
+    },
+    {
+      "context": "B",
+      "target": "TMED3",
+      "row_index": 230,
+      "all_changed_gene_indices": [
+        17555
+      ],
+      "changed_gene_count": 1,
+      "coordinates_match_saved_audit_exactly": true,
+      "parent_row_sha256": "ba556e694d3e1882d55d73236ec349ebe0f30bc8b618ffadb16db521bf178dd9",
+      "candidate_row_sha256": "b4c5074269c65cc965e92290ae7c5414bcd4759c80ef1e5bff270d8f06a5115b"
+    },
+    {
+      "context": "B",
+      "target": "ZNF444",
+      "row_index": 279,
+      "all_changed_gene_indices": [
+        16028
+      ],
+      "changed_gene_count": 1,
+      "coordinates_match_saved_audit_exactly": true,
+      "parent_row_sha256": "de6a2b1f56458022c64800a3fa19fdd043463de7c1848794ef71678f5baff183",
+      "candidate_row_sha256": "ebfe6a12df410f934c7493a3f9aacc57becf0ffc4e9c6a730307aa24b35c1b1d"
+    },
+    {
+      "context": "C",
+      "target": "DHRS1",
+      "row_index": 43,
+      "all_changed_gene_indices": [
+        5924
+      ],
+      "changed_gene_count": 1,
+      "coordinates_match_saved_audit_exactly": true,
+      "parent_row_sha256": "06ae5e1fd4b4952310a38f206e280bb9f629f653e7a02f3ea689134ac30b2e56",
+      "candidate_row_sha256": "99fb2e57d3dbf1d9b5594ec6a062926604945beb96f44de0201a9556ee13f39a"
+    },
+    {
+      "context": "C",
+      "target": "TMED3",
+      "row_index": 230,
+      "all_changed_gene_indices": [
+        17555
+      ],
+      "changed_gene_count": 1,
+      "coordinates_match_saved_audit_exactly": true,
+      "parent_row_sha256": "8acace1c4432240b971842044a1076fa0636c3faf7d35d881644ea84c6b25562",
+      "candidate_row_sha256": "d45de6b11cfb6a3c57a940441f9efdc5fe5f760fd348d84e5f87bacbde4a7f91"
+    }
+  ],
+  "coordinate_receipt_sha256": "6a046fd2c00f79bbfd5b633b92b5295e126e8329ad7274521784ec40576b1c20",
+  "elapsed_s": 0.10177259600004618,
+  "maxrss_kib": 38344,
+  "utc": "2026-10-20T01:25:20.915182+00:00",
+  "render_count": 0,
+  "prep_count": 0,
+  "auth_calls": 0,
+  "submit_count": 0,
+  "upload_count": 0
+}

@@ -1,0 +1,151 @@
+{
+  "schema": "A4-implementation-review-snapshot/1",
+  "scope": "code/docs/tests + synthetic and BLOCKED metadata evidence; not accepted real manifest",
+  "files": [
+    {
+      "path": "implementation/IMPLEMENTATION_REPORT.md",
+      "bytes": 5347,
+      "sha256": "2c0a6697debf64228d1915518b8d5ce725092483bba5bf48555fdf6fe279100f"
+    },
+    {
+      "path": "implementation/PROTOCOL.md",
+      "bytes": 6967,
+      "sha256": "941def6e45bf6e78cc9f3351ca6dcabb22d06a425c77f303368f8606dc9a4485"
+    },
+    {
+      "path": "implementation/README.md",
+      "bytes": 1657,
+      "sha256": "ab7b77a761a0b341af443446e9105c2551c82c38cc419038d8d3e60326bf8b58"
+    },
+    {
+      "path": "implementation/__init__.py",
+      "bytes": 78,
+      "sha256": "d8a2131a2c6bc2ae0964b960ecc27a562cb8605e5f7020192e6ec9c88495ea07"
+    },
+    {
+      "path": "implementation/common.py",
+      "bytes": 1851,
+      "sha256": "08b8bd34527b3699947f88b31e6910253b6cb6fee5afabad69274b5d7fba085e"
+    },
+    {
+      "path": "implementation/evaluation.py",
+      "bytes": 6585,
+      "sha256": "0a7bbff64665931c071ac0b825f2a0fc39097e69c859245db8b2e3eaf2049e0d"
+    },
+    {
+      "path": "implementation/guards.py",
+      "bytes": 3997,
+      "sha256": "0f1ef55f6f6f42d96f12cad3bcc66bfdd854b0bfb5317d12370c26d0087347f3"
+    },
+    {
+      "path": "implementation/metrics.py",
+      "bytes": 8795,
+      "sha256": "0b33d66527d28f758c127c75ae2ab27b61cbec674de89448c1394cacf74f474b"
+    },
+    {
+      "path": "implementation/preflight.py",
+      "bytes": 15070,
+      "sha256": "eacef80a1f5e4e0ac0b1c5b08bf38ab5116d9cb99df7a70f05729cf083ae1f65"
+    },
+    {
+      "path": "implementation/run_checks.py",
+      "bytes": 2317,
+      "sha256": "59738a604c15a42e91756ef30659d87c6a6b52e09b4f7bc7c118cf57c04f1ead"
+    },
+    {
+      "path": "implementation/synthetic.py",
+      "bytes": 14137,
+      "sha256": "6abf3c6d1b2034586bbfe1279ec75a91509a188e34369c9c618aeb12eb7ccfb2"
+    },
+    {
+      "path": "implementation/tests/test_research_guards.py",
+      "bytes": 16317,
+      "sha256": "80a958580e479fb1900132427f2633af4426f98d8bc24807cc06de0c8b65b690"
+    },
+    {
+      "path": "implementation_checks/final_binding_targeted_check/original_pytest_output.txt",
+      "bytes": 113,
+      "sha256": "b0aa8e89176241e858e2070c2da53772e3e86ae07a01f986e51dd5572d1e3632"
+    },
+    {
+      "path": "implementation_checks/final_binding_targeted_check/result.json",
+      "bytes": 2155,
+      "sha256": "94c280c6e27372d4a1ee8e49d518bcbb4b56c315f63c8ab84f56004976b58619"
+    },
+    {
+      "path": "implementation_checks/hash_identity_targeted_check/original_pytest_output.txt",
+      "bytes": 113,
+      "sha256": "5ded129f4fd7fb65231961871bd546f1d1c4056a39d353dc54936f4f197d3d0a"
+    },
+    {
+      "path": "implementation_checks/hash_identity_targeted_check/result.json",
+      "bytes": 2152,
+      "sha256": "a34eaf204de731d24b955d7ae7bcb0258607b05712ca77214384b23ec910bcdf"
+    },
+    {
+      "path": "implementation_checks/real_metadata_preflight/STOP_receipt.json",
+      "bytes": 785,
+      "sha256": "b08f6ca660da8fc324e456e242315129585c26da791ae387c35d030c52bd76db"
+    },
+    {
+      "path": "implementation_checks/real_metadata_preflight/admissibility.json",
+      "bytes": 34056,
+      "sha256": "5c703fe182ddd0f4aef5018735de3593e451a2758b410f462a44abbf5ff6507d"
+    },
+    {
+      "path": "implementation_checks/real_metadata_preflight/blocked_draft_split.json",
+      "bytes": 680362,
+      "sha256": "94fcee4ede3e373be9f89aa4849109d847f3a2ab7826afbabf56488b69b161df"
+    },
+    {
+      "path": "implementation_checks/real_metadata_preflight/blocked_draft_split.tsv",
+      "bytes": 474104,
+      "sha256": "3e4d5ac09f57420f133e8f1393db6e0f6b7b6bb987761f6bdff5d1efecdd1976"
+    },
+    {
+      "path": "implementation_checks/real_metadata_preflight_after_review/STOP_receipt.json",
+      "bytes": 785,
+      "sha256": "fd278f9f0ba66fe5f4d3db9d85bf40c1947e53a776407ebd776f78fbb1ad7d05"
+    },
+    {
+      "path": "implementation_checks/real_metadata_preflight_after_review/admissibility.json",
+      "bytes": 34113,
+      "sha256": "ae37e4158093c2f9f22b2c6a4a8c9cc9855f70222f23ea8e31c174cbb95489dd"
+    },
+    {
+      "path": "implementation_checks/real_metadata_preflight_after_review/blocked_draft_split.json",
+      "bytes": 680362,
+      "sha256": "94fcee4ede3e373be9f89aa4849109d847f3a2ab7826afbabf56488b69b161df"
+    },
+    {
+      "path": "implementation_checks/real_metadata_preflight_after_review/blocked_draft_split.tsv",
+      "bytes": 474104,
+      "sha256": "3e4d5ac09f57420f133e8f1393db6e0f6b7b6bb987761f6bdff5d1efecdd1976"
+    },
+    {
+      "path": "implementation_checks/synthetic_tests_attempt_01/original_pytest_output.txt",
+      "bytes": 99,
+      "sha256": "5fab84eaf87e0d465382bf79ccd8727ccc21cee40ec1a8f02b3af3c028706866"
+    },
+    {
+      "path": "implementation_checks/synthetic_tests_attempt_01/result.json",
+      "bytes": 2164,
+      "sha256": "b19dc4ede4a70dbd438d953755b38a323042808c2fbd0b9742da846c644cf88a"
+    },
+    {
+      "path": "implementation_checks/synthetic_tests_attempt_02/original_pytest_output.txt",
+      "bytes": 99,
+      "sha256": "1bbe85157f06e82ce22466d83f4517058092983b2fe07799a3238abd018f038a"
+    },
+    {
+      "path": "implementation_checks/synthetic_tests_attempt_02/result.json",
+      "bytes": 2165,
+      "sha256": "fdbe4c97630c44a5a950a9c48c5c20e04d8ab4bfb5efc4a6d70c06fdfab5bebb"
+    }
+  ],
+  "total_tracked_artifact_bytes": 2470849,
+  "real_fit_count": 0,
+  "real_metric_count": 0,
+  "Safe_writes": 0,
+  "Git_mutations": 0
+}

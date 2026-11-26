@@ -1,0 +1,41 @@
+{
+  "path": "/home/user/vcc/data/external/vcc_2026_controls/context_C.h5ad",
+  "sha256": "e090e7c7cfdd0006f689214ba38ba0cd2669578e89c9bc325b65f0bd940c02e0",
+  "shape": [
+    18400,
+    18533
+  ],
+  "stable_during_read": true,
+  "all_counts_finite_nonnegative_integer": true,
+  "max_input_CSR_chunk_bytes": 19209228,
+  "targeted_coordinates": [
+    {
+      "context": "C",
+      "target": "DHRS1",
+      "row_idx": 43,
+      "gene_idx": 5924,
+      "gene": "RIPK3",
+      "before": 0.0,
+      "after": -0.12,
+      "cap": -0.12,
+      "context_control_total_umi": 0,
+      "context_control_positive_entries": 0,
+      "zero_control_support": true,
+      "mechanism": "VERIFIED_ZERO_CONTROL_SUPPORT"
+    },
+    {
+      "context": "C",
+      "target": "TMED3",
+      "row_idx": 230,
+      "gene_idx": 17555,
+      "gene": "ANKRD34C",
+      "before": -0.040007428481297784,
+      "after": -0.12,
+      "cap": -0.12,
+      "context_control_total_umi": 0,
+      "context_control_positive_entries": 0,
+      "zero_control_support": true,
+      "mechanism": "VERIFIED_ZERO_CONTROL_SUPPORT"
+    }
+  ]
+}

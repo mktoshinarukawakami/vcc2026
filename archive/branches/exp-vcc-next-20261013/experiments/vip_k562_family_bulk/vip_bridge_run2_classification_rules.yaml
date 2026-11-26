@@ -1,0 +1,19 @@
+# Pre-registered classification rules for VIP bridge real run 2 (written BEFORE the run; read by
+# scripts/vip_bridge_validate.py classify-run2). Source of the thresholds: user instruction 2026-10-14 (option b) and
+# the MemoryHigh stress test (vip_bridge_gc_stress.json, H1 high events 3698).
+max_rss_green_gib: 21.0                 # GREEN needs /usr/bin/time max RSS <= 21.0 GiB
+memory_peak_near_22g_gib: 21.75         # YELLOW if cgroup memory.peak >= 21.75 GiB (within 0.25 GiB of MemoryMax)
+high_events_many_threshold: 47070       # YELLOW if memory.events high > 3 x expected; expected = H1 rate 827.2/GiB written
+                                        #   x 18.97 GiB (real i+x) = 15690
+max_events_yellow_if_nonzero: true
+required: [r_exit_code_zero, no_signal, oom_zero, oom_kill_zero, swap_peak_zero, bridge_complete,
+           scope_settings_verified, atomic_rename_complete, csc_audit_pass, ncount_all_cells_match,
+           nfeature_all_cells_match, metadata_cell_order_match]
+csc_audit_pass_definition: every exported matrix structure_ok AND values_ok (p0=0, p monotone, p[-1]=len(i)=len(x),
+  0<=i<nrow, i strictly increasing per column, NaN=Inf=0, x>=0, max|x-round(x)|<=1e-8) AND no feature/cell duplicates
+ncount_nfeature_definition: RNA counts column sums == metadata nCount_RNA and diff(p) == nFeature_RNA for every cell,
+  and the number of cells == metadata rows
+metadata_cell_order_match_definition: metadata rownames == RNA counts cells in the same order
+gdo_per_cell_agreement: informational only (not in the required list); reported for review
+incomplete_audit: if the export passed but the audit JSON is missing, verdict INCOMPLETE_AUDIT (re-run the audit on
+  the exported files only; the RDS is never read again)

@@ -1,0 +1,52 @@
+{
+  "schema": "support_aware_work_log/1",
+  "recorded_utc": "2026-10-20T01:51:09.613894+00:00",
+  "read_in_full": [
+    "/home/user/vcc/AGENTS.md",
+    "/home/user/vcc/CODEX_HANDOVER_2026-10-19.md",
+    "/home/user/vcc/CLAUDE.md",
+    "/home/user/.codex/attachments/a2259247-8676-4b2d-adf0-55dbf111820c/Pasted text.txt"
+  ],
+  "additional_reads": [
+    "original frozen plan/metadata/input and coordinate audits",
+    "old failed output audit and complete diagnostic evidence",
+    "control A/B/C H5AD small metadata only",
+    "locked render/control_moments/desired_profile/emitter sources",
+    "old successful validation prep/watchdog and corrected lifecycle/prep drivers",
+    "original V2 artifact admission/decoder/900block validation/freeze"
+  ],
+  "executed": [
+    "4 isolated toy proof cases in default environment PASS",
+    "same4 toy proofs in originalrender .venv-ce/NumPy2.4.6 PASS",
+    "11 support_math tiny tests PASS",
+    "6 mainauditor/launcher synthetic tests PASS",
+    "8 prepfrontend tiny tests PASS",
+    "7 artifactadapter tests PASS and independentreview PASS",
+    "check-only audit launcher PASS with no scope/power changes",
+    "two identicalactualexecute requests rejected before process creation",
+    "small preservation/source hash and tracked-diff checks PASS"
+  ],
+  "support_audit_actual_executions": 0,
+  "full_data_hash_jobs": 0,
+  "prep_dryrun": 0,
+  "full_prep": 0,
+  "render": 0,
+  "submit": 0,
+  "upload": 0,
+  "auth_calls": 0,
+  "token_operations": 0,
+  "Safe_changes": 0,
+  "power_changes": 0,
+  "real_job_elapsed": "NOT_RUN",
+  "real_job_memory": "NOT_RUN",
+  "preparation_total_elapsed": "UNKNOWN_NOT_MEASURED",
+  "toy_resources": "Exact elapsed/RSS recorded in individual proof/test receipts; these are not real candidate measurements",
+  "failure_records": [
+    "AUTOMATIC_REVIEW_STOP.json",
+    "EXECUTION_AUTHORIZATION_EVIDENCE.json"
+  ],
+  "development_tool_errors": "Two documentation command submissions had JavaScript syntax errors before any process ran; corrected without changing any oldfile. Not audit execution failures.",
+  "new_files_root": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review",
+  "original_files_overwritten": 0,
+  "status": "STOP_PENDING_DIRECT_USER_CONFIRMATION_REQUIRED_BY_AUTOMATIC_REVIEW"
+}

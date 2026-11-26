@@ -1,0 +1,35 @@
+{
+  "utc": "2026-10-19T23:30:11.836326+00:00",
+  "jst": "2026-10-20T08:30:11.836326+09:00",
+  "action": "Resume status check after interruptedattachedlaunch. Noattempt03filesandnomodeloutputs; prior2attemptsstoppedbeforemodel/scope/power. Userauthorizationspersist.",
+  "ac_online": 1,
+  "power": {
+    "scheme_guid": "381b4222-f694-41f0-9685-ff5bb260df2e",
+    "active_guid": "381b4222-f694-41f0-9685-ff5bb260df2e",
+    "sleep_ac_seconds": 180,
+    "sleep_dc_seconds": 180,
+    "hibernate_ac_seconds": 0,
+    "hibernate_dc_seconds": 2147483647,
+    "lid_ac": 0,
+    "lid_dc": 0
+  },
+  "other_heavy": [
+    {
+      "pid": 601,
+      "rss_bytes": 1207914496
+    }
+  ],
+  "reboot": {
+    "cbc_reboot_pending": false,
+    "wu_reboot_required": false
+  },
+  "plan_sha256": "68a2aa03fdda876785e36e3e66ce6c9093ed232c795279f00284e272cfa0f162",
+  "auth_sha256": "08aeeb87da6b417fde0d5af126de6081dbbf3761866b438be91ddea1ed721183",
+  "model_exec_count": 0,
+  "prep": 0,
+  "submit": 0,
+  "upload": 0,
+  "credentials_read": 0,
+  "safe_mutations": 0,
+  "maxrss_kib": 19976
+}

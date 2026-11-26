@@ -1,0 +1,18 @@
+{
+  "at_utc": "2026-10-19T07:53:54.840402+00:00",
+  "status": "PASS",
+  "checks": {
+    "all_seven_decisions": true,
+    "all_seven_FAIL": true,
+    "best_alpha_None": true,
+    "primary_test_not_applicable": true,
+    "guide_NOT_CHECKED": true,
+    "state_NOT_EVALUATED": true,
+    "72_independent_baseline_comparisons_equal": true,
+    "all_candidate_all_fold_alpha1_integrity_pass": true
+  },
+  "independent_delta_comparisons": 72,
+  "elapsed_s": 0.005005146998882992,
+  "maxrss_kib": 19152,
+  "source_report_sha256": "9891e61300549479c9c32083ffd486867c6cea93a934b61b0a4354e01d4d8f82"
+}

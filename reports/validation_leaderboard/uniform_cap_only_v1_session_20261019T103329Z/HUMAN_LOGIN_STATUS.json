@@ -1,0 +1,20 @@
+{
+  "utc": "2026-10-19T10:47:30.872153+00:00",
+  "status": "STOP_PENDING_HUMAN_FRESH_LOGIN_AND_LIVE_QUOTA",
+  "human_login_status": "USER_CONFIRMED_NOT_COMPLETED",
+  "user_reply": "未完了（本人による認証が必要）",
+  "supersedes_fields": {
+    "STATUS_REPORT.json": "human_login_status=AWAITING_USER_RESPONSE"
+  },
+  "credential_shared": false,
+  "authenticated_requests_by_codex": 0,
+  "next_step": "Human-only identity check described in HUMAN_AUTH_NEXT_STEP.md; no token is to be sent to Codex.",
+  "quota": "UNKNOWN",
+  "validation_currently_allowed": "UNKNOWN",
+  "in_flight": "UNKNOWN",
+  "candidate_build_count": 0,
+  "render_count": 0,
+  "prep_count": 0,
+  "submit_count": 0,
+  "upload_count": 0
+}

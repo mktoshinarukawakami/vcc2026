@@ -1,0 +1,1257 @@
+{
+  "status": "BLOCKED",
+  "admissible": false,
+  "leakage_zero": null,
+  "proofs": {
+    "H1": {
+      "qc": "PASS",
+      "license": "VERIFIED_CC0_1.0_A3_OVERLAY",
+      "license_text_inherited": "UNVERIFIED (configs/datasets.yaml: GCS bucket carries no licence statement)",
+      "complete_guides": "UNKNOWN",
+      "complete_cells": "UNKNOWN",
+      "control_provenance": "FAIL_UNRESOLVED_REPEATED_POOL",
+      "license_overlay": {
+        "historical_registry_text": "UNVERIFIED (configs/datasets.yaml: GCS bucket carries no licence statement)",
+        "current_license": "CC0 1.0",
+        "proof_path": "/home/user/vcc/worktrees/020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/cross_review/A3_reviews_A4.md",
+        "proof_sha256": "8291be3c5862e7f8ab46959a5c558c0e472173a2715692375a51c34187bc1f5c",
+        "source_uris": [
+          "https://arcinstitute.org/tools/virtualcellatlas",
+          "https://raw.githubusercontent.com/ArcInstitute/arc-virtual-cell-atlas/main/virtual-cell-challenge/README.md"
+        ]
+      }
+    },
+    "K562_essential": {
+      "qc": "PASS",
+      "license": "SOURCE_DERIVED",
+      "license_text_inherited": "CC BY 4.0 (figshare 20029387; VERIFIED per configs/datasets.yaml)",
+      "complete_guides": "UNKNOWN",
+      "complete_cells": "UNKNOWN",
+      "control_provenance": "UNKNOWN"
+    },
+    "RPE1": {
+      "qc": "PASS",
+      "license": "SOURCE_DERIVED",
+      "license_text_inherited": "CC BY 4.0 (figshare 20029387; VERIFIED per configs/datasets.yaml)",
+      "complete_guides": "UNKNOWN",
+      "complete_cells": "UNKNOWN",
+      "control_provenance": "UNKNOWN"
+    },
+    "Jurkat": {
+      "qc": "PASS",
+      "license": "UNKNOWN",
+      "license_text_inherited": "UNVERIFIED (configs/datasets.yaml: 'VERIFY'; GEO public deposit, bioRxiv version cc_by_nc_nd)",
+      "complete_guides": "UNKNOWN",
+      "complete_cells": "UNKNOWN",
+      "control_provenance": "UNKNOWN"
+    },
+    "HepG2": {
+      "qc": "PASS",
+      "license": "UNKNOWN",
+      "license_text_inherited": "UNVERIFIED (configs/datasets.yaml: 'VERIFY'; GEO public deposit, bioRxiv version cc_by_nc_nd)",
+      "complete_guides": "UNKNOWN",
+      "complete_cells": "UNKNOWN",
+      "control_provenance": "UNKNOWN"
+    },
+    "K562_gwps": {
+      "qc": "PASS",
+      "license": "SOURCE_DERIVED",
+      "license_text_inherited": "CC BY 4.0 (figshare 20029387)",
+      "complete_guides": "UNKNOWN",
+      "complete_cells": "UNKNOWN",
+      "control_provenance": "UNKNOWN"
+    },
+    "HCT116": {
+      "qc": "PASS",
+      "license": "SOURCE_DERIVED",
+      "license_text_inherited": "cc-by-nc-sa-4.0 (VERIFIED; human decision 2026-08-23: OK to use)",
+      "complete_guides": "UNKNOWN",
+      "complete_cells": "UNKNOWN",
+      "control_provenance": "UNKNOWN"
+    },
+    "HEK293T": {
+      "qc": "PASS",
+      "license": "SOURCE_DERIVED",
+      "license_text_inherited": "cc-by-nc-sa-4.0 (VERIFIED; human decision 2026-08-23: OK to use)",
+      "complete_guides": "UNKNOWN",
+      "complete_cells": "UNKNOWN",
+      "control_provenance": "UNKNOWN"
+    }
+  },
+  "blockers": [
+    "real fitting/evaluation not authorized",
+    "complete guide/cell provenance missing",
+    "all-source alias/canonical target blocks uncertified",
+    "Nadig license UNKNOWN",
+    "H1 38176 control keys repeated across 3 partitions; independence not established",
+    "Orion full cell ledger absent; retained Batch1 does not certify full dataset",
+    "GWPS bulk lacks actual guide/cell identity ledger",
+    "strict all-input guide rule fails known overlaps"
+  ],
+  "inputs": {
+    "H1": {
+      "identity": {
+        "resolved_path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/H1.npz",
+        "device": 2096,
+        "inode": 631303,
+        "bytes": 36096538,
+        "mtime_ns": 1792216097645878616,
+        "ctime_ns": 1792216097645878616,
+        "mode": 33188
+      },
+      "sha256": "1e1c1bf9a9abf398319a036518b55e053c560da2e9d2c637f60c3e76d7fa1dc3",
+      "hash_status": "PASS_ROOT_HASH_RECEIPT_IDENTITY_REUSED",
+      "headers": {
+        "targets": {
+          "shape": [
+            300
+          ],
+          "dtype": "<U9",
+          "compressed": true
+        },
+        "genes": {
+          "shape": [
+            18533
+          ],
+          "dtype": "<U11",
+          "compressed": true
+        },
+        "lfc": {
+          "shape": [
+            300,
+            18533
+          ],
+          "dtype": "float32",
+          "compressed": true
+        },
+        "dcpm": {
+          "shape": [
+            300,
+            18533
+          ],
+          "dtype": "float32",
+          "compressed": true
+        },
+        "ctrl_cpm": {
+          "shape": [
+            18533
+          ],
+          "dtype": "float32",
+          "compressed": true
+        },
+        "detected": {
+          "shape": [
+            18533
+          ],
+          "dtype": "bool",
+          "compressed": true
+        },
+        "n_cells": {
+          "shape": [
+            300
+          ],
+          "dtype": "int64",
+          "compressed": true
+        },
+        "target_ensembl": {
+          "shape": [
+            300
+          ],
+          "dtype": "<U15",
+          "compressed": true
+        },
+        "target_symbol_source": {
+          "shape": [
+            300
+          ],
+          "dtype": "<U18",
+          "compressed": true
+        },
+        "kd_self_lfc": {
+          "shape": [
+            300
+          ],
+          "dtype": "float32",
+          "compressed": true
+        },
+        "total_umi": {
+          "shape": [
+            300
+          ],
+          "dtype": "int64",
+          "compressed": true
+        },
+        "ctrl_n_cells": {
+          "shape": [],
+          "dtype": "int64",
+          "compressed": true
+        },
+        "ctrl_total_umi": {
+          "shape": [],
+          "dtype": "int64",
+          "compressed": true
+        },
+        "axis_umi_fraction": {
+          "shape": [],
+          "dtype": "float64",
+          "compressed": true
+        },
+        "context_id": {
+          "shape": [],
+          "dtype": "<U2",
+          "compressed": true
+        },
+        "cpm_basis": {
+          "shape": [],
+          "dtype": "<U55",
+          "compressed": true
+        }
+      },
+      "light_sha256": {
+        "targets": "e90bf57d8a314cfb2bbcba75d46ab5f46394515f15213c8df1ac49afa12879a4",
+        "genes": "f168f542e5c1c546cac38333298ba59e5216886d02691318da88c08c98073d4d",
+        "detected": "17de56cc9ba6e2005d10cf7675f0ffb7eb2c8f9fea09112ca66cb1128683dd06",
+        "n_cells": "64eeb7af7c01f9d12c7d71462353bf86444e61c643dc845706e72586a19c751d"
+      },
+      "decoded_members": [
+        "targets",
+        "genes",
+        "detected",
+        "n_cells"
+      ],
+      "n_targets": 300,
+      "n_detected": 17681,
+      "prior_verified_hash_record": {
+        "sha256": "1e1c1bf9a9abf398319a036518b55e053c560da2e9d2c637f60c3e76d7fa1dc3",
+        "current_rehash": false
+      }
+    },
+    "K562_essential": {
+      "identity": {
+        "resolved_path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/K562_essential.npz",
+        "device": 2096,
+        "inode": 631775,
+        "bytes": 138463564,
+        "mtime_ns": 1792216138605869452,
+        "ctime_ns": 1792216138605869452,
+        "mode": 33188
+      },
+      "sha256": "005df2d7601e73146f23f6a0c567dee43305b957d030605918812085c5f8e834",
+      "hash_status": "PASS_ROOT_HASH_RECEIPT_IDENTITY_REUSED",
+      "headers": {
+        "targets": {
+          "shape": [
+            2057
+          ],
+          "dtype": "<U15",
+          "compressed": true
+        },
+        "genes": {
+          "shape": [
+            18533
+          ],
+          "dtype": "<U11",
+          "compressed": true
+        },
+        "lfc": {
+          "shape": [
+            2057,
+            18533
+          ],
+          "dtype": "float32",
+          "compressed": true
+        },
+        "dcpm": {
+          "shape": [
+            2057,
+            18533
+          ],
+          "dtype": "float32",
+          "compressed": true
+        },
+        "ctrl_cpm": {
+          "shape": [
+            18533
+          ],
+          "dtype": "float32",
+          "compressed": true
+        },
+        "detected": {
+          "shape": [
+            18533
+          ],
+          "dtype": "bool",
+          "compressed": true
+        },
+        "n_cells": {
+          "shape": [
+            2057
+          ],
+          "dtype": "int64",
+          "compressed": true
+        },
+        "target_ensembl": {
+          "shape": [
+            2057
+          ],
+          "dtype": "<U15",
+          "compressed": true
+        },
+        "target_symbol_source": {
+          "shape": [
+            2057
+          ],
+          "dtype": "<U18",
+          "compressed": true
+        },
+        "kd_self_lfc": {
+          "shape": [
+            2057
+          ],
+          "dtype": "float32",
+          "compressed": true
+        },
+        "total_umi": {
+          "shape": [
+            2057
+          ],
+          "dtype": "int64",
+          "compressed": true
+        },
+        "ctrl_n_cells": {
+          "shape": [],
+          "dtype": "int64",
+          "compressed": true
+        },
+        "ctrl_total_umi": {
+          "shape": [],
+          "dtype": "int64",
+          "compressed": true
+        },
+        "axis_umi_fraction": {
+          "shape": [],
+          "dtype": "float64",
+          "compressed": true
+        },
+        "context_id": {
+          "shape": [],
+          "dtype": "<U14",
+          "compressed": true
+        },
+        "cpm_basis": {
+          "shape": [],
+          "dtype": "<U79",
+          "compressed": true
+        }
+      },
+      "light_sha256": {
+        "targets": "09929e2cc28f31ceed348b4014a203c3ccdea28fd94e377b5db3ad6cb004b512",
+        "genes": "f168f542e5c1c546cac38333298ba59e5216886d02691318da88c08c98073d4d",
+        "detected": "91ea2bc6a6948e20f9a67e17c2866c373d317a0c318696bd6e54e46ee8bc33e1",
+        "n_cells": "615a52a1fac6081c861dd606dc7ed8c06b3a01bb0692704ebeda3dfc79ce9566"
+      },
+      "decoded_members": [
+        "targets",
+        "genes",
+        "detected",
+        "n_cells"
+      ],
+      "n_targets": 2057,
+      "n_detected": 7795,
+      "prior_verified_hash_record": {
+        "sha256": "005df2d7601e73146f23f6a0c567dee43305b957d030605918812085c5f8e834",
+        "current_rehash": false
+      }
+    },
+    "RPE1": {
+      "identity": {
+        "resolved_path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/RPE1.npz",
+        "device": 2096,
+        "inode": 632534,
+        "bytes": 168325170,
+        "mtime_ns": 1792216178781865025,
+        "ctime_ns": 1792216178781865025,
+        "mode": 33188
+      },
+      "sha256": "d4fa7dfd76cd7b800cb644438dc0b4b85bdac9bbf9f26fc973aee2cd9c185f1b",
+      "hash_status": "PASS_ROOT_HASH_RECEIPT_IDENTITY_REUSED",
+      "headers": {
+        "targets": {
+          "shape": [
+            2390
+          ],
+          "dtype": "<U15",
+          "compressed": true
+        },
+        "genes": {
+          "shape": [
+            18533
+          ],
+          "dtype": "<U11",
+          "compressed": true
+        },
+        "lfc": {
+          "shape": [
+            2390,
+            18533
+          ],
+          "dtype": "float32",
+          "compressed": true
+        },
+        "dcpm": {
+          "shape": [
+            2390,
+            18533
+          ],
+          "dtype": "float32",
+          "compressed": true
+        },
+        "ctrl_cpm": {
+          "shape": [
+            18533
+          ],
+          "dtype": "float32",
+          "compressed": true
+        },
+        "detected": {
+          "shape": [
+            18533
+          ],
+          "dtype": "bool",
+          "compressed": true
+        },
+        "n_cells": {
+          "shape": [
+            2390
+          ],
+          "dtype": "int64",
+          "compressed": true
+        },
+        "target_ensembl": {
+          "shape": [
+            2390
+          ],
+          "dtype": "<U15",
+          "compressed": true
+        },
+        "target_symbol_source": {
+          "shape": [
+            2390
+          ],
+          "dtype": "<U18",
+          "compressed": true
+        },
+        "kd_self_lfc": {
+          "shape": [
+            2390
+          ],
+          "dtype": "float32",
+          "compressed": true
+        },
+        "total_umi": {
+          "shape": [
+            2390
+          ],
+          "dtype": "int64",
+          "compressed": true
+        },
+        "ctrl_n_cells": {
+          "shape": [],
+          "dtype": "int64",
+          "compressed": true
+        },
+        "ctrl_total_umi": {
+          "shape": [],
+          "dtype": "int64",
+          "compressed": true
+        },
+        "axis_umi_fraction": {
+          "shape": [],
+          "dtype": "float64",
+          "compressed": true
+        },
+        "context_id": {
+          "shape": [],
+          "dtype": "<U4",
+          "compressed": true
+        },
+        "cpm_basis": {
+          "shape": [],
+          "dtype": "<U79",
+          "compressed": true
+        }
+      },
+      "light_sha256": {
+        "targets": "b6d248d8ce6f6fe156ab8057bdff06c0f653518f6e461845fb0c5d5c5d8347ce",
+        "genes": "f168f542e5c1c546cac38333298ba59e5216886d02691318da88c08c98073d4d",
+        "detected": "ccfc8fcb86a6061a33873644d18d4ac1b60fae843f91ec55221f7fb87d94b1ca",
+        "n_cells": "639051cd562be44306f69fdcf0a5b70094275bfc23967b4667e79078d974d7e2"
+      },
+      "decoded_members": [
+        "targets",
+        "genes",
+        "detected",
+        "n_cells"
+      ],
+      "n_targets": 2390,
+      "n_detected": 8116,
+      "prior_verified_hash_record": {
+        "sha256": "d4fa7dfd76cd7b800cb644438dc0b4b85bdac9bbf9f26fc973aee2cd9c185f1b",
+        "current_rehash": false
+      }
+    },
+    "Jurkat": {
+      "identity": {
+        "resolved_path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/Jurkat.npz",
+        "device": 2096,
+        "inode": 633731,
+        "bytes": 167577195,
+        "mtime_ns": 1792216204449867848,
+        "ctime_ns": 1792216204449867848,
+        "mode": 33188
+      },
+      "sha256": "3abc4cd1641102ccb2c0b02e07686b25f5867ad3000f513c47e6decadc0e96b9",
+      "hash_status": "PASS_ROOT_HASH_RECEIPT_IDENTITY_REUSED",
+      "headers": {
+        "targets": {
+          "shape": [
+            2393
+          ],
+          "dtype": "<U15",
+          "compressed": true
+        },
+        "genes": {
+          "shape": [
+            18533
+          ],
+          "dtype": "<U11",
+          "compressed": true
+        },
+        "lfc": {
+          "shape": [
+            2393,
+            18533
+          ],
+          "dtype": "float32",
+          "compressed": true
+        },
+        "dcpm": {
+          "shape": [
+            2393,
+            18533
+          ],
+          "dtype": "float32",
+          "compressed": true
+        },
+        "ctrl_cpm": {
+          "shape": [
+            18533
+          ],
+          "dtype": "float32",
+          "compressed": true
+        },
+        "detected": {
+          "shape": [
+            18533
+          ],
+          "dtype": "bool",
+          "compressed": true
+        },
+        "n_cells": {
+          "shape": [
+            2393
+          ],
+          "dtype": "int64",
+          "compressed": true
+        },
+        "target_ensembl": {
+          "shape": [
+            2393
+          ],
+          "dtype": "<U15",
+          "compressed": true
+        },
+        "target_symbol_source": {
+          "shape": [
+            2393
+          ],
+          "dtype": "<U18",
+          "compressed": true
+        },
+        "kd_self_lfc": {
+          "shape": [
+            2393
+          ],
+          "dtype": "float32",
+          "compressed": true
+        },
+        "total_umi": {
+          "shape": [
+            2393
+          ],
+          "dtype": "int64",
+          "compressed": true
+        },
+        "ctrl_n_cells": {
+          "shape": [],
+          "dtype": "int64",
+          "compressed": true
+        },
+        "ctrl_total_umi": {
+          "shape": [],
+          "dtype": "int64",
+          "compressed": true
+        },
+        "axis_umi_fraction": {
+          "shape": [],
+          "dtype": "float64",
+          "compressed": true
+        },
+        "context_id": {
+          "shape": [],
+          "dtype": "<U6",
+          "compressed": true
+        },
+        "cpm_basis": {
+          "shape": [],
+          "dtype": "<U79",
+          "compressed": true
+        }
+      },
+      "light_sha256": {
+        "targets": "89c14a0806088add7ecc65b879adab80afcc2af51a4132cf27a80358e6a36bfe",
+        "genes": "f168f542e5c1c546cac38333298ba59e5216886d02691318da88c08c98073d4d",
+        "detected": "20b577768fc2a728beb88557476121d24788fabd1484f0233bc4e498fcc3c1b9",
+        "n_cells": "9c74f2b765169364ffff87c50804ef4c1a2518ad1605adbc2dd32056b281a978"
+      },
+      "decoded_members": [
+        "targets",
+        "genes",
+        "detected",
+        "n_cells"
+      ],
+      "n_targets": 2393,
+      "n_detected": 8125,
+      "prior_verified_hash_record": {
+        "sha256": "3abc4cd1641102ccb2c0b02e07686b25f5867ad3000f513c47e6decadc0e96b9",
+        "current_rehash": false
+      }
+    },
+    "HepG2": {
+      "identity": {
+        "resolved_path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/HepG2.npz",
+        "device": 2096,
+        "inode": 634840,
+        "bytes": 180957338,
+        "mtime_ns": 1792216235981867913,
+        "ctime_ns": 1792216235981867913,
+        "mode": 33188
+      },
+      "sha256": "bba38504c418e164c1c0465d3a5637002e3e8ce94239f2cb048be2507b93f6b9",
+      "hash_status": "PASS_ROOT_HASH_RECEIPT_IDENTITY_REUSED",
+      "headers": {
+        "targets": {
+          "shape": [
+            2393
+          ],
+          "dtype": "<U15",
+          "compressed": true
+        },
+        "genes": {
+          "shape": [
+            18533
+          ],
+          "dtype": "<U11",
+          "compressed": true
+        },
+        "lfc": {
+          "shape": [
+            2393,
+            18533
+          ],
+          "dtype": "float32",
+          "compressed": true
+        },
+        "dcpm": {
+          "shape": [
+            2393,
+            18533
+          ],
+          "dtype": "float32",
+          "compressed": true
+        },
+        "ctrl_cpm": {
+          "shape": [
+            18533
+          ],
+          "dtype": "float32",
+          "compressed": true
+        },
+        "detected": {
+          "shape": [
+            18533
+          ],
+          "dtype": "bool",
+          "compressed": true
+        },
+        "n_cells": {
+          "shape": [
+            2393
+          ],
+          "dtype": "int64",
+          "compressed": true
+        },
+        "target_ensembl": {
+          "shape": [
+            2393
+          ],
+          "dtype": "<U15",
+          "compressed": true
+        },
+        "target_symbol_source": {
+          "shape": [
+            2393
+          ],
+          "dtype": "<U18",
+          "compressed": true
+        },
+        "kd_self_lfc": {
+          "shape": [
+            2393
+          ],
+          "dtype": "float32",
+          "compressed": true
+        },
+        "total_umi": {
+          "shape": [
+            2393
+          ],
+          "dtype": "int64",
+          "compressed": true
+        },
+        "ctrl_n_cells": {
+          "shape": [],
+          "dtype": "int64",
+          "compressed": true
+        },
+        "ctrl_total_umi": {
+          "shape": [],
+          "dtype": "int64",
+          "compressed": true
+        },
+        "axis_umi_fraction": {
+          "shape": [],
+          "dtype": "float64",
+          "compressed": true
+        },
+        "context_id": {
+          "shape": [],
+          "dtype": "<U5",
+          "compressed": true
+        },
+        "cpm_basis": {
+          "shape": [],
+          "dtype": "<U79",
+          "compressed": true
+        }
+      },
+      "light_sha256": {
+        "targets": "e7f43f369d4f2ac93c0f044a3c63754a9841949b0137b1cac5c1557c399886dc",
+        "genes": "f168f542e5c1c546cac38333298ba59e5216886d02691318da88c08c98073d4d",
+        "detected": "34b7a032ad8f95a853d0043206d2b88cb43b4fcf419c765c44c1f1b54340f232",
+        "n_cells": "91a5b9567d4a3e9b2110463e073f66958a4d1967c3d7a82688ec618a72862944"
+      },
+      "decoded_members": [
+        "targets",
+        "genes",
+        "detected",
+        "n_cells"
+      ],
+      "n_targets": 2393,
+      "n_detected": 8866,
+      "prior_verified_hash_record": {
+        "sha256": "bba38504c418e164c1c0465d3a5637002e3e8ce94239f2cb048be2507b93f6b9",
+        "current_rehash": false
+      }
+    },
+    "K562_gwps": {
+      "identity": {
+        "resolved_path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/K562_gwps.npz",
+        "device": 2096,
+        "inode": 636114,
+        "bytes": 639078686,
+        "mtime_ns": 1792216460841821835,
+        "ctime_ns": 1792216460841821835,
+        "mode": 33188
+      },
+      "sha256": "6038d3e2a8a1a8af1a86f47aa78efb1c3f2ef12248470faf783a3dbcdb3e111a",
+      "hash_status": "PASS_ROOT_HASH_RECEIPT_IDENTITY_REUSED",
+      "headers": {
+        "targets": {
+          "shape": [
+            9853
+          ],
+          "dtype": "<U15",
+          "compressed": true
+        },
+        "genes": {
+          "shape": [
+            18533
+          ],
+          "dtype": "<U11",
+          "compressed": true
+        },
+        "lfc": {
+          "shape": [
+            9853,
+            18533
+          ],
+          "dtype": "float32",
+          "compressed": true
+        },
+        "dcpm": {
+          "shape": [
+            9853,
+            18533
+          ],
+          "dtype": "float32",
+          "compressed": true
+        },
+        "ctrl_cpm": {
+          "shape": [
+            18533
+          ],
+          "dtype": "float32",
+          "compressed": true
+        },
+        "detected": {
+          "shape": [
+            18533
+          ],
+          "dtype": "bool",
+          "compressed": true
+        },
+        "n_cells": {
+          "shape": [
+            9853
+          ],
+          "dtype": "int64",
+          "compressed": true
+        },
+        "target_ensembl": {
+          "shape": [
+            9853
+          ],
+          "dtype": "<U15",
+          "compressed": true
+        },
+        "target_symbol_source": {
+          "shape": [
+            9853
+          ],
+          "dtype": "<U18",
+          "compressed": true
+        },
+        "kd_self_lfc": {
+          "shape": [
+            9853
+          ],
+          "dtype": "float32",
+          "compressed": true
+        },
+        "total_umi": {
+          "shape": [
+            9853
+          ],
+          "dtype": "int64",
+          "compressed": true
+        },
+        "ctrl_n_cells": {
+          "shape": [],
+          "dtype": "int64",
+          "compressed": true
+        },
+        "ctrl_total_umi": {
+          "shape": [],
+          "dtype": "int64",
+          "compressed": true
+        },
+        "axis_umi_fraction": {
+          "shape": [],
+          "dtype": "float64",
+          "compressed": true
+        },
+        "context_id": {
+          "shape": [],
+          "dtype": "<U9",
+          "compressed": true
+        },
+        "cpm_basis": {
+          "shape": [],
+          "dtype": "<U171",
+          "compressed": true
+        }
+      },
+      "light_sha256": {
+        "targets": "60e2c65bc59d11e57ef1b308c2ed51054d3e74c4c2109392e68684e7dd0c8737",
+        "genes": "f168f542e5c1c546cac38333298ba59e5216886d02691318da88c08c98073d4d",
+        "detected": "c7ee5258de93765bda242b4a35f3084ed7b31abb8f5334fbc7abd0d1ee80830a",
+        "n_cells": "d9a19a444124ecfdb4e2c2fae6fd35fca70b2b1deeee4071219de45c83c22692"
+      },
+      "decoded_members": [
+        "targets",
+        "genes",
+        "detected",
+        "n_cells"
+      ],
+      "n_targets": 9853,
+      "n_detected": 7541,
+      "prior_verified_hash_record": {
+        "sha256": "6038d3e2a8a1a8af1a86f47aa78efb1c3f2ef12248470faf783a3dbcdb3e111a",
+        "current_rehash": false
+      }
+    },
+    "HCT116": {
+      "identity": {
+        "resolved_path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/HCT116.npz",
+        "device": 2096,
+        "inode": 643638,
+        "bytes": 2165885566,
+        "mtime_ns": 1792216931497739436,
+        "ctime_ns": 1792216931497739436,
+        "mode": 33188
+      },
+      "sha256": "b256865db1ea948e7d846426c7cdd4b2aec3c3c486b1ce8680d6c632393a2bde",
+      "hash_status": "PASS_ROOT_HASH_RECEIPT_IDENTITY_REUSED",
+      "headers": {
+        "targets": {
+          "shape": [
+            18293
+          ],
+          "dtype": "<U11",
+          "compressed": true
+        },
+        "genes": {
+          "shape": [
+            18533
+          ],
+          "dtype": "<U11",
+          "compressed": true
+        },
+        "lfc": {
+          "shape": [
+            18293,
+            18533
+          ],
+          "dtype": "float32",
+          "compressed": true
+        },
+        "dcpm": {
+          "shape": [
+            18293,
+            18533
+          ],
+          "dtype": "float32",
+          "compressed": true
+        },
+        "ctrl_cpm": {
+          "shape": [
+            18533
+          ],
+          "dtype": "float32",
+          "compressed": true
+        },
+        "detected": {
+          "shape": [
+            18533
+          ],
+          "dtype": "bool",
+          "compressed": true
+        },
+        "n_cells": {
+          "shape": [
+            18293
+          ],
+          "dtype": "int64",
+          "compressed": true
+        },
+        "target_ensembl": {
+          "shape": [
+            18293
+          ],
+          "dtype": "<U15",
+          "compressed": true
+        },
+        "target_symbol_source": {
+          "shape": [
+            18293
+          ],
+          "dtype": "<U18",
+          "compressed": true
+        },
+        "kd_self_lfc": {
+          "shape": [
+            18293
+          ],
+          "dtype": "float32",
+          "compressed": true
+        },
+        "total_umi": {
+          "shape": [
+            18293
+          ],
+          "dtype": "int64",
+          "compressed": true
+        },
+        "ctrl_n_cells": {
+          "shape": [],
+          "dtype": "int64",
+          "compressed": true
+        },
+        "ctrl_total_umi": {
+          "shape": [],
+          "dtype": "int64",
+          "compressed": true
+        },
+        "axis_umi_fraction": {
+          "shape": [],
+          "dtype": "float64",
+          "compressed": true
+        },
+        "context_id": {
+          "shape": [],
+          "dtype": "<U6",
+          "compressed": true
+        },
+        "cpm_basis": {
+          "shape": [],
+          "dtype": "<U51",
+          "compressed": true
+        }
+      },
+      "light_sha256": {
+        "targets": "84f62348cd4ddab5d8e98da9ca82f4c739cba531c156a51c5db4045445c6e13e",
+        "genes": "f168f542e5c1c546cac38333298ba59e5216886d02691318da88c08c98073d4d",
+        "detected": "57973b62e46c8f94e9f98a7093a00692f975269d4e616119074402c25b4baf53",
+        "n_cells": "d2cc3f7cb715ab50d6f38c96b2b65d7e36748e5c835601ea3d7edca4f79b2c8d"
+      },
+      "decoded_members": [
+        "targets",
+        "genes",
+        "detected",
+        "n_cells"
+      ],
+      "n_targets": 18293,
+      "n_detected": 18102,
+      "prior_verified_hash_record": {
+        "sha256": "b256865db1ea948e7d846426c7cdd4b2aec3c3c486b1ce8680d6c632393a2bde",
+        "current_rehash": false
+      }
+    },
+    "HEK293T": {
+      "identity": {
+        "resolved_path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/HEK293T.npz",
+        "device": 2096,
+        "inode": 652338,
+        "bytes": 2250173946,
+        "mtime_ns": 1792217150993018155,
+        "ctime_ns": 1792217150993018155,
+        "mode": 33188
+      },
+      "sha256": "6c19142c4a7632faf9f64ece63831142d3df4a374c9ccf55683e45c04a047da7",
+      "hash_status": "PASS_ROOT_HASH_RECEIPT_IDENTITY_REUSED",
+      "headers": {
+        "targets": {
+          "shape": [
+            18311
+          ],
+          "dtype": "<U11",
+          "compressed": true
+        },
+        "genes": {
+          "shape": [
+            18533
+          ],
+          "dtype": "<U11",
+          "compressed": true
+        },
+        "lfc": {
+          "shape": [
+            18311,
+            18533
+          ],
+          "dtype": "float32",
+          "compressed": true
+        },
+        "dcpm": {
+          "shape": [
+            18311,
+            18533
+          ],
+          "dtype": "float32",
+          "compressed": true
+        },
+        "ctrl_cpm": {
+          "shape": [
+            18533
+          ],
+          "dtype": "float32",
+          "compressed": true
+        },
+        "detected": {
+          "shape": [
+            18533
+          ],
+          "dtype": "bool",
+          "compressed": true
+        },
+        "n_cells": {
+          "shape": [
+            18311
+          ],
+          "dtype": "int64",
+          "compressed": true
+        },
+        "target_ensembl": {
+          "shape": [
+            18311
+          ],
+          "dtype": "<U15",
+          "compressed": true
+        },
+        "target_symbol_source": {
+          "shape": [
+            18311
+          ],
+          "dtype": "<U18",
+          "compressed": true
+        },
+        "kd_self_lfc": {
+          "shape": [
+            18311
+          ],
+          "dtype": "float32",
+          "compressed": true
+        },
+        "total_umi": {
+          "shape": [
+            18311
+          ],
+          "dtype": "int64",
+          "compressed": true
+        },
+        "ctrl_n_cells": {
+          "shape": [],
+          "dtype": "int64",
+          "compressed": true
+        },
+        "ctrl_total_umi": {
+          "shape": [],
+          "dtype": "int64",
+          "compressed": true
+        },
+        "axis_umi_fraction": {
+          "shape": [],
+          "dtype": "float64",
+          "compressed": true
+        },
+        "context_id": {
+          "shape": [],
+          "dtype": "<U7",
+          "compressed": true
+        },
+        "cpm_basis": {
+          "shape": [],
+          "dtype": "<U51",
+          "compressed": true
+        }
+      },
+      "light_sha256": {
+        "targets": "887d5922c051b3abf4f560c73c0c381e411b1d26c5b50989e4bb8b08e5102fd1",
+        "genes": "f168f542e5c1c546cac38333298ba59e5216886d02691318da88c08c98073d4d",
+        "detected": "57973b62e46c8f94e9f98a7093a00692f975269d4e616119074402c25b4baf53",
+        "n_cells": "c906b8e4e67609a963c67c4395ab0636298c61e7452ccd88edd15710f3689078"
+      },
+      "decoded_members": [
+        "targets",
+        "genes",
+        "detected",
+        "n_cells"
+      ],
+      "n_targets": 18311,
+      "n_detected": 18102,
+      "prior_verified_hash_record": {
+        "sha256": "6c19142c4a7632faf9f64ece63831142d3df4a374c9ccf55683e45c04a047da7",
+        "current_rehash": false
+      }
+    }
+  },
+  "evidence_sha256": {
+    "/home/user/vcc/worktrees/020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A3_data/source_registry.yaml": "fa9dfcdf3d62f07e5d09b39fcfd4416efea93cec3d803fdec9015907da54d925",
+    "/home/user/vcc/data/external/vcc_2026_controls/gene_names.csv": "25bfa66715e186bebabce7ac788bbcea47e2bf59ca70be1f8f3a06f2f0e47201",
+    "/home/user/vcc/worktrees/020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/prepared_PB_hash_identity.json": "11b11198d6a1b8de7054f2fd6c2e96cf9cf53195d175d49cbc7fc8acedd39403",
+    "/home/user/vcc/worktrees/020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/cross_review/A3_reviews_A4.md": "8291be3c5862e7f8ab46959a5c558c0e472173a2715692375a51c34187bc1f5c",
+    "/home/user/vcc/worktrees/020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/agents/A3_evidence/metadata_audit.json": "67d6c5eb1efb829b82405503b95492dc17e754749a5ec29fd10573b9508637f9",
+    "/home/user/vcc/worktrees/020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/agents/A3_evidence/H1_full_guide_metadata.json": "0f09b38902e4c4086c5cdaf78af64d84546e6c8dd1e0c7f10bc2004ec4827b92",
+    "/home/user/vcc/worktrees/020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/agents/A3_evidence/raw_obs_provenance.json": "13c8ef78c9b3a766c8b1b992f0f71e51734d8c7f71f62d37aaaff9a202f1c69a"
+  },
+  "runtime_binding": {
+    "files": {
+      "__init__.py": "d8a2131a2c6bc2ae0964b960ecc27a562cb8605e5f7020192e6ec9c88495ea07",
+      "common.py": "08b8bd34527b3699947f88b31e6910253b6cb6fee5afabad69274b5d7fba085e",
+      "evaluation.py": "0a7bbff64665931c071ac0b825f2a0fc39097e69c859245db8b2e3eaf2049e0d",
+      "guards.py": "084e73ecf7018212eba46a2c52af3280f717d2a9300a71dc4d0529b0a329e215",
+      "metrics.py": "0b33d66527d28f758c127c75ae2ab27b61cbec674de89448c1394cacf74f474b",
+      "preflight.py": "62ea47a87de8378ea25cf881799d46a62e1d90e6e6381dfd1b285136c4caad3d",
+      "run_checks.py": "59738a604c15a42e91756ef30659d87c6a6b52e09b4f7bc7c118cf57c04f1ead",
+      "synthetic.py": "1c80306c1fbbe9065cc988e3c9460df73ae6b2c782e266e71115e5e3dada7591",
+      "PROTOCOL.md": "af41f471ac6961fcce3836cfe1605c7254d5fa934a77bf88c31d258d01ee8262"
+    },
+    "grid": [
+      [
+        "scalar",
+        0.001
+      ],
+      [
+        "scalar",
+        0.01
+      ],
+      [
+        "scalar",
+        0.1
+      ],
+      [
+        "stack2",
+        0.001
+      ],
+      [
+        "stack2",
+        0.01
+      ],
+      [
+        "stack2",
+        0.1
+      ]
+    ],
+    "alphas": [
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "reference_weights": {
+      "K562": 3.0,
+      "HCT116": 1.0,
+      "HEK293T": 1.0
+    }
+  },
+  "response_payloads_decoded": 0,
+  "full_hash_opaque_bytes": false,
+  "draft_sha256": "f7061b2f6239bae6d393b21b23834e96e0a67b812db0c1417171b323b90cf51a",
+  "real_fit_count": 0,
+  "real_metric_count": 0,
+  "resource": {
+    "wall_s": 0.17413868800031196,
+    "peak_rss_kib": 62568
+  }
+}

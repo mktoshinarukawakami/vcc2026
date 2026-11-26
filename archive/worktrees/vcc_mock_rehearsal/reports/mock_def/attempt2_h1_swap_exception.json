@@ -1,0 +1,55 @@
+{
+ "schema": "mock_def_rehearsal_stage_exception/1",
+ "stage": "dmat_cpm",
+ "original_verdict": "STOP_RESOURCE_GATE_SWAP",
+ "original_stop_reason": "H1_dmat_cpm: swap peak 5.00 GiB > 4.0 GiB",
+ "original_stop_at": "2026-10-15T16:03:52+09:00",
+ "operator_review_verdict": "ACCEPTED_YELLOW",
+ "exception_scope": "completed_dmat_cpm_only",
+ "exit_code": 0,
+ "signal": "none",
+ "oom": 0,
+ "oom_kill": 0,
+ "oom_evidence": {
+  "scope_journal_oom_match": false,
+  "outer_scope_journal_oom_match": false,
+  "system_and_user_journal_oom_lines_1225_1610": 0
+ },
+ "peak_rss_gib": 18.2,
+ "peak_swap_gib": 5.0,
+ "peak_measure": "systemd scope 'memory peak' / 'memory swap peak' (cgroup memory.peak / memory.swap.peak)",
+ "scope_unit": "vcc-mock-def-full-dmat-cpm-123155.scope",
+ "scope_journal": [
+  "Started vcc-mock-def-full-dmat-cpm-123155.scope - [systemd-run] /home/user/vcc/.venv/bin/python scripts/build_vcc_submission_v11_topline.py.",
+  "vcc-mock-def-full-dmat-cpm-123155.scope: Consumed 2h 2min 51.177s CPU time over 1h 55min 9.146s wall clock time, 18.2G memory peak, 5G memory swap peak."
+ ],
+ "outputs_validated": true,
+ "output_validation": {
+  "cpm_d_audit": "reports/mock_def/attempt2_resume/cpm_d_audit.json",
+  "cpm_d_audit_sha256": "f457558f14ff5a4bd0448f5c6ab9b154baaefa5e76a9bebbc7f1906e4c211878",
+  "identity_audit": "reports/mock_def/attempt2_resume/identity_audit.json",
+  "identity_audit_sha256": "6e5e9f1b136a925863cfdbb1f02a7bfb42f0c856689c86cf5a613dc4de9d9a54"
+ },
+ "rerun_required": false,
+ "rule_for_future_stages_unchanged": true,
+ "future_stage_rule": "swap <= 2 GiB GREEN; 2 < swap <= 4 GiB YELLOW (continue); swap > 4 GiB STOP; OOM / oom_kill / signal kill / nonzero exit FAIL (dmat_pb, prom, nb50, calibrate, render, prep)",
+ "approved_next_stage": "dmat_pb",
+ "approval_date": "2026-10-15",
+ "approved_by": "operator (user decision 2026-10-15, option (a))",
+ "spec_sha": "5eb3d5b4ce8237317adeb42e000eb686932ca11849e00c51b1bcad3d2db151ab",
+ "git_sha": "2745444872fc8f68910bd55a35364b4f925f84bf",
+ "cpm_d_hashes": {
+  "D": "08054b5b949152f2e046957073398d5e3ecad0b1f31c7b0274f6f2a074f4107b",
+  "E": "51b041c12fe264217523bac2fcd86d0d98a51138d6ad7d6334cd3f773998a5cf",
+  "F": "459b718a2853cf823db4badbae116c0a565416a4e95399fdb5cbcfdf7b8c441b"
+ },
+ "rows_hash": "b20ab3deb08a4cf3d6d7da1489a8611d3dc210486eb3a97a627eec2fb8c5a982",
+ "host_sleep_note": "5 forward time jumps (chronyd) during the build; host sleep is NOT asserted as the cause of the swap. Sleep prevention before resume is a measure to stabilise observation conditions.",
+ "original_records_preserved": {
+  "state_file": "reports/mock_def/attempt2_resume/at_stop/rehearsal_state.json",
+  "state_file_sha256": "92dce1d700ec321f01362a8d744111068a5b2f78b5d9fd91e0ceea55e68bee70",
+  "backup_dir": "reports/mock_def/attempt2_resume/at_stop",
+  "backup_sha256sums_sha256": "57145cce6ba022910d1b150d52d7966bf9a5432518dace748e9935dc4fa99e12"
+ },
+ "created": "2026-10-15T16:55:54+09:00"
+}

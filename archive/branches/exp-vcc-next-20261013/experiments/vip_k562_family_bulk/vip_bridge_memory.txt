@@ -1,0 +1,98 @@
+# VIP bridge export (real) memory record
+
+verdict: FAIL
+tmp dir: /home/user/vcc_exp/data/interim/vip_k562_filtered_bridge.tmp.148095
+final dir: (not created)
+
+/usr/bin/time max RSS: 23030604 kB = 21.964 GiB
+sampled largest process RSS: 22788192 kB = 21.733 GiB
+elapsed (wall): 2:34.98
+major / minor page faults: 2 / 6053448
+exit: 137  signal: 9  bridge_error: None
+cgroup memory.max 23622320128  memory.swap.max 0
+cgroup memory.peak 22.000 GiB (anon + page cache)  memory.swap.peak 0
+sampled 1 s peaks: memory.current 22.000 GiB, anon 21.720 GiB, page cache 0.792 GiB
+memory.current after exit: 0.012 GiB
+memory.events: {'low': 0, 'high': 0, 'max': 1047, 'oom': 1, 'oom_kill': 1, 'oom_group_kill': 0}
+
+## step markers (VmRSS / VmHWM in GiB)
+- READ_START 2026-10-14T09:31:45 VmRSS 0.245 VmHWM 0.245
+- READ_COMPLETE 2026-10-14T09:33:44 VmRSS 19.477 VmHWM 19.477
+- DIRECT_SLOT_DISCOVERY_COMPLETE 2026-10-14T09:33:44 VmRSS 19.477 VmHWM 19.477
+- METADATA_EXPORT_COMPLETE 2026-10-14T09:33:46 VmRSS 19.49 VmHWM 19.494
+- RNA_COUNTS_EXPORT_START 2026-10-14T09:33:46 VmRSS 19.49 VmHWM 19.494
+
+## checks
+- exit_0_no_signal: FAIL
+- oom_0: FAIL
+- oom_kill_0: FAIL
+- swap_peak_0: PASS
+- markers_all_in_order: FAIL
+- bridge_complete_marker: FAIL
+- no_bridge_error: PASS
+- cap_22G_noswap: PASS
+- object_manifest_parse: FAIL
+- final_absent_before_rename: PASS
+
+## pre-run checks
+real bridge run started 2026-10-14T09:31:25+09:00
+synthetic test: PASS (vip_bridge_synthetic_test.json)
+R.version.string: R version 4.5.2 (2025-10-31) 
+Matrix: 1.7.6 
+SeuratObject: 5.4.0 
+.libPaths():
+  /home/user/vcc_exp/.r-lib
+  /usr/local/lib/R/site-library
+  /usr/lib/R/site-library
+  /usr/lib/R/library
+
+input size=3611371127 md5=ac52c41233fc7a5a5c3810e0a075007f sha256=8012b3ac300034bb0ce6b22dfd258b1cc9581699bf93bfe7b0c52a8c4dbd9fe1
+hash check: MATCH (size, MD5, SHA-256)
+free disk on data/interim: 577 GB
+heavy-process check: none
+systemctl --user is-system-running: running
+               total        used        free      shared  buff/cache   available
+Mem:            25Gi       2.3Gi        17Gi       3.6Mi       6.0Gi        23Gi
+Swap:           48Gi       464Mi        47Gi
+scope: unit=vip-bridge-real-filtered-20261014-093125 MemoryMax=22G MemorySwapMax=0 OOMPolicy=continue tmp=/home/user/vcc_exp/data/interim/vip_k562_filtered_bridge.tmp.148095 final=/home/user/vcc_exp/data/interim/vip_k562_filtered_bridge
+launch: 2026-10-14T09:31:44+09:00
+scope exit: 137 at 2026-10-14T09:34:19+09:00
+
+## raw wrapper log
+```
+STEP READ_START 2026-10-14T09:31:45 VmRSS_GiB=0.245 VmHWM_GiB=0.245
+STEP READ_COMPLETE 2026-10-14T09:33:44 VmRSS_GiB=19.477 VmHWM_GiB=19.477
+STEP DIRECT_SLOT_DISCOVERY_COMPLETE 2026-10-14T09:33:44 VmRSS_GiB=19.477 VmHWM_GiB=19.477
+STEP METADATA_EXPORT_COMPLETE 2026-10-14T09:33:46 VmRSS_GiB=19.490 VmHWM_GiB=19.494
+STEP RNA_COUNTS_EXPORT_START 2026-10-14T09:33:46 VmRSS_GiB=19.490 VmHWM_GiB=19.494
+Command terminated by signal 9
+	Command being timed: "Rscript --vanilla /home/user/vcc_exp/scripts/vip_rds_bridge_export.R /home/user/vcc_exp/data/raw/vip_k562/genome_wide_filtered.rds /home/user/vcc_exp/data/interim/vip_k562_filtered_bridge.tmp.148095"
+	User time (seconds): 81.22
+	System time (seconds): 73.54
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:34.98
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 23030604
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 6053448
+	Voluntary context switches: 91
+	Involuntary context switches: 2176
+	Swaps: 0
+	File system inputs: 1464
+	File system outputs: 2603736
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+CGROUP=/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/vip-bridge-real-filtered-20261014-093125.scope
+memory.max=23622320128 memory.swap.max=0
+memory.peak=23622320128 memory.swap.peak=0 memory.current=13180928
+sampled_1s_peak current=23621947392 anon=23322181632 file=850317312 max_proc_rss_kb=22788192
+memory.events: low 0 high 0 max 1047 oom 1 oom_kill 1 oom_group_kill 0 
+EXIT=137
+```

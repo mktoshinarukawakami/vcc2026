@@ -1,0 +1,37 @@
+test_amplitude_and_collapse_changes_rejected (test_audit_prediction.MetadataTests.test_amplitude_and_collapse_changes_rejected) ... ok
+test_calibration_artifact_rejected (test_audit_prediction.MetadataTests.test_calibration_artifact_rejected) ... ok
+test_fixed_m_and_seeds_pass_without_calibration (test_audit_prediction.MetadataTests.test_fixed_m_and_seeds_pass_without_calibration) ... ok
+test_independent_seed_reconstruction_rejects_wrong_seed_and_order (test_audit_prediction.MetadataTests.test_independent_seed_reconstruction_rejects_wrong_seed_and_order) ... ok
+test_input_pb_change_rejected (test_audit_prediction.MetadataTests.test_input_pb_change_rejected) ... ok
+test_m_profile_mutation_rejected (test_audit_prediction.MetadataTests.test_m_profile_mutation_rejected) ... ok
+test_metrics_gate_and_multiple_history_rejected (test_audit_prediction.MetadataTests.test_metrics_gate_and_multiple_history_rejected) ... ok
+test_render_key_change_rejected_even_with_valid_reseal (test_audit_prediction.MetadataTests.test_render_key_change_rejected_even_with_valid_reseal) ... ok
+test_seed_file_change_rejected (test_audit_prediction.MetadataTests.test_seed_file_change_rejected) ... ok
+test_bad_indptr_and_index_and_duplicate_fail (test_audit_prediction.ScannerTests.test_bad_indptr_and_index_and_duplicate_fail) ... ok
+test_cell_order_fails (test_audit_prediction.ScannerTests.test_cell_order_fails) ... ok
+test_cell_sum_exact_cap_passes (test_audit_prediction.ScannerTests.test_cell_sum_exact_cap_passes) ... ok
+test_cell_sum_overcap_fails_even_if_each_value_bounded (test_audit_prediction.ScannerTests.test_cell_sum_overcap_fails_even_if_each_value_bounded) ... ok
+test_context_order_fails (test_audit_prediction.ScannerTests.test_context_order_fails) ... ok
+test_default_6000_semantic_parity (test_audit_prediction.ScannerTests.test_default_6000_semantic_parity) ... ok
+test_exact_scope_pass_and_changed_target_totals (test_audit_prediction.ScannerTests.test_exact_scope_pass_and_changed_target_totals) ... ok
+test_extra_or_missing_changed_target_fails (test_audit_prediction.ScannerTests.test_extra_or_missing_changed_target_fails) ... ok
+test_historical_chunk_semantic_parity (test_audit_prediction.ScannerTests.test_historical_chunk_semantic_parity) ... ok
+test_invalid_chunk_and_large_block_fail (test_audit_prediction.ScannerTests.test_invalid_chunk_and_large_block_fail) ... ok
+test_nan_inf_fractional_prepped_counts_fail (test_audit_prediction.ScannerTests.test_nan_inf_fractional_prepped_counts_fail) ... ok
+test_negative_and_overcap_stored_count_fail (test_audit_prediction.ScannerTests.test_negative_and_overcap_stored_count_fail) ... ok
+test_numeric_index_requires_exact_full_order (test_audit_prediction.ScannerTests.test_numeric_index_requires_exact_full_order) ... ok
+test_obs_column_order_fails (test_audit_prediction.ScannerTests.test_obs_column_order_fails) ... ok
+test_parent_order_and_missing_block_fail (test_audit_prediction.ScannerTests.test_parent_order_and_missing_block_fail) ... ok
+test_prepped_float_and_numeric_index_semantic_parity (test_audit_prediction.ScannerTests.test_prepped_float_and_numeric_index_semantic_parity) ... ok
+test_prepped_options_do_not_relax_raw_default (test_audit_prediction.ScannerTests.test_prepped_options_do_not_relax_raw_default) ... ok
+test_raw_float_dtype_rejected (test_audit_prediction.ScannerTests.test_raw_float_dtype_rejected) ... ok
+test_semantic_chunking_matters_but_block_hash_does_not (test_audit_prediction.ScannerTests.test_semantic_chunking_matters_but_block_hash_does_not) ... ok
+test_shape_mismatch_fails_before_loading (test_audit_prediction.ScannerTests.test_shape_mismatch_fails_before_loading) ... ok
+test_sorting_indices_preserves_canonical_semantic_and_blocks (test_audit_prediction.ScannerTests.test_sorting_indices_preserves_canonical_semantic_and_blocks) ... ok
+test_target_order_and_category_missing_fail (test_audit_prediction.ScannerTests.test_target_order_and_category_missing_fail) ... ok
+test_wrong_gene_order_fails (test_audit_prediction.ScannerTests.test_wrong_gene_order_fails) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.436s
+
+OK

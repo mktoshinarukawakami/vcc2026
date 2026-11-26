@@ -1,0 +1,37 @@
+{
+  "status": "PASS_READONLY_DIAGNOSTIC_DRIVER_ONLY",
+  "utc": "2026-10-20T01:16:28.890712+00:00",
+  "reviewer": "resume_classifier_review",
+  "driver_sha256": "ed4e8e76a37116b014f9255c98f5262dd0dd06dc981d19250eb5dc4f71fa589f",
+  "manifest_sha256": "7fa6d1d58f1dc9f74bca30b865ad874a6112a67602dd3c2715560635379ae98b",
+  "tests_sha256": "187e33d739747220a6d1caae2ef8d9bd96f1a36763d9f347cb900f24e53d4533",
+  "tests": {
+    "run": 6,
+    "failures": 0,
+    "errors": 0,
+    "unittest_elapsed_seconds": 0.019,
+    "max_rss_kib": "UNKNOWN (not measured on independent invocation)"
+  },
+  "findings": [
+    "Real frozen auditor SHA is checked before import; scan and comparator are wrapped only to save diagnostics.",
+    "Real frozen comparator is invoked after append-only scan/comparison evidence saves, so strict exact-target-set and A gates remain operative.",
+    "Synthetic missing/extra targets, unexpected A changes and parent key/count mismatches were verified; no alternate comparator is substituted.",
+    "SCAN_RESULT.json, CANDIDATE_BLOCK_HASHES.tsv, BLOCK_COMPARISON.json and BLOCK_AUDIT.tsv survive a real original comparator FAIL, all chmod444.",
+    "Driver requires exact pinned render completion receipt and a new direct output child, retains oldFAIL and candidate STOP, and always sets eligible_for_prepfalse.",
+    "A completed diagnostic with replayed strictFAIL intentionally returns process exit1; wrapper STOP must be interpreted together with persisted DIAGNOSTIC_RESULT diagnostic_status.",
+    "Prediction file audit performs streaming SHA and stable identity/size/mtime/ctime checks against pinned completion receipt and sidecar."
+  ],
+  "no_blocking_issue_found": true,
+  "limitations": [
+    "Tests used six tiny in-memory block records and temporary files; no production prediction was scanned.",
+    "Prior output FAIL is not invalidated or relaxed by this review; no candidate promotion, prep or submission authorized.",
+    "A future exceptional failure before final diagnostic report may leave only earlier append-only captured evidence; operational caller must retain logs and report incomplete diagnostics honestly."
+  ],
+  "production_data_scans": 0,
+  "real_job_launches": 0,
+  "power_changes": 0,
+  "credential_reads": 0,
+  "model_changes": 0,
+  "gate_changes": 0,
+  "submit_upload_count": 0
+}

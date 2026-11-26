@@ -1,0 +1,199 @@
+{
+ "at": "2026-10-16T15:23:54+09:00",
+ "attempt_id": "j-full-prep-attempt3",
+ "operator_exception": true,
+ "state_J": {
+  "status": "PASS",
+  "at": "2026-10-16T15:23:47+09:00",
+  "state": "COMPLETE",
+  "attempt_id": "j-full-prep-attempt3",
+  "dry_run_status": "accepted_from_previous_j_attempt",
+  "vcc_sha256": "ec455ba9e3d023e8761f1a6910bee96a7349d4c32d38b37bb4a174bba98d711d",
+  "previous": {
+   "status": "FULL_PREP_ATTEMPT3_APPROVED",
+   "attempt_id": "j-full-prep-attempt3",
+   "at": "2026-10-16T14:55:22+09:00",
+   "dry_run_status": "accepted_from_previous_attempt",
+   "original": {
+    "status": "FAIL",
+    "at": "2026-10-16T12:03:31+09:00",
+    "reason": "j-full-prep-attempt2: prep rc 2, state READY_FOR_PREP (see /home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/mock_only/prediction.vcc.prep.log)"
+   }
+  }
+ },
+ "wrapper_rc": 0,
+ "watchdog_sha256": "3fb2b3f738227b9bf08f50ec1061c94170a1b9d12f16f0e8ea84cfb3619522a5",
+ "watchdog_stops": [],
+ "observed": [
+  {
+   "at": "2026-10-16T14:59:48+09:00",
+   "code": "SWAP_GT_4GIB",
+   "message": "prep scope swap peak 4.21 GiB (J rule: OBSERVED, not a STOP)"
+  },
+  {
+   "at": "2026-10-16T15:03:38+09:00",
+   "code": "MEMAVAILABLE_LT_1GIB",
+   "message": "MemAvailable 0.98 GiB (OBSERVED only)"
+  }
+ ],
+ "scope_records": [
+  {
+   "step": "prep",
+   "unit": "vcc-mock-def-full-prep-145723",
+   "rc": 0,
+   "seconds": 1576.0,
+   "memory_peak_gib": 23.7,
+   "swap_peak_gib": 34.9,
+   "oom": false,
+   "journal": [
+    "Started vcc-mock-def-full-prep-145723.scope - [systemd-run] /usr/bin/bash scripts/production/prep_and_submit.sh /home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/prediction.h5ad /home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/mock_only/prediction.vcc /home/user/vcc_mock_rehearsal/reports/mock_def/normalized_spec.json.",
+    "vcc-mock-def-full-prep-145723.scope: Consumed 15min 33.177s CPU time over 26min 15.946s wall clock time, 23.7G memory peak, 34.9G memory swap peak."
+   ]
+  },
+  {
+   "step": "(outer runner scope)",
+   "unit": "vcc-mockdef-J-prep-attempt2-3-145523",
+   "rc": 0,
+   "seconds": 1698.3,
+   "memory_peak_gib": 1.3,
+   "swap_peak_gib": 0.05556640625,
+   "oom": false,
+   "journal": [
+    "Started vcc-mockdef-J-prep-attempt2-3-145523.scope - [systemd-run] /home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_mock_rehearsal --spec /home/user/vcc_mock_rehearsal/reports/mock_def/normalized_spec.json --config /home/user/vcc_mock_rehearsal/configs/production.yaml --run-id mock_def_full --cache-root data/interim/production_cache/mock_def_full --scoped --stages prep.",
+    "vcc-mockdef-J-prep-attempt2-3-145523.scope: Consumed 2min 1.344s CPU time over 28min 18.260s wall clock time, 1.3G memory peak, 56.9M memory swap peak."
+   ]
+  }
+ ],
+ "dry_run": {
+  "status": "accepted_from_previous_attempt",
+  "log": "/home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/mock_only/prediction.vcc.dry_run.log",
+  "log_sha256": "658e5c8c7c6fd5e77125ce638399b17798dd556667b72070f0a4a989e719b0aa",
+  "rc": 0,
+  "target_verification": true,
+  "identity": {
+   "prediction_sha256": "e5dbf21fc0c4f2df587f14d7d3d8b27821205d2e67bceb6d621599d2a3cdfe72",
+   "semantic_sha256": "13d1a6ae88c2383952d3de452eea6e5ec519bf5ca347baa96cbf201ac25a793b",
+   "spec_sha256": "5eb3d5b4ce8237317adeb42e000eb686932ca11849e00c51b1bcad3d2db151ab",
+   "resolved_spec_sha256": "b99746de6238a81ffaf0a19784ebd7c55f46bd13136309c384ef76dcef757141",
+   "vcc_version": "vcc 0.2.0",
+   "vcc_tool_tree_sha256": "55e9a906e34cce2afce6e3b0a0d0d53004294e3d41d48b03be6a3fa2e76171c2",
+   "prep_opts": "CONTEXTS=D,E,F CELLS=400 GENES=18533",
+   "prep_inputs_sha256": {
+    "prep_genes.csv": "25bfa66715e186bebabce7ac788bbcea47e2bf59ca70be1f8f3a06f2f0e47201",
+    "prep_targets.csv": "f57edd7b912ebd718efc7ee9d0f334772513e7cc418d133ce525470e373b3276"
+   }
+  }
+ },
+ "vcc": "/home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/mock_only/prediction.vcc",
+ "vcc_sha256": "ec455ba9e3d023e8761f1a6910bee96a7349d4c32d38b37bb4a174bba98d711d",
+ "vcc_bytes": 3924049920,
+ "record": {
+  "vcc": "/home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/mock_only/prediction.vcc",
+  "vcc_sha256": "ec455ba9e3d023e8761f1a6910bee96a7349d4c32d38b37bb4a174bba98d711d",
+  "bytes": 3924049920,
+  "spec": "/home/user/vcc_mock_rehearsal/reports/mock_def/normalized_spec.json",
+  "prep_contexts": "D,E,F",
+  "prep_cells_per_pert": 400,
+  "prep_gene_dim": 18533,
+  "input_h5ad": "/home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/prediction.h5ad",
+  "input_h5ad_sha256": "e5dbf21fc0c4f2df587f14d7d3d8b27821205d2e67bceb6d621599d2a3cdfe72",
+  "prep_seconds": 1576,
+  "prep_finished": "2026-10-16T15:23:39+0900",
+  "prep_log": "/home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/mock_only/prediction.vcc.prep.log"
+ },
+ "mock_metadata": {
+  "mock_only": true,
+  "submission_allowed": false,
+  "source_context_mapping": {
+   "D": "A",
+   "E": "B",
+   "F": "C"
+  },
+  "spec_sha256": "5eb3d5b4ce8237317adeb42e000eb686932ca11849e00c51b1bcad3d2db151ab",
+  "resolved_spec_sha256": "b99746de6238a81ffaf0a19784ebd7c55f46bd13136309c384ef76dcef757141",
+  "prediction_sha256": "e5dbf21fc0c4f2df587f14d7d3d8b27821205d2e67bceb6d621599d2a3cdfe72"
+ },
+ "prep_log_tail": [
+  "This prediction has 2,397,716,529 stored entries (6,660 per cell); packaging it may need about 61 GiB of RAM, more than the ~25 GiB total on this machine.",
+  "`vcc prep` may be killed by the OS with no error message. Run prep on a machine with more RAM, or reduce the prediction's density (fewer expressed genes per cell).",
+  "This is an estimate \u2014 with swap, or if more RAM frees up, it may still complete.",
+  "\u2713 prep complete",
+  "  input:         /home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/prediction.h5ad",
+  "  output:        /home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/mock_only/prediction.vcc",
+  "  cells:         360000",
+  "  genes:         18533  (encoding: float32)",
+  "  perturbations: column 'target_gene' \u2192 'target_gene'",
+  "  contexts:      column 'context' \u2192 D=120000, E=120000, F=120000",
+  "  targets:       verified against the official list",
+  "  normalization: counts-preserved"
+ ],
+ "prep_targets": 300,
+ "prep_genes": 18533,
+ "checks": {
+  "wrapper_rc_0": true,
+  "prep_rc_0": true,
+  "no_signal": true,
+  "oom_0": true,
+  "oom_kill_0": true,
+  "no_watchdog_stop": true,
+  "state_J_PASS": true,
+  "gate_COMPLETE": true,
+  "vcc_exists": true,
+  "vcc_nonzero": true,
+  "sha_file_present": true,
+  "record_present": true,
+  "submit_count_0": true,
+  "upload_count_0": true,
+  "vcc_sha_eq_sha_file": true,
+  "vcc_sha_eq_record": true,
+  "vcc_sha_eq_state": true,
+  "vcc_bytes_eq_record": true,
+  "record_input_is_validated_prediction": true,
+  "prep_complete_line": true,
+  "contexts_DEF": true,
+  "targets_300_verified": true,
+  "cells_400_per_target": true,
+  "genes_18533": true,
+  "mock_only_true": true,
+  "submission_allowed_false": true,
+  "mapping_DA_EB_FC": true,
+  "prep_inputs_unchanged": true,
+  "dry_run_log_unchanged": true
+ },
+ "j_status": "YELLOW_PASS_RESOURCE_INTENSIVE",
+ "mock_def_full_rehearsal": "passed_yellow",
+ "local_prep_attempts_completed": true,
+ "fourth_local_attempt_forbidden": true,
+ "memory": {
+  "peak_rss_gib": 23.090206146240234,
+  "peak_cgroup_memory_gib": 23.736793518066406,
+  "peak_cgroup_swap_gib": 34.957027435302734,
+  "peak_system_swap_used_gib": 35.817684173583984,
+  "min_swap_free_gib": 12.182315826416016,
+  "min_mem_available_gib": 0.5096855163574219,
+  "mem_available_lt1_seconds": 225.6815533500012,
+  "psi_peak": {
+   "some_avg10": 55.18,
+   "some_avg60": 29.09,
+   "some_avg300": 10.23,
+   "full_avg10": 55.18,
+   "full_avg60": 29.09,
+   "full_avg300": 10.23
+  },
+  "psi_full_avg60_ge50_longest_s": 0.0,
+  "cgroup_cpu_usage_s": 932.975732,
+  "process_tree": {
+   "rchar": 129821160991,
+   "wchar": 73299657982,
+   "read_bytes": 259652550656,
+   "write_bytes": 73310482432,
+   "cpu_s": 927.4399999999999
+  }
+ },
+ "elapsed": {
+  "started": "2026-10-16T14:55:22+09:00",
+  "finished": "2026-10-16T15:23:53+09:00",
+  "wall_s": 1710.9,
+  "monotonic_s": 1710.9
+ }
+}

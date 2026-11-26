@@ -1,0 +1,52 @@
+{
+  "schema": "vcc-resource-policy-draft-v1",
+  "status": "PENDING_HUMAN_REVIEW",
+  "operational_activation": "NOT_DONE",
+  "launch_authorized": false,
+  "automatic_cap_increase_allowed": false,
+  "watchdog_rules_sha256": "3518cf50636b2d436dc8e9f10bc08bf670d19cc11f5a18c03b0cf1e3e39e2e4f",
+  "source_of_truth_design": "This JSON is the only proposed policy; future YAML, launcher and docs must name its canonical SHA. It is not an active override of frozen Safe.",
+  "current_user_ceiling": {
+    "memory_max_bytes": 6442450944,
+    "memory_swap_max_bytes": 2147483648
+  },
+  "current_ceiling_applicability": "Jobs covered by the current user >1 GB instruction; no new RAM threshold is invented here.",
+  "preserved_safe_envelope": {
+    "dmat": {
+      "memory_max_bytes": 24696061952,
+      "memory_swap_max_bytes": 8589934592
+    },
+    "render": {
+      "memory_max_bytes": 24696061952,
+      "memory_swap_max_bytes": 8589934592
+    },
+    "prep": {
+      "memory_max_bytes": null,
+      "memory_swap_max_bytes": null
+    },
+    "outer_runner": {
+      "memory_max_bytes": 24696061952,
+      "memory_swap_max_bytes": 8589934592
+    }
+  },
+  "required_stages": [
+    "dmat",
+    "render",
+    "prep",
+    "outer_runner"
+  ],
+  "disk": {
+    "human_usage_boundary_gb": 200,
+    "current_total_usage": "UNKNOWN; historical handover about400GB",
+    "additional_disk_decision": "PENDING_HUMAN_REVIEW",
+    "tmpdir": "large disk, never /tmp",
+    "minimum_free_gate_source": "watchdog prestart uses80GiB; shell min_free_gb/df-BG uses80 as written; do not silently normalize source units"
+  },
+  "human_decisions_needed": [
+    "resource exception or alternative route while preserving frozen Safe envelope",
+    "final watchdog collector and independent attempt approval",
+    "disk allocation above200GB boundary"
+  ],
+  "on_conflict": "STOP_RESOURCE_POLICY_REVIEW; never choose the larger cap automatically",
+  "limits": "Historical full prep success does not prove success at6G/2G; smaller/full run feasibility under current caps UNKNOWN."
+}

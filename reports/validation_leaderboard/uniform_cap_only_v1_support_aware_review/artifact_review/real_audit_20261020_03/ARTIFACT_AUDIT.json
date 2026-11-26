@@ -1,0 +1,109 @@
+{
+  "status": "PASS",
+  "independent_payload_status": "PASS",
+  "artifact_status": "READY_FOR_HUMAN_AUTH_AND_SUBMIT",
+  "submit_count": 0,
+  "upload_count": 0,
+  "credentials_read": 0,
+  "network_requests": 0,
+  "auth_calls": 0,
+  "started_utc": "2026-10-20T09:52:43.721686+00:00",
+  "plan_sha256": "68a2aa03fdda876785e36e3e66ce6c9093ed232c795279f00284e272cfa0f162",
+  "vcc": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/uniform_cap_only_v1.vcc",
+  "vcc_sha256": "a1cf70375c4bb5ffb03a3b7624233b2c7dff217578c33b16e8ecea6ee2e197fb",
+  "vcc_bytes": 3923886080,
+  "prediction_sha256": "bfa81530c616ed3b1f33d9d07ffc3d1c4c8c8c3d0687e13942b9558d854522a8",
+  "output_audit_sha256": "9f3ffb9e56d8845fe7d97be7356b9acf3244a68315c48a2fd86858513cd6fe14",
+  "full_prep_result_sha256": "b7652ae7e968b0eca87078a8bcf45f30529c6a15762f9e1528c3eaca4f46ba1b",
+  "prep_controller_receipt_sha256": "44777ea37b5fa65569848803c9378121d625af1b19f57b591b7595a458ef3d70",
+  "prep_safety_receipt_sha256": "6aff38bb2923c03c6a7d0eea160610e36bd9e327e18528ac79043c407959e94f",
+  "lifecycle_safety_proof": {
+    "status": "PASS",
+    "scope_unit": "vcc-mock-def-full-prep-uco-full-20261020032138.scope",
+    "cleanup_status": "OWNED_SCOPE_VERIFIED_INACTIVE_AND_EMPTY",
+    "safe_to_restore": true,
+    "power_restore_deferred": false
+  },
+  "prep_execution_binding_sha256": "6353946a9de9370dbc918d1691b127a8ca17cbbfc79b63184d8137b7135a41c1",
+  "root_execution_proof": {
+    "status": "PASS",
+    "driver_sha256": "9b5beec1ea162bd1a795d262e8b26007def253b6066cd187e53215c46fc80810",
+    "operational_source_pins": {
+      "safety_v2/launch_v2.py": "08f231929cfbd78922be42e355833c391b275b40b9f3eddf6f3a830365765e11",
+      "safety_v2/lifecycle_safety.py": "3ef36d1de74cfa1080344f580a83130e0bd397b88b333c5b649cd3b76f2d0e8c",
+      "resume_20261020_01/ide_controlplane_v2.py": "31edaf0c3b54bd9a524dac0a4112d7d738bda75d8bac94ce749b10600fae706e"
+    },
+    "classification_events_verified": 0,
+    "classification_evidence_sha256": "3a7bf400d33ee75057129ce6554111e9172fc83fff153428f60b1af3a8deb313"
+  },
+  "source_manifest_sha256": "052aa3ce48f7c68870f31cf9bf2de2e960268988b8c4712fb7615ec2e068a112",
+  "scanner_sha256": "bf8f9fecf24e39287cf831e75aa618f0ef32d8f9859516c9c5daf407ec7c2008",
+  "watchdog_sha256": "3fb2b3f738227b9bf08f50ec1061c94170a1b9d12f16f0e8ea84cfb3619522a5",
+  "raw_header": {
+    "nnz": 2397493157,
+    "n_obs": 360000,
+    "n_vars": 18533,
+    "raw_bytes": 19202912128,
+    "data_itemsize": 4,
+    "indices_itemsize": 4
+  },
+  "disk": {
+    "free_bytes": 402623877120,
+    "decoded_ceiling_bytes": 29041233348,
+    "reserve_bytes": 8589934592
+  },
+  "decompression": {
+    "metadata": {
+      "cli_version": "0.2.0",
+      "n_obs": 360000,
+      "n_vars": 18533,
+      "nnz": 2397493157,
+      "schema": 1
+    },
+    "decoded_bytes": 28792893528,
+    "decoded_file_sha256": "5ff104d3cfc377d9185be71a2fe6624c9f43cd89ef8d05667e114707baae1403",
+    "ceiling_bytes": 29041233348,
+    "max_buffer_bytes": 1048576,
+    "archive_stable_during_decode": true,
+    "zstd_frame_completion": {
+      "status": "PASS",
+      "frames": 1,
+      "blocks": 219697,
+      "checksum_present": false,
+      "frame_content_size": null,
+      "window_size_bytes": 2097152
+    }
+  },
+  "payload_comparison": {
+    "status": "PASS",
+    "blocks_verified": 900,
+    "semantic_sha256": "c6cc893b960d7d997f85d98db9dc3bc13e01e6763026e4a1baca67ed0b394af0",
+    "stored_entries": 2397493157,
+    "shape": [
+      360000,
+      18533
+    ],
+    "total_umi_per_context": {
+      "A": 2537035037,
+      "B": 2399405005,
+      "C": 2537980481
+    }
+  },
+  "decoded_path": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/artifact_audit_tmp/real_audit_20261020_03/decoded_prediction.h5ad",
+  "decoded_payload_deleted_after_success": true,
+  "account": "UNKNOWN",
+  "quota": "UNKNOWN",
+  "human_auth_required": true,
+  "elapsed_s": 181.6470415089998,
+  "maxrss_kib": 229612,
+  "finished_utc": "2026-10-20T09:55:45.370072+00:00",
+  "operator_status": "STOP_PENDING_HUMAN_EPHEMERAL_AUTH",
+  "frozen_files_sha256": {
+    "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/uniform_cap_only_v1.vcc": "a1cf70375c4bb5ffb03a3b7624233b2c7dff217578c33b16e8ecea6ee2e197fb",
+    "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/uniform_cap_only_v1.vcc.sha256": "28f8d8d8791bd04f359590791ee5d0538c5f43895b614e3fac814e4ff6185e7a",
+    "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/uniform_cap_only_v1.vcc.record.json": "b7e390203348ba46749524c5a87072512aa489ca134d22d12c22c8c38b62da1a"
+  },
+  "validation_metadata_sha256": "2711a93ea7bf6db84df20332d22977dbad763a43e06ae0fc6e2eed65d28c4c9c",
+  "frozen_utc": "2026-10-20T09:55:48.345361+00:00",
+  "full_prep_record_independent_field": "Historical PENDING preserved; superseded only by this new independent audit"
+}

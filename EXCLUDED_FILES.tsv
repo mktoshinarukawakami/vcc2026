@@ -1,0 +1,282 @@
+origin	bytes	reason
+git:94b1b61:data/external/gene_names.csv	119295	skipped directory
+git:94b1b61:reports/lambda_de_pergene_A.parquet	127454674	data/binary extension
+git:94b1b61:reports/lambda_de_pergene_B.parquet	123304021	data/binary extension
+git:94b1b61:reports/lambda_de_pergene_C.parquet	129901449	data/binary extension
+git:94b1b61:reports/mctx_de_pergene_A.parquet	127459373	data/binary extension
+git:94b1b61:reports/mctx_de_pergene_B.parquet	123305218	data/binary extension
+git:94b1b61:reports/mctx_de_pergene_C.parquet	129902112	data/binary extension
+git:94b1b61:reports/nmae_focus_lfc_comparison.csv	24060800	over 10 MiB
+git:94b1b61:reports/pds_topline_ladder_run.log	54635398	over 10 MiB
+git:94b1b61:reports/sign_multisource_agreement.csv	19609229	over 10 MiB
+vcc:reports/exprgain_de_pergene_A.parquet	127463279	data/binary extension
+vcc:reports/exprgain_de_pergene_B.parquet	123316721	data/binary extension
+vcc:reports/exprgain_de_pergene_C.parquet	129916011	data/binary extension
+vcc:reports/mctxk200_de_pergene_A.parquet	127465639	data/binary extension
+vcc:reports/mctxk200_de_pergene_B.parquet	123311540	data/binary extension
+vcc:reports/mctxk200_de_pergene_C.parquet	129914247	data/binary extension
+vcc:reports/mctxk200v2_de_pergene_A.parquet	127465639	data/binary extension
+vcc:reports/mctxk200v2_de_pergene_B.parquet	123311291	data/binary extension
+vcc:reports/mctxk200v2_de_pergene_C.parquet	129914247	data/binary extension
+vcc:reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/path_A_expected/CONTROL_P_A.npy	148392	data/binary extension
+vcc:reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/path_A_expected/CONTROL_P_B.npy	148392	data/binary extension
+vcc:reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/path_A_expected/CONTROL_P_C.npy	148392	data/binary extension
+vcc_exp:data/interim	0	symlink or not a regular file
+vcc_exp:data/processed	0	symlink or not a regular file
+vcc_exp:data/raw	0	symlink or not a regular file
+vcc_final:data/interim	0	symlink or not a regular file
+vcc_final:data/processed	0	symlink or not a regular file
+vcc_final:data/raw	0	symlink or not a regular file
+vcc_final_official:data/interim	0	symlink or not a regular file
+vcc_final_official:data/processed	0	symlink or not a regular file
+vcc_final_official:data/raw	0	symlink or not a regular file
+vcc_item2:data/interim	0	symlink or not a regular file
+vcc_item2:data/processed	0	symlink or not a regular file
+vcc_item2:data/raw	0	symlink or not a regular file
+vcc_mock_rehearsal:data/interim	0	symlink or not a regular file
+vcc_mock_rehearsal:data/processed	0	symlink or not a regular file
+vcc_mock_rehearsal:data/raw	0	symlink or not a regular file
+vcc_mock_rehearsal:reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/H1.npz	36096538	data/binary extension
+vcc_mock_rehearsal:reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/HCT116.npz	2165885566	data/binary extension
+vcc_mock_rehearsal:reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/HEK293T.npz	2250173946	data/binary extension
+vcc_mock_rehearsal:reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/HepG2.npz	180957338	data/binary extension
+vcc_mock_rehearsal:reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/Jurkat.npz	167577195	data/binary extension
+vcc_mock_rehearsal:reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/K562_essential.npz	138463564	data/binary extension
+vcc_mock_rehearsal:reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/K562_gwps.npz	639078686	data/binary extension
+vcc_mock_rehearsal:reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/RPE1.npz	168325170	data/binary extension
+vcc_rehearsal:data/processed	0	symlink or not a regular file
+vcc_rehearsal:data/raw	0	symlink or not a regular file
+vcc_state_sandbox:probe/runs/probe_sm2/batch_onehot_map.torch	2807	binary content
+vcc_state_sandbox:probe/runs/probe_sm2/cell_type_onehot_map.torch	2189	binary content
+vcc_state_sandbox:probe/runs/probe_sm2/data_module.torch	2029	binary content
+vcc_state_sandbox:probe/runs/probe_sm2/pert_onehot_map.pt	4545	data/binary extension
+vcc_state_sandbox:probe/runs/probe_sm2/var_dims.pkl	186247	data/binary extension
+vcc_state_sandbox:smoke/infer_out/pred_a1.h5ad	1881304	data/binary extension
+vcc_state_sandbox:smoke/infer_out/pred_a2.h5ad	1881304	data/binary extension
+vcc_state_sandbox:smoke/infer_out/pred_b1.h5ad	1881304	data/binary extension
+vcc_state_sandbox:smoke/infer_out/pred_c1.h5ad	1881304	data/binary extension
+vcc_state_sandbox:smoke/infer_out/pred_ctB_a1.h5ad	1881304	data/binary extension
+vcc_state_sandbox:smoke/infer_out/pred_ctB_d1.h5ad	1881304	data/binary extension
+vcc_state_sandbox:smoke/infer_out/pred_ctC_d1.h5ad	1881304	data/binary extension
+vcc_state_sandbox:smoke/runs/runA/batch_onehot_map.torch	3457	binary content
+vcc_state_sandbox:smoke/runs/runA/cell_type_onehot_map.torch	2454	binary content
+vcc_state_sandbox:smoke/runs/runA/checkpoints/best.ckpt	10658099	data/binary extension
+vcc_state_sandbox:smoke/runs/runA/checkpoints/final.ckpt	10658099	data/binary extension
+vcc_state_sandbox:smoke/runs/runA/checkpoints/last.ckpt	10658099	data/binary extension
+vcc_state_sandbox:smoke/runs/runA/data_module.torch	2029	binary content
+vcc_state_sandbox:smoke/runs/runA/eval_final.ckpt/adata_pred.h5ad	1319404	data/binary extension
+vcc_state_sandbox:smoke/runs/runA/eval_final.ckpt/adata_real.h5ad	1319404	data/binary extension
+vcc_state_sandbox:smoke/runs/runA/pert_onehot_map.pt	7843	data/binary extension
+vcc_state_sandbox:smoke/runs/runA/var_dims.pkl	4871	data/binary extension
+vcc_state_sandbox:smoke/runs/runB/batch_onehot_map.torch	3457	binary content
+vcc_state_sandbox:smoke/runs/runB/cell_type_onehot_map.torch	2454	binary content
+vcc_state_sandbox:smoke/runs/runB/checkpoints/best.ckpt	10658099	data/binary extension
+vcc_state_sandbox:smoke/runs/runB/checkpoints/final.ckpt	10658099	data/binary extension
+vcc_state_sandbox:smoke/runs/runB/checkpoints/last.ckpt	10658099	data/binary extension
+vcc_state_sandbox:smoke/runs/runB/data_module.torch	2029	binary content
+vcc_state_sandbox:smoke/runs/runB/pert_onehot_map.pt	7843	data/binary extension
+vcc_state_sandbox:smoke/runs/runB/var_dims.pkl	4871	data/binary extension
+vcc_state_sandbox:smoke/runs/runB_resume/batch_onehot_map.torch	3457	binary content
+vcc_state_sandbox:smoke/runs/runB_resume/cell_type_onehot_map.torch	2454	binary content
+vcc_state_sandbox:smoke/runs/runB_resume/checkpoints/best-v1.ckpt	10658035	data/binary extension
+vcc_state_sandbox:smoke/runs/runB_resume/checkpoints/best.ckpt	10658099	data/binary extension
+vcc_state_sandbox:smoke/runs/runB_resume/checkpoints/final.ckpt	10658099	data/binary extension
+vcc_state_sandbox:smoke/runs/runB_resume/checkpoints/last-v1.ckpt	10658163	data/binary extension
+vcc_state_sandbox:smoke/runs/runB_resume/checkpoints/last.ckpt	10658099	data/binary extension
+vcc_state_sandbox:smoke/runs/runB_resume/data_module.torch	2029	binary content
+vcc_state_sandbox:smoke/runs/runB_resume/pert_onehot_map.pt	7843	data/binary extension
+vcc_state_sandbox:smoke/runs/runB_resume/var_dims.pkl	4871	data/binary extension
+vcc_state_sandbox:smoke/runs/runC/batch_onehot_map.torch	3457	binary content
+vcc_state_sandbox:smoke/runs/runC/cell_type_onehot_map.torch	2454	binary content
+vcc_state_sandbox:smoke/runs/runC/checkpoints/best.ckpt	10658099	data/binary extension
+vcc_state_sandbox:smoke/runs/runC/checkpoints/final.ckpt	10658099	data/binary extension
+vcc_state_sandbox:smoke/runs/runC/checkpoints/last.ckpt	10658099	data/binary extension
+vcc_state_sandbox:smoke/runs/runC/data_module.torch	2029	binary content
+vcc_state_sandbox:smoke/runs/runC/pert_onehot_map.pt	7843	data/binary extension
+vcc_state_sandbox:smoke/runs/runC/var_dims.pkl	4871	data/binary extension
+vcc_state_sandbox:smoke/runs/runD/batch_onehot_map.torch	3457	binary content
+vcc_state_sandbox:smoke/runs/runD/cell_type_onehot_map.torch	2454	binary content
+vcc_state_sandbox:smoke/runs/runD/checkpoints/best.ckpt	10658099	data/binary extension
+vcc_state_sandbox:smoke/runs/runD/checkpoints/final.ckpt	10658099	data/binary extension
+vcc_state_sandbox:smoke/runs/runD/checkpoints/last.ckpt	10658099	data/binary extension
+vcc_state_sandbox:smoke/runs/runD/data_module.torch	2029	binary content
+vcc_state_sandbox:smoke/runs/runD/pert_onehot_map.pt	7843	data/binary extension
+vcc_state_sandbox:smoke/runs/runD/var_dims.pkl	4871	data/binary extension
+worktree_020-sprint-round2:reports/multi_agent_scoreup/round_02_020_sprint/implementation_checks/hash_identity_targeted_check/tmp/test_current_hash_axis_size_an0/synthetic.npz	1167	data/binary extension
+worktree_020-sprint-round2:reports/multi_agent_scoreup/round_02_020_sprint/implementation_checks/hash_identity_targeted_check/tmp/test_current_hash_axis_size_ancurrent	0	symlink or not a regular file
+worktree_020-sprint-round2:reports/multi_agent_scoreup/round_02_020_sprint/implementation_checks/hash_identity_targeted_check/tmp/test_root_hash_receipt_identit0/synthetic.npz	1167	data/binary extension
+worktree_020-sprint-round2:reports/multi_agent_scoreup/round_02_020_sprint/implementation_checks/hash_identity_targeted_check/tmp/test_root_hash_receipt_identitcurrent	0	symlink or not a regular file
+worktree_020-sprint-round2:reports/multi_agent_scoreup/round_02_020_sprint/implementation_checks/synthetic_tests_attempt_01/tmp/test_current_hash_axis_size_an0/synthetic.npz	1167	data/binary extension
+worktree_020-sprint-round2:reports/multi_agent_scoreup/round_02_020_sprint/implementation_checks/synthetic_tests_attempt_01/tmp/test_current_hash_axis_size_ancurrent	0	symlink or not a regular file
+worktree_020-sprint-round2:reports/multi_agent_scoreup/round_02_020_sprint/implementation_checks/synthetic_tests_attempt_01/tmp/test_typed_registry_and_header0/synthetic.npz	1167	data/binary extension
+worktree_020-sprint-round2:reports/multi_agent_scoreup/round_02_020_sprint/implementation_checks/synthetic_tests_attempt_01/tmp/test_typed_registry_and_headercurrent	0	symlink or not a regular file
+worktree_020-sprint-round2:reports/multi_agent_scoreup/round_02_020_sprint/implementation_checks/synthetic_tests_attempt_02/tmp/test_current_hash_axis_size_an0/synthetic.npz	1167	data/binary extension
+worktree_020-sprint-round2:reports/multi_agent_scoreup/round_02_020_sprint/implementation_checks/synthetic_tests_attempt_02/tmp/test_current_hash_axis_size_ancurrent	0	symlink or not a regular file
+worktree_020-sprint-round2:reports/multi_agent_scoreup/round_02_020_sprint/implementation_checks/synthetic_tests_attempt_02/tmp/test_root_hash_receipt_identit0/synthetic.npz	1167	data/binary extension
+worktree_020-sprint-round2:reports/multi_agent_scoreup/round_02_020_sprint/implementation_checks/synthetic_tests_attempt_02/tmp/test_root_hash_receipt_identitcurrent	0	symlink or not a regular file
+worktree_020-sprint-round2:reports/multi_agent_scoreup/round_02_020_sprint/implementation_checks/synthetic_tests_attempt_02/tmp/test_root_receipt_schema_hash_0/synthetic.npz	1167	data/binary extension
+worktree_020-sprint-round2:reports/multi_agent_scoreup/round_02_020_sprint/implementation_checks/synthetic_tests_attempt_02/tmp/test_root_receipt_schema_hash_1/synthetic.npz	1167	data/binary extension
+worktree_020-sprint-round2:reports/multi_agent_scoreup/round_02_020_sprint/implementation_checks/synthetic_tests_attempt_02/tmp/test_root_receipt_schema_hash_current	0	symlink or not a regular file
+worktree_020-sprint-round2:reports/multi_agent_scoreup/round_02_020_sprint/implementation_checks/synthetic_tests_attempt_02/tmp/test_typed_registry_and_header0/synthetic.npz	1167	data/binary extension
+worktree_020-sprint-round2:reports/multi_agent_scoreup/round_02_020_sprint/implementation_checks/synthetic_tests_attempt_02/tmp/test_typed_registry_and_headercurrent	0	symlink or not a regular file
+worktree_020-sprint-round2:reports/multi_agent_scoreup/round_02_020_sprint/implementation_checks/synthetic_tests_attempt_02/tmp/test_unbound_legacy_or_wrong_s0/synthetic.npz	1167	data/binary extension
+worktree_020-sprint-round2:reports/multi_agent_scoreup/round_02_020_sprint/implementation_checks/synthetic_tests_attempt_02/tmp/test_unbound_legacy_or_wrong_scurrent	0	symlink or not a regular file
+snapshot:manifest.json	715	VCC challenge release file or per-gene stats from challenge control cells (redistribution terms unverified)
+snapshot:pert_counts.csv	1906	VCC challenge release file or per-gene stats from challenge control cells (redistribution terms unverified)
+snapshot:gene_stats_context_A.csv	1080032	VCC challenge release file or per-gene stats from challenge control cells (redistribution terms unverified)
+snapshot:gene_stats_context_B.csv	1075373	VCC challenge release file or per-gene stats from challenge control cells (redistribution terms unverified)
+snapshot:gene_stats_context_C.csv	1081605	VCC challenge release file or per-gene stats from challenge control cells (redistribution terms unverified)
+snapshot:target_gene_baseline_stats.csv	56494	VCC challenge release file or per-gene stats from challenge control cells (redistribution terms unverified)
+snapshot:test_data/gene_names.csv	119295	VCC challenge release file or per-gene stats from challenge control cells (redistribution terms unverified)
+snapshot:test_data/manifest.json	717	VCC challenge release file or per-gene stats from challenge control cells (redistribution terms unverified)
+snapshot:test_data/pert_counts.csv	1913	VCC challenge release file or per-gene stats from challenge control cells (redistribution terms unverified)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/mock_def/attempt2_resume/j_attempt3/prep_inputs_regen/prep_genes.csv	119295	VCC challenge release file or per-gene stats from challenge control cells (redistribution terms unverified)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/mock_def/attempt2_resume/j_attempt2/prep_inputs_regen/prep_genes.csv	119295	VCC challenge release file or per-gene stats from challenge control cells (redistribution terms unverified)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent/round1/agent_outputs/A1_fetched/gh_psp_pp_preprocessing.py	52206	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent/round1/agent_outputs/A1_fetched/gh_psp_notebooks_mde_webapp_build_mde_webapp.ipynb	8653	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent/round1/agent_outputs/A1_fetched/gh_psp_utils_utils.py	15239	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent/round1/agent_outputs/A1_fetched/gh_psp_qc_quality_control.py	26294	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent/round1/agent_outputs/A1_fetched/api_repo.json	6647	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent/round1/agent_outputs/A1_fetched/biorxiv_api_pubs.json	122	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent/round1/agent_outputs/A1_fetched/gh_psp_notebooks_input_files_pan_genome_feature_reference.csv	3946702	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent/round1/agent_outputs/A1_fetched/SHA256SUMS.txt	2149	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent/round1/agent_outputs/A1_fetched/biorxiv_api_details.json	4053	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent/round1/agent_outputs/A1_fetched/biorxiv_v2_source.xml	324006	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent/round1/agent_outputs/A1_fetched/gh_psp_notebooks_mde_webapp_webapp_build_build_panel_all_perts.py	2864	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent/round1/agent_outputs/A1_fetched/api_commits.json	15760	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent/round1/agent_outputs/A1_fetched/gh_docs_js_main.js	59971	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent/round1/agent_outputs/A1_fetched/gh_docs_index.html	15860	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent/round1/agent_outputs/A1_fetched/gh_psp_notebooks_mde_webapp_webapp_build_build_panel_pert_means.py	2383	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent/round1/agent_outputs/A1_fetched/gh_psp_notebooks_mde_webapp_webapp_build_build_cluster_summaries.py	5695	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent/round1/agent_outputs/A1_fetched/gh_docs_data_mde.json	111045	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent/round1/agent_outputs/A1_fetched/gh_psp_de_differential_expression.py	54987	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent/round1/agent_outputs/A1_fetched/gh_LICENSE	1065	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent/round1/agent_outputs/A1_fetched/gh_psp_notebooks_mde_webapp_webapp_build_build_perts_topk.py	3110	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent/round1/agent_outputs/A1_fetched/crossref_preprint.json	18508	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent/round1/agent_outputs/A1_fetched/gh_psp_notebooks_input_files_NTC_sgRNA_whitelist.txt	4230	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/repo__src_state_tx_models_base.py	17861	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/repo__src_state__cli__tx__infer.py	41900	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/repo__pyproject.toml	1397	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/gh_commits_main.json	23043	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/repo__.python-version	5	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/repo__src_state__cli__tx__train.py	17647	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/repo__examples_mixed.toml	528	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/repo__src_state_configs_training_default.yaml	484	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/repo__src_state__cli__tx__predict.py	44355	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/repo__src_state_tx_models_state_transition.py	36471	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/repo__examples_fewshot.toml	537	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/repo__src_state__cli__tx__preprocess_train.py	1814	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/repo__src_state_configs_data_default.yaml	591	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/repo__src_state_configs_model_state_sm.yaml	1427	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/gh_repo.json	6910	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/pypi_arc-state.json	37613	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/repo__src_state_configs_config.yaml	891	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/repo__src_state_configs_model_state_lg.yaml	1385	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/repo__examples_zeroshot.toml	431	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/repo__src_state_configs_state-defaults.yaml	8449	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/gh_tags.json	8485	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/repo__README.md	9208	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/pypi_provenance_whl_0.11.1.json	75	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/repo__MODEL_ACCEPTABLE_USE_POLICY.md	5131	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/repo__src_state_configs_wandb_default.yaml	166	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/repo__tests_test_raw_count_normalization.py	5399	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/gh_tree.json	54989	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/repo__src_state__cli__tx__utils.py	1815	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/repo__MODEL_LICENSE.md	9865	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/gh_releases.json	22704	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/repo__singularity.def	1125	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/gh_license.json	29696	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/repo__src_state_configs_data_perturbation.yaml	721	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/repo__LICENSE	20850	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/repo__src_state_configs_model_context_mean.yaml	770	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/repo__src_state_configs_model_pseudobulk.yaml	1343	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/repo__src_state_configs_model_state.yaml	1494	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/repo__src_state_tx_utils___init__.py	13073	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/repo__src_state__cli__tx___init__.py	811	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/repo__.github_workflows_release.yml	597	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/repo__src_state___main__.py	4406	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/hf/card_st-x-replogle-full.md	15	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/hf/SE-600M__MODEL_LICENSE.md	9859	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/hf/api_model_SE-600M.json	2199	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/hf/api_model_ST-HVG-Replogle.json	42337	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/hf/hf_datasets_arcinstitute.json	17658	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/hf/api_model_ST-SE-Replogle.json	42321	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/hf/card_ST-HVG-Tahoe.md	15	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/hf/card_SE-600M.md	823	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/hf/card_ST-HVG-Replogle.md	15	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/hf/api_model_st-x-replogle-full.json	15091	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/hf/ST-HVG-Replogle__MODEL_ACCEPTABLE_USE_POLICY.md	5130	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/hf/card_SE-100M.md	824	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/hf/api_model_SE-100M.json	1508	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/hf/api_model_st-se-replogle-full.json	15093	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/hf/ST-HVG-Replogle__fewshot_hepg2_config.yaml	2754	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/hf/ST-HVG-Replogle__MODEL_LICENSE.md	9864	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/hf/card_st-se-replogle-full.md	15	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/hf/hf_models_arcinstitute.json	94424	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/hf/card_ST-SE-Replogle.md	15	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/hf/api_model_ST-HVG-Tahoe.json	21898	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/colab/colab_1QKOtYP7bMpdgDJEipDxaJqOchv7oQ-_l.ipynb	714487	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A1_state/fetched/colab/colab_1Ih-KtTEsPqDQnjTh6etVv_f-gRAA86ZN.ipynb	750174	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/repo__src_state_tx_models_base.py	17861	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/repo__src_state__cli__tx__infer.py	41900	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/repo__pyproject.toml	1397	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/gh_commits_main.json	23043	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/repo__.python-version	5	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/repo__src_state__cli__tx__train.py	17647	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/repo__examples_mixed.toml	528	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/repo__src_state_configs_training_default.yaml	484	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/repo__src_state__cli__tx__predict.py	44355	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/repo__src_state_tx_models_state_transition.py	36471	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/repo__examples_fewshot.toml	537	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/repo__src_state__cli__tx__preprocess_train.py	1814	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/repo__src_state_configs_data_default.yaml	591	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/repo__src_state_configs_model_state_sm.yaml	1427	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/gh_repo.json	6910	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/pypi_arc-state.json	37613	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/repo__src_state_configs_config.yaml	891	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/repo__src_state_configs_model_state_lg.yaml	1385	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/repo__examples_zeroshot.toml	431	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/repo__src_state_configs_state-defaults.yaml	8449	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/gh_tags.json	8485	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/repo__README.md	9208	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/pypi_provenance_whl_0.11.1.json	75	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/repo__MODEL_ACCEPTABLE_USE_POLICY.md	5131	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/repo__src_state_configs_wandb_default.yaml	166	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/repo__tests_test_raw_count_normalization.py	5399	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/gh_tree.json	54989	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/repo__src_state__cli__tx__utils.py	1815	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/repo__MODEL_LICENSE.md	9865	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/gh_releases.json	22704	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/repo__singularity.def	1125	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/gh_license.json	29696	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/repo__src_state_configs_data_perturbation.yaml	721	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/repo__LICENSE	20850	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/repo__src_state_configs_model_context_mean.yaml	770	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/repo__src_state_configs_model_pseudobulk.yaml	1343	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/repo__src_state_configs_model_state.yaml	1494	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/repo__src_state_tx_utils___init__.py	13073	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/repo__src_state__cli__tx___init__.py	811	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/repo__.github_workflows_release.yml	597	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/repo__src_state___main__.py	4406	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/hf/card_st-x-replogle-full.md	15	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/hf/SE-600M__MODEL_LICENSE.md	9859	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/hf/api_model_SE-600M.json	2199	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/hf/api_model_ST-HVG-Replogle.json	42337	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/hf/hf_datasets_arcinstitute.json	17658	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/hf/api_model_ST-SE-Replogle.json	42321	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/hf/card_ST-HVG-Tahoe.md	15	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/hf/card_SE-600M.md	823	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/hf/card_ST-HVG-Replogle.md	15	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/hf/api_model_st-x-replogle-full.json	15091	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/hf/ST-HVG-Replogle__MODEL_ACCEPTABLE_USE_POLICY.md	5130	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/hf/card_SE-100M.md	824	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/hf/api_model_SE-100M.json	1508	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/hf/api_model_st-se-replogle-full.json	15093	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/hf/ST-HVG-Replogle__fewshot_hepg2_config.yaml	2754	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/hf/ST-HVG-Replogle__MODEL_LICENSE.md	9864	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/hf/card_st-se-replogle-full.md	15	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/hf/hf_models_arcinstitute.json	94424	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/hf/card_ST-SE-Replogle.md	15	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/hf/api_model_ST-HVG-Tahoe.json	21898	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/colab/colab_1QKOtYP7bMpdgDJEipDxaJqOchv7oQ-_l.ipynb	714487	third-party content fetched for research (not redistributed)
+snapshot:archive/worktrees/worktree_020-sprint-round2/reports/multi_agent_scoreup/round_02_020_sprint/inherited/A1_state/fetched/colab/colab_1Ih-KtTEsPqDQnjTh6etVv_f-gRAA86ZN.ipynb	750174	third-party content fetched for research (not redistributed)

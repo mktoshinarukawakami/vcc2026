@@ -1,0 +1,14 @@
+{
+  "schema": "support_aware_artifact_execution_binding/1",
+  "launch_source_manifest_sha256": "6e7a1e8c697969824cc1193dd0ada831a2eb9fbfcb3cc479e15ff27775fd734e",
+  "original_runner_sha256": "509606612144e354339fbfaa247882003a6e8ad60bd8d478df65b9876def3d21",
+  "scope_adaptations": [],
+  "resource_limit_changes": 0,
+  "watchdog_changes": 0,
+  "credential_reads": 0,
+  "auth_calls": 0,
+  "submit_count": 0,
+  "upload_count": 0,
+  "original_preregistered_verdict": "FAIL",
+  "numerical_interpreter": "/home/user/vcc/.venv-ce/bin/python3"
+}

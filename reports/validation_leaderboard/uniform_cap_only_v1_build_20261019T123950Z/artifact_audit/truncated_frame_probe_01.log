@@ -1,0 +1,14 @@
+test_truncated_zstd_frame_rejected (test_audit_vcc.ArchiveTests.test_truncated_zstd_frame_rejected) ... FAIL
+
+======================================================================
+FAIL: test_truncated_zstd_frame_rejected (test_audit_vcc.ArchiveTests.test_truncated_zstd_frame_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/artifact_audit/test_audit_vcc.py", line 167, in test_truncated_zstd_frame_rejected
+    with self.assertRaises((av.ArtifactStop, ZSTD.ZstdError)):
+AssertionError: (<class 'audit_vcc.ArtifactStop'>, <class 'zstandard.backend_c.ZstdError'>) not raised
+
+----------------------------------------------------------------------
+Ran 1 test in 0.009s
+
+FAILED (failures=1)

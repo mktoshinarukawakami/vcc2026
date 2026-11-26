@@ -1,0 +1,195 @@
+{
+  "schema": "vcc-watchdog-readiness-audit-v1",
+  "recorded_utc": "2026-10-19T09:45:16.917079+00:00",
+  "recorded_jst": "2026-10-19T18:45:16.917079+09:00",
+  "status": "SYNTHETIC_IMPLEMENTATION_PASS_OPERATIONAL_ACTIVATION_NOT_DONE",
+  "ruleset_canonical_sha256": "3518cf50636b2d436dc8e9f10bc08bf670d19cc11f5a18c03b0cf1e3e39e2e4f",
+  "modes_share_same_ruleset": true,
+  "source_anchors": {
+    "phase_c": {
+      "path": "/home/user/vcc_mock_rehearsal/reports/mock_def/attempt2_resume/orchestrate.py",
+      "first_line": 204,
+      "last_line": 238
+    },
+    "a2_identity_audit": {
+      "path": "/home/user/vcc_mock_rehearsal/reports/mock_def/attempt2_resume/orchestrate.py",
+      "first_line": 595,
+      "last_line": 707
+    },
+    "a2_prepare": {
+      "path": "/home/user/vcc_mock_rehearsal/reports/mock_def/attempt2_resume/orchestrate.py",
+      "first_line": 710,
+      "last_line": 777
+    },
+    "a2_watch": {
+      "path": "/home/user/vcc_mock_rehearsal/reports/mock_def/attempt2_resume/orchestrate.py",
+      "first_line": 780,
+      "last_line": 967
+    },
+    "a2_judge": {
+      "path": "/home/user/vcc_mock_rehearsal/reports/mock_def/attempt2_resume/orchestrate.py",
+      "first_line": 970,
+      "last_line": 1054
+    }
+  },
+  "source_sha256": {
+    "/home/user/vcc_mock_rehearsal/reports/mock_def/attempt2_resume/orchestrate.py": {
+      "sha256": "3fb2b3f738227b9bf08f50ec1061c94170a1b9d12f16f0e8ea84cfb3619522a5",
+      "bytes": 58913
+    },
+    "/home/user/vcc_mock_rehearsal/configs/production_resources.yaml": {
+      "sha256": "3dbfc1dc5f5b2ae815a404df5ed541fa365a2829815b93dccf9b996dddc073b2",
+      "bytes": 769
+    },
+    "/home/user/vcc_mock_rehearsal/configs/production.yaml": {
+      "sha256": "e62885857a62d2c25a907920b13af3f2875ce188ac0d0a3f04fa2714b039a1e6",
+      "bytes": 3422
+    },
+    "/home/user/vcc_mock_rehearsal/scripts/production/mock_def_rehearsal.py": {
+      "sha256": "6c48aa0c81ae42a5d83698a27bde67b3a57755c22174055dde04f4584ccc8f2b",
+      "bytes": 22243
+    },
+    "/home/user/vcc_mock_rehearsal/scripts/production/run_pipeline.py": {
+      "sha256": "2ec6b435ce8fa2e8f03c299f24a4eddda220f4902364cd0a51560f8e8a4109c1",
+      "bytes": 36292
+    },
+    "/home/user/vcc_mock_rehearsal/scripts/production/prep_and_submit.sh": {
+      "sha256": "4f089a17f4472372910ce9cb84f6cdf697e69afcab10b9415654e4a3c3b14395",
+      "bytes": 7226
+    },
+    "/home/user/vcc_mock_rehearsal/docs/production_schedule.md": {
+      "sha256": "470aa14b10c59796160d8fcb7a04a77c6dd0684a597005855f9a3ea7d4a9f617",
+      "bytes": 3541
+    },
+    "/home/user/vcc/AGENTS.md": {
+      "sha256": "902b549393fb744fbb5ea9589cf8c64d76421ccb8475f0a7f29b33efb11bb93d",
+      "bytes": 1434
+    },
+    "/home/user/vcc/CLAUDE.md": {
+      "sha256": "44fdfed41041c795f2faa1bd6c05247e81a3ab11f199811beace0dc23bb5d891",
+      "bytes": 11148
+    },
+    "/home/user/vcc/CODEX_HANDOVER_2026-10-19.md": {
+      "sha256": "528bd0ffa245ddbccce85e7c23dbea45afe123310e10aadf9ffc47647d8db219",
+      "bytes": 23686
+    },
+    "/home/user/.codex/attachments/73d58a30-3364-480b-80d1-470d8bfd1213/Pasted text.txt": {
+      "sha256": "90a4e0ec0425503dbd2861b8d91d606d3c97172087832c58fa0eb1ffe1c58874",
+      "bytes": 8010
+    }
+  },
+  "source_constants_extracted_without_import": {
+    "SWAP_GREEN": 2.0,
+    "SWAP_STOP": 4.0,
+    "F_WINDOW_S": 1800,
+    "F_CPU_S": 60.0,
+    "F_IO_BYTES": 67108864,
+    "F_SWAP_GROW": 268435456.0,
+    "E_PSI_FULL": 50.0,
+    "E_PSI_SECONDS": 300,
+    "GAP_S": 30.0
+  },
+  "source_numeric_parity_checks": {
+    "psi_percent": true,
+    "psi_streak": true,
+    "gap": true,
+    "stall_window": true,
+    "stall_cpu": true,
+    "stall_io": true,
+    "stall_swap_growth": true,
+    "scope_swap_observed": true,
+    "clock_source_exact": true,
+    "swap_fraction_source_exact": true,
+    "swap_free_source_exact": true,
+    "ac_source_exact": true,
+    "recent_swap_window_source": true,
+    "history_retention_source": true,
+    "memavailable_observed_only": true,
+    "reboot_runtime_observed_only": true,
+    "disk_prestart_source": true,
+    "swap_prestart_source": true
+  },
+  "tests": {
+    "recorded_utc": "2026-10-19T09:42:44.374303+00:00",
+    "command": "python3 -B stdlib unittest test_watchdog (in-memory snapshots only)",
+    "tests_run": 26,
+    "success": true,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "elapsed_s": 0.10449086400330998,
+    "maxrss_kib": 22012,
+    "production_processes_started": 0,
+    "real_monitors_started": 0,
+    "unsafe_orchestrator_imports": 0
+  },
+  "resource_policy_status": "STOP_RESOURCE_POLICY_REVIEW",
+  "resource_policy_sha256": "b0bdcb1297d668e950a9dbd35670dcd198a902b8fb6025b2ff24cf1a45043c2c",
+  "artifacts": {
+    "RULESET.json": {
+      "bytes": 2084,
+      "sha256": "3ee9eca1226d8d9b79046d9e19a6c7152d5ab0fd5e0f53bef90e9e5e92ac6374"
+    },
+    "RULESET.sha256": {
+      "bytes": 95,
+      "sha256": "09feb49f3045a368cf1e2a39d8f9b70cf95049aa5d779d4492d96bbec68a1fb4"
+    },
+    "RESOURCE_POLICY_PENDING_REVIEW.json": {
+      "bytes": 2044,
+      "sha256": "bc715d56c63895997a384779aec0350d673f85a1b73b2bc38e2caacd42b66813"
+    },
+    "watchdog_rules.py": {
+      "bytes": 13003,
+      "sha256": "1ec64931384f34530baa7fac97df009e6411b638cf49f478773451dac88087fa"
+    },
+    "resource_policy.py": {
+      "bytes": 3313,
+      "sha256": "729188f4dbdba9be24c3b8923550f70c69bf8fc7ac970089470da6b80db963de"
+    },
+    "test_watchdog.py": {
+      "bytes": 13934,
+      "sha256": "13f14c458341d2eb0756222a71f10db168646696b06015710d0675d6484ede80"
+    },
+    "TEST_RESULT.json": {
+      "bytes": 389,
+      "sha256": "27d4ca9d25806da20f7b343ca5437ac22f9500c11a9bbd6eaea0c2f8aec57147"
+    },
+    "TEST_OUTPUT.txt": {
+      "bytes": 3597,
+      "sha256": "f3185853b91af19c871bac72d0972fa92bd7062aa2e8738598055743af2c8def"
+    },
+    "RESOURCE_CONSISTENCY_AUDIT.json": {
+      "bytes": 6956,
+      "sha256": "581be32eb842facfcb02a1a3a113bc9094e8fc1006e57378bf23143f1accfcac"
+    }
+  },
+  "limits": [
+    "No collector, scheduling, real PSI/AC/sleep/reboot/CPU/IO sampling, process launch/stop or operational production wiring is implemented or run. operational_activation=NOT_DONE.",
+    "Pure evaluator compares caller-supplied artifact hash strings; it does not hash or validate a real prediction/.vcc. Completion assertions remain collector/evidence-provider proof obligations.",
+    "Numeric comparisons and source prestart/runtime distinctions are preserved; this is not a byte-identical port. Missing scope or required CPU/IO evidence blocks readiness rather than silently treating None as zero.",
+    "Sleep-on-AC was a prestart check in the corrected source, not a runtime poll. The evaluator can record a supplied runtime sleep-change observation but adds no unsupported numerical stop threshold.",
+    "Production/mock mode labels share the same engine and canonical rules hash, but the original Safe/mock orchestrator is unchanged and does not load this new ruleset.",
+    "Final-specific metadata/context/dimensions assertions must come from the real input/adapter validation after release; synthetic booleans are not proof of official readiness.",
+    "Historical prep used a different resource envelope. No automatic 23G/8G/uncapped override of current6G/2G is allowed. Actual live scope and disk state remain UNKNOWN."
+  ],
+  "actions": {
+    "old_safe_source_or_config_edits": 0,
+    "production_code_edits": 0,
+    "real_monitors_started": 0,
+    "production_processes_started": 0,
+    "power_settings_changed": 0,
+    "model_evaluations": 0,
+    "heavy_jobs": 0,
+    "downloads": 0,
+    "prep": 0,
+    "submit": 0,
+    "upload": 0,
+    "commits": 0
+  },
+  "measured_audit_phase": {
+    "elapsed_s": 0.08278031500231009,
+    "maxrss_kib": 25348
+  },
+  "whole_task_elapsed": "UNKNOWN; first required read not timestamped",
+  "small_source_hashes_unchanged_before_after": true
+}

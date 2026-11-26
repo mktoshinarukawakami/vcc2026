@@ -1,0 +1,86 @@
+{
+  "schema": "uniform_cap_diagnostic_work_log/1",
+  "started_utc": "2026-10-20T00:52:13.869448+00:00",
+  "ended_utc": "2026-10-20T01:27:14.458575+00:00",
+  "elapsed_since_authorization_s": 2100.589127,
+  "read_in_full": [
+    "AGENTS.md",
+    "CODEX_HANDOVER_2026-10-19.md",
+    "CLAUDE.md"
+  ],
+  "reads": [
+    "frozen plan and metadata",
+    "original auditor and operational wrapper",
+    "prior failed output receipt and results",
+    "locked render/desired_profile/collapse/seed sources",
+    "small historical parent block evidence",
+    "fresh chunked candidate prediction scan and fullbyte SHA",
+    "bounded zero support check of B/Ccontrols",
+    "8CPM D row byte comparisons"
+  ],
+  "executions": [
+    {
+      "kind": "frontend+driver tiny synthetic tests",
+      "count": 12,
+      "status": "PASS",
+      "realdata": false
+    },
+    {
+      "kind": "check-only frontend",
+      "status": "PASS_NO_SCOPE_OR_POWER_CHANGE"
+    },
+    {
+      "kind": "full readonlydiagnostic",
+      "receipt": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/diagnostic_20261020T005145Z/result_01/DIAGNOSTIC_RESULT.json",
+      "wall_s": 335.4865792259998,
+      "elapsed_auditor_s": 325.8512264480005,
+      "maxrss_kib": 232172,
+      "peak_cgroup_charged_bytes": 3972087808,
+      "peak_swap_bytes": 0,
+      "original_gate": "FAIL",
+      "diagnostic_status": "COMPLETE"
+    },
+    {
+      "kind": "support helper attempt1",
+      "status": "FAIL_METADATA_BEFORE_MATRIX",
+      "receipt": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/diagnostic_20261020T005145Z/control_support_01/ATTEMPT_FAILURE.json",
+      "maxrss": "UNKNOWN"
+    },
+    {
+      "kind": "support helper attempt2",
+      "status": "FAIL_METADATA_BEFORE_MATRIX",
+      "receipt": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/diagnostic_20261020T005145Z/control_support_02/ATTEMPT_FAILURE.json",
+      "maxrss": "UNKNOWN"
+    },
+    {
+      "kind": "tiny categorical+nullable decoder fixtures",
+      "status": "PASS",
+      "realdata": false
+    },
+    {
+      "kind": "support helper v3",
+      "status": "PASS",
+      "elapsed_s": 8.99936514700039,
+      "maxrss_kib": 160168,
+      "receipt": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/diagnostic_20261020T005145Z/control_support_03/CONTROL_SUPPORT_RESULT.json"
+    },
+    {
+      "kind": "8 bounded inputrow bytechecks",
+      "receipt": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/diagnostic_20261020T005145Z/MISSING_TARGET_INPUT_ROW_CHECK.json"
+    },
+    {
+      "kind": "owned scope cleanup and power verification",
+      "receipt": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/diagnostic_20261020T005145Z/FINAL_HOST_STATE.json"
+    },
+    {
+      "kind": "existing evidence/source/frozenreference hash verification",
+      "receipt": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/diagnostic_20261020T005145Z/FINAL_PRESERVATION.json"
+    }
+  ],
+  "resource_policy": "serial scopes6GiB/2GiB; main diagnostic alone used previouslyapproved AC180->0->180 lifecycle; support scopes had90sec timeout and no power change",
+  "failures_reported_honestly": true,
+  "prep_submit_upload_auth_token_operations": 0,
+  "production_safe_changes": 0,
+  "existing_file_overwrites": 0,
+  "new_files_only_under": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/diagnostic_20261020T005145Z"
+}

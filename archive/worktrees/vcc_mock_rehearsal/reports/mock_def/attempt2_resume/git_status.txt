@@ -1,0 +1,12 @@
+# HEAD 2745444872fc8f68910bd55a35364b4f925f84bf
+# git status --porcelain=v1 --untracked-files=all
+?? data/interim
+?? data/processed
+?? data/raw
+?? reports/mock_def/attempt2_resume/cpm_d_audit.json
+?? reports/mock_def/attempt2_resume/git_status.txt
+?? reports/mock_def/attempt2_resume/identity_audit.json
+?? reports/mock_def/input_preflight.json
+?? reports/mock_def/input_preflight.md
+?? reports/mock_def/normalized_spec.json
+?? reports/mock_def/rehearsal_state.json

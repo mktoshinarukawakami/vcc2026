@@ -1,0 +1,209 @@
+{
+ "runs": [
+  {
+   "name": "T1_small_matrix",
+   "case": "T1",
+   "chunk": 5000,
+   "criteria": {
+    "exit_0": true,
+    "oom_0": true,
+    "oom_kill_0": true,
+    "swap_peak_0": true,
+    "finalize_pass": true,
+    "output_exact": true,
+    "ge_100_chunks_per_vector": true,
+    "rss_diff_le_256MiB": true,
+    "no_clear_monotone_increase": true,
+    "no_chunk_object_left": true
+   },
+   "passed": true,
+   "metrics": {
+    "n_chunks_total": 312,
+    "chunks_per_vector": {
+     "RNA__counts/i": 156,
+     "RNA__counts/x": 156
+    },
+    "rss_first10_median_gib": 0.246,
+    "rss_last10_median_gib": 0.246,
+    "rss_diff_mib": 0.0,
+    "rss_min_gib": 0.246,
+    "rss_max_gib": 0.246,
+    "spearman_rho": 0.0,
+    "linear_rise_mib": 6.904006108422437e-14,
+    "clear_monotone_increase": false,
+    "cg_current_max_gib": 0.2539,
+    "elapsed_total_s": 29.17
+   },
+   "exact": {
+    "exported_set": true,
+    "skipped_rna_set": true,
+    "RNA__counts_shape": true,
+    "RNA__counts_p": true,
+    "RNA__counts_i": true,
+    "RNA__counts_x": true,
+    "RNA__counts_features": true,
+    "RNA__counts_cells": true,
+    "meta_rownames": true,
+    "meta_nCount_RNA": true,
+    "meta_nFeature_RNA": true,
+    "meta_gene": true,
+    "meta_guide": true,
+    "meta_sample": true,
+    "no_target_count": true,
+    "audit_verdict_pass": true,
+    "audit_all_cells_match_RNA": true,
+    "audit_empty_columns_match_reference": true
+   },
+   "memory": {
+    "cap": "2G",
+    "memory_peak_gib": 0.2571563720703125,
+    "cap_gib": 2.0,
+    "sampled_anon_peak_gib": 0.23055267333984375,
+    "sampled_file_peak_gib": 0.0177154541015625,
+    "maxrss_gib": 0.2462158203125,
+    "events": {
+     "low": 0,
+     "high": 0,
+     "max": 0,
+     "oom": 0,
+     "oom_kill": 0,
+     "oom_group_kill": 0
+    },
+    "memory_high": "max",
+    "at_current_peak_gib": {
+     "anon": 0.23055267333984375,
+     "file": 0.0177154541015625,
+     "file_dirty": 0.008823394775390625,
+     "file_writeback": 0.0,
+     "kernel": 0.001705169677734375
+    },
+    "max_events_zero": true,
+    "high_events": 0,
+    "vmrss_read_complete_gib": 0.246
+   },
+   "loop_ends": [
+    {
+     "vector": "RNA__counts/i",
+     "chunks": 156,
+     "chunk_object_exists": false
+    },
+    {
+     "vector": "RNA__counts/x",
+     "chunks": 156,
+     "chunk_object_exists": false
+    }
+   ]
+  },
+  {
+   "name": "H1_heap_scaled",
+   "case": "H1",
+   "chunk": 4000000,
+   "criteria": {
+    "exit_0": true,
+    "oom_0": true,
+    "oom_kill_0": true,
+    "swap_peak_0": true,
+    "finalize_pass": true,
+    "output_exact": true,
+    "ge_100_chunks_per_vector": true,
+    "rss_diff_le_256MiB": true,
+    "no_clear_monotone_increase": true,
+    "no_chunk_object_left": true,
+    "scope_settings_verified": true
+   },
+   "passed": true,
+   "metrics": {
+    "n_chunks_total": 200,
+    "chunks_per_vector": {
+     "RNA__counts/i": 100,
+     "RNA__counts/x": 100
+    },
+    "rss_first10_median_gib": 4.716,
+    "rss_last10_median_gib": 4.716,
+    "rss_diff_mib": 0.0,
+    "rss_min_gib": 4.716,
+    "rss_max_gib": 4.731,
+    "spearman_rho": 0.000613916805810579,
+    "linear_rise_mib": 0.0022925373143219585,
+    "clear_monotone_increase": false,
+    "cg_current_max_gib": 6.2154,
+    "elapsed_total_s": 28.46
+   },
+   "exact": {
+    "shape": true,
+    "p": true,
+    "features": true,
+    "cells": true,
+    "i": true,
+    "x": true,
+    "audit_verdict_pass": true,
+    "audit_all_cells_match": true
+   },
+   "memory": {
+    "cap": "7431M",
+    "memory_peak_gib": 6.259025573730469,
+    "cap_gib": 7.2568359375,
+    "sampled_anon_peak_gib": 4.775485992431641,
+    "sampled_file_peak_gib": 2.726573944091797,
+    "maxrss_gib": 4.7899169921875,
+    "events": {
+     "low": 0,
+     "high": 3698,
+     "max": 0,
+     "oom": 0,
+     "oom_kill": 0,
+     "oom_group_kill": 0
+    },
+    "memory_high": "6718226432",
+    "at_current_peak_gib": {
+     "anon": 3.6358184814453125,
+     "file": 2.6093902587890625,
+     "file_dirty": 7.62939453125e-06,
+     "file_writeback": 0.0,
+     "kernel": 0.008205413818359375
+    },
+    "max_events_zero": true,
+    "high_events": 3698,
+    "vmrss_read_complete_gib": 4.716
+   },
+   "loop_ends": [
+    {
+     "vector": "RNA__counts/i",
+     "chunks": 100,
+     "chunk_object_exists": false
+    },
+    {
+     "vector": "RNA__counts/x",
+     "chunks": 100,
+     "chunk_object_exists": false
+    }
+   ]
+  }
+ ],
+ "control": {
+  "exporter": "250777b (run 1, no gc)",
+  "cap": "7431M",
+  "memory_high": "6407M",
+  "chunk": 4000000,
+  "log": "experiments/vip_k562_family_bulk/run_logs/bridge_stress_control_250777b_20261014-145029_wrapper.log",
+  "anon_growth_after_export_start_mib": 1770.39453125,
+  "events": {},
+  "signalled": null,
+  "maxrss_gib": 0.0,
+  "sensitivity_demonstrated": true
+ },
+ "code_sha256": {
+  "vip_rds_bridge_export.R": "9fbb1d78a63c4c16982b8f1ac11dd6a7ee884846e5ce2abe98ddbc5811b63daf",
+  "vip_bridge_stage.sh": "b9e2bfb19487a06a228b4be814f20adf967ca46d09433baea2bffd4552925074",
+  "vip_bridge_validate.py": "230ec0257bc8311c421c744aa1dbebc07793a8e12d7f240e39b78356e3fc0fe3",
+  "vip_bridge_synthetic_make.R": "8ca263853b2e0c3005df81841e26ca468c12707991ac3df331b8ebb03e195299",
+  "vip_bridge_stress_make.R": "aa365e88c013011f9fb9c545dc58539981366699c7ec1b46129b5dfab33162be"
+ },
+ "definitions": {
+  "rss": "VmRSS after gc() following each chunk (CHUNK lines)",
+  "rss_diff": "median(last 10 chunks) - median(first 10 chunks), i then x in run order; PASS <= 256 MiB",
+  "clear_monotone_increase": "Spearman rho(chunk no, RSS) >= 0.8 AND linear-fit rise over the run >= 64 MiB",
+  "h1_cap": "loaded heap (VmRSS at READ_COMPLETE expected ~object.size + 0.25 GiB) + 2.52 GiB, the real run's headroom"
+ },
+ "verdict": "PASS"
+}

@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "utc": "2026-10-20T01:25:49.837170+00:00",
+  "own_scopes": {
+    "uniform-cap-only-v1-audit-output-20261020t011631-07a86bd0.scope": {
+      "query_returncode": 0,
+      "LoadState": "not-found",
+      "ActiveState": "inactive",
+      "ControlGroup": ""
+    },
+    "uniform-cap-only-v1-control-support-20261020t012300-a1f8.scope": {
+      "query_returncode": 0,
+      "LoadState": "not-found",
+      "ActiveState": "inactive",
+      "ControlGroup": ""
+    },
+    "uniform-cap-only-v1-control-support-20261020t012600-b2e9.scope": {
+      "query_returncode": 0,
+      "LoadState": "not-found",
+      "ActiveState": "inactive",
+      "ControlGroup": ""
+    },
+    "uniform-cap-only-v1-control-support-20261020t012800-c3d0.scope": {
+      "query_returncode": 0,
+      "LoadState": "not-found",
+      "ActiveState": "inactive",
+      "ControlGroup": ""
+    }
+  },
+  "power_snapshot": {
+    "scheme_guid": "381b4222-f694-41f0-9685-ff5bb260df2e",
+    "active_guid": "381b4222-f694-41f0-9685-ff5bb260df2e",
+    "sleep_ac_seconds": 180,
+    "sleep_dc_seconds": 180,
+    "hibernate_ac_seconds": 0,
+    "hibernate_dc_seconds": 2147483647,
+    "lid_ac": 0,
+    "lid_dc": 0
+  },
+  "ac_online": 1,
+  "power_changes_in_supplemental_checks": 0,
+  "auth_calls": 0,
+  "submit_count": 0,
+  "upload_count": 0
+}

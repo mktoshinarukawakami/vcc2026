@@ -1,0 +1,40 @@
+{
+  "unit": "uniform-cap-only-v1-control-support-20261020t012600-b2e9.scope",
+  "effective": {
+    "memory.max": 6442450944,
+    "memory.swap.max": 2147483648,
+    "memory.high": "max"
+  },
+  "ancestors": [
+    {
+      "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/uniform-cap-only-v1-control-support-20261020t012600-b2e9.scope",
+      "memory.max": "6442450944",
+      "memory.swap.max": "2147483648",
+      "memory.high": "max"
+    },
+    {
+      "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice",
+      "memory.max": "max",
+      "memory.swap.max": "max",
+      "memory.high": "max"
+    },
+    {
+      "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service",
+      "memory.max": "max",
+      "memory.swap.max": "max",
+      "memory.high": "max"
+    },
+    {
+      "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice",
+      "memory.max": "max",
+      "memory.swap.max": "max",
+      "memory.high": "max"
+    },
+    {
+      "cgroup": "/sys/fs/cgroup/user.slice",
+      "memory.max": "max",
+      "memory.swap.max": "max",
+      "memory.high": "max"
+    }
+  ]
+}

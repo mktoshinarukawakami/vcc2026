@@ -1,0 +1,47 @@
+{
+ "tests": {
+  "target_pooled_raw_sum": true,
+  "guide_raw_sum": true,
+  "ntc_sample_raw_sum": true,
+  "split_half_raw_sums_dense_exact": true,
+  "batch_boundary_invariance": true,
+  "ctrl_exclusion": true,
+  "missing_feature_mask": true,
+  "feature_many_to_one_raw_sum": true,
+  "sample_specific_ntc_cpm": true,
+  "umi_weighted_matched_control": true,
+  "primary_delta_vs_dense": true,
+  "guide_balanced_aggregation": true,
+  "unmeasured_delta_is_nan_not_zero": true,
+  "split_half_deterministic_5_seeds": true,
+  "split_half_balanced_within_gene_guide_sample": true,
+  "split_half_global_balance_le1": true,
+  "split_half_5_seed_assignment_hashes_distinct": true,
+  "split_half_target_overlap0_union_full": true,
+  "independent_ntc_halves": true,
+  "cell_order_mapping": true,
+  "overflow_guard_float_exactness": true,
+  "non_integer_guard": true,
+  "uint64_overflow_guard": true,
+  "pb_delta_equals_existing_gwps_transform_bitwise": true
+ },
+ "n_tests": 24,
+ "n_pass": 24,
+ "verdict": "PASS",
+ "rtol_float": 1e-12,
+ "atol_float": 1e-12,
+ "float_max_abs_diff": {
+  "sample_cpm": 0.0,
+  "matched_control": 7.275957614183426e-12,
+  "primary_delta": 3.196228004487267e-16,
+  "guide_balanced": 1.60136660876109e-16
+ },
+ "seeds": [
+  2026101401,
+  2026101402,
+  2026101403,
+  2026101404,
+  2026101405
+ ],
+ "design_module_sha256": "20ef7bc1c55cf32738712a5f8e9b1b43dcc265e97c70c2d00d7fd53f7efa0d76"
+}

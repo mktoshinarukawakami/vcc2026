@@ -1,0 +1,16 @@
+{
+ "checked_at": "2026-10-14",
+ "command": "vcc whoami --json (token passed inline as an environment variable; never written to disk)",
+ "team_id": "Fw2nY4ZmIxMozDnzFKPC",
+ "team_name": "Toshi",
+ "display_name": "Toshi",
+ "approved": true,
+ "identity_verified": true,
+ "status": "active",
+ "can_submit": true,
+ "blockers": [],
+ "pending_team_invites": false,
+ "validation_entries_on_this_team": ["とき315号 (PkiARQlHT5NWSSLT6x4k)", "キムライプ (CNsPgYm1wFlOfDL3MVHU)", "ara-jiru (GM7DsmsreiFZ3EE9VqAi)"],
+ "open": ["which account must submit the final entry (user decision)", "backup operator (user decision)"],
+ "redacted_fields": ["email", "token_source", "personal name"]
+}

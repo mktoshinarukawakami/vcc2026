@@ -1,0 +1,277 @@
+{
+  "schema": "A6-final-red-team-review-v1",
+  "date_jst": "2026-10-18",
+  "verdict": "HOLD_NEEDS_DATA",
+  "scope": "metadata-only STOP + bounded synthetic mechanics; no real quality evidence",
+  "evidence_pack_manifest_sha256": "41b51553a9573465ef4068da9a51317566f637f08abe0e3c69ea16b6e01d008b",
+  "review_snapshot": {
+    "path": "implementation_checks/artifact_hashes.json",
+    "sha256": "eb8909ffaec0c7a926a49cd2325dcda7461ac757bd51a79927f5a998dee4790b",
+    "files_checked": 28,
+    "bytes_checked": 2470849,
+    "mismatches": []
+  },
+  "reviewed_initial_report_sha256": "34804ed9bc9ae24fe97f049f508f29966a3f0a79ed84cf1d296c6d4457cbb7ca",
+  "reviewed_cross_report_sha256": "40361f35c4676272aea9b54041680e17d94c81d8ca62a7f73881a2d4513b4f18",
+  "implementation_critical_open_count": 0,
+  "implementation_major_open_count": 0,
+  "implementation_count_scope": "limited reviewed metadata/toy path; not candidate adoption critical count",
+  "resolved_findings": [
+    {
+      "id": "receipt_schema_hash_bypass",
+      "status": "RESOLVED",
+      "sources": [
+        "implementation/preflight.py:167",
+        "implementation/preflight.py:94"
+      ]
+    },
+    {
+      "id": "proof_meta_counts_not_frozen",
+      "status": "RESOLVED",
+      "sources": [
+        "implementation/synthetic.py:86",
+        "implementation/synthetic.py:207",
+        "implementation/synthetic.py:215"
+      ]
+    },
+    {
+      "id": "direct_fit_without_proof_admission",
+      "status": "RESOLVED",
+      "sources": [
+        "implementation/synthetic.py:102"
+      ]
+    },
+    {
+      "id": "invalid_namespaced_controls_cross_pool_reuse",
+      "status": "RESOLVED",
+      "sources": [
+        "implementation/guards.py:45",
+        "implementation/guards.py:65"
+      ]
+    }
+  ],
+  "independent_canaries": {
+    "scope": "INDEPENDENT_SYNTHETIC_CANARIES_ONLY",
+    "status": "PASS",
+    "checks": [
+      {
+        "name": "direct_fit_unknown_license",
+        "status": "PASS",
+        "observed": "Blocked",
+        "reason": "direct fit requires complete admissible proofs for all training tasks"
+      },
+      {
+        "name": "postfreeze_license",
+        "status": "PASS",
+        "observed": "Blocked",
+        "reason": "source/held metadata proof changed after recipe freeze"
+      },
+      {
+        "name": "postfreeze_control_key",
+        "status": "PASS",
+        "observed": "Blocked",
+        "reason": "source/held metadata proof changed after recipe freeze"
+      },
+      {
+        "name": "postfreeze_cell_count",
+        "status": "PASS",
+        "observed": "Blocked",
+        "reason": "source/held metadata proof changed after recipe freeze"
+      },
+      {
+        "name": "empty_control_namespace",
+        "status": "PASS",
+        "observed": "FAIL"
+      },
+      {
+        "name": "cross_context_control_reuse",
+        "status": "PASS",
+        "observed": "FAIL, cell overlap remains 0"
+      },
+      {
+        "name": "outer_truth_nan_does_not_select_or_predict",
+        "status": "PASS",
+        "observed": "same recipe and predictions; no outer final truth read"
+      },
+      {
+        "name": "runtime_grid_tamper",
+        "status": "PASS",
+        "observed": "Blocked",
+        "reason": "runtime code/protocol/grid/reference binding changed"
+      },
+      {
+        "name": "prediction_nan",
+        "status": "PASS",
+        "observed": "no metrics"
+      },
+      {
+        "name": "actual_mask_changed",
+        "status": "PASS",
+        "observed": "no metrics"
+      },
+      {
+        "name": "wrong_receipt_schema_never_certifies_hash",
+        "status": "PASS",
+        "observed": "UNKNOWN hash, BLOCKED"
+      },
+      {
+        "name": "receipt_schema_matches_but_sha_tampered",
+        "status": "PASS",
+        "observed": "Blocked",
+        "reason": "root current hash/identity receipt changed"
+      }
+    ],
+    "checks_passed": 12,
+    "synthetic_selection_runs": 5,
+    "real_fit_count": 0,
+    "real_metric_count": 0,
+    "real_response_payloads_decoded": 0,
+    "filesystem_mutations": 0,
+    "full_training_count": 0,
+    "network_count": 0,
+    "limits": "RLIMIT_AS 1GiB, CPU 60s, BLAS 1 thread",
+    "wall_s": 1.2910569479990954,
+    "peak_rss_kib": 112044,
+    "runtime_binding": {
+      "files": {
+        "__init__.py": "d8a2131a2c6bc2ae0964b960ecc27a562cb8605e5f7020192e6ec9c88495ea07",
+        "common.py": "08b8bd34527b3699947f88b31e6910253b6cb6fee5afabad69274b5d7fba085e",
+        "evaluation.py": "0a7bbff64665931c071ac0b825f2a0fc39097e69c859245db8b2e3eaf2049e0d",
+        "guards.py": "0f1ef55f6f6f42d96f12cad3bcc66bfdd854b0bfb5317d12370c26d0087347f3",
+        "metrics.py": "0b33d66527d28f758c127c75ae2ab27b61cbec674de89448c1394cacf74f474b",
+        "preflight.py": "eacef80a1f5e4e0ac0b1c5b08bf38ab5116d9cb99df7a70f05729cf083ae1f65",
+        "run_checks.py": "59738a604c15a42e91756ef30659d87c6a6b52e09b4f7bc7c118cf57c04f1ead",
+        "synthetic.py": "6abf3c6d1b2034586bbfe1279ec75a91509a188e34369c9c618aeb12eb7ccfb2",
+        "PROTOCOL.md": "941def6e45bf6e78cc9f3351ca6dcabb22d06a425c77f303368f8606dc9a4485"
+      },
+      "grid": [
+        [
+          "scalar",
+          0.001
+        ],
+        [
+          "scalar",
+          0.01
+        ],
+        [
+          "scalar",
+          0.1
+        ],
+        [
+          "stack2",
+          0.001
+        ],
+        [
+          "stack2",
+          0.01
+        ],
+        [
+          "stack2",
+          0.1
+        ]
+      ],
+      "alphas": [
+        0.25,
+        0.5,
+        0.75,
+        1
+      ],
+      "reference_weights": {
+        "K562": 3,
+        "HCT116": 1,
+        "HEK293T": 1
+      }
+    },
+    "runtime_binding_sha256": "28371abe62d0931d1ac80d5939404c20f43cd51df9b24d25484a5c51aada5dc7"
+  },
+  "writer_tests": {
+    "path": "implementation_checks/synthetic_tests_attempt_02/result.json",
+    "sha256": "fdbe4c97630c44a5a950a9c48c5c20e04d8ab4bfb5efc4a6d70c06fdfab5bebb",
+    "source_class": "SOURCE_DERIVED saved receipt; not A6 suite rerun",
+    "status": "PASS",
+    "tests": 39,
+    "wall_s": 2.3026103020001756,
+    "peak_rss_kib": 121052,
+    "original_output_sha256": "1bbe85157f06e82ce22466d83f4517058092983b2fe07799a3238abd018f038a"
+  },
+  "real_admissibility": {
+    "path": "implementation_checks/real_metadata_preflight_after_review/admissibility.json",
+    "sha256": "ae37e4158093c2f9f22b2c6a4a8c9cc9855f70222f23ea8e31c174cbb95489dd",
+    "status": "BLOCKED",
+    "admissible": false,
+    "leakage_zero": null,
+    "contexts": 8,
+    "real_fit_count": 0,
+    "real_metric_count": 0,
+    "response_payloads_decoded": 0,
+    "allowed_decoded_members": [
+      "targets",
+      "genes",
+      "detected",
+      "n_cells"
+    ],
+    "hash_mode": "PASS_ROOT_HASH_RECEIPT_IDENTITY_REUSED",
+    "root_receipt_schema_and_sha_certified": true,
+    "root_receipt_sha256": "11b11198d6a1b8de7054f2fd6c2e96cf9cf53195d175d49cbc7fc8acedd39403",
+    "STOP_receipt_sha256": "fd278f9f0ba66fe5f4d3db9d85bf40c1947e53a776407ebd776f78fbb1ad7d05",
+    "source_class": "saved final metadata receipt plus static call-path review"
+  },
+  "policy": {
+    "strict_all_input_guides": true,
+    "query_feature_exception": false,
+    "primary_metrics": "byte-identical inherited A4",
+    "primary_metrics_sha256": "0b33d66527d28f758c127c75ae2ab27b61cbec674de89448c1394cacf74f474b",
+    "oracle_scale_role": "predeclared proxy statistic only; never deployed m",
+    "fixed_scale_metrics_role": "separate diagnostics",
+    "joint_policy": "NOT_ADOPTED_PROPOSAL; conflict HOLD_PROTOCOL",
+    "HP_alpha_selection": "inner LOCO only within each outer training context set",
+    "synthetic_origin": "declared scope, not authentication",
+    "reference": "safe_analog_minimal_vote_proxy; no production Safe parity",
+    "production_changes": 0
+  },
+  "updates": {
+    "H1_license": "SOURCE_DERIVED verified CC0 1.0 A3 overlay with primary URIs and pinned cross-review; historical registry unchanged",
+    "H1_controls": "FAIL_UNRESOLVED_REPEATED_POOL",
+    "Nadig_raw_license": "UNKNOWN"
+  },
+  "unresolved_real_candidate_blockers": [
+    "Known strict all-input guide overlaps",
+    "Complete guide/cell lineage and all-source canonical alias blocks uncertified",
+    "H1 reused control keys; independent pooled cell-count assumption unsupported",
+    "Nadig raw license UNKNOWN; STATE license/checkpoint suitability still HOLD",
+    "Accepted real split/reference fidelity/units/adapter/environment/resource contract absent",
+    "Real quality/transfer/score evidence absent"
+  ],
+  "real_quality": {
+    "Safe_heldout": "N/A",
+    "linear_heldout": "N/A",
+    "STATE_heldout": "N/A",
+    "hard_gates": "N/A",
+    "winner": "N/A",
+    "production_alpha": "N/A",
+    "expected_MSE": "UNKNOWN",
+    "expected_PDS": "UNKNOWN",
+    "expected_REACH": "UNKNOWN",
+    "expected_FID": "UNKNOWN",
+    "DEF_transfer": "UNKNOWN",
+    "projected_Overall_0_175": "N/A",
+    "projected_Overall_0_20": "N/A"
+  },
+  "review_action_counts": {
+    "real_fit": 0,
+    "real_evaluation": 0,
+    "real_response_payload_decode": 0,
+    "full_training": 0,
+    "network": 0,
+    "Git_mutation": 0,
+    "Safe_write": 0,
+    "synthetic_selection_runs": 5,
+    "writer_code_changes_by_A6": 0
+  },
+  "confidence": {
+    "limited_guard_mechanics": "HIGH",
+    "real_candidate_quality": "NOT_ASSESSABLE",
+    "transfer_score_prediction": "UNKNOWN"
+  },
+  "next_action": "Preserve real STOP; present concrete source-proof/protocol/resource plan for next human decision; no heavy work inferred from synthetic PASS"
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "uniform_cap_lifecycle_safety_v2/1",
+  "kind": "render",
+  "underlying_returncode": 0,
+  "real_execute_requested": true,
+  "safe_to_restore": true,
+  "scope_unit": "uniform-cap-only-v1-render-20261019t233638-d6c9af64.scope",
+  "cleanup_status": "OWNED_SCOPE_VERIFIED_INACTIVE_AND_EMPTY",
+  "cleanup_evidence": [
+    {
+      "unit": "uniform-cap-only-v1-render-20261019t233638-d6c9af64.scope",
+      "attempts": [],
+      "status": "OWNED_SCOPE_VERIFIED_INACTIVE_AND_EMPTY",
+      "verified_state": {
+        "LoadState": "not-found",
+        "ActiveState": "inactive",
+        "ControlGroup": "",
+        "query_returncode": 0
+      }
+    }
+  ],
+  "power_restore_deferred": false,
+  "original_source_sha256": {
+    "render_readiness/render_launcher.py": "e86b39584bb55f6c8e11b7aeb5e4f0d27b4df596bdca8130121ada2df1617003",
+    "prep_readiness/candidate_prep.py": "1fee296ba5fc3824679779d7a3057dc2831b41762e4f35a0f0cfd320f8384df3",
+    "prep_readiness/prep_controller.py": "579e81d11f60350a23322fa1ee0c450f0b1b60a6663b30199018d4cab0ee5f2b"
+  },
+  "wrapper_sha256": "f6b30a28720f8a648e9d681f39501f0fa7ff2608ec1020b8776ae79248a77226",
+  "lifecycle_safety_sha256": "3ef36d1de74cfa1080344f580a83130e0bd397b88b333c5b649cd3b76f2d0e8c",
+  "numerical_threshold_changes": 0,
+  "resource_limit_changes": 0,
+  "model_argv_changes": 0,
+  "heavy_process_exemptions_added_by_this_wrapper": 0,
+  "submit_count": 0,
+  "upload_count": 0,
+  "credential_reads": 0
+}

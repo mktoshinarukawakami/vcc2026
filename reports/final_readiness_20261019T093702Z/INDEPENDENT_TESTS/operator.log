@@ -1,0 +1,11 @@
+test_cached_identity_stops (test_account_readiness.AccountReadinessTests.test_cached_identity_stops) ... ok
+test_denied_or_blocked_identity_stops (test_account_readiness.AccountReadinessTests.test_denied_or_blocked_identity_stops) ... ok
+test_fresh_correct_identity_passes_without_authorizing_submission (test_account_readiness.AccountReadinessTests.test_fresh_correct_identity_passes_without_authorizing_submission) ... ok
+test_missing_fields_and_non_boolean_permission_stop (test_account_readiness.AccountReadinessTests.test_missing_fields_and_non_boolean_permission_stop) ... ok
+test_untrusted_private_fields_are_not_echoed (test_account_readiness.AccountReadinessTests.test_untrusted_private_fields_are_not_echoed) ... ok
+test_wrong_team_stops (test_account_readiness.AccountReadinessTests.test_wrong_team_stops) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK

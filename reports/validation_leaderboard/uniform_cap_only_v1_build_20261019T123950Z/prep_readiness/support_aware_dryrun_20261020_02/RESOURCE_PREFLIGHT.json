@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "utc": "2026-10-20T03:13:15.052382+00:00",
+  "for_mode": "dryrun",
+  "prediction_sha256": "bfa81530c616ed3b1f33d9d07ffc3d1c4c8c8c3d0687e13942b9558d854522a8",
+  "power_snapshot": {
+    "scheme_guid": "381b4222-f694-41f0-9685-ff5bb260df2e",
+    "active_guid": "381b4222-f694-41f0-9685-ff5bb260df2e",
+    "sleep_ac_seconds": 0,
+    "sleep_dc_seconds": 180,
+    "hibernate_ac_seconds": 0,
+    "hibernate_dc_seconds": 2147483647,
+    "lid_ac": 0,
+    "lid_dc": 0
+  },
+  "ac_stability": {
+    "samples": 13,
+    "elapsed_monotonic_s": 60.001464327000576,
+    "status": "PASS"
+  },
+  "reboot": {
+    "cbc_reboot_pending": false,
+    "wu_reboot_required": false
+  },
+  "memory_bytes": {
+    "MemTotal": 27312930816,
+    "MemAvailable": 22297235456,
+    "SwapTotal": 51539607552,
+    "SwapFree": 51295850496
+  },
+  "swap_free_bytes": 51295850496,
+  "disk_free_bytes": 406575251456,
+  "cgroup_psi_path": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/memory.pressure",
+  "cgroup_psi_full_avg60": 0.0,
+  "other_heavy_processes": [],
+  "ac_online_60s": true,
+  "sleep_on_ac_never": true,
+  "lid_close_on_ac_do_nothing": true,
+  "no_reboot_pending": true,
+  "no_other_heavy_process": true,
+  "sufficient_disk": true,
+  "cgroup_psi_available": true,
+  "fresh_live_check": true,
+  "disk_over_200gb_boundary_recorded": true,
+  "disk_boundary_evidence": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/USER_RESOURCE_APPROVAL.json",
+  "actual_uncapped_scope_proof": "MUST_PASS_INSIDE_EXISTING_PREP_SCOPE_CHILD_BEFORE_EXEC",
+  "account": "UNKNOWN",
+  "quota": "UNKNOWN",
+  "auth_required": false
+}

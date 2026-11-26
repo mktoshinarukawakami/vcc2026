@@ -1,0 +1,509 @@
+basal_mapping_strategy: random
+batch_dim: 6
+batch_encoder: false
+batch_size: 4
+blur: 0.05
+cell_set_len: 16
+ckpt_every_n_steps: 100
+confidence_head: false
+control_pert: non-targeting
+cumulative_flops_use_backward: true
+decoder_cfg:
+  dropout: 0.1
+  gene_dim: &id001 !!python/object/apply:numpy._core.multiarray.scalar
+  - !!python/object/apply:numpy.dtype
+    args:
+    - i8
+    - false
+    - true
+    state: !!python/tuple
+    - 3
+    - <
+    - null
+    - null
+    - null
+    - -1
+    - -1
+    - 0
+  - !!binary |
+    kAEAAAAAAAA=
+  hidden_dims:
+  - 1024
+  - 1024
+  - 512
+  latent_dim: *id001
+  residual_decoder: false
+devices: 1
+distributional_loss: energy
+dropout: 0.1
+embed_key: null
+finetune_vci_decoder: false
+freeze_pert_backbone: false
+gene_decoder_bool: false
+gene_dim: *id001
+gene_names:
+- SG0000
+- SG0001
+- SG0002
+- SG0003
+- SG0004
+- SG0005
+- SG0006
+- SG0007
+- SG0008
+- SG0009
+- SG0010
+- SG0011
+- SG0012
+- SG0013
+- SG0014
+- SG0015
+- SG0016
+- SG0017
+- SG0018
+- SG0019
+- SG0020
+- SG0021
+- SG0022
+- SG0023
+- SG0024
+- SG0025
+- SG0026
+- SG0027
+- SG0028
+- SG0029
+- SG0030
+- SG0031
+- SG0032
+- SG0033
+- SG0034
+- SG0035
+- SG0036
+- SG0037
+- SG0038
+- SG0039
+- SG0040
+- SG0041
+- SG0042
+- SG0043
+- SG0044
+- SG0045
+- SG0046
+- SG0047
+- SG0048
+- SG0049
+- SG0050
+- SG0051
+- SG0052
+- SG0053
+- SG0054
+- SG0055
+- SG0056
+- SG0057
+- SG0058
+- SG0059
+- SG0060
+- SG0061
+- SG0062
+- SG0063
+- SG0064
+- SG0065
+- SG0066
+- SG0067
+- SG0068
+- SG0069
+- SG0070
+- SG0071
+- SG0072
+- SG0073
+- SG0074
+- SG0075
+- SG0076
+- SG0077
+- SG0078
+- SG0079
+- SG0080
+- SG0081
+- SG0082
+- SG0083
+- SG0084
+- SG0085
+- SG0086
+- SG0087
+- SG0088
+- SG0089
+- SG0090
+- SG0091
+- SG0092
+- SG0093
+- SG0094
+- SG0095
+- SG0096
+- SG0097
+- SG0098
+- SG0099
+- SG0100
+- SG0101
+- SG0102
+- SG0103
+- SG0104
+- SG0105
+- SG0106
+- SG0107
+- SG0108
+- SG0109
+- SG0110
+- SG0111
+- SG0112
+- SG0113
+- SG0114
+- SG0115
+- SG0116
+- SG0117
+- SG0118
+- SG0119
+- SG0120
+- SG0121
+- SG0122
+- SG0123
+- SG0124
+- SG0125
+- SG0126
+- SG0127
+- SG0128
+- SG0129
+- SG0130
+- SG0131
+- SG0132
+- SG0133
+- SG0134
+- SG0135
+- SG0136
+- SG0137
+- SG0138
+- SG0139
+- SG0140
+- SG0141
+- SG0142
+- SG0143
+- SG0144
+- SG0145
+- SG0146
+- SG0147
+- SG0148
+- SG0149
+- SG0150
+- SG0151
+- SG0152
+- SG0153
+- SG0154
+- SG0155
+- SG0156
+- SG0157
+- SG0158
+- SG0159
+- SG0160
+- SG0161
+- SG0162
+- SG0163
+- SG0164
+- SG0165
+- SG0166
+- SG0167
+- SG0168
+- SG0169
+- SG0170
+- SG0171
+- SG0172
+- SG0173
+- SG0174
+- SG0175
+- SG0176
+- SG0177
+- SG0178
+- SG0179
+- SG0180
+- SG0181
+- SG0182
+- SG0183
+- SG0184
+- SG0185
+- SG0186
+- SG0187
+- SG0188
+- SG0189
+- SG0190
+- SG0191
+- SG0192
+- SG0193
+- SG0194
+- SG0195
+- SG0196
+- SG0197
+- SG0198
+- SG0199
+- SG0200
+- SG0201
+- SG0202
+- SG0203
+- SG0204
+- SG0205
+- SG0206
+- SG0207
+- SG0208
+- SG0209
+- SG0210
+- SG0211
+- SG0212
+- SG0213
+- SG0214
+- SG0215
+- SG0216
+- SG0217
+- SG0218
+- SG0219
+- SG0220
+- SG0221
+- SG0222
+- SG0223
+- SG0224
+- SG0225
+- SG0226
+- SG0227
+- SG0228
+- SG0229
+- SG0230
+- SG0231
+- SG0232
+- SG0233
+- SG0234
+- SG0235
+- SG0236
+- SG0237
+- SG0238
+- SG0239
+- SG0240
+- SG0241
+- SG0242
+- SG0243
+- SG0244
+- SG0245
+- SG0246
+- SG0247
+- SG0248
+- SG0249
+- SG0250
+- SG0251
+- SG0252
+- SG0253
+- SG0254
+- SG0255
+- SG0256
+- SG0257
+- SG0258
+- SG0259
+- SG0260
+- SG0261
+- SG0262
+- SG0263
+- SG0264
+- SG0265
+- SG0266
+- SG0267
+- SG0268
+- SG0269
+- SG0270
+- SG0271
+- SG0272
+- SG0273
+- SG0274
+- SG0275
+- SG0276
+- SG0277
+- SG0278
+- SG0279
+- SG0280
+- SG0281
+- SG0282
+- SG0283
+- SG0284
+- SG0285
+- SG0286
+- SG0287
+- SG0288
+- SG0289
+- SG0290
+- SG0291
+- SG0292
+- SG0293
+- SG0294
+- SG0295
+- SG0296
+- SG0297
+- SG0298
+- SG0299
+- SG0300
+- SG0301
+- SG0302
+- SG0303
+- SG0304
+- SG0305
+- SG0306
+- SG0307
+- SG0308
+- SG0309
+- SG0310
+- SG0311
+- SG0312
+- SG0313
+- SG0314
+- SG0315
+- SG0316
+- SG0317
+- SG0318
+- SG0319
+- SG0320
+- SG0321
+- SG0322
+- SG0323
+- SG0324
+- SG0325
+- SG0326
+- SG0327
+- SG0328
+- SG0329
+- SG0330
+- SG0331
+- SG0332
+- SG0333
+- SG0334
+- SG0335
+- SG0336
+- SG0337
+- SG0338
+- SG0339
+- SG0340
+- SG0341
+- SG0342
+- SG0343
+- SG0344
+- SG0345
+- SG0346
+- SG0347
+- SG0348
+- SG0349
+- SG0350
+- SG0351
+- SG0352
+- SG0353
+- SG0354
+- SG0355
+- SG0356
+- SG0357
+- SG0358
+- SG0359
+- SG0360
+- SG0361
+- SG0362
+- SG0363
+- SG0364
+- SG0365
+- SG0366
+- SG0367
+- SG0368
+- SG0369
+- SG0370
+- SG0371
+- SG0372
+- SG0373
+- SG0374
+- SG0375
+- SG0376
+- SG0377
+- SG0378
+- SG0379
+- SG0380
+- SG0381
+- SG0382
+- SG0383
+- SG0384
+- SG0385
+- SG0386
+- SG0387
+- SG0388
+- SG0389
+- SG0390
+- SG0391
+- SG0392
+- SG0393
+- SG0394
+- SG0395
+- SG0396
+- SG0397
+- SG0398
+- SG0399
+gradient_accumulation_steps: 1
+gradient_clip_val: 10
+hidden_dim: 64
+hvg_dim: 200
+init_from: null
+input_dim: *id001
+lora:
+  adapt_mlp: false
+  alpha: 32
+  bias: none
+  dropout: 0.05
+  enable: false
+  merge_on_eval: false
+  r: 16
+  target: auto
+  task_type: FEATURE_EXTRACTION
+loss: energy
+loss_fn: mse
+lr: 0.0001
+mask_attn: false
+max_steps: 400
+mfu_kwargs:
+  available_flops: 60000000000000.0
+  logging_interval: 10
+  use_backward: true
+  window_size: 2
+mmd_num_chunks: 1
+n_decoder_layers: 4
+n_encoder_layers: 4
+output_dim: *id001
+output_space: all
+pert_dim: 16
+predict_residual: true
+randomize_mmd_chunks: false
+residual_decoder: false
+softplus: true
+strategy: auto
+train_seed: 42
+transformer_backbone_key: llama
+transformer_backbone_kwargs:
+  attention_dropout: 0.0
+  bidirectional_attention: true
+  bos_token_id: 1
+  eos_token_id: 2
+  head_dim: 16
+  hidden_dropout: 0.0
+  hidden_size: 64
+  intermediate_size: 128
+  layer_norm_eps: 1.0e-06
+  max_position_embeddings: 16
+  num_attention_heads: 4
+  num_hidden_layers: 2
+  num_key_value_heads: 4
+  pad_token_id: 0
+  rotary_dim: 0
+  tie_word_embeddings: false
+  use_cache: false
+  use_rotary_embeddings: false
+transformer_decoder: false
+use_basal_projection: false
+use_effect_gating_token: false
+use_mfu: false
+val_freq: 100
+wandb_track: true
+weight_decay: 0.0005

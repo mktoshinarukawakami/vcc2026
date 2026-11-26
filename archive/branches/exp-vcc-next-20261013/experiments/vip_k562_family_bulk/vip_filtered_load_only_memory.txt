@@ -1,0 +1,89 @@
+# VIP D1 memory record
+
+verdict: FAIL
+memory_class (time -v max RSS): FAIL
+max RSS: 20940056 kB = 19.970 GiB
+elapsed (wall): 2:27.52
+major page faults: 1
+minor page faults: 5239578
+exit (wrapper/Rscript): 137
+terminated by signal: 9
+cgroup memory.max: 21474836480  memory.swap.max: 0
+cgroup memory.peak: 20.000 GiB (anon + page cache)
+cgroup memory.swap.peak: 0
+cgroup memory.current (after exit): 0.011 GiB
+sampled 1 s peak anon: 19.870 GiB  file (page cache): 0.005 GiB
+memory.events: {'low': 0, 'high': 0, 'max': 63, 'oom': 1, 'oom_kill': 1, 'oom_group_kill': 0}
+
+## checks
+- rscript_exit_0_not_signalled: FAIL
+- oom_0: FAIL
+- oom_kill_0: FAIL
+- swap_peak_0: PASS
+- cap_is_20G_noswap: PASS
+- sentinel_in_log: FAIL
+- maxrss_le_18GiB: FAIL
+- json_parse: FAIL
+
+## pre-run checks
+stage: d1   started: 2026-10-14T08:45:22+09:00
+--- R
+/usr/bin/Rscript
+R.version.string: R version 4.5.2 (2025-10-31) 
+Matrix: 1.7.6 
+SeuratObject: 5.4.0 
+.libPaths():
+  /home/user/vcc_exp/.r-lib
+  /usr/local/lib/R/site-library
+  /usr/lib/R/site-library
+  /usr/lib/R/library
+
+--- input file
+size=3611371127 md5=ac52c41233fc7a5a5c3810e0a075007f sha256=8012b3ac300034bb0ce6b22dfd258b1cc9581699bf93bfe7b0c52a8c4dbd9fe1
+hash check: MATCH (size, MD5, SHA-256)
+--- heavy-process check
+none (no process with RSS > 2 GiB; no R / builder / render / prep / cell-eval process)
+--- systemd user manager
+systemctl --user is-system-running: running
+               total        used        free      shared  buff/cache   available
+Mem:            25Gi       1.9Gi        16Gi       3.5Mi       7.5Gi        23Gi
+Swap:           48Gi       464Mi        47Gi
+--- scope: unit=vip-d1-20261014-084522 MemoryMax=20G MemorySwapMax=0 OOMPolicy=continue
+launch: 2026-10-14T08:45:36+09:00
+scope exit: 137 at 2026-10-14T08:48:04+09:00
+
+## raw wrapper log
+```
+readRDS ...
+readRDS done in 92.7 s; VmHWM 19.466 GiB
+Command terminated by signal 9
+	Command being timed: "Rscript --vanilla /home/user/vcc_exp/scripts/vip_rds_load_only.R /home/user/vcc_exp/data/raw/vip_k562/genome_wide_filtered.rds /home/user/vcc_exp/experiments/vip_k562_family_bulk/vip_filtered_load_only.json"
+	User time (seconds): 99.88
+	System time (seconds): 47.58
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:27.52
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 20940056
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 5239578
+	Voluntary context switches: 77
+	Involuntary context switches: 1136
+	Swaps: 0
+	File system inputs: 8
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+CGROUP=/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/vip-d1-20261014-084522.scope
+memory.max=21474836480 memory.swap.max=0
+memory.peak=21474836480 memory.swap.peak=0 memory.current=11390976
+sampled_1s_peak anon=21335310336 file=5275648
+memory.events: low 0 high 0 max 63 oom 1 oom_kill 1 oom_group_kill 0 
+EXIT=137
+```

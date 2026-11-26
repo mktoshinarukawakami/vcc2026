@@ -1,0 +1,88 @@
+{
+ "at": "2026-10-24T16:55:16+09:00",
+ "command": "/home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_final_official --spec /home/user/vcc_final_official/reports/final_official/safe_build/normalized_spec.json --config /home/user/vcc_final_official/configs/production.yaml --run-id official_final_safe_v1 --cache-root data/interim/production_cache/official_final_safe_v1 --scoped --stages preflight,pairs,dmat_cpm,dmat_pb,prom,nb50,calibrate,resolve,render,validate",
+ "rc": 0,
+ "seconds": 62930.9,
+ "stages": [
+  "preflight",
+  "pairs",
+  "dmat_cpm",
+  "dmat_pb",
+  "prom",
+  "nb50",
+  "calibrate",
+  "resolve",
+  "render",
+  "validate"
+ ],
+ "files_before": 109,
+ "files_after": 109,
+ "changed": [
+  "run/logs/render.log",
+  "run/manifest.json",
+  "run/preflight/final_cache_compatibility.tsv",
+  "run/preflight/final_context_targets.tsv",
+  "run/preflight/final_gene_mapping.tsv",
+  "run/preflight/final_input_preflight.json",
+  "run/preflight/final_input_preflight.md",
+  "run/preflight/final_neighbor_pairs.tsv",
+  "run/preflight/final_normalized_spec.json",
+  "run/preflight/final_source_coverage.tsv"
+ ],
+ "artifact_changed": [],
+ "record_only_changed": [
+  "run/logs/render.log",
+  "run/manifest.json",
+  "run/preflight/final_cache_compatibility.tsv",
+  "run/preflight/final_context_targets.tsv",
+  "run/preflight/final_gene_mapping.tsv",
+  "run/preflight/final_input_preflight.json",
+  "run/preflight/final_input_preflight.md",
+  "run/preflight/final_neighbor_pairs.tsv",
+  "run/preflight/final_normalized_spec.json",
+  "run/preflight/final_source_coverage.tsv"
+ ],
+ "subprocess_steps_run": [
+  "render"
+ ],
+ "reused": {
+  "preflight": null,
+  "pairs": 3,
+  "dmat_cpm": 3,
+  "dmat_pb": 3,
+  "prom": 6,
+  "nb50": 3,
+  "calibrate": 3,
+  "resolve": null,
+  "render": null,
+  "validate": true
+ },
+ "render_log_tail": [
+  "# env_extra: None",
+  "resolved spec 7d87ae9c70c110ba3cf010d12b374f67e44c23b1f5aa1465e0d34b3acafb7aa5: m {'D': 1.540571591550551, 'E': 1.6336434960985358, 'F': 1.6384038067573883}",
+  "[D] part complete and matches its render key; not re-rendered",
+  "[E] part complete and matches its render key; not re-rendered",
+  "[F] part complete and matches its render key; not re-rendered",
+  "prediction.h5ad already concatenated from the current parts; not rewritten"
+ ],
+ "semantic_before": "315e9493b2fb4a8ae13c13986dcc232dd5e0171f31d5f78f551302a539781f87",
+ "semantic_after": "315e9493b2fb4a8ae13c13986dcc232dd5e0171f31d5f78f551302a539781f87",
+ "blocks_unchanged": true,
+ "resolved_spec_sha_before": "7d87ae9c70c110ba3cf010d12b374f67e44c23b1f5aa1465e0d34b3acafb7aa5",
+ "resolved_spec_sha_after": "7d87ae9c70c110ba3cf010d12b374f67e44c23b1f5aa1465e0d34b3acafb7aa5",
+ "final_state": "READY_FOR_PREP",
+ "checks": {
+  "rc_0": true,
+  "no_artifact_changed": true,
+  "d_stages_not_recomputed": true,
+  "calibration_not_recreated": true,
+  "resolved_spec_not_rewritten": true,
+  "render_not_recreated": true,
+  "validation_reused": true,
+  "semantic_hash_unchanged": true,
+  "block_hashes_unchanged": true,
+  "no_stale_cache_error": true,
+  "no_cache_metadata_rewrite": true
+ },
+ "verdict": "PASS"
+}

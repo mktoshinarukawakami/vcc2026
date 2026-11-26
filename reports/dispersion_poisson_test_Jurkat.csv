@@ -1,0 +1,2 @@
+line,seed,ratio_median,ratio_mean,expr_mse_unbiased,expr_mse_unbiased_capped,expr_mse_unbiased_capped_norm,de_wilcoxon_lfc_nmae
+Jurkat,11,1.8037370201341916,1.7874908875498852,0.0286817206101572,0.0319979906361504,5.228544690596332,1.0955393297447862

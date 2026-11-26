@@ -1,0 +1,13 @@
+test_actual_old_source_pins (test_launch_support_prep.Tests.test_actual_old_source_pins) ... ok
+test_binding_written_before_mock_exec_and_contains_no_prep_pass_claim (test_launch_support_prep.Tests.test_binding_written_before_mock_exec_and_contains_no_prep_pass_claim) ... ok
+test_driver_argv_prep_only_and_new_support_receipt (test_launch_support_prep.Tests.test_driver_argv_prep_only_and_new_support_receipt) ... ok
+test_genuine_support_pass_original_fail_preserved (test_launch_support_prep.Tests.test_genuine_support_pass_original_fail_preserved) ... ok
+test_missing_metadata_or_writable_new_result_refused (test_launch_support_prep.Tests.test_missing_metadata_or_writable_new_result_refused) ... ok
+test_old_fail_or_exception_hash_tampering_refused (test_launch_support_prep.Tests.test_old_fail_or_exception_hash_tampering_refused) ... ok
+test_old_strict_receipt_cannot_be_used_as_new_support (test_launch_support_prep.Tests.test_old_strict_receipt_cannot_be_used_as_new_support) ... ok
+test_rule_history_score_or_model_change_refused (test_launch_support_prep.Tests.test_rule_history_score_or_model_change_refused) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.007s
+
+OK

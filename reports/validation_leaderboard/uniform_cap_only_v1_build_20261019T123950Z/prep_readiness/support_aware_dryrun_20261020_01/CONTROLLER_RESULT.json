@@ -1,0 +1,18 @@
+{
+  "status": "STOP_PREP_CONTROLLER_REVIEW",
+  "started_utc": "2026-10-20T02:48:16.562961+00:00",
+  "mode": "dryrun",
+  "real_prep_exec_requested": true,
+  "account": "UNKNOWN",
+  "quota": "UNKNOWN",
+  "auth_is_build_gate": false,
+  "submit_count": 0,
+  "upload_count": 0,
+  "safe_changes": 0,
+  "failure_type": "AttributeError",
+  "failure": "'str' object has no attribute 'open'",
+  "journal_resources": {
+    "status": "UNKNOWN_NO_LAUNCH_CONFIG"
+  },
+  "finished_utc": "2026-10-20T02:48:16.568679+00:00"
+}

@@ -1,0 +1,246 @@
+<stdin>:21: FutureWarning: `__version__` is deprecated, use `importlib.metadata.version('anndata')` instead.
+{
+  "fixture_only": true,
+  "source": "exact encode+slim structure from installed vcc/prep.py without importing vcc",
+  "anndata_version": "0.12.19",
+  "h5py_version": "3.16.0",
+  "numpy_version": "2.4.6",
+  "pandas_version": "2.3.3",
+  "file": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/artifact_audit/revision_v2/installed_writer_fixture_01.h5ad",
+  "bytes": 29320,
+  "sha256": "e67161cf30cdcea94d8bbe7c0d6486e65dc85284aaca862dceed18c9035c86c7",
+  "nodes": [
+    {
+      "path": "/",
+      "kind": "group",
+      "attrs": {
+        "encoding-type": "anndata",
+        "encoding-version": "0.1.0"
+      },
+      "dtype": null,
+      "shape": null
+    },
+    {
+      "path": "/X",
+      "kind": "group",
+      "attrs": {
+        "encoding-type": "csr_matrix",
+        "encoding-version": "0.1.0",
+        "shape": [
+          6,
+          3
+        ]
+      },
+      "dtype": null,
+      "shape": null
+    },
+    {
+      "path": "/X/data",
+      "kind": "dataset",
+      "attrs": {},
+      "dtype": "float32",
+      "shape": [
+        10
+      ]
+    },
+    {
+      "path": "/X/indices",
+      "kind": "dataset",
+      "attrs": {},
+      "dtype": "int32",
+      "shape": [
+        10
+      ]
+    },
+    {
+      "path": "/X/indptr",
+      "kind": "dataset",
+      "attrs": {},
+      "dtype": "int32",
+      "shape": [
+        7
+      ]
+    },
+    {
+      "path": "/layers",
+      "kind": "group",
+      "attrs": {
+        "encoding-type": "dict",
+        "encoding-version": "0.1.0"
+      },
+      "dtype": null,
+      "shape": null
+    },
+    {
+      "path": "/obs",
+      "kind": "group",
+      "attrs": {
+        "_index": "_index",
+        "column-order": [
+          "target_gene",
+          "context"
+        ],
+        "encoding-type": "dataframe",
+        "encoding-version": "0.2.0"
+      },
+      "dtype": null,
+      "shape": null
+    },
+    {
+      "path": "/obs/_index",
+      "kind": "dataset",
+      "attrs": {
+        "encoding-type": "string-array",
+        "encoding-version": "0.2.0"
+      },
+      "dtype": "object",
+      "shape": [
+        6
+      ]
+    },
+    {
+      "path": "/obs/context",
+      "kind": "group",
+      "attrs": {
+        "encoding-type": "categorical",
+        "encoding-version": "0.2.0",
+        "ordered": false
+      },
+      "dtype": null,
+      "shape": null
+    },
+    {
+      "path": "/obs/context/categories",
+      "kind": "dataset",
+      "attrs": {
+        "encoding-type": "string-array",
+        "encoding-version": "0.2.0"
+      },
+      "dtype": "object",
+      "shape": [
+        3
+      ]
+    },
+    {
+      "path": "/obs/context/codes",
+      "kind": "dataset",
+      "attrs": {
+        "encoding-type": "array",
+        "encoding-version": "0.2.0"
+      },
+      "dtype": "int8",
+      "shape": [
+        6
+      ]
+    },
+    {
+      "path": "/obs/target_gene",
+      "kind": "group",
+      "attrs": {
+        "encoding-type": "categorical",
+        "encoding-version": "0.2.0",
+        "ordered": false
+      },
+      "dtype": null,
+      "shape": null
+    },
+    {
+      "path": "/obs/target_gene/categories",
+      "kind": "dataset",
+      "attrs": {
+        "encoding-type": "string-array",
+        "encoding-version": "0.2.0"
+      },
+      "dtype": "object",
+      "shape": [
+        1
+      ]
+    },
+    {
+      "path": "/obs/target_gene/codes",
+      "kind": "dataset",
+      "attrs": {
+        "encoding-type": "array",
+        "encoding-version": "0.2.0"
+      },
+      "dtype": "int8",
+      "shape": [
+        6
+      ]
+    },
+    {
+      "path": "/obsm",
+      "kind": "group",
+      "attrs": {
+        "encoding-type": "dict",
+        "encoding-version": "0.1.0"
+      },
+      "dtype": null,
+      "shape": null
+    },
+    {
+      "path": "/obsp",
+      "kind": "group",
+      "attrs": {
+        "encoding-type": "dict",
+        "encoding-version": "0.1.0"
+      },
+      "dtype": null,
+      "shape": null
+    },
+    {
+      "path": "/uns",
+      "kind": "group",
+      "attrs": {
+        "encoding-type": "dict",
+        "encoding-version": "0.1.0"
+      },
+      "dtype": null,
+      "shape": null
+    },
+    {
+      "path": "/var",
+      "kind": "group",
+      "attrs": {
+        "_index": "_index",
+        "column-order": [],
+        "encoding-type": "dataframe",
+        "encoding-version": "0.2.0"
+      },
+      "dtype": null,
+      "shape": null
+    },
+    {
+      "path": "/var/_index",
+      "kind": "dataset",
+      "attrs": {
+        "encoding-type": "string-array",
+        "encoding-version": "0.2.0"
+      },
+      "dtype": "object",
+      "shape": [
+        3
+      ]
+    },
+    {
+      "path": "/varm",
+      "kind": "group",
+      "attrs": {
+        "encoding-type": "dict",
+        "encoding-version": "0.1.0"
+      },
+      "dtype": null,
+      "shape": null
+    },
+    {
+      "path": "/varp",
+      "kind": "group",
+      "attrs": {
+        "encoding-type": "dict",
+        "encoding-version": "0.1.0"
+      },
+      "dtype": null,
+      "shape": null
+    }
+  ]
+}

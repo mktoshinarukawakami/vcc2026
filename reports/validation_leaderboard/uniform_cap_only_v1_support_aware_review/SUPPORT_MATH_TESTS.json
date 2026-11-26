@@ -1,0 +1,38 @@
+{
+  "schema": "uniform_cap_support_math_tests/1",
+  "status": "PASS",
+  "utc": "2026-10-20T01:44:16.642108+00:00",
+  "source_sha256": "206d6449f5c9bb14fe22414f050ff83b565940a856fe8fff8dac43717a67cc96",
+  "tests_sha256": "a510815e9084e9967d4d4d947b4904fe26c79318c490dee75c4c6409dcc50510",
+  "tests_run": 11,
+  "failures": 0,
+  "errors": 0,
+  "unittest_elapsed_s": 0.036,
+  "maxrss_kib": "UNKNOWN_NOT_MEASURED",
+  "bit_exact_dense_equivalence": {
+    "rows": 513,
+    "genes": 7,
+    "float64_mean_p_bits_identical": true,
+    "float64_bulk_p_bits_identical": true,
+    "max_dense_rows": 256,
+    "exact_pinned_control_moments_callable": true,
+    "duplicate_float32_densification_before_int64_matches_caller": true
+  },
+  "coverage": [
+    "exactzero/smallestpositive support classification with no tolerance",
+    "all approvedcoordinatesmustreproduce and no extra coordinate allowed",
+    "float64before/afterbits andaxis matching",
+    "numeric-versus-bitwiseDdiff including signedzero",
+    "NaN/Inf/negative support rejection",
+    "nonnegativeintegercounts and positive-library checks",
+    "nullable-mask missinggene rejection andvalues-dataset-only decoder",
+    "bounded slices preventfullcontrol materialization",
+    "historical644coordinatesidecar SHA-bound single-read with no chmod/overwrite"
+  ],
+  "actual_compute_expected_runs": 0,
+  "real_model_or_data_execution": 0,
+  "production_changes": 0,
+  "power_changes": 0,
+  "auth_calls": 0,
+  "submit_upload_count": 0
+}

@@ -1,0 +1,24 @@
+test_all_stop_methods_fail_keeps_sleep0_and_reports_deferred (test_lifecycle_safety.LifecycleTests.test_all_stop_methods_fail_keeps_sleep0_and_reports_deferred) ... ok
+test_collected_empty_scope_requires_no_stop (test_lifecycle_safety.LifecycleTests.test_collected_empty_scope_requires_no_stop) ... ok
+test_driver_exit_does_not_replace_scope_check (test_lifecycle_safety.LifecycleTests.test_driver_exit_does_not_replace_scope_check) ... ok
+test_foreign_scope_never_receives_command (test_lifecycle_safety.LifecycleTests.test_foreign_scope_never_receives_command) ... ok
+test_no_permission_causes_no_power_mutation_or_job (test_lifecycle_safety.LifecycleTests.test_no_permission_causes_no_power_mutation_or_job) ... ok
+test_nonlaunch_failure_restores_original180 (test_lifecycle_safety.LifecycleTests.test_nonlaunch_failure_restores_original180) ... ok
+test_only_known_driver_is_terminated_after_scope_empty (test_lifecycle_safety.LifecycleTests.test_only_known_driver_is_terminated_after_scope_empty) ... ok
+test_original_heavy_guard_and_science_source_remain_unchanged (test_lifecycle_safety.LifecycleTests.test_original_heavy_guard_and_science_source_remain_unchanged) ... ok
+test_prep_scope_is_supported_without_threshold_changes (test_lifecycle_safety.LifecycleTests.test_prep_scope_is_supported_without_threshold_changes) ... ok
+test_remaining_cgroup_procs_block_empty_claim (test_lifecycle_safety.LifecycleTests.test_remaining_cgroup_procs_block_empty_claim) ... ok
+test_render_check_only_has_no_power_or_scope_calls (test_lifecycle_safety.LifecycleTests.test_render_check_only_has_no_power_or_scope_calls) ... ok
+test_render_proxy_marks_pending_and_preserves_argv (test_lifecycle_safety.LifecycleTests.test_render_proxy_marks_pending_and_preserves_argv) ... ok
+test_repeated_sigterm_during_cleanup_waits_until_empty (test_lifecycle_safety.LifecycleTests.test_repeated_sigterm_during_cleanup_waits_until_empty) ... ok
+test_sigterm_always_cleans_scope_before_restore (test_lifecycle_safety.LifecycleTests.test_sigterm_always_cleans_scope_before_restore) ... ok
+test_stop_failure_escalates_term_then_kill_exact_scope (test_lifecycle_safety.LifecycleTests.test_stop_failure_escalates_term_then_kill_exact_scope) ... ok
+test_stop_success_verifies_before_power_restore (test_lifecycle_safety.LifecycleTests.test_stop_success_verifies_before_power_restore) ... ok
+test_stop_timeout_can_recover_term (test_lifecycle_safety.LifecycleTests.test_stop_timeout_can_recover_term) ... ok
+test_unknown_scope_state_also_defers (test_lifecycle_safety.LifecycleTests.test_unknown_scope_state_also_defers) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.084s
+
+OK
+{"status": "CHECK_ONLY_NO_SCOPE_OR_POWER_CHANGE", "failure": null, "attempt_dir": "/tmp/tmpsr_0yabi/check"}

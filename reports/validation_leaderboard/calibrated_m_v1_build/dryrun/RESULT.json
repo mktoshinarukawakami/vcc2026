@@ -1,0 +1,51 @@
+{
+ "unit": "calm-v1-dryrun-20261021t044824",
+ "command": [
+  "/home/user/.local/bin/vcc",
+  "prep",
+  "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/calibrated_m_v1/prediction.h5ad",
+  "-g",
+  "/home/user/vcc/data/external/vcc_2026_controls/gene_names.csv",
+  "--perts",
+  "/home/user/vcc/data/external/vcc_2026_controls/pert_counts.csv",
+  "--dry-run"
+ ],
+ "scope_command": [
+  "systemd-run",
+  "--user",
+  "--scope",
+  "--quiet",
+  "--unit",
+  "calm-v1-dryrun-20261021t044824",
+  "-p",
+  "OOMPolicy=continue",
+  "--",
+  "/home/user/.local/bin/vcc",
+  "prep",
+  "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/calibrated_m_v1/prediction.h5ad",
+  "-g",
+  "/home/user/vcc/data/external/vcc_2026_controls/gene_names.csv",
+  "--perts",
+  "/home/user/vcc/data/external/vcc_2026_controls/pert_counts.csv",
+  "--dry-run"
+ ],
+ "started_utc": "2026-10-21T04:48:24+00:00",
+ "stops": [],
+ "peaks": {
+  "scope_memory_peak": 24540696576,
+  "scope_swap_peak": 25337802752,
+  "min_swap_free": 25662410752,
+  "max_psi_full_avg60": 14.97
+ },
+ "returncode": 0,
+ "wall_s": 367.49758255599954,
+ "finished_utc": "2026-10-21T04:54:31+00:00",
+ "scope_state_after": [
+  "LoadState=not-found",
+  "ActiveState=inactive"
+ ],
+ "journal_consumed": [
+  "calm-v1-dryrun-20261021t044824.scope: Consumed 2min 53.495s CPU time over 6min 774ms wall clock time, 22.8G memory peak, 23.5G memory swap peak."
+ ],
+ "status": "PASS"
+}

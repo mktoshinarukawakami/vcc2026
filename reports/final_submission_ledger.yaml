@@ -1,0 +1,41 @@
+# Final-phase submission ledger (VCC 2026, contexts D/E/F, partition test). Created 2026-10-22.
+# Final scores are blind (all score fields null until winners are announced).
+# Only the LAST final entry of the team is prize-eligible; an older entry is removed once a newer one is scored.
+# Limit: 2 final submissions per team per UTC day. vcc >= 0.3.0 required; .vcc must be prepped with >= 0.3.0 from controls-final.
+# Policy (user directive 2026-10-22): Safe first; after any challenger, re-submit the human-chosen artifact last before
+# the deadline; explicitly confirm the last entry on 2026-11-04. Deadline 2026-11-05 23:59 UTC.
+# Entry fields: entry_id, artifact_name, artifact_sha256, model (Safe|Challenger), submitted_utc, submitted_jst,
+#   current_is_last, intended_for_prize, operator_approval (verbatim user words + time), prediction_sha256,
+#   spec_sha256, d_cpm_sha256 / d_pb_sha256 per context, account_team, cli_version.
+team: {name: Toshi, team_id: Fw2nY4ZmIxMozDnzFKPC}
+deadline_utc: "2026-11-05T23:59:00Z"
+last_entry_confirmation_due: "2026-11-04"
+blockers:
+  - "configs/submit_account.yaml backup_operator_status: unresolved (deadline 2026-10-21) blocks the formal final submit in code until the user resolves it"
+entries:
+  - entry_id: OrFk0xzx2RpE45QLoLHg
+    artifact_name: Cell Ninja (Safe final)
+    artifact_path: /home/user/vcc_final_official/data/interim/production_runs/official_final_safe_v1/prep/prediction.vcc
+    artifact_sha256: 6a477008fb302764c47697d59fd69311c23c70a0ea3b5d26b298e7e3426c71c1
+    model: Safe
+    is_final: true
+    submitted_utc: "2026-10-28T02:19:47Z"
+    submitted_jst: "2026-10-28T11:19:47+09:00"
+    status_after_submit: launching
+    status_terminal: "published (partition test, panel vcc2026-test-1, error_info null, scores null as expected) — observed 2026-10-28 14:57 JST"
+    current_is_last: true
+    intended_for_prize: true
+    operator_approval: "user 2026-10-28: 'model nameはCell Ninjaでお願いします' / 'Cell Ninja として提出してよい 承認します' (backup-operator guard: one-time exception (a), recorded in vcc_final_official/reports/final_official/submit/APPROVAL_cell_ninja_01.json)"
+    prediction_sha256: 34a1b9915e25d7b77177f72b2b9bf4dad82fa9cb32ba1039df01ea15d089f089
+    semantic_sha256: 315e9493b2fb4a8ae13c13986dcc232dd5e0171f31d5f78f551302a539781f87
+    spec_sha256: c78f9ee58f4c5b97c33de918dfde85196b968f41dfabd0c3b68ed9c22ccfc279
+    resolved_spec_sha256: 7d87ae9c70c110ba3cf010d12b374f67e44c23b1f5aa1465e0d34b3acafb7aa5
+    m: {D: 1.540571591550551, E: 1.6336434960985358, F: 1.6384038067573883}
+    d_cpm_sha256: {D: 5e4d21b57c1412ae92d7e35a7e483a1bca6f017467238835b737353399f7f80c, E: 9606b91677876abd3da9587134cd3185bf11ceeb1d5876b65e5addbb0c6894f8, F: 3e3d00413c0e05f5e009b1eee88c2fab10f4714e56ed7839ec8975fbd304cb44}
+    d_pb_sha256: {D: 73149c4620f4812c699be62bff226f546f30549b53f06e9d19fcdf193a83aa97, E: ff8ab97d904a004e151221853000aeb2682a68dcc4f6561e0eb11da054a684fd, F: 42b997f542744b0daac819cf802a289f0a5148a57efc4fe99179ad47443e068d}
+    git_commit: 94b1b61cf380237d57a5d6806793ae15c4047c41
+    account_team: Toshi / Fw2nY4ZmIxMozDnzFKPC
+    cli_version: vcc 0.3.0
+    console_log: {path: /home/user/vcc_final_official/reports/final_official/submit/SUBMIT_cell_ninja_01.console.log, sha256: 406245ed21e04ae4941bf61c61ffebbb694007483cda78022a18643718ac5cfe, note: "contains account email inside storage file_path"}
+challengers:
+  - {diagnostic_A: FAIL (not evaluable), diagnostic_B: FAIL, winner: none, record: /home/user/vcc/reports/final_challenger/context_identity_diagnostics/WINNER_SELECTION.json, decision: "Safe (Cell Ninja) stays the last, prize-intended entry"}

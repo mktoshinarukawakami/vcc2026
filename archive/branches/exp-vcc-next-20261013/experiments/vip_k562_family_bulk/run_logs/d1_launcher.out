@@ -1,0 +1,25 @@
+{
+ "stage": "d1",
+ "verdict": "FAIL",
+ "maxrss_gib": 19.97,
+ "memory_peak_gib": 20.0,
+ "swap_peak": 0,
+ "events": {
+  "low": 0,
+  "high": 0,
+  "max": 63,
+  "oom": 1,
+  "oom_kill": 1,
+  "oom_group_kill": 0
+ },
+ "checks": {
+  "rscript_exit_0_not_signalled": false,
+  "oom_0": false,
+  "oom_kill_0": false,
+  "swap_peak_0": true,
+  "cap_is_20G_noswap": true,
+  "sentinel_in_log": false,
+  "maxrss_le_18GiB": false,
+  "json_parse": false
+ }
+}

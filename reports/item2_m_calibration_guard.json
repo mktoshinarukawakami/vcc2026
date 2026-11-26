@@ -1,0 +1,317 @@
+{
+ "config_sha256": "e62885857a62d2c25a907920b13af3f2875ce188ac0d0a3f04fa2714b039a1e6",
+ "lock_sha256": "948448d88aa3b7672a1698ba9a37bd995b7aae3bd78afff9b40642f1b92ea0fc",
+ "checks": {
+  "config_m_default_removed_and_renamed": true,
+  "config_m_policy_as_specified": true,
+  "code_m_default_only_in_stop_guard": true,
+  "code_no_toki315_m_on_final_path": true,
+  "stop_matrix_all_stop": true,
+  "mock_unresolved_m_preflight_fail": true,
+  "mock_unresolved_m_runner_stops_before_dmat": true,
+  "mock_unresolved_m_render_exit5_no_part": true,
+  "calibrate_mock_follows_policy": true,
+  "validation_fixed_m_rows_identical_toki315": true
+ },
+ "config": {
+  "m_default_present": false,
+  "m_rule_present": false,
+  "m_initial_guess_for_mock_only": 1.6,
+  "m_policy": {
+   "mode": "calibrate_b_claim",
+   "target_ratio": 0.95,
+   "accepted_min": 0.94,
+   "accepted_max": 0.96,
+   "calibration_m": 1.0,
+   "m_cap": 1.7
+  }
+ },
+ "code_scan": {
+  "m_default_lines": {
+   "vcc2026.production.m_policy": [
+    "STOP (MPolicyStop): render.m_default present; a final adapter carrying explicit m; m_policy missing or",
+    "if \"m_default\" in render_cfg:",
+    "raise MPolicyStop(\"STOP: config render.m_default exists; a final m never comes from a default\")",
+    "if \"m_default\" in render_cfg:",
+    "raise MPolicyStop(\"STOP: config render.m_default exists; a final m never comes from a default\")"
+   ]
+  },
+  "toki315_m_literals": {}
+ },
+ "stop_matrix": [
+  {
+   "condition": "m unresolved: B NaN",
+   "expected": "STOP",
+   "observed": "STOP",
+   "message": "STOP: calibration B=nan claim=0.25 not finite positive -> m unresolved"
+  },
+  {
+   "condition": "m unresolved: claim 0",
+   "expected": "STOP",
+   "observed": "STOP",
+   "message": "STOP: calibration B=0.1 claim=0.0 not finite positive -> m unresolved"
+  },
+  {
+   "condition": "m unresolved: B Inf",
+   "expected": "STOP",
+   "observed": "STOP",
+   "message": "STOP: calibration B=inf claim=0.25 not finite positive -> m unresolved"
+  },
+  {
+   "condition": "m <= 0: B negative",
+   "expected": "STOP",
+   "observed": "STOP",
+   "message": "STOP: calibration B=-0.1 claim=0.25 not finite positive -> m unresolved"
+  },
+  {
+   "condition": "derived m above m_cap (no clamping)",
+   "expected": "STOP",
+   "observed": "STOP",
+   "message": "STOP: derived m 4.8734 > m_cap 1.7 (no clamping)"
+  },
+  {
+   "condition": "calibration artifact missing",
+   "expected": "STOP",
+   "observed": "STOP",
+   "message": "STOP: calibration artifact missing for context E (/home/user/vcc_mock_rehearsal/data/interim/_item2b_guard_tmp_32a7y256/calibration_E.json)"
+  },
+  {
+   "condition": "control hash mismatch",
+   "expected": "STOP",
+   "observed": "STOP",
+   "message": "STOP: calibration artifact calibration_D.json does not belong to this run/context: {'control_sha256': ('c', 'other')}"
+  },
+  {
+   "condition": "CPM D hash mismatch",
+   "expected": "STOP",
+   "observed": "STOP",
+   "message": "STOP: calibration artifact calibration_D.json does not belong to this run/context: {'cpm_d_sha256': ('x', 'other')}"
+  },
+  {
+   "condition": "PB D hash mismatch",
+   "expected": "STOP",
+   "observed": "STOP",
+   "message": "STOP: calibration artifact calibration_D.json does not belong to this run/context: {'pb_d_sha256': ('y', 'other')}"
+  },
+  {
+   "condition": "spec (input) hash mismatch",
+   "expected": "STOP",
+   "observed": "STOP",
+   "message": "STOP: calibration artifact calibration_D.json does not belong to this run/context: {'spec_sha256': ('s', 'other')}"
+  },
+  {
+   "condition": "cross-context artifact reference",
+   "expected": "STOP",
+   "observed": "STOP",
+   "message": "STOP: calibration artifact calibration_D.json does not belong to this run/context: {'context_id': ('D', 'E')}"
+  },
+  {
+   "condition": "artifact edited (SHA mismatch)",
+   "expected": "STOP",
+   "observed": "STOP",
+   "message": "STOP: calibration artifact tampered.json SHA mismatch (edited or corrupt)"
+  },
+  {
+   "condition": "fallback / mock guess as final m (m not from calibration)",
+   "expected": "STOP",
+   "observed": "STOP",
+   "message": "STOP: artifact derived_m 1.6 != 1.541103500742244 recomputed from its B and claim"
+  },
+  {
+   "condition": "config render.m_default present (fallback source)",
+   "expected": "STOP",
+   "observed": "STOP",
+   "message": "STOP: config render.m_default exists; a final m never comes from a default"
+  },
+  {
+   "condition": "no m_policy -> would need a fallback",
+   "expected": "STOP",
+   "observed": "STOP",
+   "message": "STOP: render.m_policy.mode must be 'calibrate_b_claim' (got None)"
+  },
+  {
+   "condition": "mock initial guess on a full panel",
+   "expected": "STOP",
+   "observed": "STOP",
+   "message": "STOP: render.m_policy.mode must be 'calibrate_b_claim' (got None)"
+  },
+  {
+   "condition": "final spec carrying toki315 A/B/C m",
+   "expected": "STOP",
+   "observed": "STOP",
+   "message": "STOP: mock_final_adapter carries explicit m values {'D': 1.54, 'E': 1.595, 'F': 1.6607}; only ('validation_abc_adapter',) may (baseline reproduction)"
+  },
+  {
+   "condition": "final B/claim 0.9399 (< accepted_min)",
+   "expected": "STOP",
+   "observed": "STOP",
+   "message": "STOP: final B/claim 0.9399 outside [0.94, 0.96]"
+  },
+  {
+   "condition": "final B/claim 0.9601 (> accepted_max)",
+   "expected": "STOP",
+   "observed": "STOP",
+   "message": "STOP: final B/claim 0.9601 outside [0.94, 0.96]"
+  },
+  {
+   "condition": "final B/claim NaN",
+   "expected": "STOP",
+   "observed": "STOP",
+   "message": "STOP: final B/claim nan outside [0.94, 0.96]"
+  },
+  {
+   "condition": "render key without calibration SHA",
+   "expected": "STOP",
+   "observed": "STOP",
+   "message": "STOP: render key lacks the calibration artifact SHA (has None, need 'abc')"
+  },
+  {
+   "condition": "render key with another calibration SHA",
+   "expected": "STOP",
+   "observed": "STOP",
+   "message": "STOP: render key lacks the calibration artifact SHA (has 'x', need 'abc')"
+  }
+ ],
+ "unresolved_m": {
+  "preflight_verdict": "FAIL",
+  "preflight_codes": [
+   "M_POLICY",
+   "CONTEXT_COUNT"
+  ],
+  "heavy_build_ready": false,
+  "preflight_abc_m_verdict": "FAIL",
+  "preflight_abc_m_codes": [
+   "M_POLICY",
+   "CONTEXT_COUNT"
+  ],
+  "runner_rc": 2,
+  "runner_status": "FAILED at preflight",
+  "runner_stages_started": [
+   "preflight"
+  ],
+  "dmat_job_written": false,
+  "render_exit": 5,
+  "render_seconds": 0.4,
+  "render_message": [
+   "M_POLICY STOP: render.m_policy.mode must be 'calibrate_b_claim' (got None)"
+  ],
+  "render_parts": []
+ },
+ "calibrate_mock": {
+  "exit": 0,
+  "seconds": 249.6,
+  "tail": [
+   "[E] render at m=1.5828 (calibrate_b_claim; 30 targets)",
+   "[E] {\"m\": 1.5828224364222168, \"n_targets\": 30, \"collapse_pb_max_diff\": 0.0, \"negative_counts\": 0, \"reuse\": \"{'n_ctrl': 18400, 'total_draws': 48000, 'cells_used_gt1x': 13757, 'max_reuse': 11}\", \"render_seconds\": 37.3, \"B\": 0.022445321057333815, \"claim\": 0.023755127165566853, \"c_ctrl\": 14.674333887742824, \"b_over_claim\": 0.94486217231741, \"diffcos_median\": 0.9999871379029704, \"diffcos_p10\": 0.9998687697069797, \"diffcos_min\": 0.9995352664668037, \"diffcos_n_low\": 0, \"seconds\": 50.3, \"phase\": \"final\"}",
+   "[E] wrote part_E.h5ad",
+   "wrote /home/user/vcc/data/interim/_item2b_guard_tmp_32a7y256/render_cal/prediction.h5ad"
+  ],
+  "contexts": {
+   "D": {
+    "control_input_sha256": "f22e71968487d3da9402769dcd0c73a47851fad4cd7dd25510283c923031fe3e",
+    "cpm_d_sha256": "8a15e73e2b433430b5f8e993c34364c2cfe2d326759c5819a7d7f491161a539e",
+    "pb_d_sha256": "ef35834d2963f32753e3b514fc0e39a33679c0c179a46aced75816a0b739c70c",
+    "calibration_seed": {
+     "global_seed": 111101,
+     "n_seed_rows": 90,
+     "seed_policy": "keyed_v1",
+     "seed_rows_sha256": "abcce4be068aa2d8c96c74042cee83590ff2aa9b399d15e526d04ac3da2bd751"
+    },
+    "calibration_params": {
+     "accepted_max": 0.96,
+     "accepted_min": 0.94,
+     "budget_ts": 50000.0,
+     "calibration_m": 1.0,
+     "canonical_output_cells": 400,
+     "k_collapse": 200,
+     "m_cap": 1.7,
+     "pb_amplitude_abs": 0.2,
+     "pb_reference_shrink": 0.6,
+     "pool_k": 4,
+     "target_ratio": 0.95,
+     "untested_cpm_below": 5.0
+    },
+    "B_at_m1": 0.009454472754470845,
+    "claim_at_m1": 0.02337617098194109,
+    "ratio_at_m1": 0.4044491615746119,
+    "derived_m": 1.532603570215606,
+    "rendered_B": 0.022158075084589245,
+    "rendered_claim": 0.02337617098194109,
+    "rendered_b_over_claim": 0.9478915559655657,
+    "final_render_seeds_equal_calibration": true,
+    "calibration_artifact_sha256": "995cda2980330f76b5c93581183540044172617199d1ffc08b44915899bb48dd",
+    "artifact_verified": true,
+    "render_key_calibration_sha": "995cda2980330f76b5c93581183540044172617199d1ffc08b44915899bb48dd",
+    "part_written": true
+   },
+   "E": {
+    "control_input_sha256": "41557555b3febf6db19fd930b4dd7db88941840077bf985d14dfff959c782380",
+    "cpm_d_sha256": "73d57992041609a07692ac46e37b51054b08cf4f00159445506a2e95edea6d7a",
+    "pb_d_sha256": "35d1dfe58625fb5ee599083cc527599e72972cc04a62341326a652c7be41128c",
+    "calibration_seed": {
+     "global_seed": 111101,
+     "n_seed_rows": 90,
+     "seed_policy": "keyed_v1",
+     "seed_rows_sha256": "939659cc1faff3582edba022e40d5e5b0b72fdbab22e92686892387df9450fa9"
+    },
+    "calibration_params": {
+     "accepted_max": 0.96,
+     "accepted_min": 0.94,
+     "budget_ts": 50000.0,
+     "calibration_m": 1.0,
+     "canonical_output_cells": 400,
+     "k_collapse": 200,
+     "m_cap": 1.7,
+     "pb_amplitude_abs": 0.2,
+     "pb_reference_shrink": 0.6,
+     "pool_k": 4,
+     "target_ratio": 0.95,
+     "untested_cpm_below": 5.0
+    },
+    "B_at_m1": 0.009007755083930966,
+    "claim_at_m1": 0.023755127165566853,
+    "ratio_at_m1": 0.37919203804506424,
+    "derived_m": 1.5828224364222168,
+    "rendered_B": 0.022445321057333815,
+    "rendered_claim": 0.023755127165566853,
+    "rendered_b_over_claim": 0.94486217231741,
+    "final_render_seeds_equal_calibration": true,
+    "calibration_artifact_sha256": "61c0815bf2411b40735e815fec88ecb5e350538e3411efd5bb47743792ec82ec",
+    "artifact_verified": true,
+    "render_key_calibration_sha": "61c0815bf2411b40735e815fec88ecb5e350538e3411efd5bb47743792ec82ec",
+    "part_written": true
+   }
+  },
+  "prediction_written": true,
+  "artifact_demonstrated": true
+ },
+ "validation_fixed_m": {
+  "exit": 0,
+  "seconds": 234.6,
+  "first_n": 5,
+  "per_context": {
+   "A": {
+    "rows": 2000,
+    "differing_entries": 0,
+    "rows_identical": true,
+    "m_mode": "fixed_explicit_validation_only",
+    "m": 1.54
+   },
+   "B": {
+    "rows": 2000,
+    "differing_entries": 0,
+    "rows_identical": true,
+    "m_mode": "fixed_explicit_validation_only",
+    "m": 1.595
+   },
+   "C": {
+    "rows": 2000,
+    "differing_entries": 0,
+    "rows_identical": true,
+    "m_mode": "fixed_explicit_validation_only",
+    "m": 1.6607
+   }
+  }
+ },
+ "verdict": "PASS"
+}

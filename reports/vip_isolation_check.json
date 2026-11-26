@@ -1,0 +1,91 @@
+{
+ "scan": {
+  "files": 37,
+  "hits": []
+ },
+ "imports": {
+  "modules_loaded": 637,
+  "from_vcc_exp_or_vip": [],
+  "roots": [
+   "/home/user/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11",
+   "/home/user/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/ctypes",
+   "/home/user/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/importlib",
+   "/home/user/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/logging",
+   "/home/user/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/unittest",
+   "/home/user/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/zoneinfo",
+   "/home/user/vcc_mock_rehearsal/scripts",
+   "/home/user/vcc_mock_rehearsal/scripts/production",
+   "/home/user/vcc_mock_rehearsal/src/vcc2026",
+   "/home/user/vcc_mock_rehearsal/src/vcc2026/production",
+   "/home/user/vcc_mock_rehearsal/src/vcc2026/production/adapters"
+  ]
+ },
+ "memory": {
+  "cgroup": "/init.scope",
+  "cgroup_memory_high": "max",
+  "user_manager_defaults": [],
+  "production_resources": {
+   "launcher": "systemd-run --user --scope",
+   "memory_high": "none",
+   "oom_policy": "continue",
+   "stages": {
+    "dmat": {
+     "memory_max": "23G",
+     "memory_swap_max": "8G"
+    },
+    "render": {
+     "memory_max": "23G",
+     "memory_swap_max": "8G"
+    },
+    "prep": {
+     "memory_max": "none",
+     "memory_swap_max": "none"
+    }
+   }
+  }
+ },
+ "environment": {
+  "env_files": [],
+  "vip_or_r_env_var_names": []
+ },
+ "cache": {
+  "registry_files": [
+   "configs/datasets.yaml",
+   "configs/canonical_genes.yaml",
+   "data/processed/orion/pseudobulk.parquet",
+   "data/interim/replogle_k562_gwps_bulk_shrinkable.parquet",
+   "data/interim/replogle_k562_gwps_bulk_delta.parquet",
+   "data/interim/replogle_k562_gwps_bulk_ntc_cpm_axis.npy",
+   "reports/pds_topline_weights_official.json",
+   "data/external/ensembl_gtf/Homo_sapiens.GRCh38.110.gtf.gz"
+  ],
+  "key_fields": [
+   "stage",
+   "spec_sha256",
+   "context_id",
+   "target_list_sha256",
+   "gene_axis_sha256",
+   "control_sha256",
+   "source_registry_sha256",
+   "model_config_sha256",
+   "neighbor_policy_version",
+   "neighbor_table_sha256",
+   "git_sha",
+   "stage_code_sha256",
+   "upstream"
+  ],
+  "vip_entries": []
+ },
+ "vip_status": "closed_rejected_reproducibility",
+ "checks": {
+  "no_vip_reference_in_production_files": true,
+  "no_vip_or_vcc_exp_imports": true,
+  "no_inherited_memory_high": true,
+  "production_resources_independent": true,
+  "no_shared_env_files": true,
+  "no_vip_or_r_env_vars": true,
+  "no_vip_in_cache_keys_or_registry": true,
+  "vip_status_closed_rejected_reproducibility": true
+ },
+ "verdict": "PASS"
+}

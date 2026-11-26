@@ -1,0 +1,420 @@
+{
+ "schema": "A1_state smoke_report v1",
+ "date": "2026-10-17",
+ "data": "SYNTHETIC only (no production / challenge data used)",
+ "verdict": {
+  "smoke_mechanics": "PASS (with 1 env workaround for infer/resume)",
+  "perturbation_signal_learned_in_budget": "NO (300-500 steps toy model; not a quality claim)",
+  "local_full_training": "INFEASIBLE (CPU)"
+ },
+ "package": {
+  "name": "arc-state",
+  "version_installed": "0.11.1 (PyPI latest; tag v0.11.1 = cc22e694f9d16b2a817fc91d115d58650b69c745)",
+  "repo_main_commit": "9bbfe78a434a55205e4de834e1ea99f85f7a3add (pyproject 0.11.3, unreleased on PyPI)",
+  "python": "3.11.16",
+  "torch": "2.14.1+cpu",
+  "lightning": "2.6.6",
+  "cell-load": "0.10.4",
+  "cell-eval": "0.8.2",
+  "transformers": "5.20.1",
+  "anndata": "0.12.19",
+  "numpy": "2.4.6",
+  "n_packages": 152
+ },
+ "install_footprint": {
+  "download_bytes_wheels_VERIFIED_from_index": 587357578,
+  "download_mb": 587.4,
+  "torch_cpu_wheel_mb": 196.2,
+  "venv_on_disk_gib_VERIFIED_du": 2.2,
+  "uv_cache_mb": 60,
+  "under_3GB_cap": true,
+  "install_wall_s": 21.33,
+  "pretrained_weights_downloaded": false
+ },
+ "synthetic_dataset": {
+  "cells": 2250,
+  "genes": 400,
+  "cell_types": [
+   "ctA",
+   "ctB",
+   "ctC"
+  ],
+  "perturbations": 15,
+  "control_label": "non-targeting",
+  "cells_per_pert_per_ct": 40,
+  "controls_per_ct": 150,
+  "integer_counts": true,
+  "median_umi": 2994.5,
+  "seed": 20261017,
+  "obs_columns": {
+   "pert_col": "target_gene",
+   "cell_type_key": "cell_type",
+   "batch_col": "batch_var"
+  },
+  "sha256_raw_h5ad": "e972c3ab4f9bdba5463bb77d18ad48143e984f1b2fb14951c21e1ac17f312b40"
+ },
+ "split_toml": {
+  "zeroshot": {
+   "synth.ctC": "test"
+  },
+  "fewshot": {
+   "synth.ctA": {
+    "val": [
+     "SG0013",
+     "SG0014"
+    ]
+   }
+  }
+ },
+ "train_config": {
+  "model": "state_sm + overrides (hidden_dim 64, cell_set_len 16, 2 layers, 4 heads, intermediate 128)",
+  "output_space": "all",
+  "embed_key": null,
+  "batch_size": 4,
+  "max_steps": 300,
+  "lr": "1e-4 (default)",
+  "threads": 4,
+  "num_workers": 0,
+  "n_params": 2248402
+ },
+ "steps": {
+  "preprocess_train": {
+   "wall_s": 6.78,
+   "peak_rss_gib": 0.667,
+   "exit": 0
+  },
+  "train_runA_seed42_300": {
+   "wall_s": 30.09,
+   "peak_rss_gib": 0.703,
+   "exit": 0
+  },
+  "train_runB_seed42_300": {
+   "wall_s": 29.83,
+   "peak_rss_gib": 0.701,
+   "exit": 0
+  },
+  "train_runC_seed7_300": {
+   "wall_s": 29.81,
+   "peak_rss_gib": 0.702,
+   "exit": 0
+  },
+  "train_runD_seed42_500_lr1e-3": {
+   "wall_s": 68.18,
+   "peak_rss_gib": 0.701,
+   "exit": 0
+  },
+  "train_resume_from_last_300_to_400": {
+   "wall_s": 14.95,
+   "peak_rss_gib": 0.701,
+   "exit": 0
+  },
+  "predict_test_split": {
+   "wall_s": 6.93,
+   "peak_rss_gib": 0.782,
+   "exit": 0
+  },
+  "infer_runA_1": {
+   "wall_s": 7.78,
+   "peak_rss_gib": 0.735,
+   "exit": 0
+  },
+  "infer_runA_2": {
+   "wall_s": 6.18,
+   "peak_rss_gib": 0.735,
+   "exit": 0
+  },
+  "infer_runB": {
+   "wall_s": 5.93,
+   "peak_rss_gib": 0.735,
+   "exit": 0
+  },
+  "infer_runC": {
+   "wall_s": 6.18,
+   "peak_rss_gib": 0.735,
+   "exit": 0
+  }
+ },
+ "loss_runA": {
+  "train_step49": 17.23,
+  "train_step299": 7.43,
+  "val_step99": 12.27,
+  "val_step299": 8.72
+ },
+ "loss_runD_lr1e-3": {
+  "train_step49": 7.18,
+  "train_step499": 2.31,
+  "val_step99": 4.97,
+  "val_step499": 2.43
+ },
+ "determinism": {
+  "same_seed_weights": {
+   "n_tensors": 42,
+   "n_tensors_bitwise_equal": 42,
+   "max_abs_param_diff": 0.0,
+   "loss_curve_equal": true,
+   "loss_a_last": "7.434879302978516",
+   "loss_b_last": "7.434879302978516",
+   "global_step": [
+    300,
+    300
+   ],
+   "ckpt_top_keys": [
+    "callbacks",
+    "epoch",
+    "global_step",
+    "hparams_name",
+    "hyper_parameters",
+    "loops",
+    "lr_schedulers",
+    "optimizer_states",
+    "pytorch-lightning_version",
+    "state_dict"
+   ],
+   "hparam_keys_differing": [],
+   "n_params": 2248402
+  },
+  "different_seed_weights": {
+   "n_tensors": 42,
+   "n_tensors_bitwise_equal": 1,
+   "max_abs_param_diff": 0.47661662101745605,
+   "loss_curve_equal": false,
+   "loss_a_last": "7.434879302978516",
+   "loss_b_last": "7.365291118621826",
+   "global_step": [
+    300,
+    300
+   ],
+   "ckpt_top_keys": [
+    "callbacks",
+    "epoch",
+    "global_step",
+    "hparams_name",
+    "hyper_parameters",
+    "loops",
+    "lr_schedulers",
+    "optimizer_states",
+    "pytorch-lightning_version",
+    "state_dict"
+   ],
+   "hparam_keys_differing": [
+    "train_seed"
+   ],
+   "n_params": 2248402
+  },
+  "infer_same_ckpt_same_seed_bitwise_equal": true,
+  "infer_retrained_same_seed_bitwise_equal": true,
+  "infer_diff_seed_max_abs_diff": 5.760895729064941,
+  "scope": "CPU, 4 threads, num_workers=0; GPU determinism UNVERIFIED",
+  "note": "checkpoint FILE sha256 differs between same-seed runs (embedded run paths/names); all 42 weight tensors bitwise equal"
+ },
+ "outputs": {
+  "infer": {
+   "shape": [
+    750,
+    400
+   ],
+   "gene_axis_equals_input_order": true,
+   "n_genes_out": 400,
+   "labels": {
+    "SG0000": 40,
+    "SG0001": 40,
+    "SG0002": 40,
+    "SG0003": 40,
+    "SG0004": 40,
+    "SG0005": 40,
+    "SG0006": 40,
+    "SG0007": 40,
+    "SG0008": 40,
+    "SG0009": 40,
+    "SG0010": 40,
+    "SG0011": 40,
+    "SG0012": 40,
+    "SG0013": 40,
+    "SG0014": 40,
+    "non-targeting": 150
+   },
+   "cell_types": [
+    "ctC"
+   ],
+   "all_targets_present": true,
+   "nan_inf": 0,
+   "min_max": [
+    0.0,
+    7.057736396789551
+   ],
+   "obs_order_equal(a1,b1)": true
+  },
+  "predict": {
+   "shape": [
+    750,
+    400
+   ],
+   "gene_axis_equals_input_order": false,
+   "pred_real_same_axis": true,
+   "cell_types": [
+    "ctC"
+   ],
+   "labels": {
+    "SG0000": 40,
+    "SG0001": 40,
+    "SG0002": 40,
+    "SG0003": 40,
+    "SG0004": 40,
+    "SG0005": 40,
+    "SG0006": 40,
+    "SG0007": 40,
+    "SG0008": 40,
+    "SG0009": 40,
+    "SG0010": 40,
+    "SG0011": 40,
+    "SG0012": 40,
+    "SG0013": 40,
+    "SG0014": 40,
+    "non-targeting": 150
+   },
+   "obs_columns": [
+    "target_gene",
+    "cell_type",
+    "batch_var",
+    "pert_cell_barcode",
+    "ctrl_cell_barcode"
+   ]
+  },
+  "predict_gene_axis_note": "adata_pred/adata_real written WITHOUT gene names (var index '0'..'399'); column order = var_dims.pkl['gene_names'] = input order; X clipped to [0,14]"
+ },
+ "split_leakage": {
+  "train": {
+   "n_cells": 1570,
+   "by_celltype_pert_vs_ctrl": {
+    "ctA": {
+     "pert": 520,
+     "ctrl": 150
+    },
+    "ctB": {
+     "pert": 600,
+     "ctrl": 150
+    },
+    "ctC": {
+     "pert": 0,
+     "ctrl": 150
+    }
+   }
+  },
+  "val": {
+   "n_cells": 230,
+   "by_celltype_pert_vs_ctrl": {
+    "ctA": {
+     "pert": 80,
+     "ctrl": 150
+    },
+    "ctB": {
+     "pert": 0,
+     "ctrl": 0
+    },
+    "ctC": {
+     "pert": 0,
+     "ctrl": 0
+    }
+   }
+  },
+  "test": {
+   "n_cells": 750,
+   "by_celltype_pert_vs_ctrl": {
+    "ctA": {
+     "pert": 0,
+     "ctrl": 0
+    },
+    "ctB": {
+     "pert": 0,
+     "ctrl": 0
+    },
+    "ctC": {
+     "pert": 600,
+     "ctrl": 150
+    }
+   }
+  },
+  "leak_heldout_context_perturbed_cells_in_train": 0,
+  "heldout_context_control_cells_in_train": 150,
+  "leak_fewshot_val_perts_ctA_in_train": 0,
+  "val_targets_still_trained_in_other_contexts": 80,
+  "test_index_overlap_train": 150
+ },
+ "split_leakage_note": "zeroshot context: all its CONTROL cells go to train by design (context embedding); its perturbed cells are test only. fewshot: listed perts removed from that context's train only; controls shared across train/val/test (test_index_overlap_train=150 are ctC controls). If no val split exists, cell-load validates on TEST and best.ckpt is chosen by val_loss.",
+ "checkpoint_reload": {
+  "official_class_load_ok": true,
+  "state_dict_identical_after_reload": true,
+  "resume_global_steps": {
+   "final": 300,
+   "last": 300,
+   "best": 300,
+   "last-v1": 400,
+   "best-v1": 400
+  }
+ },
+ "checkpoint_reload_issues": [
+  "state tx infer (0.11.1, and main 9bbfe78) calls load_from_checkpoint without weights_only -> torch 2.14 default weights_only=True -> UnpicklingError (numpy scalar global) on its OWN checkpoint. Workaround used: TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD=1 (own checkpoints only). state tx predict passes weights_only=False and works.",
+  "state tx train resume from last.ckpt hits the same error; with the env workaround it resumes, but Lightning writes last-v1.ckpt/best-v1.ckpt (step 400) while final.ckpt and last.ckpt stay at step 300 (stale)."
+ ],
+ "synthetic_signal_check_informational": {
+  "runA_300_steps": {
+   "ctB": {
+    "median_cosine": 0.004092759918421507,
+    "median_centered_cosine": 0.014415843412280083,
+    "pred_kd_median": -0.004029393196105957,
+    "real_kd_median": -1.0149341821670532,
+    "n_kd_negative": 8
+   },
+   "ctC": {
+    "median_cosine": 0.006296293810009956,
+    "median_centered_cosine": -0.006508830934762955,
+    "pred_kd_median": 0.00029098987579345703,
+    "real_kd_median": -0.9915896058082581,
+    "n_kd_negative": 4
+   }
+  },
+  "runD_500_steps_lr1e-3": {
+   "ctB": {
+    "median_cosine": 0.017016524448990822,
+    "median_centered_cosine": 0.009546115063130856,
+    "pred_kd_median": -0.007397770881652832,
+    "real_kd_median": -1.0149341821670532,
+    "n_kd_negative": 9
+   },
+   "ctC": {
+    "median_cosine": 0.004063617438077927,
+    "median_centered_cosine": -0.031139757484197617,
+    "pred_kd_median": 0.0,
+    "real_kd_median": -0.9915896058082581,
+    "n_kd_negative": 7
+   }
+  },
+  "interpretation": "loss decreases but per-perturbation effects are NOT recovered within 300-500 toy steps (median cosine ~0, KD not reproduced). Mechanics only; learnability on real data UNVERIFIED."
+ },
+ "cpu_throughput_probe": {
+  "what": "VCC-tutorial-size model (model=state_sm: hidden 672, cell_set_len 128, 4 layers; 163M params, 142M trainable) on SYNTHETIC 2,560 cells x 18,533 genes, batch 16, output_space all, 8 threads; NOT training",
+  "probe1_30_steps": {
+   "wall_s": 315.02,
+   "peak_rss_gib": 5.379,
+   "exit": 0,
+   "progress_bar_rate_it_s": 0.35,
+   "load_avg_1min_range": "6-12"
+  },
+  "probe2_20_steps": {
+   "wall_s": 561.85,
+   "peak_rss_gib": 5.686,
+   "exit": 0,
+   "progress_bar_rate_it_s": 0.07,
+   "load_avg_1min_range": "14-21"
+  },
+  "flops_per_step_VERIFIED": 1747000000000.0,
+  "official_tutorial_flops_per_batch_VERIFIED": 1727000000000.0,
+  "checkpoint_size_bytes_with_optimizer": 1795459491,
+  "probe_checkpoints_deleted": true
+ },
+ "disk": {
+  "sandbox_total_gib_after_cleanup": 2.6,
+  "smoke_runs_mb": 176
+ },
+ "resource_rule": "every job ran under systemd-run --user --scope -p MemoryMax=6G -p MemorySwapMax=2G"
+}

@@ -1,0 +1,153 @@
+{
+  "status": "COMPLETE_STATIC_AUDIT",
+  "created_utc": "2026-10-19T05:50:45.259065+00:00",
+  "first_measured_snapshot_utc": "2026-10-19T05:50:08.190373+00:00",
+  "task_start_utc": "UNKNOWN (not captured at receipt)",
+  "conclusions": {
+    "worker_source_identity": "UNKNOWN",
+    "semantic_patch": "UNKNOWN",
+    "harmless_patch": "UNKNOWN",
+    "historical_overlap": "VERIFIED",
+    "prior_authorization": "UNKNOWN"
+  },
+  "commands": [
+    "python3 stdlib: stat/hash a2_sealed.py, linear_tensor_pb.py, selection_frozen.json, run_worker.sh; inspect all fixed select JSONL row-key schemas",
+    "rg -n static code/docs/fixed W1-W5/F3_HCT116/F2_HEK293T logs for timeline/fingerprint/lock evidence",
+    "sed static model.fingerprint and cmd_select_task; cat fixed W1-W5 logs",
+    "python3 stdlib: exclusive-create timeline audit and worklog"
+  ],
+  "reads": [
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/a2_sealed.py",
+      "sha256": "a5999c54266fc19cfa6e98c309043adb3bd8a2ed3dd077adce206cb69ad342aa",
+      "bytes": 21835
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/linear_tensor_pb.py",
+      "sha256": "4b78926acec9c523f419dc2acc589b9b2df32d9823f728da0184861abd2f8966",
+      "bytes": 76517
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/selection_frozen.json",
+      "sha256": "ed3536db9c8de8e082757c8e59edb1a511027826be467d86b1eb2b3f089b3de4",
+      "bytes": 16332
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/DESIGN.md",
+      "sha256": "504596eda45c3d873c3a7d7fbb8f6c9bd12b80af06596afab390d4255cfe8a47",
+      "bytes": 21752
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/run_worker.sh",
+      "sha256": "ba7553941bf584841b600adaee79e609a7989c05357ea46631129765b79e9074",
+      "bytes": 660
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/logs/W1.log",
+      "sha256": "5d774ff5da4ad7b03e710d5c8576c573bc327d81479d756695cb1d64cc3befe5",
+      "bytes": 206
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/logs/W2.log",
+      "sha256": "c58b5c18349521dceaba87ee207cb4fe091e631972c1fc25be033b14ca8174f0",
+      "bytes": 208
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/logs/W3.log",
+      "sha256": "83fc6547347286d2e61c672c370666ca114d38cdf7e23caeb954f92da3effee2",
+      "bytes": 192
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/logs/W4.log",
+      "sha256": "75bfa0c86afb745cea29247417ca92ac75cf4e84afbf51191b7b2e4bb1b177b8",
+      "bytes": 212
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/logs/W5.log",
+      "sha256": "08072e9625c35492bb5c46a075859719c47fcff154d7b4e44f004a4527048bd3",
+      "bytes": 265
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/logs/F3__HCT116.log",
+      "sha256": "4ee4c6714c76b86e3d6d54f59e1f68c4c4847df74e49ca9b20d83bc28c3ba2b8",
+      "bytes": 2074
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/logs/F2__HEK293T.log",
+      "sha256": "cd026dd4c195a7b552ac6c0d265dc453db6c101b7eb1289ca982aa33773a1952",
+      "bytes": 1975
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/select/F1__HCT116.jsonl",
+      "sha256": "7dbbd0152ad7a20100a298969d5e9b1f68fa449b58a3c5a0c13f32fe3681d5b9",
+      "bytes": 222816
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/select/F1__HEK293T.jsonl",
+      "sha256": "dbd34d5b1855d7a0429c1d940d8ce914730b88d7c720dd985f39cd77a313428a",
+      "bytes": 223215
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/select/F1__RPE1.jsonl",
+      "sha256": "d9ba2411cb3a6d475f8906990fbc2d2ba793eafe5d66f1a6499717db5aefdc13",
+      "bytes": 220852
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/select/F2__HEK293T.jsonl",
+      "sha256": "6e2888efed918f5342a466ae58c46e2e4ff1959978a806019d1986b136035a57",
+      "bytes": 223204
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/select/F2__K562_essential.jsonl",
+      "sha256": "3d03202d3e048d57f74416ae1feda1941670bbe4fb94f01e5a18311a009344c3",
+      "bytes": 224351
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/select/F2__RPE1.jsonl",
+      "sha256": "7b4b3704daaf41f36cbb343815909654a1a0c556b32fb4db00263fa401569f7a",
+      "bytes": 220913
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/select/F3__HCT116.jsonl",
+      "sha256": "b79c0d523fa291f4c0a50bdb1b1441c95e222c939dab5a6546f425d921bdd560",
+      "bytes": 222783
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/select/F3__K562_essential.jsonl",
+      "sha256": "2b35a66d21b98adc208d045e41a200d2fd3ec5caca39462bfe23858cd0e26a5a",
+      "bytes": 224277
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/select/F3__RPE1.jsonl",
+      "sha256": "e4d27b52e745f860a82084e9f50a77db34584ed11ae7bfd67e34aafe02d5534a",
+      "bytes": 220804
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/select/F4__HCT116.jsonl",
+      "sha256": "106c3e9ed8b89d497a7e819be6e82fd8d1a9c5518ba03ce647d2d40528e07f6c",
+      "bytes": 223163
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/select/F4__HEK293T.jsonl",
+      "sha256": "3e0345de29797d0ac4614d74e48e693596fbf7aec1279a2d63e192b9c70f175c",
+      "bytes": 223469
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/work/select/F4__K562_essential.jsonl",
+      "sha256": "cd5b76844fb8fb794355f22a4ceeff1eb3a1c3d0614cab4ff2482a590de85b5f",
+      "bytes": 224258
+    }
+  ],
+  "live_decide_reads": 0,
+  "new_heavy_jobs": 0,
+  "safe_mutations": 0,
+  "module_imports": "stdlib only",
+  "snapshot_script_elapsed_s": 0.12961555500078248,
+  "snapshot_script_max_rss_kib": 20184,
+  "final_writer_elapsed_s": 0.0024850539994076826,
+  "final_writer_max_rss_kib": 17544,
+  "writes": [
+    "/home/user/vcc/reports/multi_agent_scoreup/round_02_020_sprint/codex_handoff_20261019T051654Z/SOURCE_TIMELINE_AUDIT.md",
+    "/home/user/vcc/reports/multi_agent_scoreup/round_02_020_sprint/codex_handoff_20261019T051654Z/source_timeline_audit_1792389045259057927.json"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+ "mode": "full",
+ "stage": "prep",
+ "label": "J_prep",
+ "started": "2026-10-27T09:03:57+09:00",
+ "preflight": {
+  "swap_free_gib": 47.47836685180664,
+  "disk_free_gib": 449.33212661743164,
+  "tmp_empty": true,
+  "ac_online": true,
+  "other_heavy": [],
+  "state": "READY_FOR_PREP"
+ },
+ "watchdog_sha256": "3fb2b3f738227b9bf08f50ec1061c94170a1b9d12f16f0e8ea84cfb3619522a5",
+ "thresholds": {
+  "E_PSI_FULL": 50.0,
+  "E_PSI_SECONDS": 300,
+  "GAP_S": 30.0,
+  "F_WINDOW_S": 1800,
+  "F_CPU_S": 60.0,
+  "F_IO_BYTES": 67108864,
+  "F_SWAP_GROW": 268435456.0,
+  "SWAP_STOP": 4.0
+ },
+ "patterns": {
+  "vcc-mock-def-full-prep-*.scope": "vcc-official-final-safe-v1-prep-*.scope",
+  "vcc-mockdef-J-prep-attempt2-*.scope": "vcc-finalsafe-J-prep-*.scope"
+ },
+ "wrapper_sha256": "a683d295be7abbcf05e6a8bf51a133b2aa5bed73e8d6252a4906077c2fb9c4c7",
+ "vcc": "/home/user/vcc_final_official/data/interim/production_runs/official_final_safe_v1/prep/prediction.vcc",
+ "original_a2_watch_bytecode_sha256": "775414bb743bfc0588607fc16358d719c220b6a87bb17be35339bdf54ab443f0",
+ "watch": {
+  "started": "2026-10-27T09:03:57+09:00",
+  "stops": [],
+  "observed": [
+   {
+    "at": "2026-10-27T09:05:22+09:00",
+    "code": "SWAP_GT_4GIB",
+    "message": "prep scope swap peak 4.58 GiB (J rule: OBSERVED, not a STOP)"
+   },
+   {
+    "at": "2026-10-27T09:05:52+09:00",
+    "code": "MEMAVAILABLE_LT_1GIB",
+    "message": "MemAvailable 0.74 GiB (OBSERVED only)"
+   }
+  ],
+  "peak_rss_gib": 22.685916900634766,
+  "peak_mem_gib": 22.86654281616211,
+  "peak_swap_scope_gib": 31.84900665283203,
+  "peak_sys_swap_used_gib": 32.5877799987793,
+  "min_swap_free_gib": 15.412220001220703,
+  "min_mem_available_gib": 0.264617919921875,
+  "psi_peak": {
+   "some_avg10": 46.53,
+   "some_avg60": 25.3,
+   "some_avg300": 8.92,
+   "full_avg10": 46.53,
+   "full_avg60": 25.3,
+   "full_avg300": 8.92
+  },
+  "psi_full60_ge50_longest_s": 0.0,
+  "mem_available_lt1_seconds": 420.3692558779999,
+  "scopes_seen": [
+   "vcc-official-final-safe-v1-prep-090416.scope"
+  ],
+  "wrapper_rc": 0,
+  "finished": "2026-10-27T09:24:03+09:00",
+  "elapsed_wall_s": 1205.8,
+  "elapsed_monotonic_s": 1205.8,
+  "journal_oom_lines": [],
+  "journal_clock_jump_lines": [],
+  "cumulative_tree": {
+   "rchar": 124537887162,
+   "wchar": 70327856376,
+   "read_bytes": 283217534976,
+   "write_bytes": 70338351104,
+   "cpu_s": 798.0600000000001
+  },
+  "cgroup_cpu_usage_s": 805.009788
+ },
+ "unknown_scope_patterns": [],
+ "finished": "2026-10-27T09:24:03+09:00",
+ "vcc_sha256": "6a477008fb302764c47697d59fd69311c23c70a0ea3b5d26b298e7e3426c71c1",
+ "status": "PASS"
+}

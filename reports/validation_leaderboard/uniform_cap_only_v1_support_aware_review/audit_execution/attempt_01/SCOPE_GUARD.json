@@ -1,0 +1,51 @@
+{
+  "status": "PASS_BEFORE_EXEC",
+  "unit": "uniform-cap-only-v1-audit-output-20261020t015230-d4b324bd.scope",
+  "self_cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/uniform-cap-only-v1-audit-output-20261020t015230-d4b324bd.scope",
+  "effective": {
+    "memory.max": 6442450944,
+    "memory.swap.max": 2147483648,
+    "memory.high": "max"
+  },
+  "ancestors": [
+    {
+      "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/uniform-cap-only-v1-audit-output-20261020t015230-d4b324bd.scope",
+      "memory.max": "6442450944",
+      "memory.swap.max": "2147483648",
+      "memory.high": "max"
+    },
+    {
+      "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice",
+      "memory.max": "max",
+      "memory.swap.max": "max",
+      "memory.high": "max"
+    },
+    {
+      "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service",
+      "memory.max": "max",
+      "memory.swap.max": "max",
+      "memory.high": "max"
+    },
+    {
+      "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice",
+      "memory.max": "max",
+      "memory.swap.max": "max",
+      "memory.high": "max"
+    },
+    {
+      "cgroup": "/sys/fs/cgroup/user.slice",
+      "memory.max": "max",
+      "memory.swap.max": "max",
+      "memory.high": "max"
+    }
+  ],
+  "audit_exec_attempted": true,
+  "utc": "2026-10-20T01:52:33.908881+00:00",
+  "command": [
+    "/home/user/vcc/.venv-ce/bin/python3",
+    "-B",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/support_aware_audit.py",
+    "--source-manifest-sha256",
+    "123c77e0313e6b9bedb08fd394cfc1d8d80ba95a0e35233d28420cbfc371f129"
+  ]
+}

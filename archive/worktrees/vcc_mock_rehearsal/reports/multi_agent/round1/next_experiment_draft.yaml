@@ -1,0 +1,39 @@
+# DRAFT — next experiment proposal from Round 1. Status: REQUIRES HUMAN APPROVAL. Nothing here is approved or started.
+draft_id: R2-A-preflight-zero-download
+status: DRAFT_REQUIRES_APPROVAL
+created: 2026-10-17
+based_on: [COORDINATOR_SYNTHESIS.md, candidate_scorecard.yaml]
+candidate: A_kolf2_1j
+verdict_at_draft: GO_METADATA_ONLY_PREFLIGHT
+safe_baseline: unchanged (production profile, git 2745444, resolved spec b99746de…)
+forbidden_in_this_draft: [heavy download, source integration, candidate code, D build, render, prep, validation submit, final submit, commits]
+
+preconditions_for_the_human:            # answers needed before any A step beyond zero-download
+  - question: "Will final D/E/F scores be visible before 11/5, and does the validation board stay open after 10/22?"
+    why: "if neither, every candidate is a blind bet; A/B effectively POST_FINAL"
+  - question: "Do the VCC 2026 rules allow external datasets such as KOLF2.1J?"
+  - question: "Data route if A survives 10/22: full 189 GB file / ~21 MB viewer rows (sign-only) / none (strong 46.7 GB not preferred)?"
+  - question: "Kill date: file on disk + MD5-verified by 10/24 (Coordinator) or 10/29 (A5)?"
+  - question: "Disk: data/ is ~400 GB, over the CLAUDE.md 200 GB stop-and-ask line; approve or free space?"
+  - question: "May the stale 0-byte data/raw/KOLF/KOLF_data.h5ad be removed?"
+
+steps_zero_download:                    # run on 2026-10-22 after the final release, minutes, local files only
+  - id: S1
+    action: "final-panel coverage of KOLF from files already on disk (raw_metadata/github_gene_ids.txt, viewer perts index, mde.json strong list), overall and for final targets K562-GWPS lacks"
+    output: kolf_final_panel_coverage.json
+  - id: S2
+    action: "context identity check on the D/E/F control cells: pluripotency marker expression (POU5F1, NANOG, LIN28A, DNMT3B, ...) vs A/B/C controls"
+    output: def_context_identity.json
+  - id: S3
+    action: "write the pre-registered gate file with thresholds SET BY THE HUMAN (none invented here)"
+    gate_fields: [min_final_coverage_of_k562_gaps, min_strong_overlap_if_strong_route, pluripotent_context_required_for_co_equal_vote, kolf_weight_rule, kill_date]
+
+decision_after_S1_S3:
+  pass: "propose (not start) one single-variable A experiment with a pre-registered prediction and decision rule, after the safety-net final entry is published"
+  fail: "A -> POST_FINAL; B -> POST_FINAL (auto)"
+
+optional_items_each_needing_separate_approval:
+  - "one recorded headers-only access probe (saves headers; no body) to settle the WAF/S3 question"
+  - "~21 MB HTTP-range fetch of viewer rows for panel targets: sign/rank agreement with K562/Orion/H1 (scale-free metric), R3-like self-target look; not a production source"
+
+not_proposed: [B (HOLD), C (POST_FINAL), any validation submission (remaining slot unused)]

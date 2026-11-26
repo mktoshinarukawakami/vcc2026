@@ -1,0 +1,15 @@
+# genome_wide_filtered.rds download record (section B) — ONLY this file; binA/binB/binC NOT fetched
+source: Zenodo record 18460279, https://zenodo.org/api/records/18460279/files/genome_wide_filtered.rds/content
+local path: data/raw/vip_k562/genome_wide_filtered.rds (main repo data/raw; gitignored, never committed)
+method: 16 parallel HTTP byte-range segments (HTTP 206 only appended), concatenated, then size+MD5 checked
+        (single-stream curl was throttled at ~0.4 MiB/s; that partial file was deleted before restarting)
+attempts: 1 (no mismatch, no retry needed)
+finished: 2026-10-14T06:16:10+09:00
+size_bytes: 3611371127   (expected 3611371127)
+md5: ac52c41233fc7a5a5c3810e0a075007f   (expected ac52c41233fc7a5a5c3810e0a075007f) -> MATCH
+sha256: 8012b3ac300034bb0ce6b22dfd258b1cc9581699bf93bfe7b0c52a8c4dbd9fe1
+fetch log:
+[2026-10-14T06:05:55+09:00] attempt 1 start (16 segments)
+[2026-10-14T06:16:10+09:00] attempt 1 size=3611371127 md5=ac52c41233fc7a5a5c3810e0a075007f
+[2026-10-14T06:16:10+09:00] MD5_OK sha256=8012b3ac300034bb0ce6b22dfd258b1cc9581699bf93bfe7b0c52a8c4dbd9fe1
+STATUS=OK

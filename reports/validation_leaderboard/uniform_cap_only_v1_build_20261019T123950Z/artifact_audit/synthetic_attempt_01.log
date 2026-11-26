@@ -1,0 +1,42 @@
+test_bad_zstd_and_extra_bad_frame_fail (test_audit_vcc.ArchiveTests.test_bad_zstd_and_extra_bad_frame_fail) ... ok
+test_decompression_ceiling_preserves_bounded_partial (test_audit_vcc.ArchiveTests.test_decompression_ceiling_preserves_bounded_partial) ... ERROR
+test_duplicate_and_traversal_and_extra_members_rejected (test_audit_vcc.ArchiveTests.test_duplicate_and_traversal_and_extra_members_rejected) ... ok
+test_duplicate_json_keys_and_nonfinite_json_rejected (test_audit_vcc.ArchiveTests.test_duplicate_json_keys_and_nonfinite_json_rejected) ... ok
+test_existing_decoded_file_never_overwritten (test_audit_vcc.ArchiveTests.test_existing_decoded_file_never_overwritten) ... ok
+test_extended_and_oversized_metadata_rejected (test_audit_vcc.ArchiveTests.test_extended_and_oversized_metadata_rejected) ... ok
+test_member_order_does_not_matter (test_audit_vcc.ArchiveTests.test_member_order_does_not_matter) ... ok
+test_missing_payload_rejected (test_audit_vcc.ArchiveTests.test_missing_payload_rejected) ... ok
+test_nonzero_tar_tail_and_missing_end_markers_rejected (test_audit_vcc.ArchiveTests.test_nonzero_tar_tail_and_missing_end_markers_rejected) ... ok
+test_symlink_hardlink_and_directory_rejected (test_audit_vcc.ArchiveTests.test_symlink_hardlink_and_directory_rejected) ... ok
+test_valid_archive_decodes_and_hashes (test_audit_vcc.ArchiveTests.test_valid_archive_decodes_and_hashes) ... ok
+test_bad_header_and_disk_shortfall_rejected (test_audit_vcc.MetadataTests.test_bad_header_and_disk_shortfall_rejected) ... ok
+test_byte_ceiling_uses_header_and_bounds_metadata (test_audit_vcc.MetadataTests.test_byte_ceiling_uses_header_and_bounds_metadata) ... ok
+test_exact_metadata_pass (test_audit_vcc.MetadataTests.test_exact_metadata_pass) ... ok
+test_wrong_schema_counts_bools_extra_metadata_rejected (test_audit_vcc.MetadataTests.test_wrong_schema_counts_bools_extra_metadata_rejected) ... ok
+test_block_hash_total_and_nnz_mismatches_fail (test_audit_vcc.PayloadAndFreezeTests.test_block_hash_total_and_nnz_mismatches_fail) ... ok
+test_complete_mini_archive_payload_semantic_block_metadata_parity (test_audit_vcc.PayloadAndFreezeTests.test_complete_mini_archive_payload_semantic_block_metadata_parity) ... ok
+test_decoded_count_change_rejected (test_audit_vcc.PayloadAndFreezeTests.test_decoded_count_change_rejected) ... ok
+test_decoded_nonfinite_fractional_negative_rejected (test_audit_vcc.PayloadAndFreezeTests.test_decoded_nonfinite_fractional_negative_rejected) ... ok
+test_default_cli_never_starts_real_audit (test_audit_vcc.PayloadAndFreezeTests.test_default_cli_never_starts_real_audit) ... ok
+test_freeze_refuses_fail_or_changed_artifact (test_audit_vcc.PayloadAndFreezeTests.test_freeze_refuses_fail_or_changed_artifact) ... ok
+test_freeze_success_creates_complete_and_requires_human_auth (test_audit_vcc.PayloadAndFreezeTests.test_freeze_success_creates_complete_and_requires_human_auth) ... ok
+test_mock_final_auxiliary_metadata_rejected (test_audit_vcc.PayloadAndFreezeTests.test_mock_final_auxiliary_metadata_rejected) ... ok
+
+======================================================================
+ERROR: test_decompression_ceiling_preserves_bounded_partial (test_audit_vcc.ArchiveTests.test_decompression_ceiling_preserves_bounded_partial)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/artifact_audit/test_audit_vcc.py", line 146, in test_decompression_ceiling_preserves_bounded_partial
+    self.decode(ceiling=av.BUFFER + 1)
+  File "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/artifact_audit/test_audit_vcc.py", line 84, in decode
+    return av.decode_archive(self.vcc, self.out, ceiling=kwargs.pop('ceiling', 100000),
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/artifact_audit/audit_vcc.py", line 215, in decode_archive
+    block = reader.read(BUFFER)
+            ^^^^^^^^^^^^^^^^^^^
+zstandard.backend_c.ZstdError: zstd decompress error: Frame requires too much memory for decoding
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.360s
+
+FAILED (errors=1)

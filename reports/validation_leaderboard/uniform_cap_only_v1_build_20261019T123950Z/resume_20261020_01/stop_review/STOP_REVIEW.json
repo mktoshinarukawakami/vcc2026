@@ -1,0 +1,280 @@
+{
+  "schema": "uniform_cap_stop_review/1",
+  "created_utc": "2026-10-20T00:22:49.141073+00:00",
+  "status": "STOP_OUTPUT_SCOPE_AUDIT_FAIL_PREP_PROHIBITED",
+  "evidence_scope": "small persisted receipts plus SHA-matched source review only",
+  "render_status": "PASS",
+  "independent_output_audit": {
+    "status": "FAIL",
+    "eligible_for_prep": false,
+    "failure_type": "AuditStop",
+    "failure": "changed block target set differs from preregistered D changed-target set",
+    "plan_sha256": "68a2aa03fdda876785e36e3e66ce6c9093ed232c795279f00284e272cfa0f162",
+    "submit_count": 0,
+    "upload_count": 0,
+    "checked_utc": "2026-10-20T00:20:40.851065+00:00",
+    "elapsed_s": 177.05914396000026,
+    "maxrss_kib": 246132,
+    "auditor_sha256": "bf8f9fecf24e39287cf831e75aa618f0ef32d8f9859516c9c5daf407ec7c2008",
+    "credentials_read": 0,
+    "auth_calls": 0,
+    "semantic_definition": "6000-row chunks; var UTF8, target TAB context UTF8, CSR int64lens/int32idx/int64data"
+  },
+  "failure_location": {
+    "source": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/audit_prediction.py",
+    "source_sha256": "bf8f9fecf24e39287cf831e75aa618f0ef32d8f9859516c9c5daf407ec7c2008",
+    "function": "compare_blocks",
+    "line": 248,
+    "call_site_line": 423,
+    "failed_condition": "actual per-context changed-block target sets exactly equal preregistered D-changed target sets"
+  },
+  "directly_persisted": {
+    "output_audit_status": "FAIL",
+    "eligible_for_prep": false,
+    "render_process_rc": 0,
+    "prediction_sha256_from_render_completion": "bfa81530c616ed3b1f33d9d07ffc3d1c4c8c8c3d0687e13942b9558d854522a8",
+    "prediction_bytes_from_render_completion": 19202912128,
+    "render_scope_verified_inactive_empty": {
+      "LoadState": "not-found",
+      "ActiveState": "inactive",
+      "ControlGroup": "",
+      "query_returncode": 0
+    },
+    "power_restored_ac_sleep_seconds": 180
+  },
+  "inferred_from_unique_failure_and_pinned_source_order": {
+    "level": "VERIFIED_CONTROL_FLOW_INFERENCE_NOT_SEPARATELY_PERSISTED_SCAN_RECEIPT",
+    "checks_reached_before_failure": [
+      "immutable plan and metadata bindings",
+      "31-object input lock and historical parent evidence checks",
+      "D-changed target seals A0/B91/C94",
+      "production source/spec/legacy input and seed/m/render metadata checks",
+      "full scan returned with900 blocks and360000x18533 shape",
+      "integer nonnegative finite counts and <=1000000 per-cell totals accepted during full scan",
+      "gene/observation/target-context layout matched historical parent",
+      "all900 candidate-parent block identity keys matched before changed-set equality"
+    ],
+    "limits": "This does not provide retained semantic or per-block content values and does not make the whole output audit PASS."
+  },
+  "not_inferable": {
+    "A300_block_equality": "UNKNOWN",
+    "actual_changed_target_sets": "UNKNOWN",
+    "missing_and_extra_target_sets": "UNKNOWN",
+    "whether_any_out_of_scope_change_occurred": "UNKNOWN",
+    "full_semantic_sha256": "UNKNOWN",
+    "true_cause_of_gate_fail": "UNKNOWN"
+  },
+  "lost_diagnostics": {
+    "block_table_persisted": false,
+    "reason": "compare_blocks raises before return; main replaces local scan/comparison with small FAIL receipt and writes BLOCK_AUDIT.tsv only on PASS"
+  },
+  "static_hypothesis_review": {
+    "legacy_collapse": "Context-shared RNG exists, but draws have fixed400-cell permutation and destination shape based on control-derived U mask and target exclusion; count values do not set draw size. No evidence of count-triggered stream drift from this source alone.",
+    "set_gate_ambiguity": "Failure could mean fewer expected targets changed, extra targets changed, or both. Quantization/emitter effects could in principle suppress a D-row change in final counts, but this is UNVERIFIED and not an exemption.",
+    "hypothesis_status": "CAUSE_UNKNOWN_NO_RAW_RESCAN_NO_DIAGNOSIS_PROVEN"
+  },
+  "requested_21_items": [
+    {
+      "item": 1,
+      "name": "live account/quota",
+      "status": "UNKNOWN",
+      "authentication": "NOT_PERFORMED"
+    },
+    {
+      "item": 2,
+      "name": "plan SHA",
+      "status": "VERIFIED_PERSISTED",
+      "value": "68a2aa03fdda876785e36e3e66ce6c9093ed232c795279f00284e272cfa0f162"
+    },
+    {
+      "item": 3,
+      "name": "worktree/HEAD",
+      "status": "VERIFIED_SMALL_METADATA",
+      "worktree": "/home/user/vcc/worktrees/uniform-cap-only-v1",
+      "head": "5b780a8ce50bda5f1c1053a88082d9d73ce1b00c",
+      "branch": "validation/uniform-cap-only-v1"
+    },
+    {
+      "item": 4,
+      "name": "input hashes",
+      "status": "PASSED_BEFORE_FAILURE_BY_PINNED_CONTROL_FLOW",
+      "input_audit_sha256": "ebe755d5592946b98dec07eef07efeef58be2e11133e830365b08b218254b596",
+      "coordinate_audit_sha256": "6a046fd2c00f79bbfd5b633b92b5295e126e8329ad7274521784ec40576b1c20",
+      "fresh_reaudit_performed_in_stop_review": false
+    },
+    {
+      "item": 5,
+      "name": "render preflight",
+      "status": "PASSED_BEFORE_RENDER_BY_SOURCE_AND_COMPLETION",
+      "render_completion_status": "PASS"
+    },
+    {
+      "item": 6,
+      "name": "A equality",
+      "status": "UNKNOWN",
+      "reason": "set-equality gate raised before A-specific assertion; block rows not persisted"
+    },
+    {
+      "item": 7,
+      "name": "B/C scope audit",
+      "status": "FAIL",
+      "expected_changed_targets": {
+        "A": 0,
+        "B": 91,
+        "C": 94
+      },
+      "actual_changed_targets": "UNKNOWN",
+      "missing_expected_targets": "UNKNOWN",
+      "extra_targets": "UNKNOWN",
+      "out_of_scope_changes_present": "UNKNOWN"
+    },
+    {
+      "item": 8,
+      "name": "render resources",
+      "status": "VERIFIED_PERSISTED",
+      "wall_s": 2086.218365412,
+      "resource_sample_peaks": {
+        "memory.current": 22230470656,
+        "memory.peak": 22274314240,
+        "memory.swap.current": 1472942080,
+        "memory.swap.peak": 1472942080,
+        "sampled_process_rss_sum_bytes": 18287849472,
+        "sampled_process_swap_sum_bytes": 1429757952
+      },
+      "journal_memory_summary": [
+        "uniform-cap-only-v1-render-20261019t233638-d6c9af64.scope: Consumed 2h 11min 13.690s CPU time over 34min 43.189s wall clock time, 20.7G memory peak, 1.3G memory swap peak."
+      ],
+      "labels": "cgroup memory.peak is charged memory, not RSS; process RSS/swap sums are sampled lower bounds; journal summaries preserved verbatim"
+    },
+    {
+      "item": 9,
+      "name": "prediction SHA/semantic SHA",
+      "status": "PARTIAL_VERIFIED_PERSISTED",
+      "file_sha256": "bfa81530c616ed3b1f33d9d07ffc3d1c4c8c8c3d0687e13942b9558d854522a8",
+      "prediction_bytes": 19202912128,
+      "full_semantic_sha256": "UNKNOWN",
+      "raw_prediction_rehashed_in_stop_review": false
+    },
+    {
+      "item": 10,
+      "name": "B/claim",
+      "status": "VERIFIED_SMALL_METRIC_RECEIPTS",
+      "per_context": {
+        "A": {
+          "path": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/part_A.metrics.json",
+          "receipt_sha256": "c0aaf0508bc1a1c26571a8679d94713edff84aec1ea31fda10e224cd3acd698a",
+          "values": {
+            "B": 0.2226317370103454,
+            "claim": 0.23376170981941075,
+            "b_over_claim": 0.9523875282326448,
+            "m": 1.54,
+            "n_targets": 300,
+            "collapse_pb_max_diff": 0.0,
+            "negative_counts": 0
+          }
+        },
+        "B": {
+          "path": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/part_B.metrics.json",
+          "receipt_sha256": "ecc1d84113d7d9f556fcceddae06e90b1c268c9c645573b3e3322d116a509d88",
+          "values": {
+            "B": 0.2258046060530988,
+            "claim": 0.23755127165566842,
+            "b_over_claim": 0.9505510304335627,
+            "m": 1.595,
+            "n_targets": 300,
+            "collapse_pb_max_diff": 0.0,
+            "negative_counts": 0
+          }
+        },
+        "C": {
+          "path": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/part_C.metrics.json",
+          "receipt_sha256": "72b3958b1c6d93e0b7d8f3d206b77b4ac7414853d4ebfcbcf288065523aae326",
+          "values": {
+            "B": 0.250742894308441,
+            "claim": 0.263919965069599,
+            "b_over_claim": 0.9500717167885231,
+            "m": 1.6607,
+            "n_targets": 300,
+            "collapse_pb_max_diff": 0.0,
+            "negative_counts": 0
+          }
+        }
+      }
+    },
+    {
+      "item": 11,
+      "name": "prep dry-run",
+      "status": "NOT_RUN_GATE_FAIL"
+    },
+    {
+      "item": 12,
+      "name": "full prep resources",
+      "status": "NOT_RUN_GATE_FAIL"
+    },
+    {
+      "item": 13,
+      "name": ".vcc SHA",
+      "status": "NOT_CREATED"
+    },
+    {
+      "item": 14,
+      "name": "entry ID",
+      "status": "NOT_CREATED"
+    },
+    {
+      "item": 15,
+      "name": "Overall/rank",
+      "status": "NOT_EVALUATED_NO_SUBMISSION"
+    },
+    {
+      "item": 16,
+      "name": "raw/scaled metrics",
+      "status": "NOT_EVALUATED_NO_SUBMISSION"
+    },
+    {
+      "item": 17,
+      "name": "vs toki315",
+      "status": "NO_LEADERBOARD_COMPARISON",
+      "block_changed_set_match": "FAIL",
+      "block_specific_comparisons": "UNKNOWN"
+    },
+    {
+      "item": 18,
+      "name": "vs production-valcheck-v1",
+      "status": "NOT_EVALUATED_SAFE_UNCHANGED"
+    },
+    {
+      "item": 19,
+      "name": "preregistered classification",
+      "status": "NOT_EVALUATED_NO_LEADERBOARD_RESULT",
+      "operational_verdict": "STOP_OUTPUT_SCOPE_AUDIT_FAIL"
+    },
+    {
+      "item": 20,
+      "name": "remaining quota",
+      "status": "UNKNOWN"
+    },
+    {
+      "item": 21,
+      "name": "submit/upload count",
+      "status": "VERIFIED_CURRENT_CANDIDATE_RECORDS",
+      "submit_count": 0,
+      "upload_count": 0
+    }
+  ],
+  "review_actions": {
+    "real_prediction_reads": 0,
+    "real_prediction_rescans": 0,
+    "large_hash_recalculations": 0,
+    "auditor_reruns": 0,
+    "render_or_prep_started": 0,
+    "auth_calls": 0,
+    "network_requests": 0,
+    "old_files_edited": 0,
+    "plan_or_gate_changes": 0,
+    "safe_mutations": 0,
+    "submit_count": 0,
+    "upload_count": 0
+  },
+  "next": "STOP. Preserve partial artifacts. No automatic retry, rescan, gate/plan change, prep or submit. Report the failure and await human judgment."
+}

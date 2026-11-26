@@ -1,0 +1,10 @@
+# Mock D/E/F full rehearsal (user decision 2026-10-15). MOCK ONLY: never submitted, never uploaded.
+# Each mock context reads one validation control file in place (read-only; no copy, rename or edit) and
+# renders the frozen validation target list on the frozen validation gene axis.
+mock_only: true
+submit_allowed: false
+rehearsal: mock_def_full
+source_context_mapping:      # mock context -> validation source context (provenance)
+  D: A
+  E: B
+  F: C

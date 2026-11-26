@@ -1,0 +1,310 @@
+{
+ "at": "2026-10-15T12:31:06+09:00",
+ "head": "2745444872fc8f68910bd55a35364b4f925f84bf",
+ "spec_sha256": "5eb3d5b4ce8237317adeb42e000eb686932ca11849e00c51b1bcad3d2db151ab",
+ "spec_path": "reports/mock_def/normalized_spec.json",
+ "source_context_mapping": {
+  "D": "A",
+  "E": "B",
+  "F": "C"
+ },
+ "controls": {
+  "D": {
+   "source_context": "A",
+   "control_file": "data/external/vcc_2026_controls/context_A.h5ad",
+   "spec_sha256": "f22e71968487d3da9402769dcd0c73a47851fad4cd7dd25510283c923031fe3e",
+   "file_sha256": "f22e71968487d3da9402769dcd0c73a47851fad4cd7dd25510283c923031fe3e",
+   "validation_sha256": "f22e71968487d3da9402769dcd0c73a47851fad4cd7dd25510283c923031fe3e",
+   "lock_sha256": "f22e71968487d3da9402769dcd0c73a47851fad4cd7dd25510283c923031fe3e",
+   "is_symlink_into_main": true
+  },
+  "E": {
+   "source_context": "B",
+   "control_file": "data/external/vcc_2026_controls/context_B.h5ad",
+   "spec_sha256": "41557555b3febf6db19fd930b4dd7db88941840077bf985d14dfff959c782380",
+   "file_sha256": "41557555b3febf6db19fd930b4dd7db88941840077bf985d14dfff959c782380",
+   "validation_sha256": "41557555b3febf6db19fd930b4dd7db88941840077bf985d14dfff959c782380",
+   "lock_sha256": "41557555b3febf6db19fd930b4dd7db88941840077bf985d14dfff959c782380",
+   "is_symlink_into_main": true
+  },
+  "F": {
+   "source_context": "C",
+   "control_file": "data/external/vcc_2026_controls/context_C.h5ad",
+   "spec_sha256": "e090e7c7cfdd0006f689214ba38ba0cd2669578e89c9bc325b65f0bd940c02e0",
+   "file_sha256": "e090e7c7cfdd0006f689214ba38ba0cd2669578e89c9bc325b65f0bd940c02e0",
+   "validation_sha256": "e090e7c7cfdd0006f689214ba38ba0cd2669578e89c9bc325b65f0bd940c02e0",
+   "lock_sha256": "e090e7c7cfdd0006f689214ba38ba0cd2669578e89c9bc325b65f0bd940c02e0",
+   "is_symlink_into_main": true
+  }
+ },
+ "source_registry_sha256": "3633f55719ef8d7999dd3d9304e8474cd1c1acafa7595531b5904dcfaac7beef",
+ "source_registry_files": [
+  "configs/datasets.yaml",
+  "configs/canonical_genes.yaml",
+  "data/processed/orion/pseudobulk.parquet",
+  "data/interim/replogle_k562_gwps_bulk_shrinkable.parquet",
+  "data/interim/replogle_k562_gwps_bulk_delta.parquet",
+  "data/interim/replogle_k562_gwps_bulk_ntc_cpm_axis.npy",
+  "reports/pds_topline_weights_official.json",
+  "data/external/ensembl_gtf/Homo_sapiens.GRCh38.110.gtf.gz"
+ ],
+ "registry_vs_lock": {
+  "data/processed/orion/pseudobulk.parquet": true,
+  "data/interim/replogle_k562_gwps_bulk_shrinkable.parquet": true,
+  "data/interim/replogle_k562_gwps_bulk_delta.parquet": true,
+  "data/interim/replogle_k562_gwps_bulk_ntc_cpm_axis.npy": true
+ },
+ "structural_problems": [],
+ "estimates": {
+  "basis": "rehearsal1 2026-10-12 (production pipeline clean run), linear in total context-targets",
+  "basis_contexts": 3,
+  "basis_targets_per_context": 300,
+  "seconds": {
+   "pairs": 120,
+   "dmat_cpm": 9596,
+   "dmat_pb": 11075,
+   "prom": 60,
+   "nb50": 120,
+   "render": 3680
+  },
+  "peak_ram_gib": {
+   "dmat": 20.0,
+   "render": 20.0,
+   "prep": 61.0
+  },
+  "disk_gib_per_context": {
+   "dmat": 0.25,
+   "render": 1.4
+  }
+ },
+ "resource_caps": {
+  "launcher": "systemd-run --user --scope",
+  "memory_high": "none",
+  "oom_policy": "continue",
+  "stages": {
+   "dmat": {
+    "memory_max": "23G",
+    "memory_swap_max": "8G"
+   },
+   "render": {
+    "memory_max": "23G",
+    "memory_swap_max": "8G"
+   },
+   "prep": {
+    "memory_max": "none",
+    "memory_swap_max": "none"
+   }
+  }
+ },
+ "free_disk_gib": 539.6,
+ "disk_needed_gib": 132.24,
+ "other_heavy_processes": [],
+ "baseline_lock_check": "31 locked files; changed or missing: none",
+ "checks": {
+  "contexts_DEF": true,
+  "context_count_3": true,
+  "targets_300_each": true,
+  "cells_400_each": true,
+  "genes_18533": true,
+  "no_structural_problems": true,
+  "no_duplicate_contexts": true,
+  "no_duplicate_targets": true,
+  "no_duplicate_genes": true,
+  "targets_equal_frozen_validation": true,
+  "gene_axis_equal_frozen_validation": true,
+  "control_hashes_match": true,
+  "source_registry_matches_lock": true,
+  "neighbor_policy_uniform": true,
+  "legacy_not_used": true,
+  "no_explicit_m": true,
+  "mock_only_true": true,
+  "submit_allowed_false": true,
+  "peak_ram_within_cap": true,
+  "disk_sufficient": true,
+  "no_other_heavy_process": true,
+  "frozen_inputs_unchanged": true
+ },
+ "pipeline_preflight_rc": 0,
+ "state": "READY_FOR_DMAT",
+ "gate_reasons": [
+  "D not built / not verified for D: pairs not built (key unresolved)",
+  "D not built / not verified for E: pairs not built (key unresolved)",
+  "D not built / not verified for F: pairs not built (key unresolved)",
+  "m unresolved (expected before calibration)"
+ ],
+ "pipeline_preflight": {
+  "spec_sha256": "5eb3d5b4ce8237317adeb42e000eb686932ca11849e00c51b1bcad3d2db151ab",
+  "adapter": {
+   "name": "mock_final_adapter",
+   "version": "1"
+  },
+  "profile": {
+   "seed_policy": "keyed_v1",
+   "global_seed": 111101,
+   "neighbor_policy": "uniform_cis_cap_v1",
+   "m_initial": {},
+   "compat_baseline": null
+  },
+  "problems": [],
+  "warnings": [],
+  "blockers": [],
+  "neighbor_policy": "uniform_cis_cap_v1",
+  "m_mode": "calibrate_b_claim",
+  "contexts": [
+   "D",
+   "E",
+   "F"
+  ],
+  "n_genes": 18533,
+  "output_cells": {
+   "canonical": 400,
+   "noncanonical_count": 0,
+   "noncanonical": [],
+   "per_context": {
+    "D": {
+     "400": 300
+    },
+    "E": {
+     "400": 300
+    },
+    "F": {
+     "400": 300
+    }
+   }
+  },
+  "requires_model_review": false,
+  "controls": [
+   {
+    "context": "D",
+    "control_file": "data/external/vcc_2026_controls/context_A.h5ad",
+    "exists": true,
+    "sha256_ok": true,
+    "n_control_cells": 18400,
+    "var_matches_gene_axis": true
+   },
+   {
+    "context": "E",
+    "control_file": "data/external/vcc_2026_controls/context_B.h5ad",
+    "exists": true,
+    "sha256_ok": true,
+    "n_control_cells": 18400,
+    "var_matches_gene_axis": true
+   },
+   {
+    "context": "F",
+    "control_file": "data/external/vcc_2026_controls/context_C.h5ad",
+    "exists": true,
+    "sha256_ok": true,
+    "n_control_cells": 18400,
+    "var_matches_gene_axis": true
+   }
+  ],
+  "mapping": {
+   "D": {
+    "ok": 300
+   },
+   "E": {
+    "ok": 300
+   },
+   "F": {
+    "ok": 300
+   }
+  },
+  "source_coverage": {
+   "D": {
+    "K562_gwps": 271,
+    "HCT116": 300,
+    "HEK293T": 300,
+    "zero_sources": 0,
+    "n": 300
+   },
+   "E": {
+    "K562_gwps": 271,
+    "HCT116": 300,
+    "HEK293T": 300,
+    "zero_sources": 0,
+    "n": 300
+   },
+   "F": {
+    "K562_gwps": 271,
+    "HCT116": 300,
+    "HEK293T": 300,
+    "zero_sources": 0,
+    "n": 300
+   }
+  },
+  "gene_mapping": {
+   "n": 18533,
+   "on_active_axis": 18102,
+   "no_unique_ensembl": 431
+  },
+  "neighbor_pairs": {
+   "D": {
+    "promoter_le2kb": 66,
+    "pairs_2_10kb": 55,
+    "pairs_10_50kb": 471
+   },
+   "E": {
+    "promoter_le2kb": 66,
+    "pairs_2_10kb": 55,
+    "pairs_10_50kb": 471
+   },
+   "F": {
+    "promoter_le2kb": 66,
+    "pairs_2_10kb": 55,
+    "pairs_10_50kb": 471
+   }
+  },
+  "cache": {
+   "missing": 15
+  },
+  "source_registry_sha256": "3633f55719ef8d7999dd3d9304e8474cd1c1acafa7595531b5904dcfaac7beef",
+  "estimates": {
+   "total_targets": 900,
+   "runtime_seconds": {
+    "pairs": 120,
+    "dmat_cpm": 9596,
+    "dmat_pb": 11075,
+    "prom": 60,
+    "nb50": 120,
+    "render": 3680
+   },
+   "runtime_hours_total": 6.85,
+   "peak_ram_gib": {
+    "dmat": 20.0,
+    "render": 20.0,
+    "prep": 61.0
+   },
+   "disk_gib": 4.95,
+   "free_disk_gib": 539.6,
+   "basis": "rehearsal1 2026-10-12 (production pipeline clean run), linear in total context-targets"
+  },
+  "model_calibration": {
+   "canonical_output_cells": 400,
+   "gene_axis_matches_calibrated": true,
+   "seed_policy": "keyed_v1",
+   "neighbor_policy": "uniform_cis_cap_v1",
+   "cpm_cap_applies": {
+    "D": true,
+    "E": true,
+    "F": true
+   },
+   "m_initial_given": {
+    "D": false,
+    "E": false,
+    "F": false
+   },
+   "m_mode": "calibrate_b_claim",
+   "m_policy": {
+    "mode": "calibrate_b_claim",
+    "target_ratio": 0.95,
+    "accepted_min": 0.94,
+    "accepted_max": 0.96,
+    "calibration_m": 1.0,
+    "m_cap": 1.7
+   }
+  },
+  "verdict": "PASS",
+  "heavy_build_ready": true
+ }
+}

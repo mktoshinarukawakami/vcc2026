@@ -1,0 +1,1010 @@
+{
+  "H1": {
+    "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/H1.npz",
+    "bytes": 36096538,
+    "members": {
+      "targets.npy": {
+        "shape": [
+          300
+        ],
+        "dtype": "<U9",
+        "raw_bytes": 10928,
+        "compressed_bytes": 1987
+      },
+      "genes.npy": {
+        "shape": [
+          18533
+        ],
+        "dtype": "<U11",
+        "raw_bytes": 815580,
+        "compressed_bytes": 110476
+      },
+      "lfc.npy": {
+        "shape": [
+          300,
+          18533
+        ],
+        "dtype": "float32",
+        "raw_bytes": 22239728,
+        "compressed_bytes": 17598379
+      },
+      "dcpm.npy": {
+        "shape": [
+          300,
+          18533
+        ],
+        "dtype": "float32",
+        "raw_bytes": 22239728,
+        "compressed_bytes": 18315901
+      },
+      "ctrl_cpm.npy": {
+        "shape": [
+          18533
+        ],
+        "dtype": "float32",
+        "raw_bytes": 74260,
+        "compressed_bytes": 60855
+      },
+      "detected.npy": {
+        "shape": [
+          18533
+        ],
+        "dtype": "bool",
+        "raw_bytes": 18661,
+        "compressed_bytes": 1155
+      },
+      "n_cells.npy": {
+        "shape": [
+          300
+        ],
+        "dtype": "int64",
+        "raw_bytes": 2528,
+        "compressed_bytes": 828
+      },
+      "target_ensembl.npy": {
+        "shape": [
+          300
+        ],
+        "dtype": "<U15",
+        "raw_bytes": 18128,
+        "compressed_bytes": 1674
+      },
+      "target_symbol_source.npy": {
+        "shape": [
+          300
+        ],
+        "dtype": "<U18",
+        "raw_bytes": 21728,
+        "compressed_bytes": 222
+      },
+      "kd_self_lfc.npy": {
+        "shape": [
+          300
+        ],
+        "dtype": "float32",
+        "raw_bytes": 1328,
+        "compressed_bytes": 1154
+      },
+      "total_umi.npy": {
+        "shape": [
+          300
+        ],
+        "dtype": "int64",
+        "raw_bytes": 2528,
+        "compressed_bytes": 1459
+      },
+      "ctrl_n_cells.npy": {
+        "shape": [],
+        "dtype": "int64",
+        "raw_bytes": 136,
+        "compressed_bytes": 72
+      },
+      "ctrl_total_umi.npy": {
+        "shape": [],
+        "dtype": "int64",
+        "raw_bytes": 136,
+        "compressed_bytes": 74
+      },
+      "axis_umi_fraction.npy": {
+        "shape": [],
+        "dtype": "float64",
+        "raw_bytes": 136,
+        "compressed_bytes": 71
+      },
+      "context_id.npy": {
+        "shape": [],
+        "dtype": "<U2",
+        "raw_bytes": 136,
+        "compressed_bytes": 73
+      },
+      "cpm_basis.npy": {
+        "shape": [],
+        "dtype": "<U55",
+        "raw_bytes": 348,
+        "compressed_bytes": 156
+      }
+    }
+  },
+  "HCT116": {
+    "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/HCT116.npz",
+    "bytes": 2165885566,
+    "members": {
+      "targets.npy": {
+        "shape": [
+          18293
+        ],
+        "dtype": "<U11",
+        "raw_bytes": 805020,
+        "compressed_bytes": 110352
+      },
+      "genes.npy": {
+        "shape": [
+          18533
+        ],
+        "dtype": "<U11",
+        "raw_bytes": 815580,
+        "compressed_bytes": 110476
+      },
+      "lfc.npy": {
+        "shape": [
+          18293,
+          18533
+        ],
+        "dtype": "float32",
+        "raw_bytes": 1356096804,
+        "compressed_bytes": 1068302276
+      },
+      "dcpm.npy": {
+        "shape": [
+          18293,
+          18533
+        ],
+        "dtype": "float32",
+        "raw_bytes": 1356096804,
+        "compressed_bytes": 1097041654
+      },
+      "ctrl_cpm.npy": {
+        "shape": [
+          18533
+        ],
+        "dtype": "float32",
+        "raw_bytes": 74260,
+        "compressed_bytes": 60076
+      },
+      "detected.npy": {
+        "shape": [
+          18533
+        ],
+        "dtype": "bool",
+        "raw_bytes": 18661,
+        "compressed_bytes": 789
+      },
+      "n_cells.npy": {
+        "shape": [
+          18293
+        ],
+        "dtype": "int64",
+        "raw_bytes": 146472,
+        "compressed_bytes": 32449
+      },
+      "target_ensembl.npy": {
+        "shape": [
+          18293
+        ],
+        "dtype": "<U15",
+        "raw_bytes": 1097708,
+        "compressed_bytes": 89308
+      },
+      "target_symbol_source.npy": {
+        "shape": [
+          18293
+        ],
+        "dtype": "<U18",
+        "raw_bytes": 1317224,
+        "compressed_bytes": 6714
+      },
+      "kd_self_lfc.npy": {
+        "shape": [
+          18293
+        ],
+        "dtype": "float32",
+        "raw_bytes": 73300,
+        "compressed_bytes": 58730
+      },
+      "total_umi.npy": {
+        "shape": [
+          18293
+        ],
+        "dtype": "int64",
+        "raw_bytes": 146472,
+        "compressed_bytes": 70069
+      },
+      "ctrl_n_cells.npy": {
+        "shape": [],
+        "dtype": "int64",
+        "raw_bytes": 136,
+        "compressed_bytes": 72
+      },
+      "ctrl_total_umi.npy": {
+        "shape": [],
+        "dtype": "int64",
+        "raw_bytes": 136,
+        "compressed_bytes": 73
+      },
+      "axis_umi_fraction.npy": {
+        "shape": [],
+        "dtype": "float64",
+        "raw_bytes": 136,
+        "compressed_bytes": 75
+      },
+      "context_id.npy": {
+        "shape": [],
+        "dtype": "<U6",
+        "raw_bytes": 152,
+        "compressed_bytes": 80
+      },
+      "cpm_basis.npy": {
+        "shape": [],
+        "dtype": "<U51",
+        "raw_bytes": 332,
+        "compressed_bytes": 151
+      }
+    }
+  },
+  "HEK293T": {
+    "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/HEK293T.npz",
+    "bytes": 2250173946,
+    "members": {
+      "targets.npy": {
+        "shape": [
+          18311
+        ],
+        "dtype": "<U11",
+        "raw_bytes": 805812,
+        "compressed_bytes": 110296
+      },
+      "genes.npy": {
+        "shape": [
+          18533
+        ],
+        "dtype": "<U11",
+        "raw_bytes": 815580,
+        "compressed_bytes": 110476
+      },
+      "lfc.npy": {
+        "shape": [
+          18311,
+          18533
+        ],
+        "dtype": "float32",
+        "raw_bytes": 1357431180,
+        "compressed_bytes": 1108036743
+      },
+      "dcpm.npy": {
+        "shape": [
+          18311,
+          18533
+        ],
+        "dtype": "float32",
+        "raw_bytes": 1357431180,
+        "compressed_bytes": 1141588352
+      },
+      "ctrl_cpm.npy": {
+        "shape": [
+          18533
+        ],
+        "dtype": "float32",
+        "raw_bytes": 74260,
+        "compressed_bytes": 62855
+      },
+      "detected.npy": {
+        "shape": [
+          18533
+        ],
+        "dtype": "bool",
+        "raw_bytes": 18661,
+        "compressed_bytes": 789
+      },
+      "n_cells.npy": {
+        "shape": [
+          18311
+        ],
+        "dtype": "int64",
+        "raw_bytes": 146616,
+        "compressed_bytes": 33587
+      },
+      "target_ensembl.npy": {
+        "shape": [
+          18311
+        ],
+        "dtype": "<U15",
+        "raw_bytes": 1098788,
+        "compressed_bytes": 89259
+      },
+      "target_symbol_source.npy": {
+        "shape": [
+          18311
+        ],
+        "dtype": "<U18",
+        "raw_bytes": 1318520,
+        "compressed_bytes": 6703
+      },
+      "kd_self_lfc.npy": {
+        "shape": [
+          18311
+        ],
+        "dtype": "float32",
+        "raw_bytes": 73372,
+        "compressed_bytes": 60512
+      },
+      "total_umi.npy": {
+        "shape": [
+          18311
+        ],
+        "dtype": "int64",
+        "raw_bytes": 146616,
+        "compressed_bytes": 71695
+      },
+      "ctrl_n_cells.npy": {
+        "shape": [],
+        "dtype": "int64",
+        "raw_bytes": 136,
+        "compressed_bytes": 72
+      },
+      "ctrl_total_umi.npy": {
+        "shape": [],
+        "dtype": "int64",
+        "raw_bytes": 136,
+        "compressed_bytes": 74
+      },
+      "axis_umi_fraction.npy": {
+        "shape": [],
+        "dtype": "float64",
+        "raw_bytes": 136,
+        "compressed_bytes": 75
+      },
+      "context_id.npy": {
+        "shape": [],
+        "dtype": "<U7",
+        "raw_bytes": 156,
+        "compressed_bytes": 85
+      },
+      "cpm_basis.npy": {
+        "shape": [],
+        "dtype": "<U51",
+        "raw_bytes": 332,
+        "compressed_bytes": 151
+      }
+    }
+  },
+  "HepG2": {
+    "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/HepG2.npz",
+    "bytes": 180957338,
+    "members": {
+      "targets.npy": {
+        "shape": [
+          2393
+        ],
+        "dtype": "<U15",
+        "raw_bytes": 143708,
+        "compressed_bytes": 14495
+      },
+      "genes.npy": {
+        "shape": [
+          18533
+        ],
+        "dtype": "<U11",
+        "raw_bytes": 815580,
+        "compressed_bytes": 110476
+      },
+      "lfc.npy": {
+        "shape": [
+          2393,
+          18533
+        ],
+        "dtype": "float32",
+        "raw_bytes": 177398004,
+        "compressed_bytes": 88721124
+      },
+      "dcpm.npy": {
+        "shape": [
+          2393,
+          18533
+        ],
+        "dtype": "float32",
+        "raw_bytes": 177398004,
+        "compressed_bytes": 92036812
+      },
+      "ctrl_cpm.npy": {
+        "shape": [
+          18533
+        ],
+        "dtype": "float32",
+        "raw_bytes": 74260,
+        "compressed_bytes": 35216
+      },
+      "detected.npy": {
+        "shape": [
+          18533
+        ],
+        "dtype": "bool",
+        "raw_bytes": 18661,
+        "compressed_bytes": 3111
+      },
+      "n_cells.npy": {
+        "shape": [
+          2393
+        ],
+        "dtype": "int64",
+        "raw_bytes": 19272,
+        "compressed_bytes": 3849
+      },
+      "target_ensembl.npy": {
+        "shape": [
+          2393
+        ],
+        "dtype": "<U15",
+        "raw_bytes": 143708,
+        "compressed_bytes": 12125
+      },
+      "target_symbol_source.npy": {
+        "shape": [
+          2393
+        ],
+        "dtype": "<U18",
+        "raw_bytes": 172424,
+        "compressed_bytes": 1344
+      },
+      "kd_self_lfc.npy": {
+        "shape": [
+          2393
+        ],
+        "dtype": "float32",
+        "raw_bytes": 9700,
+        "compressed_bytes": 7511
+      },
+      "total_umi.npy": {
+        "shape": [
+          2393
+        ],
+        "dtype": "int64",
+        "raw_bytes": 19272,
+        "compressed_bytes": 8793
+      },
+      "ctrl_n_cells.npy": {
+        "shape": [],
+        "dtype": "int64",
+        "raw_bytes": 136,
+        "compressed_bytes": 71
+      },
+      "ctrl_total_umi.npy": {
+        "shape": [],
+        "dtype": "int64",
+        "raw_bytes": 136,
+        "compressed_bytes": 73
+      },
+      "axis_umi_fraction.npy": {
+        "shape": [],
+        "dtype": "float64",
+        "raw_bytes": 136,
+        "compressed_bytes": 75
+      },
+      "context_id.npy": {
+        "shape": [],
+        "dtype": "<U5",
+        "raw_bytes": 148,
+        "compressed_bytes": 80
+      },
+      "cpm_basis.npy": {
+        "shape": [],
+        "dtype": "<U79",
+        "raw_bytes": 444,
+        "compressed_bytes": 181
+      }
+    }
+  },
+  "Jurkat": {
+    "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/Jurkat.npz",
+    "bytes": 167577195,
+    "members": {
+      "targets.npy": {
+        "shape": [
+          2393
+        ],
+        "dtype": "<U15",
+        "raw_bytes": 143708,
+        "compressed_bytes": 14406
+      },
+      "genes.npy": {
+        "shape": [
+          18533
+        ],
+        "dtype": "<U11",
+        "raw_bytes": 815580,
+        "compressed_bytes": 110476
+      },
+      "lfc.npy": {
+        "shape": [
+          2393,
+          18533
+        ],
+        "dtype": "float32",
+        "raw_bytes": 177398004,
+        "compressed_bytes": 81930778
+      },
+      "dcpm.npy": {
+        "shape": [
+          2393,
+          18533
+        ],
+        "dtype": "float32",
+        "raw_bytes": 177398004,
+        "compressed_bytes": 85447606
+      },
+      "ctrl_cpm.npy": {
+        "shape": [
+          18533
+        ],
+        "dtype": "float32",
+        "raw_bytes": 74260,
+        "compressed_bytes": 34249
+      },
+      "detected.npy": {
+        "shape": [
+          18533
+        ],
+        "dtype": "bool",
+        "raw_bytes": 18661,
+        "compressed_bytes": 3109
+      },
+      "n_cells.npy": {
+        "shape": [
+          2393
+        ],
+        "dtype": "int64",
+        "raw_bytes": 19272,
+        "compressed_bytes": 4241
+      },
+      "target_ensembl.npy": {
+        "shape": [
+          2393
+        ],
+        "dtype": "<U15",
+        "raw_bytes": 143708,
+        "compressed_bytes": 12089
+      },
+      "target_symbol_source.npy": {
+        "shape": [
+          2393
+        ],
+        "dtype": "<U18",
+        "raw_bytes": 172424,
+        "compressed_bytes": 1373
+      },
+      "kd_self_lfc.npy": {
+        "shape": [
+          2393
+        ],
+        "dtype": "float32",
+        "raw_bytes": 9700,
+        "compressed_bytes": 7507
+      },
+      "total_umi.npy": {
+        "shape": [
+          2393
+        ],
+        "dtype": "int64",
+        "raw_bytes": 19272,
+        "compressed_bytes": 8876
+      },
+      "ctrl_n_cells.npy": {
+        "shape": [],
+        "dtype": "int64",
+        "raw_bytes": 136,
+        "compressed_bytes": 71
+      },
+      "ctrl_total_umi.npy": {
+        "shape": [],
+        "dtype": "int64",
+        "raw_bytes": 136,
+        "compressed_bytes": 73
+      },
+      "axis_umi_fraction.npy": {
+        "shape": [],
+        "dtype": "float64",
+        "raw_bytes": 136,
+        "compressed_bytes": 75
+      },
+      "context_id.npy": {
+        "shape": [],
+        "dtype": "<U6",
+        "raw_bytes": 152,
+        "compressed_bytes": 83
+      },
+      "cpm_basis.npy": {
+        "shape": [],
+        "dtype": "<U79",
+        "raw_bytes": 444,
+        "compressed_bytes": 181
+      }
+    }
+  },
+  "K562_essential": {
+    "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/K562_essential.npz",
+    "bytes": 138463564,
+    "members": {
+      "targets.npy": {
+        "shape": [
+          2057
+        ],
+        "dtype": "<U15",
+        "raw_bytes": 123548,
+        "compressed_bytes": 12324
+      },
+      "genes.npy": {
+        "shape": [
+          18533
+        ],
+        "dtype": "<U11",
+        "raw_bytes": 815580,
+        "compressed_bytes": 110476
+      },
+      "lfc.npy": {
+        "shape": [
+          2057,
+          18533
+        ],
+        "dtype": "float32",
+        "raw_bytes": 152489652,
+        "compressed_bytes": 67638858
+      },
+      "dcpm.npy": {
+        "shape": [
+          2057,
+          18533
+        ],
+        "dtype": "float32",
+        "raw_bytes": 152489652,
+        "compressed_bytes": 70633629
+      },
+      "ctrl_cpm.npy": {
+        "shape": [
+          18533
+        ],
+        "dtype": "float32",
+        "raw_bytes": 74260,
+        "compressed_bytes": 33050
+      },
+      "detected.npy": {
+        "shape": [
+          18533
+        ],
+        "dtype": "bool",
+        "raw_bytes": 18661,
+        "compressed_bytes": 3109
+      },
+      "n_cells.npy": {
+        "shape": [
+          2057
+        ],
+        "dtype": "int64",
+        "raw_bytes": 16584,
+        "compressed_bytes": 3848
+      },
+      "target_ensembl.npy": {
+        "shape": [
+          2057
+        ],
+        "dtype": "<U15",
+        "raw_bytes": 123548,
+        "compressed_bytes": 10284
+      },
+      "target_symbol_source.npy": {
+        "shape": [
+          2057
+        ],
+        "dtype": "<U18",
+        "raw_bytes": 148232,
+        "compressed_bytes": 1230
+      },
+      "kd_self_lfc.npy": {
+        "shape": [
+          2057
+        ],
+        "dtype": "float32",
+        "raw_bytes": 8356,
+        "compressed_bytes": 6427
+      },
+      "total_umi.npy": {
+        "shape": [
+          2057
+        ],
+        "dtype": "int64",
+        "raw_bytes": 16584,
+        "compressed_bytes": 7827
+      },
+      "ctrl_n_cells.npy": {
+        "shape": [],
+        "dtype": "int64",
+        "raw_bytes": 136,
+        "compressed_bytes": 71
+      },
+      "ctrl_total_umi.npy": {
+        "shape": [],
+        "dtype": "int64",
+        "raw_bytes": 136,
+        "compressed_bytes": 73
+      },
+      "axis_umi_fraction.npy": {
+        "shape": [],
+        "dtype": "float64",
+        "raw_bytes": 136,
+        "compressed_bytes": 75
+      },
+      "context_id.npy": {
+        "shape": [],
+        "dtype": "<U14",
+        "raw_bytes": 184,
+        "compressed_bytes": 100
+      },
+      "cpm_basis.npy": {
+        "shape": [],
+        "dtype": "<U79",
+        "raw_bytes": 444,
+        "compressed_bytes": 181
+      }
+    }
+  },
+  "K562_gwps": {
+    "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/K562_gwps.npz",
+    "bytes": 639078686,
+    "members": {
+      "targets.npy": {
+        "shape": [
+          9853
+        ],
+        "dtype": "<U15",
+        "raw_bytes": 591308,
+        "compressed_bytes": 60241
+      },
+      "genes.npy": {
+        "shape": [
+          18533
+        ],
+        "dtype": "<U11",
+        "raw_bytes": 815580,
+        "compressed_bytes": 110476
+      },
+      "lfc.npy": {
+        "shape": [
+          9853,
+          18533
+        ],
+        "dtype": "float32",
+        "raw_bytes": 730422724,
+        "compressed_bytes": 312210873
+      },
+      "dcpm.npy": {
+        "shape": [
+          9853,
+          18533
+        ],
+        "dtype": "float32",
+        "raw_bytes": 730422724,
+        "compressed_bytes": 326536094
+      },
+      "ctrl_cpm.npy": {
+        "shape": [
+          18533
+        ],
+        "dtype": "float32",
+        "raw_bytes": 74260,
+        "compressed_bytes": 33534
+      },
+      "detected.npy": {
+        "shape": [
+          18533
+        ],
+        "dtype": "bool",
+        "raw_bytes": 18661,
+        "compressed_bytes": 3090
+      },
+      "n_cells.npy": {
+        "shape": [
+          9853
+        ],
+        "dtype": "int64",
+        "raw_bytes": 78952,
+        "compressed_bytes": 18104
+      },
+      "target_ensembl.npy": {
+        "shape": [
+          9853
+        ],
+        "dtype": "<U15",
+        "raw_bytes": 591308,
+        "compressed_bytes": 34133
+      },
+      "target_symbol_source.npy": {
+        "shape": [
+          9853
+        ],
+        "dtype": "<U18",
+        "raw_bytes": 709544,
+        "compressed_bytes": 3812
+      },
+      "kd_self_lfc.npy": {
+        "shape": [
+          9853
+        ],
+        "dtype": "float32",
+        "raw_bytes": 39540,
+        "compressed_bytes": 28556
+      },
+      "total_umi.npy": {
+        "shape": [
+          9853
+        ],
+        "dtype": "int64",
+        "raw_bytes": 78952,
+        "compressed_bytes": 37194
+      },
+      "ctrl_n_cells.npy": {
+        "shape": [],
+        "dtype": "int64",
+        "raw_bytes": 136,
+        "compressed_bytes": 72
+      },
+      "ctrl_total_umi.npy": {
+        "shape": [],
+        "dtype": "int64",
+        "raw_bytes": 136,
+        "compressed_bytes": 73
+      },
+      "axis_umi_fraction.npy": {
+        "shape": [],
+        "dtype": "float64",
+        "raw_bytes": 136,
+        "compressed_bytes": 75
+      },
+      "context_id.npy": {
+        "shape": [],
+        "dtype": "<U9",
+        "raw_bytes": 164,
+        "compressed_bytes": 90
+      },
+      "cpm_basis.npy": {
+        "shape": [],
+        "dtype": "<U171",
+        "raw_bytes": 812,
+        "compressed_bytes": 267
+      }
+    }
+  },
+  "RPE1": {
+    "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A3_data/pb/RPE1.npz",
+    "bytes": 168325170,
+    "members": {
+      "targets.npy": {
+        "shape": [
+          2390
+        ],
+        "dtype": "<U15",
+        "raw_bytes": 143528,
+        "compressed_bytes": 14347
+      },
+      "genes.npy": {
+        "shape": [
+          18533
+        ],
+        "dtype": "<U11",
+        "raw_bytes": 815580,
+        "compressed_bytes": 110476
+      },
+      "lfc.npy": {
+        "shape": [
+          2390,
+          18533
+        ],
+        "dtype": "float32",
+        "raw_bytes": 177175608,
+        "compressed_bytes": 82404370
+      },
+      "dcpm.npy": {
+        "shape": [
+          2390,
+          18533
+        ],
+        "dtype": "float32",
+        "raw_bytes": 177175608,
+        "compressed_bytes": 85722667
+      },
+      "ctrl_cpm.npy": {
+        "shape": [
+          18533
+        ],
+        "dtype": "float32",
+        "raw_bytes": 74260,
+        "compressed_bytes": 34050
+      },
+      "detected.npy": {
+        "shape": [
+          18533
+        ],
+        "dtype": "bool",
+        "raw_bytes": 18661,
+        "compressed_bytes": 3087
+      },
+      "n_cells.npy": {
+        "shape": [
+          2390
+        ],
+        "dtype": "int64",
+        "raw_bytes": 19248,
+        "compressed_bytes": 4197
+      },
+      "target_ensembl.npy": {
+        "shape": [
+          2390
+        ],
+        "dtype": "<U15",
+        "raw_bytes": 143528,
+        "compressed_bytes": 11935
+      },
+      "target_symbol_source.npy": {
+        "shape": [
+          2390
+        ],
+        "dtype": "<U18",
+        "raw_bytes": 172208,
+        "compressed_bytes": 1344
+      },
+      "kd_self_lfc.npy": {
+        "shape": [
+          2390
+        ],
+        "dtype": "float32",
+        "raw_bytes": 9688,
+        "compressed_bytes": 7299
+      },
+      "total_umi.npy": {
+        "shape": [
+          2390
+        ],
+        "dtype": "int64",
+        "raw_bytes": 19248,
+        "compressed_bytes": 8918
+      },
+      "ctrl_n_cells.npy": {
+        "shape": [],
+        "dtype": "int64",
+        "raw_bytes": 136,
+        "compressed_bytes": 71
+      },
+      "ctrl_total_umi.npy": {
+        "shape": [],
+        "dtype": "int64",
+        "raw_bytes": 136,
+        "compressed_bytes": 73
+      },
+      "axis_umi_fraction.npy": {
+        "shape": [],
+        "dtype": "float64",
+        "raw_bytes": 136,
+        "compressed_bytes": 75
+      },
+      "context_id.npy": {
+        "shape": [],
+        "dtype": "<U4",
+        "raw_bytes": 144,
+        "compressed_bytes": 78
+      },
+      "cpm_basis.npy": {
+        "shape": [],
+        "dtype": "<U79",
+        "raw_bytes": 444,
+        "compressed_bytes": 181
+      }
+    }
+  }
+}

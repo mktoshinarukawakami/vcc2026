@@ -1,0 +1,29 @@
+{
+ "n_source_features": 19068,
+ "n_official": 18533,
+ "categories": {
+  "exact_official_symbol": 18111,
+  "unmapped": 952,
+  "ambiguous": 5,
+  "unique_alias": 0
+ },
+ "unique_alias_note": "no alias table is available locally; no alias route was used (category empty)",
+ "many_source_to_one_official_features": 0,
+ "many_source_to_one_official_targets": 0,
+ "unique_mapping_yield": 0.9498112020138452,
+ "exact_yield": "0.9498112020",
+ "rounded_yield_3dp": "0.950",
+ "gate_rule": "rounded_yield_3dp = round_half_up(exact_yield, 3); PASS if rounded_yield_3dp >= 0.950 (rule set by the user on 2026-10-14 after the exact value 0.9498112020 was observed)",
+ "gate_pass": true,
+ "internal_axis_coverage_aux": {
+  "measured": 18097,
+  "axis": 18102,
+  "coverage": 0.9997,
+  "role": "auxiliary diagnostic only; the official-axis gate is not replaced"
+ },
+ "official_measured": 18111,
+ "official_unmeasured_masked": 422,
+ "active_axis_len": 18102,
+ "active_axis_measured": 18097,
+ "policy": "ambiguous and unmapped features are dropped (not auto-adopted); unmeasured official genes are masked (counts 0 + measured=False), never zero-filled as observations; many-to-one sources are summed at the raw-count stage"
+}

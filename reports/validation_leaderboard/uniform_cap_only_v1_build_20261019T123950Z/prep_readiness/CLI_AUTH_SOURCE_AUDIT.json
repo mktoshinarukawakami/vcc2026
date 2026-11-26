@@ -1,0 +1,21 @@
+{
+  "status": "VERIFIED_SOURCE_AND_SYNTHETIC_ROUTE",
+  "at_utc": "2026-10-19T12:57:58.482879+00:00",
+  "credential_files_read": 0,
+  "token_values_read": 0,
+  "auth_or_network_requests": 0,
+  "real_cli_prep_runs": 0,
+  "sources": {
+    "/home/user/.local/share/uv/tools/vcc-cli/lib/python3.11/site-packages/vcc/cli.py": "83545fcb5a908d544d89cd83b6f0d8a91963d3a467d9448a12174c5707f968b8",
+    "/home/user/.local/share/uv/tools/vcc-cli/lib/python3.11/site-packages/vcc/prep.py": "bd99d6972936aadec4d0da403af36917da1f30018ae227a80a6e34072a96cb55",
+    "/home/user/.local/share/uv/tools/vcc-cli/lib/python3.11/site-packages/vcc/sizing.py": "0a5bab4f559b086b093ba004066bb071a869fdfa46b6af0719349fea0e773fe4",
+    "/home/user/.local/share/uv/tools/vcc-cli/lib/python3.11/site-packages/vcc/vccfile.py": "84a3c3e2468df53758e3054edc3b601b5fbb13f73d8748e0693c1caad4773a0b"
+  },
+  "findings": [
+    "Group cli callback stores command options only.",
+    "prep command directly imports local prep module and calls run_prep, without _auth_context.",
+    "Local prep,sizing,vccfile modules do not import vcc.auth/vcc.api/httpx/requests.",
+    "Restricted-import AST execution of installed group/prep callbacks passed with stub local run_prep."
+  ],
+  "limits": "No real CLI prep was run; large-file behavior not verified."
+}

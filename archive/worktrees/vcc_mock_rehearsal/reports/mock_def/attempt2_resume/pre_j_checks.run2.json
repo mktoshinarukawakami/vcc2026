@@ -1,0 +1,47 @@
+{
+ "at": "2026-10-16T10:40:43+09:00",
+ "ac_online": true,
+ "battery": "Charging 95%",
+ "reboot_pending_keys": [],
+ "host_power_ac": {
+  "STANDBYIDLE": "0x00000000",
+  "HIBERNATEIDLE": "0x00000000",
+  "LIDACTION": "0x00000000"
+ },
+ "MemTotal_gib": 25.437145233154297,
+ "MemAvailable_gib": 23.570919036865234,
+ "SwapTotal_gib": 48.0,
+ "SwapFree_gib": 47.999996185302734,
+ "cgroup_limits": {
+  "app.slice": {
+   "memory_max": "max",
+   "memory_swap_max": "max",
+   "memory_high": "max"
+  },
+  "user@1000.service": {
+   "memory_max": "max",
+   "memory_swap_max": "max",
+   "memory_high": "max"
+  },
+  "user-1000.slice": {
+   "memory_max": "max",
+   "memory_swap_max": "max",
+   "memory_high": "max"
+  }
+ },
+ "prep_scope_limits": "configs/production_resources.yaml prep: memory_max none, memory_swap_max none (the vcc prep process runs in its own uncapped scope); the run_pipeline runner process that launches it sits in the driver's outer scope (MemoryMax 23G, MemorySwapMax 8G)",
+ "production_resources_yaml": "# Launch resources for production stages, set from production measurements only. Production code sets no\n# memory limit itself; the operator launches a heavy stage as\n#   systemd-run --user --scope -p MemoryMax=<memory_max> -p MemorySwapMax=<memory_swap_max> -p OOMPolicy=<oom_policy> -- <cmd>\n# Production never throttles memory (memory_high: none below).\nlauncher: systemd-run --user --scope\nmemory_high: none\noom_policy: continue\nstages:\n  dmat:   {memory_max: 23G, memory_swap_max: 8G}   # peak 20 GiB (rehearsal1)\n  render: {memory_max: 23G, memory_swap_max: 8G}   # peak 20.9 GiB + 1 GiB swap under a 22 GiB cap (item 1 full render, 2026-10-15)\n  prep:   {memory_max: none, memory_swap_max: none} # vcc prep peak 61 GiB (rehearsal1) > RAM: runs uncapped, on swap",
+ "free_space_gib": {
+  "/home/user/vcc_mock_rehearsal": 501.7468032836914,
+  "/home/user/vcc/data/interim/_preptmp": 501.7468032836914
+ },
+ "swap_free_required_gib": 45.0,
+ "checks": {
+  "ac_online": true,
+  "no_reboot_pending": true,
+  "host_sleep_disabled_on_ac": true,
+  "swap_free_ge_45_gib": true,
+  "prep_tmp_free_ge_80_gib": true
+ },
+ "verdict": "PASS"
+}

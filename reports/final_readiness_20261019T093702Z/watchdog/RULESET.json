@@ -1,0 +1,59 @@
+{
+  "schema": "vcc-prep-watchdog-rules-v1",
+  "origin": "corrected a2_prepare/a2_watch/a2_judge, not earlier superseded loop",
+  "modes": [
+    "mock",
+    "production"
+  ],
+  "prestart": {
+    "swap_free_min_bytes": 48318382080,
+    "disk_free_min_bytes": 85899345920,
+    "require_ac_online": true,
+    "require_sleep_on_ac_never": true,
+    "reboot_pending_action": "STOP",
+    "require_cgroup_psi": true,
+    "require_no_other_heavy_process": true,
+    "require_output_path_empty": true,
+    "require_preptmp_empty": true
+  },
+  "runtime": {
+    "sampling_interval_s": 5,
+    "journal_poll_interval_s": 15,
+    "reboot_poll_interval_s": 60,
+    "monitor_gap_stop_gt_s": 30,
+    "clock_jump_stop_abs_gt_s": 10,
+    "swap_used_stop_ge_fraction": 0.9,
+    "swap_free_stop_lt_bytes": 8589934592,
+    "psi_full_avg60_stop_ge_percent": 50,
+    "psi_streak_stop_ge_s": 300,
+    "ac_off_stop_gt_s": 60,
+    "no_progress_window_s": 1800,
+    "history_retention_extra_s": 10,
+    "no_progress_cgroup_cpu_delta_lt_s": 60,
+    "no_progress_tree_cpu_delta_lt_s": 60,
+    "no_progress_tree_io_delta_lt_bytes": 67108864,
+    "no_progress_swap_growth_gt_bytes": 268435456,
+    "no_progress_recent_swap_window_s": 300,
+    "no_progress_recent_swap_growth": "positive",
+    "mem_available_observe_lt_bytes": 1073741824,
+    "scope_swap_peak_observe_gt_bytes": 4294967296,
+    "reboot_pending_action": "OBSERVE",
+    "sleep_on_ac_action": "PRESTART_CHECK_ONLY_RUNTIME_OBSERVE",
+    "journal_oom_action": "STOP",
+    "journal_clock_jump_action": "STOP",
+    "psi_unreadable_with_scope_action": "STOP_MONITOR_UNAVAILABLE"
+  },
+  "completion": {
+    "wrapper_rc": 0,
+    "prep_rc": 0,
+    "state_status": "PASS",
+    "gate_state": "COMPLETE",
+    "artifact_min_bytes_exclusive": 0,
+    "require_sha_file_record_state_actual_equal": true,
+    "require_no_oom": true,
+    "require_no_watchdog_stop": true,
+    "require_no_submit_artifact": true
+  },
+  "missing_snapshot_evidence": "BLOCK_MONITOR_INPUT; explicit readiness hold, not a new numeric stop threshold",
+  "operational_activation": "NOT_DONE"
+}

@@ -1,0 +1,37 @@
+{
+  "utc": "2026-10-20T01:14:47.305131+00:00",
+  "action": "read-only diagnostic preparation",
+  "read_in_full": [
+    "AGENTS.md",
+    "CODEX_HANDOVER_2026-10-19.md",
+    "CLAUDE.md"
+  ],
+  "source_reads": [
+    "output_audit/audit_prediction.py",
+    "audit_execution_v1/run_audit.py",
+    "diagnostic frontend and six focused tests",
+    "locked render_target/collapse/seed sources",
+    "frozen plan",
+    "old preservation/failure evidence"
+  ],
+  "root_tiny_test": {
+    "command": "/usr/bin/python3 -B -m unittest discover -s <diagnostic directory> -p test_launch_diagnostic.py",
+    "tests": 6,
+    "status": "PASS",
+    "elapsed_s": 0.007,
+    "maxrss": "UNKNOWN_NOT_MEASURED"
+  },
+  "preserved_before": {
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_plan.yaml": "68a2aa03fdda876785e36e3e66ce6c9093ed232c795279f00284e272cfa0f162",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/CANDIDATE_METADATA.json": "e7236bbcb2474df69710520d2e3b79c912a7b85180b23aa0f49c47d1e34f33ff",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/attempt_real_01/OUTPUT_AUDIT.json": "005bed007f1b57775e82bbbae92d85bb83156719bb329e662a84566ea91e025e",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_result.md": "6d446920a83451cfb7b8ac8acf1702556b2362c10c9fb42dff2fbbd56c247eef",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_result.json": "43ffbd942f9866a4aeba203e4efa0c8c2af953960219596aa2aa8dc9a623853d"
+  },
+  "real_scan_started": false,
+  "auth_calls": 0,
+  "submit_count": 0,
+  "upload_count": 0,
+  "production_code_changes": 0,
+  "safe_changes": 0
+}

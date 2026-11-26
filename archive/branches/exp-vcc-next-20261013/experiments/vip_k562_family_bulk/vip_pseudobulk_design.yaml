@@ -1,0 +1,113 @@
+# VIP K562 filtered bridge -> pseudobulk design (2026-10-14). DESIGN ONLY: no x.bin / i.bin aggregation has been run.
+# Library + metadata-only preflight: scripts/vip_pseudobulk_design.py (sha256 eb1b82a8ecb3af32f0fbbd44a79ccc95dcca5e6ec72aa5ccf2f26f8e342f6dd3)
+# Synthetic tests: scripts/vip_pseudobulk_synthetic_test.py -> vip_pseudobulk_synthetic_tests.json (21/21 PASS)
+status: design_complete_preflight_STOP      # preflight gate "feature unique mapping >= 95 %" fails (0.9498); see feature_axis
+input:
+  bridge_dir: data/interim/vip_k562_filtered_bridge/   # read-only; never rewritten, never copied in full
+  hash_check: all 36 files re-verified against vip_bridge_matrix_audit.json before every use (2026-10-14: 36/36 match)
+  original_rds: never read again
+  allowed_in_design: [metadata/*, matrices/RNA__counts/{p.bin, dim.bin, features.txt, cells.txt}]
+  not_read_in_design: [matrices/*/x.bin, matrices/*/i.bin]   # only hashed, never parsed for values
+
+scope:
+  targets: VCC exact symbol matches in the `gene` column (124; 118 with n_cells >= 20; 79 with >= 40)
+  control: NO-TARGET (7949 cells, 471 guides; = manifest 7949 per part)
+  excluded: [CTRL (66 cells, CTRLg1/CTRLg2; neither control nor perturbation), alias-expanded perturbation labels,
+             non-VCC perturbations (~6600), bins A/B/C, the third-party light export]
+
+feature_axis:                     # vip_feature_axis_design.csv / vip_feature_axis_summary.json
+  source_features: 19068
+  routes: {exact_official_symbol: 18111, unique_ensembl: 0, unique_alias: 0, ambiguous: 5, unmapped: 952,
+           many_source_to_one_official: 0}
+  ensembl_reference: orion gene_metadata (unique symbols) U Ensembl GTF 110 gene_name
+  alias_reference: none available locally (category empty)
+  unique_mapping_yield: 0.9498        # gate >= 0.95 -> FAIL (4 features short of 18115)
+  official_measured: 18111            # of 18533; 422 masked (counts 0 + measured False), never zero-filled
+  diagnosis: >-
+    VIP uses current HGNC symbols (SARS1, KARS1, MARCHF2, TAFAZZIN, ATOSB ...), the official list older ones
+    (SARS, KARS, MARCH2, TAZ, FAM214B ...). 417 of the 422 unmeasured official genes are symbols the pipeline itself
+    cannot resolve (resolve_active_axis: 431 unresolved), i.e. they are off the internal 18102-gene axis for every source.
+    On the internal axis VIP measures 18097 / 18102 (99.97 %); unmeasured there: GGT1, GABARAPL2, SLC39A4, TKT, PRH1.
+  policy: ambiguous / unmapped dropped (not auto-adopted); many-to-one sources summed at raw-count stage (none today)
+
+primary:                          # gene / target pooled
+  target_counts: sum of raw counts over all cells of target t (uint64, official axis after many-to-one remap)
+  target_total: sum nCount_RNA over those cells (= column sums, verified for all 326247 cells)
+  target_cpm: T_t = 1e6 * target_counts / target_total
+  sample_control: C_s = 1e6 * (pooled NO-TARGET raw counts of sample s) / (their summed nCount_RNA)
+  sample_weight: w_ts = sum nCount_RNA(t cells in s) / sum nCount_RNA(t cells)
+  matched_control: C_t = sum_s w_ts * C_s
+  transform: >-
+    pseudocount_shrinkage.shrink_cpm_toward_control(T_t, target_total, C_t, 3e5) (existing function, imported
+    unchanged) then log2((shrunk + 1e-9) / (C_t + 1e-9)) -- the repository recipe (source_delta.py,
+    load_gwps_bulk_k562). Synthetic test: pb_delta(...) with the GWPS global NTC reproduces load_gwps_bulk_k562
+    (pc 3e5) bit-for-bit on real GWPS rows. Only difference to the GWPS source: the control vector is the target's
+    sample-matched C_t instead of one pooled NTC.
+  pc: 3.0e5
+  unmeasured_official_genes: NaN in every delta (mask), never 0
+
+sample_control_gate:              # vip_sample_ntc_coverage.tsv
+  every_target_sample_has_ntc: true          # min NO-TARGET per sample 36 (median 173.5, max 215)
+  samples_with_ntc_lt_20: 0
+  target_cells_in_low_ntc_samples_frac: 0.0  # gate < 5 %
+  result: PASS
+
+guide_balanced_secondary:
+  usable_guide: n_cells >= 5          # 315 of 345 guides
+  per_guide: own sample weights w_gs, own matched control C_g = sum_s w_gs C_s, same transform
+  target_value: equal-weight mean of usable-guide deltas (guides in sorted name order)
+  evaluated_targets: usable guides >= 2 -> 118 targets
+  role: secondary diagnostic, never a replacement for primary
+  diagnostics_to_record_later: [pooled vs guide-balanced cosine, between-guide cosine, between-guide sign agreement,
+                                relation to guide count and cell count]
+
+split_half:
+  seeds: [2026101401, 2026101402, 2026101403, 2026101404, 2026101405]
+  rule_as_specified: within (gene, guide, sample) [perturbed] / (NO-TARGET guide, sample) [control], order by
+                     sha256(f"{seed}:{barcode}") and alternate A, B, A, ...; halves never share NTC cells
+  per_half: sample weights and matched control recomputed from that half's cells and that half's NTC
+  eligibility: total n_cells >= 40 and each half >= 15
+  finding: >-
+    strata are tiny (target: 4601 strata, 3494 singletons, median size 1; NTC: 6262 strata, 4895 singletons), so
+    starting every stratum with A puts every singleton in A: target A 4824 / B 1146, NO-TARGET A 6513 / B 1436 for
+    every seed; only 27 targets eligible; smallest NO-TARGET half per sample = 2 cells.
+  candidate_fix_not_adopted: >-
+    continuous alternation across strata ordered by sha256(f"{seed}:{stratum key}") (cells inside a stratum still
+    by barcode hash): each stratum still differs by <= 1 between halves, singletons alternate. Diagnostic for seed
+    2026101401: target A 2985 / B 2985, NO-TARGET A 3975 / B 3974, 77 eligible targets, smallest NTC half per sample 15.
+    Needs user approval (changes the specified rule).
+
+replogle_comparison:              # pre-registered in plan.yaml; NOT computed
+  comparator_dataset: Replogle K562 GWPS bulk reconstruction (current production K562 source, 9853 targets)
+  overlap: {vip_vcc_targets_in_gwps: 114, with_vip_n_ge20: 108, with_both_n_ge20: 106}
+  k562_essential_overlap: 0       # Nadig 2057 / Replogle 2058 essential targets share none of the 124 (VCC panel is non-essential)
+  definitions: reuse the existing K562-Essential comparison code paths (shrink_partial_eval.py / nadig_replicate_check.py)
+               for centering, strong-quartile, sign agreement and identification rank, applied to VIP vs GWPS
+  k562_uncovered_29: {in_vip_filtered: 10, with_n_ge20: 10,
+                      targets: [KIF21B, MLKL, PHF11, PSMB9, RAB11FIP5, SEMA4F, SLC44A1, TAF4, TESK2, TMEM79]}
+
+io_memory:                        # vip_io_memory_estimate.json
+  selected_cells: 13919           # 5970 target + 7949 NO-TARGET
+  selected_nnz: 72722172          # 4.3 % of the bridge's RNA entries
+  read_bytes: 872666064           # 0.81 GiB (i 0.27 + x 0.54)
+  read_pattern: forward-only in column-index order, 11152 contiguous runs, one memmap slice per run
+  output_rows: {targets: 124, guides: 345, ntc_samples: 48, split_all_seeds: 1720}
+  projected_peak_ram_gib: 1.51    # gate <= 4
+  projected_temp_disk_gib: 0.36   # gate <= 5
+  no_copies: [no full CSC object, no selected-cell CSC copy, no np.asarray of a whole memmap, bridge never duplicated]
+  dtypes: {aggregate_counts: uint64, cpm_and_control: float64}
+
+stop_conditions_status:
+  bridge_hash_mismatch: false
+  expected_metadata_mismatch: false
+  no_target_not_unique: false
+  target_sample_without_ntc: false
+  low_ntc_target_cells_ge_5pct: false
+  feature_unique_mapping_lt_95pct: TRUE        # 0.9498 -> STOP
+  replogle_shared_ge20_lt_80: false            # 108 (GWPS); 0 if the comparator were K562 Essential
+  projected_ram_gt_4gib: false
+  projected_temp_gt_5gib: false
+  original_rds_needed: false
+  full_6725_target_extraction_needed: false
+  synthetic_test_mismatch: false               # 21/21
+  formula_not_shareable: false                 # existing function reused; bitwise check vs load_gwps_bulk_k562

@@ -1,0 +1,63 @@
+{
+ "verdict": "PASS",
+ "T1": {
+  "exit_0": true,
+  "oom_0": true,
+  "oom_kill_0": true,
+  "swap_peak_0": true,
+  "finalize_pass": true,
+  "output_exact": true,
+  "ge_100_chunks_per_vector": true,
+  "rss_diff_le_256MiB": true,
+  "no_clear_monotone_increase": true,
+  "no_chunk_object_left": true
+ },
+ "H1": {
+  "exit_0": true,
+  "oom_0": true,
+  "oom_kill_0": true,
+  "swap_peak_0": true,
+  "finalize_pass": true,
+  "output_exact": true,
+  "ge_100_chunks_per_vector": true,
+  "rss_diff_le_256MiB": true,
+  "no_clear_monotone_increase": true,
+  "no_chunk_object_left": true
+ },
+ "H1_memory": {
+  "cap": "7431M",
+  "memory_peak_gib": 7.2568359375,
+  "cap_gib": 7.2568359375,
+  "sampled_anon_peak_gib": 4.775447845458984,
+  "sampled_file_peak_gib": 3.253917694091797,
+  "maxrss_gib": 4.789939880371094,
+  "events": {
+   "low": 0,
+   "high": 0,
+   "max": 3373,
+   "oom": 0,
+   "oom_kill": 0,
+   "oom_group_kill": 0
+  },
+  "vmrss_read_complete_gib": 4.716
+ },
+ "control": {
+  "exporter": "250777b (run 1, no gc)",
+  "cap": "7431M",
+  "chunk": 4000000,
+  "log": "experiments/vip_k562_family_bulk/run_logs/bridge_stress_control_250777b_20261014-111458_wrapper.log",
+  "anon_growth_after_export_start_mib": 2365.83203125,
+  "events": {
+   "low": 0,
+   "high": 0,
+   "max": 4657,
+   "oom": 0,
+   "oom_kill": 0,
+   "oom_group_kill": 0
+  },
+  "signalled": null,
+  "maxrss_gib": 6.758674621582031,
+  "sensitivity_demonstrated": true
+ }
+}
+SUITES_DONE

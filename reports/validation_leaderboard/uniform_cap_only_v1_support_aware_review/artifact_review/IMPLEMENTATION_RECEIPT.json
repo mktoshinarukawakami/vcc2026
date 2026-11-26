@@ -1,0 +1,24 @@
+{
+  "status": "IMPLEMENTED_TINY_TESTS_PASS_REAL_ARTIFACT_NOT_EVALUATED",
+  "created_utc": "2026-10-20T01:46:11.849261+00:00",
+  "source_sha256": "d773946eab859f00110222e29176231834c6d8bb19b9735dc410dc2c023e854a",
+  "test_sha256": "ddc08872f1dfe02f3dcc5700206b37f682634924e2f76b00e0b540bc45a5fc4f",
+  "tests": {
+    "passed": 7,
+    "failed": 0,
+    "unittest_elapsed_s": 0.071,
+    "log_sha256": "c377a499499d5641c0a3dc656ca6225702bcbf0b8a6021166db10d3ee2f0fc5a",
+    "resource_receipt": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/artifact_review/TEST_ATTEMPT_01.resources"
+  },
+  "original_preregistered_verdict": "FAIL",
+  "changed_admission_assertions": 2,
+  "core_payload_checks_reused_unchanged": true,
+  "real_control_D_prediction_or_vcc_reads": 0,
+  "real_audit_jobs": 0,
+  "render_prep_auth_jobs": 0,
+  "old_files_modified": 0,
+  "safe_mutations": 0,
+  "submit_count": 0,
+  "upload_count": 0,
+  "manifest_status": "PENDING_FINAL_SUPPORT_AUDIT_AND_EXCEPTION_PINS_NOT_RUNNABLE"
+}

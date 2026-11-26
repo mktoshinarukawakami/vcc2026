@@ -1,0 +1,10 @@
+{
+  "utc_recorded": "2026-10-19T13:13:20.248612+00:00",
+  "source": "Current user answer to request_user_input_async call_d839a1409c3742cdb7925434472cff2d",
+  "answer_verbatim": "今回の候補に限り、上記の資源例外と一時sleep変更を許可する",
+  "candidate": "uniform-cap-only-v1",
+  "plan_sha256": "68a2aa03fdda876785e36e3e66ce6c9093ed232c795279f00284e272cfa0f162",
+  "approved_scope": "one candidate only; render23G/8G; dedicatedprepuncapped withunchangedsuccessfulwatchdog; standbyAC180seconds temporarily0 thenrestore180",
+  "safe_changes_allowed": false,
+  "credentials_shared": false
+}

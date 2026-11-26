@@ -1,0 +1,38 @@
+{
+  "utc": "2026-10-19T13:34:24.304267+00:00",
+  "launcher_driver_pid": 18722,
+  "argv": [
+    "/usr/bin/time",
+    "-v",
+    "-o",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/render_readiness/attempt_real_02.parent_time.resources",
+    "/usr/bin/python3",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/render_readiness/render_launcher.py",
+    "--authorization",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/RESOURCE_AUTHORIZATION.json",
+    "--attempt-dir",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/render_readiness/attempt_real_02",
+    "--execute"
+  ],
+  "attempt_dir": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/render_readiness/attempt_real_02",
+  "launcher_log": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/render_readiness/attempt_real_02.launcher.log",
+  "source_sha256": {
+    "render_launcher.py": "e86b39584bb55f6c8e11b7aeb5e4f0d27b4df596bdca8130121ada2df1617003",
+    "scope_guard.py": "02bd66d2aa6a1790aadb3c61fd00a4acff4b6d0b980add4a91ce2923ecac58b9"
+  },
+  "explicit_nonsecret_environment": {
+    "WSL_INTEROP": "/run/WSL/440_interop",
+    "WSL_DISTRO_NAME": "Ubuntu",
+    "PATH": "/home/user/.local/bin:/usr/local/bin:/usr/bin:/bin",
+    "XDG_RUNTIME_DIR": "/run/user/1000",
+    "DBUS_SESSION_BUS_ADDRESS": "unix:path=/run/user/1000/bus",
+    "LANG": "C.UTF-8",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONUNBUFFERED": "1"
+  },
+  "resume_reason": "Prior preflight stopped before model/power/scope; transient other process cleared; seven60-second observations all0. Same candidate/plan/inputs/m/seeds/resource gates.",
+  "submit": 0,
+  "upload": 0,
+  "safe_mutations": 0,
+  "actual_model_exec_status": "PENDING_SAME_SCOPE_GUARD_AND_FRESH_PREFLIGHT"
+}

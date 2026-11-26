@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "scope": "SYNTHETIC_MOCK_ONLY_NOT_OPERATIONAL_VALIDATION",
+  "utc": "2026-10-19T13:12:19.525859+00:00",
+  "returncode": 0,
+  "elapsed_s": 0.13274707199980185,
+  "maxrss_kib": 27988,
+  "test_count": 23,
+  "sources_sha256": {
+    "render_launcher.py": "e86b39584bb55f6c8e11b7aeb5e4f0d27b4df596bdca8130121ada2df1617003",
+    "scope_guard.py": "02bd66d2aa6a1790aadb3c61fd00a4acff4b6d0b980add4a91ce2923ecac58b9",
+    "test_render_readiness.py": "a00e7fc79592a5ad86446cce69f0c1122f0c19306360a675e1a09730b4fe6c02"
+  },
+  "real_power_changes": 0,
+  "real_systemd_scopes": 0,
+  "real_render": 0,
+  "real_prep": 0,
+  "auth_or_credential_calls": 0,
+  "network": 0,
+  "production_mutations": 0,
+  "safe_mutations": 0,
+  "operational_status": "NOT_DONE_PENDING_EXPLICIT_RESOURCE_APPROVAL_AND_REAL_PREFLIGHT",
+  "supersedes_test_receipt": "SYNTHETIC_TEST_RECEIPT.json",
+  "corrected_findings": [
+    "Unified cgroup hierarchy root has no memory controller files; inspect every nonroot ancestor instead.",
+    "Exited systemd-run client does not prove actual scope empty; inspect/stop/verify only owned scope even if client exited."
+  ],
+  "prior_attempts": "Attempt01/02 logs and receipt preserved; passing tests did not establish real operational readiness."
+}

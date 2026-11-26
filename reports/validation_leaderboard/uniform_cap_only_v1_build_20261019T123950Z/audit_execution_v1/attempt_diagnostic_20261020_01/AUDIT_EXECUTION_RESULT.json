@@ -1,0 +1,82 @@
+{
+  "status": "STOP_AUDIT_EXECUTION_REVIEW",
+  "kind": "output",
+  "command": [
+    "/home/user/vcc/.venv/bin/python",
+    "-B",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/diagnostic_20261020T005145Z/diagnose_blocks.py",
+    "--render-receipt",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/render_readiness/attempt_real_03/RENDER_COMPLETION.json",
+    "--output-dir",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/output_audit/diagnostic_20261020T005145Z/result_01"
+  ],
+  "started_utc": "2026-10-20T01:16:31.232151+00:00",
+  "execute_requested": true,
+  "source_pins": {
+    "safety_v2/lifecycle_safety.py": "3ef36d1de74cfa1080344f580a83130e0bd397b88b333c5b649cd3b76f2d0e8c",
+    "render_readiness/render_launcher.py": "e86b39584bb55f6c8e11b7aeb5e4f0d27b4df596bdca8130121ada2df1617003",
+    "render_readiness/scope_guard.py": "02bd66d2aa6a1790aadb3c61fd00a4acff4b6d0b980add4a91ce2923ecac58b9",
+    "resume_20261020_01/ide_controlplane_v2.py": "31edaf0c3b54bd9a524dac0a4112d7d738bda75d8bac94ce749b10600fae706e",
+    "output_audit/audit_prediction.py": "bf8f9fecf24e39287cf831e75aa618f0ef32d8f9859516c9c5daf407ec7c2008",
+    "artifact_audit/revision_v2/audit_vcc_v2.py": "9a31ade04ba4535405c4657e93010e30dfdc1d5932daf9f253f7c92647b84bf9",
+    "output_audit/diagnostic_20261020T005145Z/diagnose_blocks.py": "ed4e8e76a37116b014f9255c98f5262dd0dd06dc981d19250eb5dc4f71fa589f"
+  },
+  "launcher_sha256": "509606612144e354339fbfaa247882003a6e8ad60bd8d478df65b9876def3d21",
+  "plan_sha256": "68a2aa03fdda876785e36e3e66ce6c9093ed232c795279f00284e272cfa0f162",
+  "submit_count": 0,
+  "upload_count": 0,
+  "credential_reads": 0,
+  "peak_RSS": "UNKNOWN_NOT_SAMPLED",
+  "peak_swap_bytes": 0,
+  "peak_cgroup_memory_bytes": 3972087808,
+  "resource_label": "cgroup charged memory is not RSS",
+  "unit": "uniform-cap-only-v1-audit-output-20261020t011631-07a86bd0.scope",
+  "scope_command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "--quiet",
+    "--unit=uniform-cap-only-v1-audit-output-20261020t011631-07a86bd0.scope",
+    "-p",
+    "MemoryMax=6G",
+    "-p",
+    "MemorySwapMax=2G",
+    "-p",
+    "OOMPolicy=continue",
+    "--",
+    "/usr/bin/python3",
+    "-B",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/audit_execution_v1/run_audit.py",
+    "--scope-child",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/audit_execution_v1/attempt_diagnostic_20261020_01/LAUNCH_CONFIG.json",
+    "--config-sha256",
+    "cccd26d56c00152167ae8f103a7a4183f57b5698e2bbd63452bde62cb7315f58"
+  ],
+  "auditor_returncode": 1,
+  "scope_cleanup": {
+    "unit": "uniform-cap-only-v1-audit-output-20261020t011631-07a86bd0.scope",
+    "attempts": [],
+    "status": "OWNED_SCOPE_VERIFIED_INACTIVE_AND_EMPTY",
+    "verified_state": {
+      "LoadState": "not-found",
+      "ActiveState": "inactive",
+      "ControlGroup": "",
+      "query_returncode": 0
+    }
+  },
+  "failure_type": "RuntimeError",
+  "failure": "AUDITOR_NONZERO_RETURN",
+  "journal_returncode": 0,
+  "journal_sha256": "93dc61e926a57a6fedfa8f60413729c8cdaca5bbb8694167947ac92a3896149d",
+  "journal_memory_summary": [
+    "uniform-cap-only-v1-audit-output-20261020t011631-07a86bd0.scope: Consumed 5min 26.206s CPU time over 5min 26.409s wall clock time, 3.6G memory peak."
+  ],
+  "journal_peaks": "SEE_ROUNDED_RAW_SUMMARY_OR_UNKNOWN_IF_ABSENT",
+  "finished_utc": "2026-10-20T01:22:06.720447+00:00",
+  "wall_s": 335.4865792259998,
+  "cleanup_status": "OWNED_SCOPE_VERIFIED_INACTIVE_AND_EMPTY",
+  "power_restore_deferred": false,
+  "events_sha256": "42685332ce9f891737f9bb39f239ae2b03493dd560b08df334c7bf1f17c36922",
+  "cgroup_peak_precision": "sampled cgroup lifetime peaks through last observation; final journal display is rounded",
+  "auditor_log_sha256": "e9bbb4c3403993058a8bedbac1fd272bf8acfffe99cff13644d9aa60a0fdd3ed"
+}

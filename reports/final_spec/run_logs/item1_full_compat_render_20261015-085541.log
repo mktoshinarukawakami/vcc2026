@@ -1,0 +1,14 @@
+Running as unit: item1-full-compat-render-20261015-085541.scope; invocation ID: cd58ac55ebd24c8b95fe04ee26bd28d9
+/home/user/vcc/.venv-ce/bin/python3 /home/user/vcc_final/scripts/production/render_contexts.py --root /home/user/vcc_final --spec /home/user/vcc/data/interim/production_runs/item1_full_compat/validation_spec.json --config /home/user/vcc_final/configs/production.yaml --artifacts /home/user/vcc/data/interim/production_runs/item1_full_compat/art.json --run-dir /home/user/vcc/data/interim/production_runs/item1_full_compat --fixed-m
+0/300 targets had no orion pseudobulk row (used cohort-mean self_log2fc, zero downstream delta)
+[A] render 1 at m=1.5400 (300 targets)
+[A] {"m": 1.54, "n_targets": 300, "collapse_pb_max_diff": 0.0, "negative_counts": 0, "reuse": "{'n_ctrl': 18400, 'total_draws': 480000, 'cells_used_gt1x': 18400, 'max_reuse': 47}", "render_seconds": 571.2, "B": 0.2226317370103454, "claim": 0.23376170981941075, "c_ctrl": 14.440240021244403, "b_over_claim": 0.9523875282326448, "diffcos_median": 0.999990543267451, "diffcos_p10": 0.9999765268897871, "diffcos_min": 0.9994974871237287, "diffcos_n_low": 0, "seconds": 668.0}
+[A] wrote part_A.h5ad
+[B] render 1 at m=1.5950 (300 targets)
+[B] {"m": 1.595, "n_targets": 300, "collapse_pb_max_diff": 0.0, "negative_counts": 0, "reuse": "{'n_ctrl': 18400, 'total_draws': 480000, 'cells_used_gt1x': 18400, 'max_reuse': 48}", "render_seconds": 463.2, "B": 0.22580460045342837, "claim": 0.23755127165566842, "c_ctrl": 14.674333887742824, "b_over_claim": 0.9505510068610918, "diffcos_median": 0.9999890458066143, "diffcos_p10": 0.9999289058618671, "diffcos_min": 0.9985801847590133, "diffcos_n_low": 0, "seconds": 556.9}
+[B] wrote part_B.h5ad
+[C] render 1 at m=1.6607 (300 targets)
+[C] {"m": 1.6607, "n_targets": 300, "collapse_pb_max_diff": 0.0, "negative_counts": 0, "reuse": "{'n_ctrl': 18400, 'total_draws': 480000, 'cells_used_gt1x': 18400, 'max_reuse': 46}", "render_seconds": 498.4, "B": 0.25074289793407195, "claim": 0.263919965069599, "c_ctrl": 16.303215975566033, "b_over_claim": 0.9500717305261385, "diffcos_median": 0.9999924291712481, "diffcos_p10": 0.9999865528277713, "diffcos_min": 0.9994875401998607, "diffcos_n_low": 0, "seconds": 579.3}
+[C] wrote part_C.h5ad
+wrote /home/user/vcc/data/interim/production_runs/item1_full_compat/prediction.h5ad
+render rc 0 in 2152s

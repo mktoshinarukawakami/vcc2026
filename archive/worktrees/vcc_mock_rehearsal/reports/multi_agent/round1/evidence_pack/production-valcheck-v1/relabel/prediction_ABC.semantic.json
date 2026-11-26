@@ -1,0 +1,11 @@
+{
+ "copy_semantic_sha256_with_labels": "d450f598cec9456b08beb052d2d6c7256660285b5fcc346c159fd4208b13707a",
+ "original_semantic_sha256": "13d1a6ae88c2383952d3de452eea6e5ec519bf5ca347baa96cbf201ac25a793b",
+ "counts_only_semantic_sha256": {
+  "original": "b3824eb277a5edcbe8baef75a5fc348f20345274fb24a2a12bdf2ebb32510603",
+  "copy": "b3824eb277a5edcbe8baef75a5fc348f20345274fb24a2a12bdf2ebb32510603"
+ },
+ "counts_only_definition": "sha256(var names '\\n'-joined, then per 6000-row chunk: row nnz int64, stored indices int32, values int64); no target/context label lines",
+ "block_hashes_definition": "output_validation.scan per (context,target) block: row nnz, sorted indices, int64 values; labels not included",
+ "at": "2026-10-16T16:08:59+09:00"
+}

@@ -1,0 +1,10 @@
+{
+  "at_utc": "2026-10-19T05:19:44.174117+00:00",
+  "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent/round1/evidence_pack/production-valcheck-v1/MANIFEST.json",
+  "sha256": "41537e38a53414a1ef6facc0617065a0f8bc78fc0cbf305af22ac7068cdcd476",
+  "bytes": 5344,
+  "mode": "0o444",
+  "validation_result_sha256": "ae356a6a37c12dca19f4c5737cfb862e2aaff3789854aeda3cb160c0c60f7a31",
+  "validation_plan_sha256": "633e07af51db2f3cef5347120929480553fecebf45c3c154fecb0f4cf2bf3428",
+  "note": "Small evidence metadata only; full artifact hashes were not recomputed."
+}

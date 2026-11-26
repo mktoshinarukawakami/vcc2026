@@ -1,0 +1,31 @@
+{
+  "at_utc": "2026-10-19T05:19:29.049235+00:00",
+  "files": [
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent/round1/evidence_pack/production-valcheck-v1/MANIFEST.sha256",
+      "status": "NOT_FOUND_AT_GUESSED_NAME"
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent/round1/evidence_pack/production-valcheck-v1/MANIFEST",
+      "status": "NOT_FOUND_AT_GUESSED_NAME"
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A4_sealed/split_manifest.json",
+      "sha256": "22a4950e50a282fd0e018384212621f3293d69add5606bad3301571e3929ad60",
+      "mode": "0o444",
+      "bytes": 739364
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/selection_frozen.json",
+      "sha256": "ed3536db9c8de8e082757c8e59edb1a511027826be467d86b1eb2b3f089b3de4",
+      "mode": "0o644",
+      "bytes": 16332
+    },
+    {
+      "path": "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/grid_v1a.json",
+      "sha256": "63758c57d78823c67109f78119240b8ae09131d48dc9e48207edd0fc20ae4576",
+      "mode": "0o644",
+      "bytes": 2093
+    }
+  ]
+}

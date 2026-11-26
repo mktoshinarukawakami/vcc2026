@@ -1,0 +1,32 @@
+{
+  "membership": "/user.slice/user-1000.slice/user@1000.service/app.slice/vcc-mock-def-full-prep-uco-full-20261020032138.scope",
+  "ancestors": [
+    {
+      "path": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/vcc-mock-def-full-prep-uco-full-20261020032138.scope",
+      "memory.max": "max",
+      "memory.swap.max": "max"
+    },
+    {
+      "path": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice",
+      "memory.max": "max",
+      "memory.swap.max": "max"
+    },
+    {
+      "path": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service",
+      "memory.max": "max",
+      "memory.swap.max": "max"
+    },
+    {
+      "path": "/sys/fs/cgroup/user.slice/user-1000.slice",
+      "memory.max": "max",
+      "memory.swap.max": "max"
+    },
+    {
+      "path": "/sys/fs/cgroup/user.slice",
+      "memory.max": "max",
+      "memory.swap.max": "max"
+    }
+  ],
+  "effective_memory_max": "max",
+  "effective_memory_swap_max": "max"
+}

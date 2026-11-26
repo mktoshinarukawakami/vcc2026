@@ -1,0 +1,13 @@
+== stage preflight
+STAGE FAILED: preflight: preflight FAIL: ['M_POLICY', 'CONTEXT_COUNT'] []
+verdict PASS
+  ok   config_m_default_removed_and_renamed
+  ok   config_m_policy_as_specified
+  ok   code_m_default_only_in_stop_guard
+  ok   code_no_toki315_m_on_final_path
+  ok   stop_matrix_all_stop
+  ok   mock_unresolved_m_preflight_fail
+  ok   mock_unresolved_m_runner_stops_before_dmat
+  ok   mock_unresolved_m_render_exit5_no_part
+  ok   calibrate_mock_follows_policy
+  ok   validation_fixed_m_rows_identical_toki315

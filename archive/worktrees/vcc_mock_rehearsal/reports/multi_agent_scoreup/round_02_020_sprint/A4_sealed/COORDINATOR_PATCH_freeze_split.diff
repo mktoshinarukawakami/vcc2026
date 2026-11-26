@@ -1,0 +1,14 @@
+--- /home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A4_sealed/freeze_split.py.before_coordinator_patch	2026-10-17 14:38:13.725991826 +0900
++++ /home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A4_sealed/freeze_split.py	2026-10-19 07:45:56.383138091 +0900
+@@ -49,7 +49,10 @@
+ def _get(d: dict, key: str):
+     for k in _F[key]:
+         if k in d and d[k] not in (None, ""):
+-            return d[k]
++            v = d[k]
++            if key == "npz" and isinstance(v, dict):   # Coordinator patch 2026-10-19: A3 nests it as output: {npz: ...}
++                v = v.get("npz") or v.get("path")
++            return v
+     return None
+ 
+ 

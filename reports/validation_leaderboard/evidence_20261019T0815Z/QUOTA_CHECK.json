@@ -1,0 +1,71 @@
+{
+  "schema": "vcc-read-only-quota-check-v1",
+  "checked_utc": "2026-10-19T08:41:25.795412+00:00",
+  "checked_jst": "2026-10-19T17:41:25.795412+09:00",
+  "cli_version": "vcc 0.2.0",
+  "cli_python_version": "3.11.16",
+  "endpoint_from_version": "https://virtualcellchallenge.org",
+  "help_checks": [
+    {
+      "command": [
+        "/home/user/.local/bin/vcc",
+        "--version"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "/home/user/.local/bin/vcc",
+        "--help"
+      ],
+      "exit_code": 0,
+      "finding": "whoami and status exist; no dedicated quota/limits top-level command"
+    },
+    {
+      "command": [
+        "/home/user/.local/bin/vcc",
+        "whoami",
+        "--help"
+      ],
+      "exit_code": 0,
+      "finding": "read-only identity with --json is supported"
+    }
+  ],
+  "local_implementation_checks": {
+    "whoami": "vcc/cli.py:640 resolves auth; env token path avoids identity-cache write; cached identity must not be treated as live verification",
+    "limits": "vcc/api.py:325 get_limits -> GET /api/cli/submissions/limits; not called"
+  },
+  "working_token_env_present": false,
+  "user_provided_working_token_this_session": false,
+  "live_check_status": "NOT_RUN_NO_VALID_TOKEN",
+  "unknown_reason": "No user-supplied working token; saved login is recorded revoked by handover and was not read, tested, changed or used",
+  "current_account": "UNKNOWN",
+  "current_team": "UNKNOWN",
+  "current_team_id": "UNKNOWN",
+  "can_submit": "UNKNOWN",
+  "entry_in_flight": "UNKNOWN",
+  "utc_day_usage": "UNKNOWN",
+  "remaining_validation_quota": "UNKNOWN",
+  "validation_submissions_currently_allowed": "UNKNOWN",
+  "historical_expected_account": {
+    "team": "Toshi",
+    "team_id": "Fw2nY4ZmIxMozDnzFKPC",
+    "source": "Frozen 2026-10-16 production-valcheck-v1 result; not live identity"
+  },
+  "recorded_stored_login_status": "REVOKED_AS_RECORDED_IN_HANDOVER_NOT_REPROBED",
+  "auth_api_calls": 0,
+  "quota_api_calls": 0,
+  "account_changes": 0,
+  "login_logout_commands": 0,
+  "cli_upgrades": 0,
+  "test_empty_duplicate_submissions": 0,
+  "token_saved_or_printed": false,
+  "decision_if_quota_unknown": "NO_GO",
+  "decision_if_slots_available_but_no_ready_candidate": "NO_GO",
+  "source_sha256": {
+    "/home/user/.local/share/uv/tools/vcc-cli/lib/python3.11/site-packages/vcc/api.py": "4144d36aa05fa604e10c083b72ee336dc51849672cb831588796d282863a07c8",
+    "/home/user/.local/share/uv/tools/vcc-cli/lib/python3.11/site-packages/vcc/cli.py": "83545fcb5a908d544d89cd83b6f0d8a91963d3a467d9448a12174c5707f968b8"
+  },
+  "elapsed_s_writer": 0.00026130500191356987,
+  "maxrss_kib_writer": 17432
+}

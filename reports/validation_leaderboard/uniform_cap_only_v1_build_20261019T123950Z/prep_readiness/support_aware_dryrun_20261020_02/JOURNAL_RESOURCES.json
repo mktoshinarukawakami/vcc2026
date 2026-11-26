@@ -1,0 +1,13 @@
+{
+  "status": "JOURNAL_MEMORY_PEAK_CAPTURED",
+  "memory_peak_bytes": 22011707392.0,
+  "swap_peak_bytes": 26628797235.2,
+  "rss_peak": "NOT_AVAILABLE_FROM_SYSTEMD_JOURNAL",
+  "precision": "systemd journal display is rounded; not exact allocation bytes",
+  "consumed_line": "vcc-mock-def-full-prep-uco-dryrun-20261020031331.scope: Consumed 2min 26.537s CPU time over 5min 44.651s wall clock time, 20.5G memory peak, 24.8G memory swap peak.",
+  "unit": "vcc-mock-def-full-prep-uco-dryrun-20261020031331.scope",
+  "journal_returncode": 0,
+  "journal_path": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/prep_readiness/support_aware_dryrun_20261020_02/scope_journal.log",
+  "journal_sha256": "d7aa13db4eac3ac5ee0fd13cd212d0d46a01d334dd1f3c0050e83c0454c7b5ec",
+  "utc": "2026-10-20T03:19:17.611245+00:00"
+}

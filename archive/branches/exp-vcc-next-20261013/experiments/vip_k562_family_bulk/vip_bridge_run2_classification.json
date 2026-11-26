@@ -1,0 +1,167 @@
+{
+ "verdict": "GREEN_PASS",
+ "required": {
+  "r_exit_code_zero": true,
+  "no_signal": true,
+  "oom_zero": true,
+  "oom_kill_zero": true,
+  "swap_peak_zero": true,
+  "bridge_complete": true,
+  "scope_settings_verified": true,
+  "atomic_rename_complete": true,
+  "csc_audit_pass": true,
+  "ncount_all_cells_match": true,
+  "nfeature_all_cells_match": true,
+  "metadata_cell_order_match": true
+ },
+ "yellow_triggers": {
+  "max_events_nonzero": false,
+  "max_rss_gt_green_limit": false,
+  "memory_peak_near_22g": false,
+  "high_events_many": false
+ },
+ "rules": {
+  "max_rss_green_gib": 21.0,
+  "memory_peak_near_22g_gib": 21.75,
+  "high_events_many_threshold": 47070,
+  "max_events_yellow_if_nonzero": true,
+  "required": [
+   "r_exit_code_zero",
+   "no_signal",
+   "oom_zero",
+   "oom_kill_zero",
+   "swap_peak_zero",
+   "bridge_complete",
+   "scope_settings_verified",
+   "atomic_rename_complete",
+   "csc_audit_pass",
+   "ncount_all_cells_match",
+   "nfeature_all_cells_match",
+   "metadata_cell_order_match"
+  ],
+  "csc_audit_pass_definition": "every exported matrix structure_ok AND values_ok (p0=0, p monotone, p[-1]=len(i)=len(x), 0<=i<nrow, i strictly increasing per column, NaN=Inf=0, x>=0, max|x-round(x)|<=1e-8) AND no feature/cell duplicates",
+  "ncount_nfeature_definition": "RNA counts column sums == metadata nCount_RNA and diff(p) == nFeature_RNA for every cell, and the number of cells == metadata rows",
+  "metadata_cell_order_match_definition": "metadata rownames == RNA counts cells in the same order",
+  "gdo_per_cell_agreement": "informational only (not in the required list); reported for review",
+  "incomplete_audit": "if the export passed but the audit JSON is missing, verdict INCOMPLETE_AUDIT (re-run the audit on the exported files only; the RDS is never read again)"
+ },
+ "info": {
+  "gdo_per_cell": {
+   "layers": [
+    "GDO__counts"
+   ],
+   "cells_in_layers": 326247,
+   "duplicate_cells_across_layers": 0,
+   "meta_rownames_equal_cells_in_order": true,
+   "meta_rownames_equal_cells_as_set": true,
+   "nCount_GDO_equal_colsum": 326247,
+   "nCount_GDO_max_abs_diff": 0.0,
+   "nFeature_GDO_equal_diff_p": 326247,
+   "nFeature_GDO_max_abs_diff": 0.0,
+   "all_cells_match": true
+  }
+ },
+ "memory": {
+  "max_rss_gib": 19.862762451171875,
+  "memory_peak_gib": 21.002391815185547,
+  "swap_peak": 0,
+  "events": {
+   "low": 0,
+   "high": 8817,
+   "max": 0,
+   "oom": 0,
+   "oom_kill": 0,
+   "oom_group_kill": 0
+  },
+  "memory_high": "22548578304",
+  "memory_max": "23622320128",
+  "swap_max": "0",
+  "at_current_peak_gib": {
+   "anon": 19.69931411743164,
+   "file": 1.2221603393554688,
+   "file_dirty": 0.18360519409179688,
+   "file_writeback": 0.0,
+   "kernel": 0.07330703735351562
+  },
+  "sampled_proc_rss_gib": 19.863101959228516
+ },
+ "progress": {
+  "RNA__counts/i": {
+   "chunks_done": 85,
+   "n_chunks": 85,
+   "pct": 100.0
+  },
+  "RNA__counts/x": {
+   "chunks_done": 85,
+   "n_chunks": 85,
+   "pct": 100.0
+  },
+  "GDO__counts/i": {
+   "chunks_done": 1,
+   "n_chunks": 1,
+   "pct": 100.0
+  },
+  "GDO__counts/x": {
+   "chunks_done": 1,
+   "n_chunks": 1,
+   "pct": 100.0
+  }
+ },
+ "steps": [
+  {
+   "tag": "READ_START",
+   "time": "2026-10-14T15:00:04",
+   "vmrss_gib": 0.245,
+   "vmhwm_gib": 0.245
+  },
+  {
+   "tag": "READ_COMPLETE",
+   "time": "2026-10-14T15:01:29",
+   "vmrss_gib": 19.477,
+   "vmhwm_gib": 19.477
+  },
+  {
+   "tag": "DIRECT_SLOT_DISCOVERY_COMPLETE",
+   "time": "2026-10-14T15:01:29",
+   "vmrss_gib": 19.477,
+   "vmhwm_gib": 19.477
+  },
+  {
+   "tag": "METADATA_EXPORT_COMPLETE",
+   "time": "2026-10-14T15:01:31",
+   "vmrss_gib": 19.484,
+   "vmhwm_gib": 19.494
+  },
+  {
+   "tag": "RNA_COUNTS_EXPORT_START",
+   "time": "2026-10-14T15:01:31",
+   "vmrss_gib": 19.484,
+   "vmhwm_gib": 19.494
+  },
+  {
+   "tag": "RNA_COUNTS_EXPORT_COMPLETE",
+   "time": "2026-10-14T15:04:02",
+   "vmrss_gib": 19.491,
+   "vmhwm_gib": 19.863
+  },
+  {
+   "tag": "GUIDE_EXPORT_COMPLETE",
+   "time": "2026-10-14T15:04:03",
+   "vmrss_gib": 19.491,
+   "vmhwm_gib": 19.863
+  },
+  {
+   "tag": "MANIFEST_COMPLETE",
+   "time": "2026-10-14T15:04:03",
+   "vmrss_gib": 19.491,
+   "vmhwm_gib": 19.863
+  },
+  {
+   "tag": "BRIDGE_COMPLETE",
+   "time": "2026-10-14T15:04:04",
+   "vmrss_gib": 19.491,
+   "vmhwm_gib": 19.863
+  }
+ ],
+ "export_total_bytes": 20634178321
+}

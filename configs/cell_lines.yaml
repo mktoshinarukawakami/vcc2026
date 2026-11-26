@@ -1,0 +1,115 @@
+# 細胞株名の正規化テーブル + p53/RB1 等のステータス
+#
+# canonical name をキーとする。`aliases` は生データ中に出現しうる表記ゆれ
+# (harmonize/cell_lines.py がこの逆引きマップを構築する)。
+#
+# tp53_status / rb1_status:
+#   wt            = 野生型(機能的)
+#   mutant        = 変異(機能欠損。ヘテロ接合ナンセンス等を含む)
+#   null          = 欠失/未発現
+#   unknown       = 未確認(VERIFY マーク)
+#
+# growth_mode: adherent / suspension
+# depmap_id: DepMap の ACH-xxxxxxx ID。未確認は null。
+
+cell_lines:
+
+  HCT116:
+    aliases: [hct116, HCT-116, hct-116]
+    lineage: colon
+    tp53_status: wt
+    rb1_status: unknown
+    growth_mode: adherent
+    depmap_id: null   # VERIFY
+
+  HEK293T:
+    aliases: [hek293t, "293T", HEK-293T, hek293]
+    lineage: kidney (embryonic, transformed)
+    tp53_status: unknown  # VERIFY: SV40 large T により p53 が不活化されている可能性が高い
+    rb1_status: unknown   # VERIFY: 同上、SV40 LT が RB1 も不活化しうる
+    growth_mode: adherent
+    depmap_id: null   # VERIFY
+
+  A549:
+    aliases: [a549]
+    lineage: lung (alveolar adenocarcinoma)
+    tp53_status: wt
+    rb1_status: unknown
+    growth_mode: adherent
+    depmap_id: null   # VERIFY
+
+  MCF7:
+    aliases: [mcf7, MCF-7]
+    lineage: breast (luminal adenocarcinoma)
+    tp53_status: wt
+    rb1_status: unknown
+    growth_mode: adherent
+    depmap_id: null   # VERIFY
+
+  HT29:
+    aliases: [ht29, HT-29]
+    lineage: colon
+    tp53_status: mutant
+    rb1_status: unknown
+    growth_mode: adherent
+    depmap_id: null   # VERIFY
+
+  HAP1:
+    aliases: [hap1]
+    lineage: myeloid (near-haploid, KBM-7由来)
+    tp53_status: unknown  # VERIFY
+    rb1_status: unknown
+    growth_mode: adherent
+    depmap_id: null   # VERIFY
+
+  BxPC3:
+    aliases: [bxpc3, BxPC-3, bxpc-3]
+    lineage: pancreas (exocrine adenocarcinoma)
+    tp53_status: mutant
+    rb1_status: unknown
+    growth_mode: adherent
+    depmap_id: null   # VERIFY
+
+  K562:
+    aliases: [k562]
+    lineage: myeloid/erythroid (CML blast crisis)
+    tp53_status: null   # 欠失として広く報告される
+    rb1_status: unknown
+    growth_mode: suspension
+    depmap_id: null   # VERIFY
+
+  RPE1:
+    aliases: [rpe1, RPE-1, hTERT-RPE1, hTERT-RPE-1]
+    lineage: retinal pigment epithelium (hTERT不死化・非がん)
+    tp53_status: wt   # celltype_identification.md で確認済み(DNA損傷応答の標準対照株)
+    rb1_status: unknown  # VERIFY: 近二倍体・非がん株のため WT の可能性が高いが未検証
+    growth_mode: adherent
+    depmap_id: null   # VERIFY: 標準 Achilles パネル外の可能性
+
+  Jurkat:
+    aliases: [jurkat]
+    lineage: T-cell (acute lymphoblastic leukemia)
+    tp53_status: mutant  # celltype_identification.md で確認済み(ヘテロ接合ナンセンス変異)
+    rb1_status: unknown
+    growth_mode: suspension
+    depmap_id: null   # VERIFY
+
+  HepG2:
+    aliases: [hepg2, Hep-G2]
+    lineage: liver (hepatocellular carcinoma)
+    tp53_status: wt
+    rb1_status: unknown
+    growth_mode: adherent
+    depmap_id: null   # VERIFY
+
+  H1:
+    aliases: [h1, H1-hESC, H1 hESC, WA01]
+    lineage: embryonic stem cell
+    tp53_status: wt
+    rb1_status: unknown
+    growth_mode: adherent (colony)
+    depmap_id: null   # 非がん株のため DepMap 対象外
+
+# 未特定株 (context_C.h5ad, 2026-08-21 celltype_identification.md 参照):
+# 基底気道上皮様(TP63/KRT5/KRT14/SCGB1A1 陽性)、公開11株のいずれとも不一致。
+# 株名が確定するまでは canonical name を割り当てない。

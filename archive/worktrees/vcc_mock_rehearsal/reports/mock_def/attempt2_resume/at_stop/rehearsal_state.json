@@ -1,0 +1,127 @@
+{
+ "steps": {
+  "G": {
+   "status": "PASS",
+   "at": "2026-10-15T12:31:19+09:00",
+   "state": "READY_FOR_DMAT",
+   "spec_sha256": "5eb3d5b4ce8237317adeb42e000eb686932ca11849e00c51b1bcad3d2db151ab"
+  },
+  "H1": {
+   "status": "FAIL",
+   "at": "2026-10-15T16:03:52+09:00",
+   "reason": "H1_dmat_cpm: swap peak 5.00 GiB > 4.0 GiB"
+  }
+ },
+ "resources": [
+  {
+   "label": "G_preflight",
+   "stages": [
+    "preflight"
+   ],
+   "rc": 0,
+   "seconds": 11.4,
+   "unit": "vcc-mockdef-G-preflight-123106",
+   "log": "reports/mock_def/logs/pipeline_G_preflight.log",
+   "command": "/home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_mock_rehearsal --spec /home/user/vcc_mock_rehearsal/reports/mock_def/normalized_spec.json --config /home/user/vcc_mock_rehearsal/configs/production.yaml --run-id mock_def_full --cache-root data/interim/production_cache/mock_def_full --scoped --stages preflight",
+   "memory_peak_gib": 0.20712890625,
+   "swap_peak_gib": 0.0,
+   "oom": false,
+   "journal": [
+    "Started vcc-mockdef-G-preflight-123106.scope - [systemd-run] /home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_mock_rehearsal --spec /home/user/vcc_mock_rehearsal/reports/mock_def/normalized_spec.json --config /home/user/vcc_mock_rehearsal/configs/production.yaml --run-id mock_def_full --cache-root data/interim/production_cache/mock_def_full --scoped --stages preflight.",
+    "vcc-mockdef-G-preflight-123106.scope: Consumed 12.454s CPU time over 11.354s wall clock time, 212.1M memory peak."
+   ],
+   "steps": [
+    {
+     "stage": "preflight",
+     "started": "2026-10-15T12:31:08.847318",
+     "verdict": "PASS",
+     "heavy_build_ready": true,
+     "blockers": [],
+     "problems": [],
+     "state": "READY_FOR_DMAT",
+     "status": "ok",
+     "seconds": 9.4,
+     "maxrss_gib": 0.27227020263671875,
+     "subprocess_steps": []
+    }
+   ]
+  },
+  {
+   "label": "H1_pairs",
+   "stages": [
+    "pairs"
+   ],
+   "rc": 0,
+   "seconds": 34.2,
+   "unit": "vcc-mockdef-H1-pairs-123119",
+   "log": "reports/mock_def/logs/pipeline_H1_pairs.log",
+   "command": "/home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_mock_rehearsal --spec /home/user/vcc_mock_rehearsal/reports/mock_def/normalized_spec.json --config /home/user/vcc_mock_rehearsal/configs/production.yaml --run-id mock_def_full --cache-root data/interim/production_cache/mock_def_full --scoped --stages pairs",
+   "memory_peak_gib": 13.3,
+   "swap_peak_gib": 0.0,
+   "oom": false,
+   "journal": [
+    "Started vcc-mockdef-H1-pairs-123119.scope - [systemd-run] /home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_mock_rehearsal --spec /home/user/vcc_mock_rehearsal/reports/mock_def/normalized_spec.json --config /home/user/vcc_mock_rehearsal/configs/production.yaml --run-id mock_def_full --cache-root data/interim/production_cache/mock_def_full --scoped --stages pairs.",
+    "vcc-mockdef-H1-pairs-123119.scope: Consumed 35.155s CPU time over 34.182s wall clock time, 13.3G memory peak."
+   ],
+   "steps": [
+    {
+     "stage": "pairs",
+     "started": "2026-10-15T12:31:20.830064",
+     "reused": 0,
+     "status": "ok",
+     "seconds": 32.8,
+     "maxrss_gib": 13.392147064208984,
+     "subprocess_steps": []
+    }
+   ]
+  },
+  {
+   "label": "H1_dmat_cpm",
+   "stages": [
+    "dmat_cpm"
+   ],
+   "rc": 0,
+   "seconds": 12718.5,
+   "unit": "vcc-mockdef-H1-dmat-cpm-123153",
+   "log": "reports/mock_def/logs/pipeline_H1_dmat_cpm.log",
+   "command": "/home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_mock_rehearsal --spec /home/user/vcc_mock_rehearsal/reports/mock_def/normalized_spec.json --config /home/user/vcc_mock_rehearsal/configs/production.yaml --run-id mock_def_full --cache-root data/interim/production_cache/mock_def_full --scoped --stages dmat_cpm",
+   "memory_peak_gib": 0.53046875,
+   "swap_peak_gib": 0.0,
+   "oom": false,
+   "journal": [
+    "Started vcc-mockdef-H1-dmat-cpm-123153.scope - [systemd-run] /home/user/vcc/.venv/bin/python scripts/production/run_pipeline.py --root /home/user/vcc_mock_rehearsal --spec /home/user/vcc_mock_rehearsal/reports/mock_def/normalized_spec.json --config /home/user/vcc_mock_rehearsal/configs/production.yaml --run-id mock_def_full --cache-root data/interim/production_cache/mock_def_full --scoped --stages dmat_cpm.",
+    "vcc-mockdef-H1-dmat-cpm-123153.scope: Consumed 7.344s CPU time over 1h 55min 15.661s wall clock time, 543.2M memory peak."
+   ],
+   "steps": [
+    {
+     "stage": "dmat_cpm",
+     "started": "2026-10-15T12:31:55.121384",
+     "reused": 0,
+     "status": "ok",
+     "seconds": 12716.0,
+     "maxrss_gib": 0.122802734375,
+     "subprocess_steps": [
+      {
+       "step": "dmat_cpm",
+       "rc": 0,
+       "seconds": 12712.0,
+       "log": "/home/user/vcc_mock_rehearsal/data/interim/production_runs/mock_def_full/logs/dmat_cpm.log",
+       "unit": "vcc-mock-def-full-dmat-cpm-123155",
+       "memory_peak_gib": 18.2,
+       "swap_peak_gib": 5.0,
+       "oom": false,
+       "journal": [
+        "Started vcc-mock-def-full-dmat-cpm-123155.scope - [systemd-run] /home/user/vcc/.venv/bin/python scripts/build_vcc_submission_v11_topline.py.",
+        "vcc-mock-def-full-dmat-cpm-123155.scope: Consumed 2h 2min 51.177s CPU time over 1h 55min 9.146s wall clock time, 18.2G memory peak, 5G memory swap peak."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "started": "2026-10-15T12:29:59+09:00",
+ "head": "2745444872fc8f68910bd55a35364b4f925f84bf",
+ "verdict": "FAIL",
+ "first_failing_step": "H1"
+}

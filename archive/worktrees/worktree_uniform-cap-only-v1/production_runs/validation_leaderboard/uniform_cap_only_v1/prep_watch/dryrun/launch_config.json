@@ -1,0 +1,20 @@
+{
+  "mode": "dryrun",
+  "unit": "vcc-mock-def-full-prep-uco-dryrun-20261020031331",
+  "prediction_path": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/prediction.h5ad",
+  "prediction_sha256": "bfa81530c616ed3b1f33d9d07ffc3d1c4c8c8c3d0687e13942b9558d854522a8",
+  "prep_argv": [
+    "/home/user/.local/bin/vcc",
+    "prep",
+    "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/prediction.h5ad",
+    "-g",
+    "/home/user/vcc/data/external/vcc_2026_controls/gene_names.csv",
+    "--perts",
+    "/home/user/vcc/data/external/vcc_2026_controls/pert_counts.csv",
+    "--dry-run"
+  ],
+  "plan_sha256": "68a2aa03fdda876785e36e3e66ce6c9093ed232c795279f00284e272cfa0f162",
+  "prep_log": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/uniform_cap_only_v1.vcc.dry_run.log",
+  "request_path": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/prep_readiness/support_aware_dryrun_20261020_02/PREP_REQUEST.json",
+  "request_sha256": "46ea70fec298bc749d8069b04d82ad8e4dc5fb01b34468eceb5e6c7fe930bdde"
+}

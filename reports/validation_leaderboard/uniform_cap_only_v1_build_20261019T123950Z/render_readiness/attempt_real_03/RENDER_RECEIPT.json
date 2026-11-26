@@ -1,0 +1,160 @@
+{
+  "status": "RENDER_PROCESS_EXITED_0_PENDING_OUTPUT_AUDIT",
+  "started_utc": "2026-10-19T23:36:33.261277+00:00",
+  "render_exec_attempted": true,
+  "submit": 0,
+  "upload": 0,
+  "credential_reads": 0,
+  "network_requests": 0,
+  "safe_mutations": 0,
+  "execute_requested": true,
+  "authorization": {
+    "path": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/RESOURCE_AUTHORIZATION.json",
+    "sha256": "08aeeb87da6b417fde0d5af126de6081dbbf3761866b438be91ddea1ed721183"
+  },
+  "current_input_audit": {
+    "metadata_sha256": "e7236bbcb2474df69710520d2e3b79c912a7b85180b23aa0f49c47d1e34f33ff",
+    "freshly_rehashed_input_paths": [
+      "/home/user/vcc/data/interim/v11_D_final_A_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom_nb50.npy",
+      "/home/user/vcc/data/interim/v11_D_pb_A_nb50.npy",
+      "/home/user/vcc/data/interim/v11_D_final_B_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom_nb50.npy",
+      "/home/user/vcc/data/interim/v11_D_pb_B_nb50.npy",
+      "/home/user/vcc/data/interim/v11_D_final_C_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom_nb50.npy",
+      "/home/user/vcc/data/interim/v11_D_pb_C_nb50.npy",
+      "/home/user/vcc/data/external/vcc_2026_controls/context_A.h5ad",
+      "/home/user/vcc/data/external/vcc_2026_controls/context_B.h5ad",
+      "/home/user/vcc/data/external/vcc_2026_controls/context_C.h5ad",
+      "/home/user/vcc/data/processed/orion/pseudobulk.parquet",
+      "/home/user/vcc/data/raw/orion/metadata/gene_metadata.parquet"
+    ],
+    "code_sha_count": 18,
+    "plan_sha256": "68a2aa03fdda876785e36e3e66ce6c9093ed232c795279f00284e272cfa0f162"
+  },
+  "launcher_sha256": "e86b39584bb55f6c8e11b7aeb5e4f0d27b4df596bdca8130121ada2df1617003",
+  "guard_sha256": "02bd66d2aa6a1790aadb3c61fd00a4acff4b6d0b980add4a91ce2923ecac58b9",
+  "preflight": {
+    "status": "PASS",
+    "utc": "2026-10-19T23:36:38.065384+00:00",
+    "power": {
+      "scheme_guid": "381b4222-f694-41f0-9685-ff5bb260df2e",
+      "active_guid": "381b4222-f694-41f0-9685-ff5bb260df2e",
+      "sleep_ac_seconds": 0,
+      "sleep_dc_seconds": 180,
+      "hibernate_ac_seconds": 0,
+      "hibernate_dc_seconds": 2147483647,
+      "lid_ac": 0,
+      "lid_dc": 0
+    },
+    "ac_online": 1,
+    "reboot": {
+      "cbc_reboot_pending": false,
+      "wu_reboot_required": false
+    },
+    "other_heavy_processes": [],
+    "disk_free_bytes": 445093740544
+  },
+  "unit": "uniform-cap-only-v1-render-20261019t233638-d6c9af64.scope",
+  "scope_command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "--quiet",
+    "--unit",
+    "uniform-cap-only-v1-render-20261019t233638-d6c9af64.scope",
+    "-p",
+    "MemoryMax=23G",
+    "-p",
+    "MemorySwapMax=8G",
+    "-p",
+    "OOMPolicy=continue",
+    "--",
+    "/usr/bin/python3",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/render_readiness/scope_guard.py",
+    "--metadata",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/CANDIDATE_METADATA.json",
+    "--metadata-sha256",
+    "e7236bbcb2474df69710520d2e3b79c912a7b85180b23aa0f49c47d1e34f33ff",
+    "--unit",
+    "uniform-cap-only-v1-render-20261019t233638-d6c9af64.scope",
+    "--receipt",
+    "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/render_readiness/attempt_real_03/SAME_SCOPE_GUARD.json"
+  ],
+  "render_returncode": 0,
+  "render_wall_s": 2086.218365412,
+  "resource_sample_peaks": {
+    "memory.current": 22230470656,
+    "memory.peak": 22274314240,
+    "memory.swap.current": 1472942080,
+    "memory.swap.peak": 1472942080,
+    "sampled_process_rss_sum_bytes": 18287849472,
+    "sampled_process_swap_sum_bytes": 1429757952
+  },
+  "same_scope_guard": {
+    "status": "PASS_BEFORE_EXEC",
+    "time_utc_epoch": 1792452998.1228957,
+    "unit": "uniform-cap-only-v1-render-20261019t233638-d6c9af64.scope",
+    "render_exec_attempted": true,
+    "self_cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/uniform-cap-only-v1-render-20261019t233638-d6c9af64.scope",
+    "effective": {
+      "memory.max": 24696061952,
+      "memory.swap.max": 8589934592,
+      "memory.high": "max"
+    },
+    "ancestors": [
+      {
+        "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/uniform-cap-only-v1-render-20261019t233638-d6c9af64.scope",
+        "memory.max": "24696061952",
+        "memory.swap.max": "8589934592",
+        "memory.high": "max"
+      },
+      {
+        "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice",
+        "memory.max": "max",
+        "memory.swap.max": "max",
+        "memory.high": "max"
+      },
+      {
+        "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service",
+        "memory.max": "max",
+        "memory.swap.max": "max",
+        "memory.high": "max"
+      },
+      {
+        "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice",
+        "memory.max": "max",
+        "memory.swap.max": "max",
+        "memory.high": "max"
+      },
+      {
+        "cgroup": "/sys/fs/cgroup/user.slice",
+        "memory.max": "max",
+        "memory.swap.max": "max",
+        "memory.high": "max"
+      }
+    ]
+  },
+  "scope_stop": {
+    "unit": "uniform-cap-only-v1-render-20261019t233638-d6c9af64.scope",
+    "attempts": [],
+    "status": "OWNED_SCOPE_VERIFIED_INACTIVE_AND_EMPTY",
+    "verified_state": {
+      "LoadState": "not-found",
+      "ActiveState": "inactive",
+      "ControlGroup": "",
+      "query_returncode": 0
+    }
+  },
+  "scope_state_after_cleanup": {
+    "LoadState": "not-found",
+    "ActiveState": "inactive",
+    "ControlGroup": "",
+    "query_returncode": 0
+  },
+  "journal_returncode": 0,
+  "journal_memory_summary": [
+    "uniform-cap-only-v1-render-20261019t233638-d6c9af64.scope: Consumed 2h 11min 13.690s CPU time over 34min 43.189s wall clock time, 20.7G memory peak, 1.3G memory swap peak."
+  ],
+  "finished_utc": "2026-10-20T00:11:27.260623+00:00",
+  "launcher_wall_s": 2093.999349403,
+  "resource_labels": "cgroup memory.peak is charged memory, not RSS; process RSS/swap sums are sampled lower bounds; journal summaries preserved verbatim"
+}

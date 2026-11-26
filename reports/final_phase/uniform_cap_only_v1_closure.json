@@ -1,0 +1,37 @@
+{
+ "schema": "validation_route_closure/1",
+ "closed_utc": "2026-10-22T08:01:58+00:00",
+ "candidate": "uniform-cap-only-v1",
+ "original_preregistered_gate": "FAIL",
+ "support_aware_explanation": "VALID_MECHANISTIC_EXPLANATION",
+ "candidate_final_status": "CLOSED_NO_FURTHER_VALIDATION_SUBMISSION",
+ "factual_history": {
+  "note": "The directive text said CLOSED_NO_VALIDATION_SUBMISSION; the candidate had in fact already been submitted once with explicit user approval. Recorded as it happened.",
+  "uniform-cap-only-v1": {
+   "entry_id": "TvAqqxoBvyIklKNiOp3U",
+   "submitted_utc": "2026-10-20T11:26:39Z",
+   "overall": 0.14824537985580574,
+   "classification": "NEUTRAL (preregistered rules)",
+   "receipt": "reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/SUBMISSION_RECEIPT_20261020.json"
+  },
+  "calibrated-m-v1 (child, uniform-cap-only-v1 + calibrated m)": {
+   "entry_id": "3afbD9jMGgmjJYDIL53b",
+   "submitted_utc": "2026-10-21T06:52:36Z",
+   "score": "not recorded at closure time",
+   "receipt": "reports/validation_leaderboard/calibrated_m_v1_build/SUBMISSION_RECEIPT_20261021.json"
+  }
+ },
+ "kept_as_diagnostic_history": [
+  "uniform_cap_only_v1_support_aware_review/",
+  "uniform_cap_only_v1_result.{md,json} (original FAIL)",
+  "uniform_cap_only_v1_score_result_20261020.json"
+ ],
+ "prohibited_from_now": [
+  "prep",
+  "validation submit",
+  "rerender",
+  "gate relaxation",
+  "resubmission under a new candidate name"
+ ],
+ "final_phase_policy": "no A/B/C validation submissions in the final phase"
+}

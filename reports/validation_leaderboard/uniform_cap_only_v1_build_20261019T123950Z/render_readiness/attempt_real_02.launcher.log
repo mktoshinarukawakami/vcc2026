@@ -1,0 +1,1 @@
+{"status": "STOP_RENDER_REVIEW", "failure": "another process exceeds 1GiB RSS", "attempt_dir": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/render_readiness/attempt_real_02"}

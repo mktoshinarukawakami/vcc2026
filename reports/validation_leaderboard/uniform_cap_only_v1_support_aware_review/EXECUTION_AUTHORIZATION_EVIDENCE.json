@@ -1,0 +1,28 @@
+{
+  "schema": "support_aware_current_explicit_user_authorization_evidence/1",
+  "utc": "2026-10-20T01:49:02.856208+00:00",
+  "user_request_source": "/home/user/.codex/attachments/a2259247-8676-4b2d-adf0-55dbf111820c/Pasted text.txt",
+  "user_request_sha256": "d2a51aee400a0b2306f8d1716fb7f5a28435afd52b55b5cbbd39a5e4986f21c0",
+  "verbatim_current_user_authorization": [
+    "original preregistered FAILを維持したまま、\nsupport-aware output auditを新規に1回だけ実行する。",
+    "- support-aware auditがPASSした場合のみprepへ進む",
+    "- score確認前の監査規則修正として明記する",
+    "- leaderboard結果に基づくgate変更ではない",
+    "FAIL後の救済、gate変更、rerenderは禁止。"
+  ],
+  "interpretation": "Current attachment is an explicit new human decision to permit exactly1separate support-aware rule correction/audit while preserving originalFAIL. It is not merely prior read-only diagnostic approval. This one support-aware audit has not started. The prohibition on rescue after FAIL governs the new audit if it fails. Closed0.2PBroute remainsclosed and is not this CPM-onlycandidate.",
+  "operator_exception_record": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_support_aware_review/OPERATOR_EXCEPTION_RECORD.yaml",
+  "operator_exception_sha256": "5776c8e85b62d74464d2d81424a86776b78da00e1c99e98dbe14a281b2ab5de9",
+  "preexisting_scientific_changes": 0,
+  "new_audit_execution_count": 0,
+  "actual_state": {
+    "actual_attempt_directory_exists": false,
+    "audit_started_marker_exists": false,
+    "support_audit_result_exists": false,
+    "path_a_expected_exists": false
+  },
+  "rejected_action": "same frozen audit_launcher command with --execute",
+  "automatic_review_rejection": "Additionalgatechange/re-audit interpretedasnotexplicitlyapprovedbydiagnosticauthorization",
+  "retry_scope": "Same operation with current explicit approval evidence, no workaround/indirectexecution or changedsource; noauth/prep/submitinthisjob",
+  "user_request_precedence": "User current explicit instructions authorize this separate operator exception; originalplan/FAIL are retained untouched."
+}

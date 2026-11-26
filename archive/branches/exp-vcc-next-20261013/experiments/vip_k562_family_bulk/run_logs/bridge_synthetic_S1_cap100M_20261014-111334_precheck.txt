@@ -1,0 +1,4 @@
+synthetic case S1 cap 100M started 2026-10-14T11:13:34+09:00
+scope: unit=vip-bridge-synthetic-S1-20261014-111334 MemoryMax=100M MemorySwapMax=0 OOMPolicy=continue tmp=/home/user/vcc_exp/data/interim/vip_bridge_synthetic/S1/bridge.tmp.164999 final=/home/user/vcc_exp/data/interim/vip_bridge_synthetic/S1/bridge_cap100M
+launch: 2026-10-14T11:13:34+09:00
+scope exit: 137 at 2026-10-14T11:13:35+09:00

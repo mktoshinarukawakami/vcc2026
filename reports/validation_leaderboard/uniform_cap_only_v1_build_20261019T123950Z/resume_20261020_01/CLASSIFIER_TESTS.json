@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "checks": 9,
+  "helper_sha256": "2ebfd98ddaf27848e073bce448bffd3813824e9c0bb2f26adcea1f97dd7044c6",
+  "evidence_sha256": "3a7bf400d33ee75057129ce6554111e9172fc83fff153428f60b1af3a8deb313",
+  "max_rss_kib": 17908,
+  "credential_reads": 0,
+  "plan_changes": 0,
+  "interpretation": "PID601 exact resident VSCode controlplane, CPU0.155 of one core and12KiB writes/30s. Classifier permits only this same identity if still low activity; all other >1GiB processes remain blockers."
+}

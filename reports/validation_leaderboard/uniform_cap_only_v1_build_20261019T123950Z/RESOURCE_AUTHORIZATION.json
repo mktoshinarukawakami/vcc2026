@@ -1,0 +1,32 @@
+{
+  "schema": "uniform_cap_render_authorization/1",
+  "candidate": "uniform-cap-only-v1",
+  "plan_sha256": "68a2aa03fdda876785e36e3e66ce6c9093ed232c795279f00284e272cfa0f162",
+  "explicit_user_approval": true,
+  "approved_actions": [
+    "candidate_render",
+    "candidate_prep",
+    "temporary_ac_sleep_change_restore"
+  ],
+  "render": {
+    "MemoryMax": "23G",
+    "MemorySwapMax": "8G",
+    "OOMPolicy": "continue"
+  },
+  "prep": {
+    "MemoryMax": "uncapped",
+    "MemorySwapMax": "uncapped",
+    "OOMPolicy": "continue",
+    "watchdog_source_sha256": "3fb2b3f738227b9bf08f50ec1061c94170a1b9d12f16f0e8ea84cfb3619522a5"
+  },
+  "power": {
+    "ac_sleep_minutes": 0,
+    "restore_original_ac_sleep": true,
+    "dc_changes": false,
+    "lid_changes": false
+  },
+  "approval_evidence": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/USER_RESOURCE_APPROVAL.json",
+  "approval_evidence_sha256": "ca741d5c14359f4fcbfe7f5458a82ecb8bd884aa0978be7ecedde98b1304a430",
+  "submitted_count": 0,
+  "upload_count": 0
+}

@@ -1,0 +1,49 @@
+{
+  "schema": "m-guard-static-cross-review-v2",
+  "recorded_utc": "2026-10-19T09:51:39.285754+00:00",
+  "status": "PASS",
+  "reviewer": "release_prep_docs",
+  "checks": {
+    "reviewed_final_hashes_match_owner": true,
+    "M_CAP_exact_1_7": true,
+    "mandatory_stop_report_keys_present": true,
+    "stored_and_uncapped_recomputed_both_compared_without_cap_epsilon": true,
+    "cross_boundary_regression_present": true,
+    "uncapped_requirement_and_basis_exposed": true,
+    "no_clamp_or_fallback_flag": true,
+    "unpersisted_prederive_cannot_continue": true,
+    "within_cap_still_not_production_authorization": true,
+    "projection_labels_ESTIMATE_not_measurement": true,
+    "missing_artifact_invalid_m_and_infinity_tests_present": true
+  },
+  "blocking_findings": [],
+  "source_hashes": {
+    "m_guard.py": "ca2dab7509c46ad82be253f5b054f7f1da85b283f72251891acc65f74017a8ad",
+    "test_m_guard.py": "fb23cb15e6f5826c1b3bbab438909dd6d08c54c3cc4da35903d08c5ea60a50d0"
+  },
+  "initial_finding": {
+    "status": "FIXED",
+    "old_source_sha256": "567ddb187aee9a8049d520fc687e0f55d80a3028647442df9652e8902e5eefae",
+    "description": "Storedm1.7 used to hide uncapped recomputedm1.7000000000000002 via arithmetic isclose tolerance; both cap sources now compared exactly.",
+    "repro_B": 0.32871972318339093,
+    "repro_claim": 1.0,
+    "stored_m": 1.7,
+    "recomputed_m": 1.7000000000000002
+  },
+  "manual_semantic_review": "Read original module/tests fully, then re-read affected final cap decision/report/regression code. Validated exact cap on both values, no clamp/fallback, complete STOP keys, UNKNOWN/ESTIMATE labels, prederive missing-artifact hold and no execution/production acceptance.",
+  "test_execution_by_reviewer": false,
+  "owner_test_result": "29/29 PASS as reported by owner; root independent run pending",
+  "limits": "Static review and small-source identity only; no m_guard execution/import, no real calibration/D/prediction/artifact checks, no operational integration.",
+  "actions": {
+    "owner_files_edited": 0,
+    "production_safe_changes": 0,
+    "heavy_jobs": 0,
+    "model_evaluations": 0,
+    "prep": 0,
+    "submit_upload": 0
+  },
+  "resource": {
+    "static_receipt_elapsed_s": 0.0031348960001196247,
+    "maxrss_kib": 19564
+  }
+}

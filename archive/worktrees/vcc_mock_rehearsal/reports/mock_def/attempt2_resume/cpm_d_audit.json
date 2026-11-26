@@ -1,0 +1,101 @@
+{
+ "verdict": "PASS",
+ "contexts": {
+  "D": {
+   "dir": "/home/user/vcc_mock_rehearsal/data/interim/production_cache/mock_def_full/dmat/7d3d2e17752a188f94c913f2bc46cb2016ccf6db1c6a31700bd3950412953bc4",
+   "D_sha256": "08054b5b949152f2e046957073398d5e3ecad0b1f31c7b0274f6f2a074f4107b",
+   "rows_sha256": "b20ab3deb08a4cf3d6d7da1489a8611d3dc210486eb3a97a627eec2fb8c5a982",
+   "shape": [
+    300,
+    18533
+   ],
+   "dtype": "float64",
+   "n_rows": 300,
+   "nan": 0,
+   "inf": 0,
+   "stray_files": [],
+   "metadata_present": true,
+   "checks": {
+    "exists": true,
+    "D_sha_expected": true,
+    "rows_sha_expected": true,
+    "D_sha_eq_metadata": true,
+    "rows_sha_eq_metadata": true,
+    "targets_300": true,
+    "rows_equal_spec_targets": true,
+    "genes_18533": true,
+    "dtype_float64": true,
+    "nan_0": true,
+    "inf_0": true,
+    "no_tmp_or_partial": true,
+    "completion_marker": true,
+    "git_sha_eq_head": true,
+    "cache_reusable": true
+   }
+  },
+  "E": {
+   "dir": "/home/user/vcc_mock_rehearsal/data/interim/production_cache/mock_def_full/dmat/5362280f2714f96affd4fed55216816415ad240bd526953810ff125c7a43df19",
+   "D_sha256": "51b041c12fe264217523bac2fcd86d0d98a51138d6ad7d6334cd3f773998a5cf",
+   "rows_sha256": "b20ab3deb08a4cf3d6d7da1489a8611d3dc210486eb3a97a627eec2fb8c5a982",
+   "shape": [
+    300,
+    18533
+   ],
+   "dtype": "float64",
+   "n_rows": 300,
+   "nan": 0,
+   "inf": 0,
+   "stray_files": [],
+   "metadata_present": true,
+   "checks": {
+    "exists": true,
+    "D_sha_expected": true,
+    "rows_sha_expected": true,
+    "D_sha_eq_metadata": true,
+    "rows_sha_eq_metadata": true,
+    "targets_300": true,
+    "rows_equal_spec_targets": true,
+    "genes_18533": true,
+    "dtype_float64": true,
+    "nan_0": true,
+    "inf_0": true,
+    "no_tmp_or_partial": true,
+    "completion_marker": true,
+    "git_sha_eq_head": true,
+    "cache_reusable": true
+   }
+  },
+  "F": {
+   "dir": "/home/user/vcc_mock_rehearsal/data/interim/production_cache/mock_def_full/dmat/9c41ffd7db02bf268aa7bb5f41c1de7a98dcbf3f236a4b24e69a796547820c93",
+   "D_sha256": "459b718a2853cf823db4badbae116c0a565416a4e95399fdb5cbcfdf7b8c441b",
+   "rows_sha256": "b20ab3deb08a4cf3d6d7da1489a8611d3dc210486eb3a97a627eec2fb8c5a982",
+   "shape": [
+    300,
+    18533
+   ],
+   "dtype": "float64",
+   "n_rows": 300,
+   "nan": 0,
+   "inf": 0,
+   "stray_files": [],
+   "metadata_present": true,
+   "checks": {
+    "exists": true,
+    "D_sha_expected": true,
+    "rows_sha_expected": true,
+    "D_sha_eq_metadata": true,
+    "rows_sha_eq_metadata": true,
+    "targets_300": true,
+    "rows_equal_spec_targets": true,
+    "genes_18533": true,
+    "dtype_float64": true,
+    "nan_0": true,
+    "inf_0": true,
+    "no_tmp_or_partial": true,
+    "completion_marker": true,
+    "git_sha_eq_head": true,
+    "cache_reusable": true
+   }
+  }
+ }
+}

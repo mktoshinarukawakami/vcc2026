@@ -1,0 +1,82 @@
+{
+  "claim_label": "VERIFIED from persisted sealed report and explicit latest user policy",
+  "created_utc": "2026-10-19T08:45:18.653954+00:00",
+  "created_jst": "2026-10-19T17:45:18.653954+09:00",
+  "pb_status": "closed_rejected_by_preregistered_gates",
+  "observed_evaluation_outputs": {
+    "best": {
+      "persisted_verdict": "FAIL",
+      "selected_val_alpha": null,
+      "primary_test_status": "NOT_APPLICABLE",
+      "role": "preregistered_primary_wrapper"
+    },
+    "mean_of_other_contexts": {
+      "persisted_verdict": "FAIL",
+      "selected_val_alpha": 1.0,
+      "primary_test_status": "VERIFIED_STORED",
+      "role": "diagnostic_reference"
+    },
+    "zero": {
+      "persisted_verdict": "FAIL",
+      "selected_val_alpha": null,
+      "primary_test_status": "NOT_APPLICABLE",
+      "role": "diagnostic_reference"
+    },
+    "ridge_stack": {
+      "persisted_verdict": "FAIL",
+      "selected_val_alpha": null,
+      "primary_test_status": "NOT_APPLICABLE",
+      "role": "diagnostic_frozen_family"
+    },
+    "tensor": {
+      "persisted_verdict": "FAIL",
+      "selected_val_alpha": null,
+      "primary_test_status": "NOT_APPLICABLE",
+      "role": "diagnostic_frozen_family"
+    },
+    "rrr": {
+      "persisted_verdict": "FAIL",
+      "selected_val_alpha": null,
+      "primary_test_status": "NOT_APPLICABLE",
+      "role": "diagnostic_frozen_family"
+    },
+    "mean": {
+      "persisted_verdict": "FAIL",
+      "selected_val_alpha": 1.0,
+      "primary_test_status": "VERIFIED_STORED",
+      "role": "diagnostic_frozen_family"
+    }
+  },
+  "best_verdict": "FAIL",
+  "best_selected_alpha": null,
+  "best_primary_test_status": "NOT_APPLICABLE",
+  "best_alpha1_status": "INFORMATION_ONLY_NOT_SELECTED",
+  "best_alpha1_joint_statistical_passes": 0,
+  "state": {
+    "evaluation_status": "NOT_EVALUATED",
+    "operating_status": "HOLD",
+    "measured_FAIL": false
+  },
+  "seed_only_validation": {
+    "status": "PROHIBITED_BY_USER_POLICY",
+    "measured_gate_FAIL": false,
+    "full_render": "FORBIDDEN",
+    "prep": "FORBIDDEN",
+    "submit": "FORBIDDEN",
+    "leaderboard_seed_selection": "FORBIDDEN",
+    "selected_seed_final_use": "FORBIDDEN"
+  },
+  "reopen_conditions": {
+    "verified_bug_invalidates_previous_FAIL": "NOT_VERIFIED",
+    "genuinely_new_independent_evidence_new_hypothesis_new_preregistration": "NOT_VERIFIED",
+    "reopen_now": false
+  },
+  "today_submission_decision": "NO_GO",
+  "ready_and_unsubmitted": 0,
+  "actual_quota": "UNKNOWN_TO_THIS_SUBAGENT (root owns read-only check)",
+  "source_sha256": {
+    "/home/user/.codex/attachments/5e52aab9-59db-4a78-9c61-256c59fab560/Pasted text.txt": "3193dfc999a2f91d8ad6b64eaf91565279394a3d8268a013b28c652e87fda7d8",
+    "/home/user/vcc_mock_rehearsal/reports/multi_agent_scoreup/round_02_020_sprint/A2_linear/sealed_results.json": "213be112d0a79521c7aceea187d3e41778ae2df892a4509ccf424ffc9ac22346"
+  },
+  "policy_supersedes": "Earlier seed-only diagnostic submission options are superseded; no seed rescue or same-candidate rename submission is recommended."
+}

@@ -1,0 +1,41 @@
+test_actual_normalized_contract_is_reused_and_sealed (__main__.FixtureTests.test_actual_normalized_contract_is_reused_and_sealed) ... ok
+test_all_read_input_hashes_and_descriptor_identity_retained (__main__.FixtureTests.test_all_read_input_hashes_and_descriptor_identity_retained) ... ok
+test_axis_file_order_mismatch_stops (__main__.FixtureTests.test_axis_file_order_mismatch_stops) ... ok
+test_canonical_counts_pass_never_grants_actual_readiness (__main__.FixtureTests.test_canonical_counts_pass_never_grants_actual_readiness) ... ok
+test_changed_control_bytes_stops (__main__.FixtureTests.test_changed_control_bytes_stops) ... ok
+test_conflicting_declared_provenance_stops (__main__.FixtureTests.test_conflicting_declared_provenance_stops) ... ok
+test_context_order_change_preserved_and_bound_to_spec_hash (__main__.FixtureTests.test_context_order_change_preserved_and_bound_to_spec_hash) ... ok
+test_context_specific_ordered_lists_do_not_union_or_sort (__main__.FixtureTests.test_context_specific_ordered_lists_do_not_union_or_sort) ... ok
+test_control_file_missing_stops (__main__.FixtureTests.test_control_file_missing_stops) ... ok
+test_control_gene_order_mismatch_stops (__main__.FixtureTests.test_control_gene_order_mismatch_stops) ... ok
+test_duplicate_context_stops (__main__.FixtureTests.test_duplicate_context_stops) ... ok
+test_duplicate_genes_stops (__main__.FixtureTests.test_duplicate_genes_stops) ... ok
+test_duplicate_json_key_stops (__main__.FixtureTests.test_duplicate_json_key_stops) ... ok
+test_duplicate_targets_stops (__main__.FixtureTests.test_duplicate_targets_stops) ... ok
+test_empty_lists_stops (__main__.FixtureTests.test_empty_lists_stops) ... ok
+test_external_scope_not_accepted (__main__.FixtureTests.test_external_scope_not_accepted) ... ok
+test_false_control_metadata_stops (__main__.FixtureTests.test_false_control_metadata_stops) ... ok
+test_gene_axis_hash_mismatch_stops (__main__.FixtureTests.test_gene_axis_hash_mismatch_stops) ... ok
+test_identical_fixture_bytes_give_identical_spec_identity (__main__.FixtureTests.test_identical_fixture_bytes_give_identical_spec_identity) ... ok
+test_invalid_hash_syntax_stops (__main__.FixtureTests.test_invalid_hash_syntax_stops) ... ok
+test_large_fixture_refused_before_full_read (__main__.FixtureTests.test_large_fixture_refused_before_full_read) ... ok
+test_malformed_json_stops (__main__.FixtureTests.test_malformed_json_stops) ... ok
+test_missing_or_extra_provenance_stops (__main__.FixtureTests.test_missing_or_extra_provenance_stops) ... ok
+test_missing_required_field_stops (__main__.FixtureTests.test_missing_required_field_stops) ... ok
+test_output_count_bad_types_are_never_coerced (__main__.FixtureTests.test_output_count_bad_types_are_never_coerced) ... ok
+test_output_map_missing_and_extra_target_stops (__main__.FixtureTests.test_output_map_missing_and_extra_target_stops) ... ok
+test_path_traversal_and_symlink_escape_stop (__main__.FixtureTests.test_path_traversal_and_symlink_escape_stop) ... ok
+test_spec_mutation_after_seal_detected (__main__.FixtureTests.test_spec_mutation_after_seal_detected) ... ok
+test_target_list_hash_mismatch_stops (__main__.FixtureTests.test_target_list_hash_mismatch_stops) ... ok
+test_target_order_change_preserved_and_hash_changes (__main__.FixtureTests.test_target_order_change_preserved_and_hash_changes) ... ok
+test_unknown_context_field_stops (__main__.FixtureTests.test_unknown_context_field_stops) ... ok
+test_unknown_control_metadata_field_stops (__main__.FixtureTests.test_unknown_control_metadata_field_stops) ... ok
+test_unknown_top_level_field_stops (__main__.FixtureTests.test_unknown_top_level_field_stops) ... ok
+test_variable_cells_parse_exactly_and_render_count_gate_stops (__main__.FixtureTests.test_variable_cells_parse_exactly_and_render_count_gate_stops) ... ok
+test_wrong_internal_schema_stops (__main__.FixtureTests.test_wrong_internal_schema_stops) ... ok
+test_wrong_source_contract_hash_stops_before_execution (__main__.FixtureTests.test_wrong_source_contract_hash_stops_before_execution) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 0.178s
+
+OK

@@ -1,0 +1,74 @@
+{
+  "schema": "uniform_cap_independent_artifact_auditor_v2_implementation/1",
+  "status": "SYNTHETIC_TESTS_PASS_REAL_AUDIT_NOT_EVALUATED",
+  "utc": "2026-10-19T23:38:21.178745+00:00",
+  "auditor": "/home/user/vcc/reports/validation_leaderboard/uniform_cap_only_v1_build_20261019T123950Z/artifact_audit/revision_v2/audit_vcc_v2.py",
+  "auditor_sha256": "9a31ade04ba4535405c4657e93010e30dfdc1d5932daf9f253f7c92647b84bf9",
+  "tests_sha256": "852d3d29068f5f1a9786f24786bbafee6720b1aecf2a475c2112c3774af348c1",
+  "runtime_source_manifest_sha256": "3f162c96e7d059a525ce2fe709dc6b8bd1e977b464c36838bd73768e59ffa33a",
+  "original_sources_unchanged": true,
+  "final_tests": {
+    "passed": 61,
+    "failed": 0,
+    "unittest_elapsed_s": 1.039,
+    "gnu_time_wall_s": 1.66,
+    "maximum_resident_set_size_kib": 64620,
+    "log_sha256": "b4faa819b158801bd2f8e6013c5ab2c9c2e08202a1a9c1ef5c3622125f69d628",
+    "resources_sha256": "9cca2cde5827cb70cfa7b3d181071213afe22e9573615aff79b7a042ee172c22"
+  },
+  "preserved_prior_logs": [
+    "synthetic_v2_attempt_01.log (45 tests PASS)",
+    "synthetic_v2_attempt_02.log (54 tests PASS)"
+  ],
+  "compatibility_evidence": {
+    "type": "synthetic file from installed public AnnData writer, without vcc import/prep",
+    "bytes": 29320,
+    "anndata_version": "0.12.19",
+    "fixture_sha256": "e67161cf30cdcea94d8bbe7c0d6486e65dc85284aaca862dceed18c9035c86c7",
+    "metadata_contract": "PASS",
+    "bounded_scanner": "PASS (6 rows \u00d73 genes fixture only)"
+  },
+  "changes": [
+    "Contiguous physical tar header contract rejects hidden GNU LongLink and empty PAX headers",
+    "Allowed root/CSR/obs/var/categorical/aux metadata keys and attributes; unknown keys rejected",
+    "Unused final context categories and external/virtual/aliased HDF5 dependencies rejected",
+    "Original prep/controller/power source identity retained, lifecycle/classifier/driver roles pinned separately",
+    "Controller internal prep-result hash binding enforced",
+    "Actual safety receipt own full-prep scope cleanup and exact threshold policy required",
+    "Actual root execution binding and evidence-specific IDE process identity/activity required"
+  ],
+  "source_binding_check": {
+    "status": "PASS_SOURCE_BINDING_CHECK_ONLY",
+    "created_utc": "2026-10-19T23:37:58.075814+00:00",
+    "manifest_sha256": "3f162c96e7d059a525ce2fe709dc6b8bd1e977b464c36838bd73768e59ffa33a",
+    "auditor_sha256": "9a31ade04ba4535405c4657e93010e30dfdc1d5932daf9f253f7c92647b84bf9",
+    "sources_verified": 17,
+    "resolved_runtime_roles": [
+      "lifecycle_safety",
+      "lifecycle_wrapper",
+      "power_helper",
+      "prep_controller",
+      "prep_helper",
+      "process_classifier",
+      "root_driver"
+    ],
+    "actual_artifact_status": "NOT_EVALUATED",
+    "real_artifacts_read": 0,
+    "auth_calls": 0,
+    "heavy_jobs": 0,
+    "submit_count": 0,
+    "upload_count": 0
+  },
+  "real_artifacts_read": 0,
+  "real_artifact_scans": 0,
+  "real_artifact_decompressions": 0,
+  "agent_started_heavy_jobs": 0,
+  "credentials_read": 0,
+  "network_requests": 0,
+  "safe_mutations": 0,
+  "production_code_changes": 0,
+  "submit_count": 0,
+  "upload_count": 0,
+  "actual_artifact_status": "NOT_EVALUATED",
+  "next": "Root invokes only after actual render, output audit, dry-run, full prep and all three controller/safety/execution receipts PASS; then stop at human ephemeral auth boundary."
+}

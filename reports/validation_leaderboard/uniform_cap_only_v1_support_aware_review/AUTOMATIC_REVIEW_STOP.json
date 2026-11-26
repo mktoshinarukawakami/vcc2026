@@ -1,0 +1,56 @@
+{
+  "schema": "support_aware_automatic_review_stop/1",
+  "utc": "2026-10-20T01:50:38.431218+00:00",
+  "status": "STOP_PENDING_DIRECT_USER_CONFIRMATION_REQUIRED_BY_AUTOMATIC_REVIEW",
+  "support_aware_operator_review": "pending",
+  "original_candidate_status": "STOP_ONE_VARIABLE_OUTPUT_AUDIT_FAIL",
+  "original_preregistered_verdict": "FAIL",
+  "original_eligible_for_prep": false,
+  "support_audit_execution_count": 0,
+  "execution_rejections": [
+    {
+      "attempt": 1,
+      "action": "same frozen audit_launcher --execute",
+      "reason": "Explicit diagnostic approval was judged insufficient for another support-aware audit and rule change after existing FAIL."
+    },
+    {
+      "attempt": 2,
+      "action": "same command with current user attachment quotes and zero-execution evidence; no workaround",
+      "reason": "Attachment approval was judged assistant interpretation rather than direct explicit approval by the user of this specific audit/rule change."
+    }
+  ],
+  "current_user_directive_sha256": "d2a51aee400a0b2306f8d1716fb7f5a28435afd52b55b5cbbd39a5e4986f21c0",
+  "operator_exception_record_sha256": "5776c8e85b62d74464d2d81424a86776b78da00e1c99e98dbe14a281b2ab5de9",
+  "source_manifest_sha256": "123c77e0313e6b9bedb08fd394cfc1d8d80ba95a0e35233d28420cbfc371f129",
+  "source_files_verified": 36,
+  "preserved_inputs_verified": 16,
+  "actual_state": {
+    "AUDIT_STARTED.json": false,
+    "SUPPORT_AWARE_AUDIT.json": false,
+    "audit_execution/attempt_01": false,
+    "path_A_expected": false
+  },
+  "new_prep_started": false,
+  "vcc_exists": false,
+  "tracked_diffs": {
+    "/home/user/vcc": [],
+    "/home/user/vcc/worktrees/uniform-cap-only-v1": [],
+    "/home/user/vcc_mock_rehearsal": []
+  },
+  "Safe_reference_hashes_verified": 5,
+  "Safe_large_artifacts_rehashed": false,
+  "production_source_changes": 0,
+  "safe_changes": 0,
+  "existing_evidence_overwrites": 0,
+  "auth_calls": 0,
+  "token_operations": 0,
+  "render_count": 0,
+  "prep_count": 0,
+  "submit_count": 0,
+  "upload_count": 0,
+  "power_changes": 0,
+  "score_seen": false,
+  "account": "UNKNOWN",
+  "quota": "UNKNOWN",
+  "required_next_user_action": "Direct chat confirmation of specific support-aware rule correction and one new audit; conditional prep only after PASS. Human ephemeral authentication is later only."
+}

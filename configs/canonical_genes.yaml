@@ -1,0 +1,37 @@
+# 遺伝子軸の正準化設定(CLAUDE.md「遺伝子軸について」節の契約)
+#
+# 内部表現は常に Ensembl gene ID(バージョン番号なし)。
+# `active_axis` が実際に使われる軸で、harmonize/genes.py がこのファイルを
+# 読んで自動的に軸を選ぶ(gene_names.csv の有無で自動切替)。
+
+axes:
+  ensembl_protein_coding:
+    description: >
+      gene_names.csv(VCC2026本番18,533軸)入手前のデフォルト軸。
+      orion の gene_metadata.parquet(ほぼ全ゲノムカバー、38,606遺伝子、
+      Ensembl ID 重複なし)をリファレンステーブルとして使う。
+    reference_table:
+      path: "data/raw/orion/metadata/gene_metadata.parquet"
+      ensembl_column: ensembl_id
+      symbol_column: gene_name
+
+  vcc2026_18533:
+    description: >
+      VCC2026 提出用の18,533遺伝子軸。data/external/gene_names.csv は
+      gene symbol 表記のみ(Ensembl列なし)なので、
+      `ensembl_protein_coding` のリファレンステーブルを使って
+      symbol → Ensembl に解決してから内部軸として使う。
+    source_csv:
+      path: "data/external/gene_names.csv"
+      symbol_column: gene_name
+    reference_table:
+      path: "data/raw/orion/metadata/gene_metadata.parquet"
+      ensembl_column: ensembl_id
+      symbol_column: gene_name
+
+# data/external/gene_names.csv が存在すれば vcc2026_18533 を、
+# なければ ensembl_protein_coding を使う
+# (harmonize/genes.py の `resolve_active_axis()` が実装する自動切替ロジック)。
+switch_on_file: "data/external/gene_names.csv"
+fallback_axis: ensembl_protein_coding
+preferred_axis: vcc2026_18533

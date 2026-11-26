@@ -1,0 +1,151 @@
+{
+  "at_utc": "2026-10-19T07:58:30.531794+00:00",
+  "status": "PASS",
+  "action": "Final document and installed-output consistency check (read only)",
+  "checks": {
+    "21_sections_in_requested_order": true,
+    "no_template_tokens": true,
+    "provisional_guide_frontmatter": true,
+    "track_b_stop_frontmatter": true,
+    "guide_not_checked": true,
+    "state_not_evaluated": true,
+    "all_seven_decisions_fail": true,
+    "best_no_alpha_and_fail": true,
+    "primary_test_not_applicable": true,
+    "alpha1_info_only": true,
+    "route_stopped": true,
+    "cache_absent": true,
+    "installed_markdown_hash_matches": true,
+    "installed_json_hash_matches": true,
+    "frozen_hashes_currently_match": true,
+    "zero_production_changes_recorded": true,
+    "zero_submits_recorded": true
+  },
+  "round2_report_sha256": "5d62b59cf49e4440f730fefea348527ea472a387da1ae7d72267d3a6c7ac5148",
+  "initial_worklog_entry": {
+    "at_utc": "2026-10-19T05:17:03.587111+00:00",
+    "action": "handover read and initial inspection",
+    "read": [
+      "AGENTS.md",
+      "CODEX_HANDOVER_2026-10-19.md (full)",
+      "CLAUDE.md (full)",
+      "worktrees/020-sprint-round2/AGENTS.md"
+    ],
+    "failures": [
+      {
+        "command": "ls -ld reports/multi_agent_scoreup",
+        "result": "No such file or directory; no mutation"
+      },
+      {
+        "command": "python - (stdlib inspection)",
+        "result": "python command not found; retried with python3; no mutation"
+      }
+    ],
+    "heavy_jobs_started": 0,
+    "safe_production_changes": 0,
+    "submissions": 0,
+    "memory_maxrss_kib_this_logger": 12372
+  },
+  "monitor_records": 10,
+  "monitor_first": {
+    "at_utc": "2026-10-19T05:32:49.073909+00:00",
+    "check": 1,
+    "done": false,
+    "log_tail": [
+      "[14:10:19] start decide best"
+    ],
+    "jobs": [
+      {
+        "pid": 47108,
+        "executable": "bash",
+        "candidate": null,
+        "scripts": [
+          "run_decide.sh"
+        ],
+        "cgroup": "0::/init.scope"
+      },
+      {
+        "pid": 47113,
+        "executable": "time",
+        "candidate": "best",
+        "scripts": [
+          "a2_sealed.py"
+        ],
+        "cgroup": "0::/init.scope"
+      },
+      {
+        "pid": 47114,
+        "executable": "python",
+        "candidate": "best",
+        "scripts": [
+          "a2_sealed.py"
+        ],
+        "cgroup": "0::/user.slice/user-1000.slice/user@1000.service/app.slice/run-p47114-i47780.scope",
+        "memory": {
+          "memory.current": "5373583360",
+          "memory.peak": "6442450944",
+          "memory.swap.current": "8843264",
+          "memory.events": "low 0\nhigh 0\nmax 853\noom 0\noom_kill 0\noom_group_kill 0"
+        }
+      }
+    ],
+    "outputs": [],
+    "monitor_status": "RUNNING"
+  },
+  "monitor_last": {
+    "at_utc": "2026-10-19T07:53:09.708890+00:00",
+    "check": 10,
+    "done": true,
+    "log_tail": [
+      "[14:10:19] start decide best",
+      "[14:33:31] end decide best rc=0",
+      "[14:33:31] start decide mean_of_other_contexts",
+      "[14:48:47] end decide mean_of_other_contexts rc=0",
+      "[14:48:47] start decide zero",
+      "[15:03:45] end decide zero rc=0",
+      "[15:03:45] start decide ridge_stack",
+      "[15:31:53] end decide ridge_stack rc=0",
+      "[15:31:53] start decide tensor",
+      "[15:56:12] end decide tensor rc=0",
+      "[15:56:12] start decide rrr",
+      "[16:15:59] end decide rrr rc=0",
+      "[16:15:59] start decide mean",
+      "[16:46:18] end decide mean rc=0",
+      "[16:46:18] DECIDE DONE"
+    ],
+    "jobs": [],
+    "outputs": [
+      {
+        "name": "best.json",
+        "bytes": 46615
+      },
+      {
+        "name": "mean.json",
+        "bytes": 53730
+      },
+      {
+        "name": "mean_of_other_contexts.json",
+        "bytes": 13669
+      },
+      {
+        "name": "ridge_stack.json",
+        "bytes": 48309
+      },
+      {
+        "name": "rrr.json",
+        "bytes": 48188
+      },
+      {
+        "name": "tensor.json",
+        "bytes": 44735
+      },
+      {
+        "name": "zero.json",
+        "bytes": 7582
+      }
+    ],
+    "monitor_status": "DONE_MARKER_OBSERVED"
+  },
+  "elapsed_s": 0.009733463997690706,
+  "maxrss_kib": 19340
+}

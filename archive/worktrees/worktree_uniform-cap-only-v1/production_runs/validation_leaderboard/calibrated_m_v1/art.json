@@ -1,0 +1,26 @@
+{
+  "A": {
+    "d_cpm": "/home/user/vcc/data/interim/v11_D_final_A_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom_nb50.npy",
+    "d_cpm_rows": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/rows.json",
+    "d_cpm_sha256": "8a15e73e2b433430b5f8e993c34364c2cfe2d326759c5819a7d7f491161a539e",
+    "d_pb": "/home/user/vcc/data/interim/v11_D_pb_A_nb50.npy",
+    "d_pb_rows": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/rows.json",
+    "d_pb_sha256": "ef35834d2963f32753e3b514fc0e39a33679c0c179a46aced75816a0b739c70c"
+  },
+  "B": {
+    "d_cpm": "/home/user/vcc/data/interim/v11_D_final_B_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom_nb50.npy",
+    "d_cpm_rows": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/rows.json",
+    "d_cpm_sha256": "73d57992041609a07692ac46e37b51054b08cf4f00159445506a2e95edea6d7a",
+    "d_pb": "/home/user/vcc/data/interim/v11_D_pb_B_nb50.npy",
+    "d_pb_rows": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/rows.json",
+    "d_pb_sha256": "35d1dfe58625fb5ee599083cc527599e72972cc04a62341326a652c7be41128c"
+  },
+  "C": {
+    "d_cpm": "/home/user/vcc/data/interim/v11_D_final_C_ratio_r3-1-1_nostruct_shrink0.6_zramp_clip1_pc100000_prom_nb50.npy",
+    "d_cpm_rows": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/rows.json",
+    "d_cpm_sha256": "3328385886ad526b2a267e55218502b20d00b9723f0d7caf4f017b9c45a3ae9a",
+    "d_pb": "/home/user/vcc/data/interim/v11_D_pb_C_nb50.npy",
+    "d_pb_rows": "/home/user/vcc/worktrees/uniform-cap-only-v1/production_runs/validation_leaderboard/uniform_cap_only_v1/rows.json",
+    "d_pb_sha256": "49fa6d78f29b3240f19904d38a7783f1b9269302af0b83505dd844f409ce7e8d"
+  }
+}

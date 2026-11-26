@@ -1,0 +1,17 @@
+# Official final-phase release for the official_final_adapter (2026-10-22).
+# Downloaded with `vcc datasets download controls-final` (vcc 0.3.0; crc32c checksum_ok) and unzipped in place.
+release_dir: data/external/vcc_2026_controls_final
+expect:
+  season: "2026"
+  partition: test
+  panel_id: vcc2026-test-1
+  contexts: [D, E, F]
+  n_perturbations: 300
+  cells_per_pert: 400
+  n_genes: 18533
+  control_label: non-targeting
+  # validation (A/B/C) control files: must never appear in the final release dir (no carry-over)
+  forbid_control_sha256:
+    - f22e71968487d3da9402769dcd0c73a47851fad4cd7dd25510283c923031fe3e
+    - 41557555b3febf6db19fd930b4dd7db88941840077bf985d14dfff959c782380
+    - e090e7c7cfdd0006f689214ba38ba0cd2669578e89c9bc325b65f0bd940c02e0

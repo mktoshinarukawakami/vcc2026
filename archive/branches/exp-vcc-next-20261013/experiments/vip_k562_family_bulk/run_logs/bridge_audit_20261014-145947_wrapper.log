@@ -1,0 +1,3 @@
+SCOPE_SETTINGS memory.high=max memory.max=8589934592 memory.swap.max=0
+SCOPE_SETTINGS_MISMATCH expected memory.high=22548578304 memory.max=23622320128 memory.swap.max=0
+EXIT=4

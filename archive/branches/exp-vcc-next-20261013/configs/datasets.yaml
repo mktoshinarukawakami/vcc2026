@@ -1,0 +1,237 @@
+# データセットレジストリ
+#
+# ⚠️ VERIFY とマークされた項目は、Claude Code が推測で埋めてはいけない。
+#    Phase 1 の調査で実際にアクセスして確認し、この YAML を更新すること。
+#    アクセスできない場合は作業を止めて報告する。
+
+canonical_gene_axis: ensembl_protein_coding   # gene_names.csv 入手後に vcc2026_18533 へ切替
+
+datasets:
+
+  vcc2025:
+    name: "Virtual Cell Challenge 2025 training data (H1 hESC)"
+    modality: CRISPRi
+    assay: "10x Genomics Flex"
+    cell_lines: [H1]
+    n_targets: 300                     # 実測: train partitionのみで150(test/validationに残り分か)
+    median_umi_per_cell: 50000        # 論文記載 >50,000。VERIFIED 2026-08-23: train実測で確認
+    cells_per_perturbation: ~1000
+    can_reach_20k_umi: true
+    priority: 1                        # 最初に実装する。基準点
+    sources:
+      - type: gcs
+        url: "https://storage.googleapis.com/storage/v1/b/arc-institute-virtual-cell-atlas/o/virtual-cell-challenge%2F2025%2Ftrain%2Fadata_Training.h5ad?alt=media"
+        note: "VERIFIED 2026-08-23: 認証・登録不要でアクセス可能(以前の
+               'virtualcellchallenge.org要登録'という想定は誤りだった)。
+               gs://arc-institute-virtual-cell-atlas/virtual-cell-challenge/2025/
+               に train(15.48GB, 221,273細胞・150ターゲット)/test(11.95GB)/
+               validation(6.93GB)が公開されている。train のみ取得済み。
+               docs/dataset_notes/vcc2025.md, reports/adapter_vcc2025.md 参照。"
+      - type: web
+        url: "https://raw.githubusercontent.com/ArcInstitute/cell-eval2/main/docs/data/H1-VCC-2025-training.h5ad"
+        note: "VERIFIED 2026-08-23: MIT ライセンスの cell-eval2 リポジトリに同梱。
+               600細胞×1000遺伝子×6ターゲットのみのトイサンプル。
+               スキーマ確認・アダプタ高速テスト用途に限定(上記が本番ソース)。"
+    license: "VERIFY: GCSバケット自体にライセンス表記が無い。チャレンジ規約側の
+              確認が必要(cell-eval2 同梱トイサンプルはMIT)"
+
+  orion:
+    name: "X-Atlas/Orion (Huang et al. 2025)"
+    modality: CRISPRi
+    assay: "FiCS Perturb-seq (10x Chromium)"
+    cell_lines: [HCT116, HEK293T]
+    genome_scale: true
+    n_cells: 8_000_000                 # VERIFIED 2026-08-23: 全332バッチ取込で実測 7,943,468
+    median_umi_per_cell: 16000        # 論文記載 >16,000。HCT116_Batch1実測中央値29,650(1バッチのみ)
+    can_reach_20k_umi: true            # VERIFIED 2026-08-23 (HCT116_Batch1 のみ)
+    genome_reference: "GRCh38 2024-A (10x)"
+    priority: 2
+    approx_size_gb: 520                # 実測: 332バッチ合計 約126GB(streamで処理、常時ディスク上には無い)
+    status: fully_ingested             # DONE 2026-08-23 (Phase 3.5 #2): 全332バッチを
+                                         # scripts/orion_full_ingest.py で取込完了。
+                                         # data/processed/orion/ に4.46GB(reports/adapter_orion.md)。
+    sources:
+      - type: huggingface
+        repo_id: "Xaira-Therapeutics/X-Atlas-Orion"
+        repo_type: dataset
+        splits: [HCT116, HEK293T]
+        note: "VERIFIED 2026-08-23: 実データは h5ad ではなく Parquet
+               (1細胞1行、gene_token_id/gene_expression のトークン化疎リスト形式)。
+               streaming=True/allow_patterns で必要分のみ取得すること。
+               docs/dataset_notes/orion.md 参照。"
+      - type: figshare
+        doi: "10.25452/figshare.plus.29190726"
+        note: "処理済み h5ad とメタデータ(未検証。figshare は WAF challenge で
+               直接アクセス不可な場合あり、HuggingFace 経路を優先)"
+    license: "cc-by-nc-sa-4.0  # VERIFIED 2026-08-23 (HuggingFace card_data)。
+              DECISION 2026-08-23 (human): 問題ない、Phase 2 で本格利用してよい。"
+    features:
+      sgrna_abundance: true            # KD 効率のプロキシとして利用可能
+
+  replogle:
+    name: "Replogle et al. 2022, Cell"
+    modality: CRISPRi
+    assay: "10x 3' (dual-sgRNA)"
+    subsets:
+      k562_genomewide: {cell_line: K562, n_targets: 9866}
+        # 2026-10-01 user memo: raw single-cell file (65.8GB) not yet
+        # downloaded (held on hold per user instruction, see
+        # reports/replogle_gwps_bulk_investigation.md and
+        # reports/gwps_raw_audit_and_replicate_check.md for why the 374MB
+        # condition-level bulk substitute currently in use
+        # (data/raw/replogle/K562_gwps_raw_bulk_01.h5ad) was found to have
+        # real reconstruction-quality problems). Source when/if needed:
+        # https://plus.figshare.com/articles/dataset/_Mapping_information-rich_genotype-phenotype_landscapes_with_genome-scale_Perturb-seq_Replogle_et_al_2022_processed_Perturb-seq_datasets/20029387
+        # file: K562_gwps_raw_singlecell_01.h5ad
+      k562_essential:  {cell_line: K562, n_targets: 2057}
+      rpe1_essential:  {cell_line: RPE1, n_targets: 2393}
+    median_umi_per_cell: 11500          # VERIFIED 2026-08-23: k562_essential 版
+                                          # 実測中央値 13,396 (obs.UMI_count)。
+                                          # CZI 再処理版であり元GWPSと母集団が異なる可能性。
+    median_cells_per_perturbation: 166
+    can_reach_20k_umi: false            # VERIFIED 2026-08-23: 13,396 < 20,000、変わらず不可
+    priority: 3
+    sources:
+      - type: czi
+        url: "https://cz-benchmarks-data.s3.amazonaws.com/datasets/v1/perturb/single_cell/replogle_k562_essential_perturbpredict_de_results_control_cells.h5ad"
+        note: "VERIFIED 2026-08-23: HTTPS で直接取得可能(4.95GB、動作確認済み)。
+               k562_essential のみ(genomewide/rpe1_essential は別途)。
+               著者計算済みDE結果(.uns/de_results_wilcoxon)も同梱 — Phase5交差検証に有用。
+               docs/dataset_notes/replogle.md 参照。figshare より先にこちらを試すこと。"
+      - type: figshare_api
+        url: "https://api.figshare.com/v2/articles/20029387"
+        note: "VERIFIED 2026-08-23: plus.figshare.com への直接アクセスはWAFに
+               阻まれるが、api.figshare.com(別ドメイン)経由なら問題なくアクセス
+               できる。rpe1_essential(rpe1_raw_singlecell_01.h5ad, 8.70GB)を
+               この経路で取得・処理済み(license: CC BY 4.0)。obs列名がk562の
+               CZI再処理版と異なる(gene_id/gene、condition/condition_nameではない)。
+               ソースデータ自体に一部欠損値(gene_id='nan'文字列、458細胞、
+               readthrough遺伝子3種)あり — docs/dataset_notes/replogle.md,
+               reports/adapter_replogle.md 参照。"
+    license: "CC BY 4.0  # VERIFIED 2026-08-23 (figshare article 20029387)"
+
+  nadig:
+    name: "Nadig et al. 2025, Nature Genetics (TRADE)"
+    modality: CRISPRi
+    assay: "10x 3' (Replogle と同一 dual-sgRNA ライブラリ設計)"
+    cell_lines: [Jurkat, HepG2]
+    n_targets_per_line: 2393
+    median_umi_per_cell: null          # VERIFIED per-line 2026-08-23: Jurkat=10,160 / HepG2=15,641
+                                         # (obs.UMI_count 中央値、全細胞)
+    can_reach_20k_umi: false           # VERIFIED 2026-08-23: 両株とも届かない
+    priority: 4
+    sources:
+      - type: geo
+        accession: "GSE264667"
+        url: "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE264nnn/GSE264667/suppl/"
+        note: "VERIFIED 2026-08-23: GEO esearch で特定
+               (Series_overall_design が cell_lines と一致)。
+               GSE264667_jurkat_raw_singlecell_01.h5ad (9.37GB),
+               GSE264667_hepg2_raw_singlecell_01.h5ad (5.61GB)。
+               HTTPS + fsspec の remote backed 読み込みで構造確認済み、
+               ダウンロード不要。docs/dataset_notes/nadig.md 参照。"
+      - type: paper
+        doi: "10.1038/s41588-025-02169-3"
+        note: "biorxiv 版は 10.1101/2024.07.03.601903 (license: cc_by_nc_nd)"
+      - type: figshare_api
+        id: nadig_de_summary
+        doi: "10.6084/m9.figshare.29498366"
+        url: "https://api.figshare.com/v2/articles/29498366"
+        license: "CC BY 4.0  # VERIFIED 2026-10-10 (figshare article metadata)"
+        note: "VERIFIED 2026-10-10 (user-directed): DE summary statistics for K562-Essential,
+               RPE1-Essential, HepG2-Essential, Jurkat-Essential, K562-GenomeWide. Per experiment
+               three gz CSV matrices: Log2FoldChange, lfcSE, p (columns = perturbed gene SYMBOL,
+               rows = measured gene ENSEMBL id). K562GenomeWide: LFC file 56075999 (654.8MB,
+               md5 70f1419a906719fb32442b3bf1449083), lfcSE file 56075993 (619.5MB,
+               md5 697eb5fe6988523b506e844da31c8e42), p file 56075996 (633.7MB,
+               md5 43af5b667130a96c1117f1e3c0d0a786); ~2.29GB uncompressed each; 9866
+               perturbations; 272/300 VCC2026 val targets. ndownloader.figshare.com redirects
+               to S3 and is NOT WAF-blocked (range request tested). Stored in data/raw/nadig_de/.
+               K562Essential: LFC 56049056 (md5 72b8deccb64c0f62f7becbd630d02382), lfcSE 56049050
+               (md5 86a97086ad077bb22b059a2dda30af9e); downloaded 2026-10-10 for the same-estimator
+               replicate check (reports/nadig_replicate_check.md)."
+    license: "VERIFY: biorxiv版は cc_by_nc_nd。Nature Genetics 出版版のライセンスは別途確認要"
+    notes: |
+      Replogle と同一ライブラリ設計なので、K562/RPE1/Jurkat/HepG2 の 4 株を
+      バッチ効果を最小にして統合できる。株間応答相関の文献値:
+      K562/Jurkat 中央値 0.74、HepG2/RPE1 中央値 0.75(TRADE 指標ベース)。
+      Phase 5 の検証で参照する。
+
+  marson_cd4t:
+    # Added 2026-10-13 on branch exp/vcc-next-20261013 only (user-approved, based on the official dataset card).
+    name: "Primary Human CD4+ T Cell Perturb-seq (genome-scale CRISPRi, GSE314342)"
+    version: "v1.0"           # dataset card: "Version v1.0, processed released 22 Dec 2025"
+    modality: CRISPRi
+    cell_lines: [primary CD4+ T]
+    license: "MIT  # VERIFIED 2026-10-13 on the Virtual Cells Platform dataset card"
+    dataset_card:
+      platform: "CZI Virtual Cells Platform"
+      identifier: "genome-scale-tcell-perturb-seq"
+      url: "https://virtualcellmodels.cziscience.com/dataset/genome-scale-tcell-perturb-seq"
+      accessed: "2026-10-13"
+    citation: "Zhu, R., Dann, E., Yan, J., et al. (2026) Genome-scale perturb-seq in primary human CD4+ T cells maps context-specific regulators of T cell programs and human immune traits. Cell. DOI 10.1016/j.cell.2026.08.002 (preprint bioRxiv 10.64898/2025.12.23.696273)"
+    sources:
+      - type: s3
+        url: "s3://genome-scale-tcell-perturb-seq/marson2025_data/"   # anonymous HTTPS access
+    artifacts:
+      - name: GWCD4i.pseudobulk_merged.h5ad
+        remote_shape: [278684, 18129]
+        use: "model input candidate (cd4_bulk_w05): Rest rows of the VCC panel + harness targets + non-targeting, fetched by HTTP range reads"
+        local: data/raw/marson_cd4t/pseudobulk_rest_subset/   # fetched 2026-10-13: 6,200 Rest keep_for_DE rows (446 targets + 3,387 NTC), all 18,129 genes
+        sha256: {counts.npz: 33f485e7ce3d00ecf6a488381b27baea0402b0d1957ac4119ce4292debfb5031, obs.parquet: cd20d5a5c986c4be7c057ed4423d17f632ae4c7a564c91231a83ae947ff9214d, var.parquet: 2da5cb5c6676ab08868ac58517564a65f7227b08bed5402896912f4f9ecb4e30}
+        integrity: "nnz 63,706,364 == expected from remote indptr; row totals == obs total_counts (max rel diff 0)"
+      - name: GWCD4i.DE_stats.h5ad
+        use: "QC flags only (on-target significance, low_target_gex, distal_offtarget_flag); log_fc/lfcSE NOT used as model input"
+        local: data/raw/marson_cd4t/GWCD4i.DE_stats.h5ad
+        sha256: c355f535ff32cf7ba1edc49cf9c6039fe84f2c9ebe4d005515cba75790cfbb62
+    notes: "Docs: docs/dataset_notes/marson_cd4t.md; axis audit: experiments/cd4_bulk_w05/pseudobulk_axis_audit.md"
+
+  jiang:
+    name: "Jiang, Dalgarno et al. 2025, Nature Cell Biology (Mixscale)"
+    modality: CRISPRi
+    assay: "dCas9-KRAB-MeCP2"
+    cell_lines: [A549, MCF7, HT29, HAP1, BxPC3, K562]
+    contexts: [IFNB, IFNG, TGFB1, TNFA, INS]  # CORRECTED 2026-08-23: 実データ検査の結果、
+                                         # "none"(非刺激対照)は同梱されていない。各パスウェイ
+                                         # ファイルはその刺激条件下の細胞のみ(全5件で確認済み、
+                                         # 2026-08-24)。値も"TGFB"ではなく"TGFB1"。
+                                         # docs/dataset_notes/jiang.md 参照。
+    n_targets: ~219
+    n_cells: 1_628_876                 # VERIFIED 2026-08-24: 全5パスウェイ実測合計
+                                         # (TGFB1 236,606 + IFNG 245,240 + TNFA 386,631 +
+                                         # IFNB 328,542 + INS 431,457)
+    median_umi_per_cell: null          # 未計測(パスウェイ別に個別計測が必要、今回は未実施)
+    priority: 5
+    status: fully_ingested              # UPDATED 2026-08-24: 全5パスウェイ取込完了
+                                         # (reports/adapter_jiang.md, docs/dataset_notes/jiang.md)。
+                                         # ⚠️ 新規4パスウェイ(IFNG/TNFA/IFNB/INS)は標準R3チェック
+                                         # (per-target Wilcoxon kd_check・NTC二分割)未実施 —
+                                         # R5優先でraw/中間ファイルを都度削除したため。
+                                         # pseudobulkベースのKD品質(qc.checks.pseudobulk_kd_quality)
+                                         # では妥当な結果を確認済み(docs/dataset_notes/jiang.md)。
+    sources:
+      - type: zenodo
+        doi: "10.5281/zenodo.14518762"
+        note: "VERIFIED 2026-08-23: アクセス可能、license cc-by-4.0 (access_right: open)。
+               収録ファイルは .rds (Seurat オブジェクト、各2.6〜5.6GB)。
+               R + SeuratObject パッケージ(フルSeurat不要)で読み込み可能と判明、
+               scripts/jiang_rds_to_mtx.R で mtx トリプレットに変換してから
+               Python側で処理する(docs/dataset_notes/jiang.md 参照)。"
+    license: "cc-by-4.0  # VERIFIED 2026-08-23 (Zenodo access_right/license)"
+    notes: |
+      **文脈転写関数を学習するための最重要データ。**
+      同一摂動パネルを 6 つの異なる組織由来株で測定した唯一の公開データ。
+      刺激条件も文脈次元として扱うこと(6 株 × 6 条件 = 最大 36 文脈)。
+      Mixscale の重み付き DE 結果は使わず、生カウントから再計算する。
+
+# --- 後で追加を検討するもの(Phase 6 以降) ---
+optional:
+  pisces:
+    name: "X-Atlas/Pisces (Xaira 2026)"
+    huggingface: "Xaira-Therapeutics/X-Atlas-Pisces"
+    note: "VERIFY: 2026 年時点で部分公開。現在の公開範囲を確認してから判断"
+    license: "CC BY-NC-SA 4.0 の可能性が高い。商用利用は要確認"
+  lincs_l1000:
+    note: "bulk / L1000 推定値。効果量は信用せず符号の事前分布としてのみ使う"
+  encode_rbp_kd:
+    note: "K562 と HepG2 の RBP shRNA ノックダウン bulk RNA-seq"
